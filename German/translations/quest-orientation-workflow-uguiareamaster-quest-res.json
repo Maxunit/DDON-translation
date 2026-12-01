@@ -100,7 +100,7 @@
       "read_index": "57",
       "source_jp": "受注待ちクエスト",
       "source_en": "Quests Awaiting Confirmation",
-      "text": "Quests zur Bestätigung"
+      "text": "Vorgemerkte Quests"
     },
     {
       "key": "QUEST_MSG_LIST_UPDATE_ERROR",
@@ -331,7 +331,7 @@
       "read_index": "98",
       "source_jp": "スコア倍率が最大<VAL>倍！",
       "source_en": "The score multiplier is at its maximum, <VAL>\r\ntimes!",
-      "text": "Höchster Punktzahl-Multiplikator: <VAL>×"
+      "text": "Punktzahl-Multiplikator: bis zu <VAL>×"
     },
     {
       "key": "QUEST_MSG_PARTY_LARGE",
@@ -408,7 +408,7 @@
       "read_index": "111",
       "source_jp": "対象エリアのワールドクエストが未解放のため受注不可",
       "source_en": "World Quests in the designated area are\r\nunavailable for acceptance due to being locked.",
-      "text": "Das Gebiet ist gesperrt. Dort können noch\r\nkeine Weltquests angenommen werden."
+      "text": "Die Weltquests in diesem Gebiet sind\r\nnoch nicht freigeschaltet."
     },
     {
       "key": "QUEST_MSG_SP_ALLCLEAR_BTN",
@@ -450,7 +450,7 @@
       "read_index": "117",
       "source_jp": "条件を満たしていないためアシスト状態で受注可",
       "source_en": "Because you do not meet the conditions, the quest\r\nwill be accepted in assist mode.",
-      "text": "Du erfüllst die Voraussetzungen nicht.\r\nDu nimmst die Quest als Helfer an."
+      "text": "Du erfüllst die Voraussetzungen nicht.\r\nDu kannst die Quest als Helfer annehmen."
     },
     {
       "key": "QUEST_MSG_SEQUENCE_DUPLICATE",
@@ -492,7 +492,7 @@
       "read_index": "124",
       "source_jp": "このクエストボードから配信されている\r\nすべてのクエストを一括してクリア状態にします\r\n<COL ffdc78>黄金石<VAL>個</COL>を消費して、一括クリアしますか？\r\n(所持数：<VAL>)\r\n<COL AA1414>スペシャルクエストボードは、一括クリアする度に\r\n必要な黄金石がボード毎に増加します</COL>\r\n<COL AA1414>PPモード中や、LVが最大の時には\r\n報酬の経験値を入手することはできません</COL>",
       "source_en": "Clear all quests from this board at once.\r\nSpend <COL ffdc78><VAL> Golden Gemstones</COL> for bulk clear?\r\n(Current: <VAL>)\r\n<COL AA1414>Special boards cost more Stones for bulk clear.</COL> \r\n<COL AA1414>No XP if in PP Mode or at max level</COL>",
-      "text": "Alle Quests an diesem Board abschließen?\r\nDafür werden <COL ffdc78><VAL> Goldsteine</COL> verbraucht.\r\n(Im Besitz: <VAL>)\r\n<COL AA1414>Jeder Sammelabschluss verteuert den nächsten\r\nan diesem Spezial-Questboard.</COL>\r\n<COL AA1414>Im PP-Modus und auf der Höchststufe\r\ngibt es keine Erfahrungspunkte.</COL>"
+      "text": "Alle Quests an diesem Board abschließen?\r\nDafür werden <COL ffdc78><VAL> Goldsteine</COL> verbraucht.\r\n(Im Besitz: <VAL>)\r\n<COL AA1414>Jeder Sammelabschluss verteuert den nächsten\r\nan diesem Spezial-Questboard.</COL>\r\n<COL AA1414>Im PP-Modus oder auf der Höchststufe\r\ngibt es keine Erfahrungspunkte.</COL>"
     },
     {
       "key": "QUEST_MSG_LV_BONUS",
@@ -520,7 +520,7 @@
       "read_index": "128",
       "source_jp": "現在紹介出来るクエストはありません",
       "source_en": "There are currently no quests available.",
-      "text": "Derzeit sind keine Quests verfügbar."
+      "text": "Derzeit gibt es keine Questempfehlungen."
     },
     {
       "key": "QUEST_MSG_ADV_GUIDE_CATEGORY_01",
@@ -828,7 +828,7 @@
       "read_index": "173",
       "source_jp": "必要アイテム（%s）を\r\nアイテムバッグに所持していないため、出撃できません",
       "source_en": "Cannot commence as you do not have the required\r\nitem(s) in your Item Bag.",
-      "text": "Dir fehlen benötigte Gegenstände\r\nin der Gegenstandstasche."
+      "text": "Aufbruch nicht möglich: Benötigte Gegenstände\r\nfehlen in der Tasche."
     },
     {
       "key": "QUEST_MSG_LOT_RATE_HIGHEST",

@@ -32,7 +32,7 @@
       "tag_source": "source_en",
       "source_jp": "新ジョブ「<VAL>」の習得試練を開始しました",
       "source_en": "Job order 「<VAL>」 is now available.",
-      "text": "Die Klassenaufgabe „<VAL>“ ist jetzt verfügbar."
+      "text": "Die Prüfung für die Klasse „<VAL>“\r\nhat begonnen."
     },
     {
       "key": "ana_jobmaster_order_report",
@@ -104,7 +104,7 @@
       "tag_source": "source_en",
       "source_jp": "どれにコピーしますか？",
       "source_en": "Which one would you like to copy?",
-      "text": "Welche Belegung möchtest du kopieren?"
+      "text": "Wohin möchtest du die Belegung kopieren?"
     },
     {
       "key": "ana_keyconfig_dialog_link_job_key_alteration",
@@ -288,7 +288,7 @@
       "tag_source": "source_en",
       "source_jp": "未読／未取得以外のメール<VAL>件を\r\nすべて削除します。よろしいですか？",
       "source_en": "Do you want to delete all <VAL> mails\r\nthat are not marked as unread/unclaimed?",
-      "text": "Möchtest du diese <VAL> Nachrichten löschen?\r\nUngelesene Nachrichten und nicht abgeholte Anhänge bleiben erhalten."
+      "text": "Alle <VAL> betreffenden Nachrichten löschen?\r\nUngelesene Nachrichten und solche mit\r\nnicht abgeholten Anhängen bleiben erhalten."
     },
     {
       "key": "ana_mail_delete_q",
@@ -432,7 +432,7 @@
       "tag_source": "source_en",
       "source_jp": "メール <VAL>件分の黄金石 を受け取れませんでした",
       "source_en": "Unable to receive <VAL> golden gemstones from the\r\nmail",
-      "text": "<VAL> Goldsteine konnten nicht aus\r\nder Post abgeholt werden."
+      "text": "Goldsteine aus <VAL> Nachrichten\r\nkonnten nicht abgeholt werden."
     },
     {
       "key": "ana_mitem_get_err_opt_lpawnticket",
@@ -456,7 +456,7 @@
       "tag_source": "source_en",
       "source_jp": "アイテム付きのメール<VAL>件を受け取りました",
       "source_en": "You have received <VAL> items from mail.",
-      "text": "Du hast <VAL> Gegenstände aus der Post abgeholt."
+      "text": "Du hast <VAL> Nachrichten mit\r\nGegenständen erhalten."
     },
     {
       "key": "ana_mitem_get_num",

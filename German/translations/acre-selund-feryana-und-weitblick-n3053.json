@@ -1,0 +1,126 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n3053.gmd",
+  "arc_path": "\\npc\\n3053.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "あら、こんにちは！\r\n休んでいかれますか？\r\nそれとも、《弱化の回復》？",
+      "source_en": "Oh, hello!\r\nAre you taking a break?\r\nOr are you hoping to recover from [Weakness]?",
+      "text": "Ah, hallo! Möchtest du dich ausruhen? Oder\r\nsoll ich deine Schwäche behandeln?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "細々とやっているところですので――\r\n休憩されるなら<VAL PRICE_INN>いただいても\r\nよろしいでしょうか？",
+      "source_en": "Since we are doing things in a small scale— If\r\nyou would like to take a break, would it be\r\nacceptable to charge you <VAL PRICE_INN>?",
+      "text": "Unsere Mittel sind knapp. Wäre es in Ordnung,\r\nwenn ich für eine Rast <VAL PRICE_INN> nehme?"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "辛い時はお互い様、ですもんね\r\nどうぞ、奥にベッドがありますから\r\n疲れがとれるまで休んでいってくださいね！",
+      "source_en": "When times are tough, it's only fair to\r\nhelp each other, right?\r\nPlease, there's a bed over there. Take a rest\r\nuntil you're refreshed, okay!",
+      "text": "Wenn es uns schlecht geht, müssen wir\r\nzusammenhalten. Hinten steht ein Bett. Ruh\r\ndich aus, bis du wieder bei Kräften bist!"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》ですね\r\n<VAL PRICE_WEAK>です\r\nしっかり治療しますから、安心してください！",
+      "source_en": "[Weakness Treatment,] is it?\r\nIt's <VAL PRICE_WEAK>.\r\nRest assured, I will provide thorough treatment!",
+      "text": "Deine Schwäche behandeln? Das kostet\r\n<VAL PRICE_WEAK>. Keine Sorge, ich kümmere mich gut\r\num dich!"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "うーん、わたしが見たところ\r\n《弱化》はしてないみたいです\r\nここに来るまでに治ったのかしら――",
+      "source_en": "Hmm, from what I've seen, it doesn't seem like\r\nyou've been [Weakened].\r\nI wonder if you healed before coming here...",
+      "text": "Also, für mich siehst du nicht geschwächt aus.\r\nVielleicht ist es auf dem Weg hierher schon\r\nbesser geworden …"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "あ、わたしばっかり座りながらでごめんなさい\r\nここに来るまでに足を痛めてしまって\r\n立っていられないんです",
+      "source_en": "Ah, I'm sorry for sitting here by myself. I\r\ninjured my leg before coming here,\r\nso I can't stand.",
+      "text": "Entschuldige, dass ich sitzen bleibe. Auf dem\r\nWeg hierher hab ich mir das Bein verletzt und\r\nkann noch nicht stehen."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "村が――鎧を付けた大きな魔物に\r\n襲われたんです\r\n気付いたら家族ともはぐれて――",
+      "source_en": "The village was attacked by a large\r\nmonster wearing armor.\r\nBefore I knew it, I got separated from my family.",
+      "text": "Ein großes Monster in Rüstung hat unser Dorf\r\nangegriffen. Auf einmal war ich von meiner\r\nFamilie getrennt …"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "でも、逃げてくる途中で\r\nナヤジークさんに会えたんです\r\n足を痛めたわたしに肩を貸してくださって\r\nそれで今、ここにいられています",
+      "source_en": "However, on the way while I was fleeing, I\r\nencountered Lord Nazik.\r\nHe kindly lent me his shoulder as\r\nI had injured my leg.\r\nThanks to that, I am able to be here now.",
+      "text": "Auf der Flucht habe ich Nazik getroffen. Sie\r\nhat mich mit meinem verletzten Bein gestützt.\r\nOhne sie wäre ich jetzt nicht hier."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "父の真似事から始めたんですけど\r\n医療の勉強をしていてよかったです\r\nこうして皆さんのお役に立てますから",
+      "source_en": "I started by imitating my father, but I'm\r\nglad I studied medicine.\r\nBecause I can help all of you this way.",
+      "text": "Anfangs wollte ich nur so sein wie mein Vater.\r\nJetzt bin ich froh, dass ich Heilkunde gelernt\r\nhabe. So kann ich für die anderen da sein."
+    }
+  ]
+}

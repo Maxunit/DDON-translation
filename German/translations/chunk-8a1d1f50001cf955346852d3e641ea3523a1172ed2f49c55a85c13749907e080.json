@@ -152,7 +152,7 @@
       "tag_source": "source_en",
       "source_jp": "<COL ffdc78>※注意※\r\nこのまま受け取ると、所持上限値を超えてしまう\r\n通貨系アイテムが含まれている場合があります\r\n満額受け取ることができませんのでご注意ください</COL>",
       "source_en": "<COL ffdc78>*Note*\r\nIf you receive the item as is, it will exceed\r\nyour possession limit.\r\nIt may contain currency items.\r\nPlease note that you will not receive the full\r\namount</COL>.",
-      "text": "<COL ffdc78>Hinweis\r\nBeim Entgegennehmen würdest du\r\ndeine Höchstmenge überschreiten.\r\nDie Lieferung kann Währung enthalten.\r\nDu erhältst nicht den\r\nvollen Betrag</COL>."
+      "text": "<COL ffdc78>Achtung\r\nDie Lieferung kann Währung enthalten,\r\ndie deine Höchstmenge überschreitet.\r\nDu erhältst dann nicht den vollen Betrag</COL>."
     },
     {
       "key": "ana_dialog_currency_leak_warning_03",
@@ -160,7 +160,7 @@
       "tag_source": "source_en",
       "source_jp": "<COL ffdc78>※注意※\r\nこのまま受け取ると、所持上限値を超えてしまいます\r\n満額受け取ることができませんのでご注意ください</COL>",
       "source_en": "<COL ffdc78>*Attention*\r\nIf you receive this as it is, it will exceed the\r\nmaximum limit value.\r\nIt contains currency items.\r\nPlease be aware that you cannot receive the full\r\namount</COL>",
-      "text": "<COL ffdc78>Achtung\r\nBeim Entgegennehmen würdest du\r\ndie Höchstmenge überschreiten.\r\nDie Lieferung enthält Währung.\r\nDu kannst den\r\nvollen Betrag</COL> nicht erhalten."
+      "text": "<COL ffdc78>Achtung\r\nBeim Entgegennehmen würdest du\r\ndeine Höchstmenge überschreiten.\r\nDu erhältst nicht den vollen Betrag</COL>."
     },
     {
       "key": "ana_dialog_entryb_join_q",
@@ -432,7 +432,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME PAWN>を雇用できませんでした",
       "source_en": "Could not hire \r\n<NAME PAWN>.",
-      "text": "\r\n<NAME PAWN> konnte nicht angeheuert werden."
+      "text": "<NAME PAWN>\r\nkonnte nicht angeheuert werden."
     },
     {
       "key": "ana_employ_q",

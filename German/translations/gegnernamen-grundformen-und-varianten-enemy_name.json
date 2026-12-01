@@ -1,0 +1,2334 @@
+{
+  "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+  "arc_path": "\\ui\\gui_cmn.arc",
+  "entries": [
+    {
+      "key": "ENEMY_NAME_1",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "ゴブリン",
+      "source_en": "Goblin",
+      "text": "Goblin"
+    },
+    {
+      "key": "ENEMY_NAME_5",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "ゴブリンリーダー",
+      "source_en": "Goblin Leader",
+      "text": "Goblinanführer"
+    },
+    {
+      "key": "ENEMY_NAME_6",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "ホブゴブリン",
+      "source_en": "Hobgoblin",
+      "text": "Hobgoblin"
+    },
+    {
+      "key": "ENEMY_NAME_7",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "ホブゴブリンファイター",
+      "source_en": "Hobgoblin Fighter",
+      "text": "Hobgoblin-Kämpfer"
+    },
+    {
+      "key": "ENEMY_NAME_8",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "スリングホブゴブリン",
+      "source_en": "Sling Hobgoblin",
+      "text": "Schleuderhobgoblin"
+    },
+    {
+      "key": "ENEMY_NAME_9",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "ホブゴブリンリーダー",
+      "source_en": "Hobgoblin Leader",
+      "text": "Hobgoblinanführer"
+    },
+    {
+      "key": "ENEMY_NAME_10",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "ギガン・マキナ",
+      "source_en": "Gigant Machina",
+      "text": "Gigant-Machina"
+    },
+    {
+      "key": "ENEMY_NAME_11",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "モゴック",
+      "source_en": "Mogok",
+      "text": "Mogok"
+    },
+    {
+      "key": "ENEMY_NAME_12",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "ジェネラルオーク",
+      "source_en": "Orc General",
+      "text": "Orkgeneral"
+    },
+    {
+      "key": "ENEMY_NAME_13",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "キャプテンオーク",
+      "source_en": "Orc Captain",
+      "text": "Orkhauptmann"
+    },
+    {
+      "key": "ENEMY_NAME_14",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "オークバトラー",
+      "source_en": "Orc Battler",
+      "text": "Orkkrieger"
+    },
+    {
+      "key": "ENEMY_NAME_17",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "ディープスライム",
+      "source_en": "Deep Slime",
+      "text": "Tiefenschleim"
+    },
+    {
+      "key": "ENEMY_NAME_18",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "ブロブ",
+      "source_en": "Blob",
+      "text": "Blob"
+    },
+    {
+      "key": "ENEMY_NAME_19",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "グラトンウーズ",
+      "source_en": "Glutton Ooze",
+      "text": "Gefräßiger Gallertling"
+    },
+    {
+      "key": "ENEMY_NAME_21",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "ミストウィルム",
+      "source_en": "Mist Wyrm",
+      "text": "Nebelwyrm"
+    },
+    {
+      "key": "ENEMY_NAME_23",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "ベヘモット",
+      "source_en": "Behemoth",
+      "text": "Behemoth"
+    },
+    {
+      "key": "ENEMY_NAME_24",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "アングルス",
+      "source_en": "Angules",
+      "text": "Angules"
+    },
+    {
+      "key": "ENEMY_NAME_25",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "リンドブルム",
+      "source_en": "Lindwurm",
+      "text": "Lindwurm"
+    },
+    {
+      "key": "ENEMY_NAME_26",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "ウィルム",
+      "source_en": "Wyrm",
+      "text": "Wyrm"
+    },
+    {
+      "key": "ENEMY_NAME_27",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "ドレイク",
+      "source_en": "Drake",
+      "text": "Drache"
+    },
+    {
+      "key": "ENEMY_NAME_180",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "ダムドウルフ",
+      "source_en": "Damned Wolf",
+      "text": "Verdammter Wolf"
+    },
+    {
+      "key": "ENEMY_NAME_28",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "ウルフアルケミー",
+      "source_en": "Alchemized Wolf",
+      "text": "Alchemiewolf"
+    },
+    {
+      "key": "ENEMY_NAME_29",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "シャドーウルフ",
+      "source_en": "Shadow Wolf",
+      "text": "Schattenwolf"
+    },
+    {
+      "key": "ENEMY_NAME_30",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "グリムワーグ",
+      "source_en": "Grimwarg",
+      "text": "Grimwarg"
+    },
+    {
+      "key": "ENEMY_NAME_32",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "オオカミ",
+      "source_en": "Wolf",
+      "text": "Wolf"
+    },
+    {
+      "key": "ENEMY_NAME_38",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンウォリアー",
+      "source_en": "Skeleton Warrior",
+      "text": "Skelettkrieger"
+    },
+    {
+      "key": "ENEMY_NAME_39",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンナイト",
+      "source_en": "Skeleton Knight",
+      "text": "Skelettritter"
+    },
+    {
+      "key": "ENEMY_NAME_42",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "ロックリザード",
+      "source_en": "Rock Saurian",
+      "text": "Felsenechse"
+    },
+    {
+      "key": "ENEMY_NAME_47",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "コープストーチャー・フロスト",
+      "source_en": "Frost Corpse Torturer",
+      "text": "Frost-Leichenfolterer"
+    },
+    {
+      "key": "ENEMY_NAME_48",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "コープスパニッシャー・フロスト",
+      "source_en": "Frost Corpse Punisher",
+      "text": "Frost-Leichenpeiniger"
+    },
+    {
+      "key": "ENEMY_NAME_51",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーアンデッド",
+      "source_en": "Undead Warrior",
+      "text": "Untoter Krieger"
+    },
+    {
+      "key": "ENEMY_NAME_52",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "ソードアンデッド",
+      "source_en": "Undead Swordsman",
+      "text": "Untoter Schwertkämpfer"
+    },
+    {
+      "key": "ENEMY_NAME_55",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "シャドーハーピー",
+      "source_en": "Shadow Harpy",
+      "text": "Schattenharpyie"
+    },
+    {
+      "key": "ENEMY_NAME_57",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "スノーハーピー",
+      "source_en": "Snow Harpy",
+      "text": "Schneeharpyie"
+    },
+    {
+      "key": "ENEMY_NAME_59",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "ミストアルケミスト",
+      "source_en": "Mist Alchemist",
+      "text": "Nebelalchemist"
+    },
+    {
+      "key": "ENEMY_NAME_60",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "ミストウォリアー",
+      "source_en": "Mist Warrior",
+      "text": "Nebelkrieger"
+    },
+    {
+      "key": "ENEMY_NAME_61",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "ミストソーサラー",
+      "source_en": "Mist Sorcerer",
+      "text": "Nebel-Erzmagier"
+    },
+    {
+      "key": "ENEMY_NAME_62",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "ミストプリースト",
+      "source_en": "Mist Priest",
+      "text": "Nebelpriester"
+    },
+    {
+      "key": "ENEMY_NAME_63",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "ミストハンター",
+      "source_en": "Mist Hunter",
+      "text": "Nebeljäger"
+    },
+    {
+      "key": "ENEMY_NAME_64",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "ミストファイター",
+      "source_en": "Mist Fighter",
+      "text": "Nebelkämpfer"
+    },
+    {
+      "key": "ENEMY_NAME_65",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "メルガンシーカー",
+      "source_en": "Mergan Seeker",
+      "text": "Mergan-Kundschafter"
+    },
+    {
+      "key": "ENEMY_NAME_66",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "バンデッドファイター",
+      "source_en": "Banded Fighter",
+      "text": "Bandenkämpfer"
+    },
+    {
+      "key": "ENEMY_NAME_67",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "ローグファイター",
+      "source_en": "Rogue Fighter",
+      "text": "Räuberkämpfer"
+    },
+    {
+      "key": "ENEMY_NAME_68",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "リーチ",
+      "source_en": "Leech",
+      "text": "Blutegel"
+    },
+    {
+      "key": "ENEMY_NAME_69",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "ワーム",
+      "source_en": "Worm",
+      "text": "Wurm"
+    },
+    {
+      "key": "ENEMY_NAME_72",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "トロール",
+      "source_en": "Troll",
+      "text": "Troll"
+    },
+    {
+      "key": "ENEMY_NAME_73",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "エント",
+      "source_en": "Ent",
+      "text": "Ent"
+    },
+    {
+      "key": "ENEMY_NAME_76",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "アーマーサイクロプス",
+      "source_en": "Armored Cyclops",
+      "text": "Gepanzerter Zyklop"
+    },
+    {
+      "key": "ENEMY_NAME_78",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "ホワイトキメラ",
+      "source_en": "White Chimera",
+      "text": "Weiße Chimäre"
+    },
+    {
+      "key": "ENEMY_NAME_81",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "ダムドゴーレム",
+      "source_en": "Damned Golem",
+      "text": "Verdammter Golem"
+    },
+    {
+      "key": "ENEMY_NAME_82",
+      "read_index": "82",
+      "tag_source": "source_en",
+      "source_jp": "ゴリアテ",
+      "source_en": "Goliath",
+      "text": "Goliath"
+    },
+    {
+      "key": "ENEMY_NAME_83",
+      "read_index": "83",
+      "tag_source": "source_en",
+      "source_jp": "ゴーレム",
+      "source_en": "Golem",
+      "text": "Golem"
+    },
+    {
+      "key": "ENEMY_NAME_89",
+      "read_index": "89",
+      "tag_source": "source_en",
+      "source_jp": "スフィンクス",
+      "source_en": "Sphinx",
+      "text": "Sphinx"
+    },
+    {
+      "key": "ENEMY_NAME_91",
+      "read_index": "91",
+      "tag_source": "source_en",
+      "source_jp": "エメラルドアイ",
+      "source_en": "Emerald Eye",
+      "text": "Smaragdauge"
+    },
+    {
+      "key": "ENEMY_NAME_92",
+      "read_index": "92",
+      "tag_source": "source_en",
+      "source_jp": "ラピスアイ",
+      "source_en": "Lapis Eye",
+      "text": "Lapislazuliauge"
+    },
+    {
+      "key": "ENEMY_NAME_93",
+      "read_index": "93",
+      "tag_source": "source_en",
+      "source_jp": "ルビーアイ",
+      "source_en": "Ruby Eye",
+      "text": "Rubinauge"
+    },
+    {
+      "key": "ENEMY_NAME_94",
+      "read_index": "94",
+      "tag_source": "source_en",
+      "source_jp": "クリスタルアイ",
+      "source_en": "Crystal Eye",
+      "text": "Kristallauge"
+    },
+    {
+      "key": "ENEMY_NAME_95",
+      "read_index": "95",
+      "tag_source": "source_en",
+      "source_jp": "ブルトエイプ",
+      "source_en": "Brute Ape",
+      "text": "Brutalaffe"
+    },
+    {
+      "key": "ENEMY_NAME_102",
+      "read_index": "102",
+      "tag_source": "source_en",
+      "source_jp": "ゴルゴラン",
+      "source_en": "Golgorran",
+      "text": "Golgorran"
+    },
+    {
+      "key": "ENEMY_NAME_103",
+      "read_index": "103",
+      "tag_source": "source_en",
+      "source_jp": "エルダードラゴン",
+      "source_en": "Elder Dragon",
+      "text": "Uralter Drache"
+    },
+    {
+      "key": "ENEMY_NAME_104",
+      "read_index": "104",
+      "tag_source": "source_en",
+      "source_jp": "白竜",
+      "source_en": "The White Dragon",
+      "text": "Der Weiße Drache"
+    },
+    {
+      "key": "ENEMY_NAME_105",
+      "read_index": "105",
+      "tag_source": "source_en",
+      "source_jp": "ディアマンテス",
+      "source_en": "Diamantes",
+      "text": "Diamantes"
+    },
+    {
+      "key": "ENEMY_NAME_106",
+      "read_index": "106",
+      "tag_source": "source_en",
+      "source_jp": "ズール",
+      "source_en": "Zuhl",
+      "text": "Zuhl"
+    },
+    {
+      "key": "ENEMY_NAME_107",
+      "read_index": "107",
+      "tag_source": "source_en",
+      "source_jp": "カブトグモ",
+      "source_en": "Spider",
+      "text": "Panzerspinne"
+    },
+    {
+      "key": "ENEMY_NAME_108",
+      "read_index": "108",
+      "tag_source": "source_en",
+      "source_jp": "ブタ",
+      "source_en": "Pig",
+      "text": "Schwein"
+    },
+    {
+      "key": "ENEMY_NAME_109",
+      "read_index": "109",
+      "tag_source": "source_en",
+      "source_jp": "野ブタ",
+      "source_en": "Boar",
+      "text": "Wildschwein"
+    },
+    {
+      "key": "ENEMY_NAME_110",
+      "read_index": "110",
+      "tag_source": "source_en",
+      "source_jp": "オオネズミ",
+      "source_en": "Giant Rat",
+      "text": "Riesenratte"
+    },
+    {
+      "key": "ENEMY_NAME_111",
+      "read_index": "111",
+      "tag_source": "source_en",
+      "source_jp": "牛",
+      "source_en": "Ox",
+      "text": "Rind"
+    },
+    {
+      "key": "ENEMY_NAME_112",
+      "read_index": "112",
+      "tag_source": "source_en",
+      "source_jp": "雌ジカ",
+      "source_en": "Doe",
+      "text": "Hirschkuh"
+    },
+    {
+      "key": "ENEMY_NAME_113",
+      "read_index": "113",
+      "tag_source": "source_en",
+      "source_jp": "雄ジカ",
+      "source_en": "Buck",
+      "text": "Hirsch"
+    },
+    {
+      "key": "ENEMY_NAME_114",
+      "read_index": "114",
+      "tag_source": "source_en",
+      "source_jp": "ウサギ",
+      "source_en": "Rabbit",
+      "text": "Kaninchen"
+    },
+    {
+      "key": "ENEMY_NAME_116",
+      "read_index": "116",
+      "tag_source": "source_en",
+      "source_jp": "ゴブリンアルケミーファイター",
+      "source_en": "Alchemized Goblin Fighter",
+      "text": "Alchemie-Goblinkämpfer"
+    },
+    {
+      "key": "ENEMY_NAME_117",
+      "read_index": "117",
+      "tag_source": "source_en",
+      "source_jp": "イリス",
+      "source_en": "Iris",
+      "text": "Iris"
+    },
+    {
+      "key": "ENEMY_NAME_118",
+      "read_index": "118",
+      "tag_source": "source_en",
+      "source_jp": "レオ",
+      "source_en": "Leo",
+      "text": "Leo"
+    },
+    {
+      "key": "ENEMY_NAME_119",
+      "read_index": "119",
+      "tag_source": "source_en",
+      "source_jp": "ポーンファイター",
+      "source_en": "Pawn Fighter",
+      "text": "Vasall (Kämpfer)"
+    },
+    {
+      "key": "ENEMY_NAME_120",
+      "read_index": "120",
+      "tag_source": "source_en",
+      "source_jp": "ポーンシーカー",
+      "source_en": "Pawn Seeker",
+      "text": "Vasall (Kundschafter)"
+    },
+    {
+      "key": "ENEMY_NAME_121",
+      "read_index": "121",
+      "tag_source": "source_en",
+      "source_jp": "ポーンハンター",
+      "source_en": "Pawn Hunter",
+      "text": "Vasall (Jäger)"
+    },
+    {
+      "key": "ENEMY_NAME_122",
+      "read_index": "122",
+      "tag_source": "source_en",
+      "source_jp": "ポーンヒーラー",
+      "source_en": "Pawn Healer",
+      "text": "Vasall (Heiler)"
+    },
+    {
+      "key": "ENEMY_NAME_123",
+      "read_index": "123",
+      "tag_source": "source_en",
+      "source_jp": "ポーンガーダー",
+      "source_en": "Pawn Defender",
+      "text": "Vasall (Verteidiger)"
+    },
+    {
+      "key": "ENEMY_NAME_124",
+      "read_index": "124",
+      "tag_source": "source_en",
+      "source_jp": "ポーンメイジ",
+      "source_en": "Pawn Mage",
+      "text": "Vasall (Magier)"
+    },
+    {
+      "key": "ENEMY_NAME_125",
+      "read_index": "125",
+      "tag_source": "source_en",
+      "source_jp": "ポーンウォリアー",
+      "source_en": "Pawn Warrior",
+      "text": "Vasall (Krieger)"
+    },
+    {
+      "key": "ENEMY_NAME_126",
+      "read_index": "126",
+      "tag_source": "source_en",
+      "source_jp": "ポーンエレメンター",
+      "source_en": "Pawn Element Archer",
+      "text": "Vasall (Elementarschütze)"
+    },
+    {
+      "key": "ENEMY_NAME_127",
+      "read_index": "127",
+      "tag_source": "source_en",
+      "source_jp": "ポーンアルケミスト",
+      "source_en": "Pawn Alchemist",
+      "text": "Vasall (Alchemist)"
+    },
+    {
+      "key": "ENEMY_NAME_134",
+      "read_index": "134",
+      "tag_source": "source_en",
+      "source_jp": "ゴブリンアルケミー",
+      "source_en": "Alchemized Goblin",
+      "text": "Alchemiegoblin"
+    },
+    {
+      "key": "ENEMY_NAME_135",
+      "read_index": "135",
+      "tag_source": "source_en",
+      "source_jp": "メルガンアルケミスト",
+      "source_en": "Mergan Alchemist",
+      "text": "Mergan-Alchemist"
+    },
+    {
+      "key": "ENEMY_NAME_136",
+      "read_index": "136",
+      "tag_source": "source_en",
+      "source_jp": "ローグシーカー",
+      "source_en": "Rogue Seeker",
+      "text": "Räuberkundschafter"
+    },
+    {
+      "key": "ENEMY_NAME_137",
+      "read_index": "137",
+      "tag_source": "source_en",
+      "source_jp": "ローグハンター",
+      "source_en": "Rogue Hunter",
+      "text": "Räuberjäger"
+    },
+    {
+      "key": "ENEMY_NAME_138",
+      "read_index": "138",
+      "tag_source": "source_en",
+      "source_jp": "ローグヒーラー",
+      "source_en": "Rogue Healer",
+      "text": "Räuberheiler"
+    },
+    {
+      "key": "ENEMY_NAME_140",
+      "read_index": "140",
+      "tag_source": "source_en",
+      "source_jp": "ローグメイジ",
+      "source_en": "Rogue Mage",
+      "text": "Räubermagier"
+    },
+    {
+      "key": "ENEMY_NAME_141",
+      "read_index": "141",
+      "tag_source": "source_en",
+      "source_jp": "ローグウォリアー",
+      "source_en": "Rogue Warrior",
+      "text": "Räuberkrieger"
+    },
+    {
+      "key": "ENEMY_NAME_142",
+      "read_index": "142",
+      "tag_source": "source_en",
+      "source_jp": "バンデッドシーカー",
+      "source_en": "Banded Seeker",
+      "text": "Bandenkundschafter"
+    },
+    {
+      "key": "ENEMY_NAME_143",
+      "read_index": "143",
+      "tag_source": "source_en",
+      "source_jp": "バンデッドハンター",
+      "source_en": "Banded Hunter",
+      "text": "Bandenjäger"
+    },
+    {
+      "key": "ENEMY_NAME_144",
+      "read_index": "144",
+      "tag_source": "source_en",
+      "source_jp": "バンデッドヒーラー",
+      "source_en": "Banded Healer",
+      "text": "Bandenheiler"
+    },
+    {
+      "key": "ENEMY_NAME_145",
+      "read_index": "145",
+      "tag_source": "source_en",
+      "source_jp": "バンデッドガーダー",
+      "source_en": "Banded Defender",
+      "text": "Bandenwache"
+    },
+    {
+      "key": "ENEMY_NAME_146",
+      "read_index": "146",
+      "tag_source": "source_en",
+      "source_jp": "バンデッドメイジ",
+      "source_en": "Banded Mage",
+      "text": "Bandenmagier"
+    },
+    {
+      "key": "ENEMY_NAME_147",
+      "read_index": "147",
+      "tag_source": "source_en",
+      "source_jp": "バンデッドウォリアー",
+      "source_en": "Banded Warrior",
+      "text": "Bandenkrieger"
+    },
+    {
+      "key": "ENEMY_NAME_148",
+      "read_index": "148",
+      "tag_source": "source_en",
+      "source_jp": "メルガンハンター",
+      "source_en": "Mergan Hunter",
+      "text": "Mergan-Jäger"
+    },
+    {
+      "key": "ENEMY_NAME_149",
+      "read_index": "149",
+      "tag_source": "source_en",
+      "source_jp": "メルガンヒーラー",
+      "source_en": "Mergan Healer",
+      "text": "Mergan-Heiler"
+    },
+    {
+      "key": "ENEMY_NAME_150",
+      "read_index": "150",
+      "tag_source": "source_en",
+      "source_jp": "メルガンガーダー",
+      "source_en": "Mergan Defender",
+      "text": "Mergan-Wache"
+    },
+    {
+      "key": "ENEMY_NAME_151",
+      "read_index": "151",
+      "tag_source": "source_en",
+      "source_jp": "メルガンメイジ",
+      "source_en": "Mergan Mage",
+      "text": "Mergan-Magier"
+    },
+    {
+      "key": "ENEMY_NAME_152",
+      "read_index": "152",
+      "tag_source": "source_en",
+      "source_jp": "メルガンウォリアー",
+      "source_en": "Mergan Warrior",
+      "text": "Mergan-Krieger"
+    },
+    {
+      "key": "ENEMY_NAME_153",
+      "read_index": "153",
+      "tag_source": "source_en",
+      "source_jp": "メルガンエレメンター",
+      "source_en": "Mergan Element Archer",
+      "text": "Mergan-Elementarschütze"
+    },
+    {
+      "key": "ENEMY_NAME_155",
+      "read_index": "155",
+      "tag_source": "source_en",
+      "source_jp": "オークエイマー",
+      "source_en": "Orc Tosser",
+      "text": "Orkwerfer"
+    },
+    {
+      "key": "ENEMY_NAME_156",
+      "read_index": "156",
+      "tag_source": "source_en",
+      "source_jp": "オークバンガー",
+      "source_en": "Orc Vanguard",
+      "text": "Vorhutork"
+    },
+    {
+      "key": "ENEMY_NAME_157",
+      "read_index": "157",
+      "tag_source": "source_en",
+      "source_jp": "オークブリンガー",
+      "source_en": "Orc Blitzer",
+      "text": "Orkstürmer"
+    },
+    {
+      "key": "ENEMY_NAME_158",
+      "read_index": "158",
+      "tag_source": "source_en",
+      "source_jp": "オークトルーパー",
+      "source_en": "Orc Trooper",
+      "text": "Orktruppler"
+    },
+    {
+      "key": "ENEMY_NAME_160",
+      "read_index": "160",
+      "tag_source": "source_en",
+      "source_jp": "シャドーゴブリンリーダー",
+      "source_en": "Shadow Goblin Leader",
+      "text": "Schattengoblin-Anführer"
+    },
+    {
+      "key": "ENEMY_NAME_162",
+      "read_index": "162",
+      "tag_source": "source_en",
+      "source_jp": "ゴブリンキング",
+      "source_en": "Goblin King",
+      "text": "Goblinkönig"
+    },
+    {
+      "key": "ENEMY_NAME_163",
+      "read_index": "163",
+      "tag_source": "source_en",
+      "source_jp": "スリングシャドーゴブリン",
+      "source_en": "Shadow Sling Goblin",
+      "text": "Schatten-Schleudergoblin"
+    },
+    {
+      "key": "ENEMY_NAME_164",
+      "read_index": "164",
+      "tag_source": "source_en",
+      "source_jp": "シャドーゴブリンファイター",
+      "source_en": "Shadow Goblin Fighter",
+      "text": "Schattengoblin-Kämpfer"
+    },
+    {
+      "key": "ENEMY_NAME_165",
+      "read_index": "165",
+      "tag_source": "source_en",
+      "source_jp": "シャドーゴブリン",
+      "source_en": "Shadow Goblin",
+      "text": "Schattengoblin"
+    },
+    {
+      "key": "ENEMY_NAME_166",
+      "read_index": "166",
+      "tag_source": "source_en",
+      "source_jp": "ダムドゴブリンファイター",
+      "source_en": "Damned Goblin Fighter",
+      "text": "Verdammter Goblinkämpfer"
+    },
+    {
+      "key": "ENEMY_NAME_167",
+      "read_index": "167",
+      "tag_source": "source_en",
+      "source_jp": "ダムドスリングゴブリン",
+      "source_en": "Damned Sling Goblin",
+      "text": "Verdammter Schleudergoblin"
+    },
+    {
+      "key": "ENEMY_NAME_168",
+      "read_index": "168",
+      "tag_source": "source_en",
+      "source_jp": "ダムドゴブリン",
+      "source_en": "Damned Goblin",
+      "text": "Verdammter Goblin"
+    },
+    {
+      "key": "ENEMY_NAME_169",
+      "read_index": "169",
+      "tag_source": "source_en",
+      "source_jp": "スリングゴブリンアルケミー",
+      "source_en": "Alchemized Sling Goblin",
+      "text": "Alchemie-Schleudergoblin"
+    },
+    {
+      "key": "ENEMY_NAME_170",
+      "read_index": "170",
+      "tag_source": "source_en",
+      "source_jp": "シルバーロア",
+      "source_en": "Silver Roar",
+      "text": "Silberbrüller"
+    },
+    {
+      "key": "ENEMY_NAME_171",
+      "read_index": "171",
+      "tag_source": "source_en",
+      "source_jp": "ロックリザードスピネル",
+      "source_en": "Rock Saurian Spinel",
+      "text": "Spinell-Felsenechse"
+    },
+    {
+      "key": "ENEMY_NAME_172",
+      "read_index": "172",
+      "tag_source": "source_en",
+      "source_jp": "子ブタ",
+      "source_en": "Piglet",
+      "text": "Ferkel"
+    },
+    {
+      "key": "ENEMY_NAME_173",
+      "read_index": "173",
+      "tag_source": "source_en",
+      "source_jp": "巨大な謎の肉塊",
+      "source_en": "Giant Mysterious Meat",
+      "text": "Riesiger rätselhafter Fleischklumpen"
+    },
+    {
+      "key": "ENEMY_NAME_174",
+      "read_index": "174",
+      "tag_source": "source_en",
+      "source_jp": "謎の肉塊",
+      "source_en": "Mysterious Meat",
+      "text": "Rätselhafter Fleischklumpen"
+    },
+    {
+      "key": "ENEMY_NAME_175",
+      "read_index": "175",
+      "tag_source": "source_en",
+      "source_jp": "メルガンファイター",
+      "source_en": "Mergan Fighter",
+      "text": "Mergan-Kämpfer"
+    },
+    {
+      "key": "ENEMY_NAME_179",
+      "read_index": "176",
+      "tag_source": "source_en",
+      "source_jp": "？？？",
+      "source_en": "？？？",
+      "text": "？？？"
+    },
+    {
+      "key": "ENEMY_NAME_292",
+      "read_index": "177",
+      "tag_source": "source_en",
+      "source_jp": "ピクシー",
+      "source_en": "Pixie",
+      "text": "Pixie"
+    },
+    {
+      "key": "ENEMY_NAME_181",
+      "read_index": "178",
+      "tag_source": "source_en",
+      "source_jp": "ピクシージャバー",
+      "source_en": "Pixie Jabber",
+      "text": "Pixie-Schwätzer"
+    },
+    {
+      "key": "ENEMY_NAME_182",
+      "read_index": "179",
+      "tag_source": "source_en",
+      "source_jp": "侵食ホブゴブリン",
+      "source_en": "Infected Hobgoblin",
+      "text": "Befallener Hobgoblin"
+    },
+    {
+      "key": "ENEMY_NAME_184",
+      "read_index": "180",
+      "tag_source": "source_en",
+      "source_jp": "ワーグ",
+      "source_en": "Warg",
+      "text": "Warg"
+    },
+    {
+      "key": "ENEMY_NAME_185",
+      "read_index": "181",
+      "tag_source": "source_en",
+      "source_jp": "侵食ダイアウルフ",
+      "source_en": "Infected Direwolf",
+      "text": "Befallener Terrorwolf"
+    },
+    {
+      "key": "ENEMY_NAME_186",
+      "read_index": "182",
+      "tag_source": "source_en",
+      "source_jp": "グリーンガーディアン",
+      "source_en": "Green Guardian",
+      "text": "Grüner Wächter"
+    },
+    {
+      "key": "ENEMY_NAME_187",
+      "read_index": "183",
+      "tag_source": "source_en",
+      "source_jp": "ボルトグリムワーグ",
+      "source_en": "Bolt Grimwarg",
+      "text": "Blitzgrimwarg"
+    },
+    {
+      "key": "ENEMY_NAME_188",
+      "read_index": "184",
+      "tag_source": "source_en",
+      "source_jp": "狂侵ワーグ",
+      "source_en": "Severely Infected Warg",
+      "text": "Schwer befallener Warg"
+    },
+    {
+      "key": "ENEMY_NAME_189",
+      "read_index": "185",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンブルート",
+      "source_en": "Skeleton Brute",
+      "text": "Skelettschläger"
+    },
+    {
+      "key": "ENEMY_NAME_190",
+      "read_index": "186",
+      "tag_source": "source_en",
+      "source_jp": "スケルトン・フレイム",
+      "source_en": "Flame Skeleton",
+      "text": "Flammenskelett"
+    },
+    {
+      "key": "ENEMY_NAME_191",
+      "read_index": "187",
+      "tag_source": "source_en",
+      "source_jp": "スケルトン・フロスト",
+      "source_en": "Frost Skeleton",
+      "text": "Frostskelett"
+    },
+    {
+      "key": "ENEMY_NAME_192",
+      "read_index": "188",
+      "tag_source": "source_en",
+      "source_jp": "スケルトン・ボルト",
+      "source_en": "Bolt Skeleton",
+      "text": "Blitzskelett"
+    },
+    {
+      "key": "ENEMY_NAME_193",
+      "read_index": "189",
+      "tag_source": "source_en",
+      "source_jp": "スケルトン・ルクス",
+      "source_en": "Lux Skeleton",
+      "text": "Lichtskelett"
+    },
+    {
+      "key": "ENEMY_NAME_194",
+      "read_index": "190",
+      "tag_source": "source_en",
+      "source_jp": "スケルトン・ダーク",
+      "source_en": "Dark Skeleton",
+      "text": "Schattenskelett"
+    },
+    {
+      "key": "ENEMY_NAME_195",
+      "read_index": "191",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンブルート・フレイム",
+      "source_en": "Flame Skeleton Brute",
+      "text": "Flammen-Skelettschläger"
+    },
+    {
+      "key": "ENEMY_NAME_196",
+      "read_index": "192",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンブルート・フロスト",
+      "source_en": "Frost Skeleton Brute",
+      "text": "Frost-Skelettschläger"
+    },
+    {
+      "key": "ENEMY_NAME_197",
+      "read_index": "193",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンブルート・ボルト",
+      "source_en": "Bolt Skeleton Brute",
+      "text": "Blitz-Skelettschläger"
+    },
+    {
+      "key": "ENEMY_NAME_198",
+      "read_index": "194",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンブルート・ルクス",
+      "source_en": "Lux Skeleton Brute",
+      "text": "Licht-Skelettschläger"
+    },
+    {
+      "key": "ENEMY_NAME_199",
+      "read_index": "195",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンブルート・ダーク",
+      "source_en": "Dark Skeleton Brute",
+      "text": "Schatten-Skelettschläger"
+    },
+    {
+      "key": "ENEMY_NAME_200",
+      "read_index": "196",
+      "tag_source": "source_en",
+      "source_jp": "ラージニュート",
+      "source_en": "Large Newt",
+      "text": "Riesenmolch"
+    },
+    {
+      "key": "ENEMY_NAME_202",
+      "read_index": "198",
+      "tag_source": "source_en",
+      "source_jp": "エリミネーター",
+      "source_en": "Eliminator",
+      "text": "Vernichter"
+    },
+    {
+      "key": "ENEMY_NAME_203",
+      "read_index": "199",
+      "tag_source": "source_en",
+      "source_jp": "コープスパニッシャー・フレイム",
+      "source_en": "Flame Corpse Punisher",
+      "text": "Flammen-Leichenpeiniger"
+    },
+    {
+      "key": "ENEMY_NAME_204",
+      "read_index": "200",
+      "tag_source": "source_en",
+      "source_jp": "コープスパニッシャー・ボルト",
+      "source_en": "Bolt Corpse Punisher",
+      "text": "Blitz-Leichenpeiniger"
+    },
+    {
+      "key": "ENEMY_NAME_205",
+      "read_index": "201",
+      "tag_source": "source_en",
+      "source_jp": "コープスパニッシャー・ルクス",
+      "source_en": "Lux Corpse Punisher",
+      "text": "Licht-Leichenpeiniger"
+    },
+    {
+      "key": "ENEMY_NAME_206",
+      "read_index": "202",
+      "tag_source": "source_en",
+      "source_jp": "コープスパニッシャー・ダーク",
+      "source_en": "Dark Corpse Punisher",
+      "text": "Schatten-Leichenpeiniger"
+    },
+    {
+      "key": "ENEMY_NAME_207",
+      "read_index": "203",
+      "tag_source": "source_en",
+      "source_jp": "コープストーチャー・フレイム",
+      "source_en": "Flame Corpse Torturer",
+      "text": "Flammen-Leichenfolterer"
+    },
+    {
+      "key": "ENEMY_NAME_208",
+      "read_index": "204",
+      "tag_source": "source_en",
+      "source_jp": "コープストーチャー・ボルト",
+      "source_en": "Bolt Corpse Torturer",
+      "text": "Blitz-Leichenfolterer"
+    },
+    {
+      "key": "ENEMY_NAME_209",
+      "read_index": "205",
+      "tag_source": "source_en",
+      "source_jp": "コープストーチャー・ルクス",
+      "source_en": "Lux Corpse Torturer",
+      "text": "Licht-Leichenfolterer"
+    },
+    {
+      "key": "ENEMY_NAME_210",
+      "read_index": "206",
+      "tag_source": "source_en",
+      "source_jp": "コープストーチャー・ダーク",
+      "source_en": "Dark Corpse Torturer",
+      "text": "Schatten-Leichenfolterer"
+    },
+    {
+      "key": "ENEMY_NAME_211",
+      "read_index": "207",
+      "tag_source": "source_en",
+      "source_jp": "ガーゴイル",
+      "source_en": "Gargoyle",
+      "text": "Gargoyle"
+    },
+    {
+      "key": "ENEMY_NAME_214",
+      "read_index": "210",
+      "tag_source": "source_en",
+      "source_jp": "ストリクス",
+      "source_en": "Strix",
+      "text": "Strix"
+    },
+    {
+      "key": "ENEMY_NAME_215",
+      "read_index": "211",
+      "tag_source": "source_en",
+      "source_jp": "侵食スノーハーピー",
+      "source_en": "Infected Snow Harpy",
+      "text": "Befallene Schneeharpyie"
+    },
+    {
+      "key": "ENEMY_NAME_216",
+      "read_index": "212",
+      "tag_source": "source_en",
+      "source_jp": "狂侵スチュパリデス",
+      "source_en": "Severely Infected Stymphalídes",
+      "text": "Schwer befallene Stymphalide"
+    },
+    {
+      "key": "ENEMY_NAME_217",
+      "read_index": "213",
+      "tag_source": "source_en",
+      "source_jp": "ヨロイムシ",
+      "source_en": "Armored Insect",
+      "text": "Panzerinsekt"
+    },
+    {
+      "key": "ENEMY_NAME_219",
+      "read_index": "214",
+      "tag_source": "source_en",
+      "source_jp": "アクアジェリー",
+      "source_en": "Aqua Jelly",
+      "text": "Wassergallerte"
+    },
+    {
+      "key": "ENEMY_NAME_220",
+      "read_index": "215",
+      "tag_source": "source_en",
+      "source_jp": "パイロスライム",
+      "source_en": "Pyro Slime",
+      "text": "Feuerschleim"
+    },
+    {
+      "key": "ENEMY_NAME_221",
+      "read_index": "216",
+      "tag_source": "source_en",
+      "source_jp": "フリージングスライム",
+      "source_en": "Freezing Slime",
+      "text": "Frostschleim"
+    },
+    {
+      "key": "ENEMY_NAME_222",
+      "read_index": "217",
+      "tag_source": "source_en",
+      "source_jp": "エレキスライム",
+      "source_en": "Electric Slime",
+      "text": "Blitzschleim"
+    },
+    {
+      "key": "ENEMY_NAME_223",
+      "read_index": "218",
+      "tag_source": "source_en",
+      "source_jp": "フォトンスライム",
+      "source_en": "Photon Slime",
+      "text": "Lichtschleim"
+    },
+    {
+      "key": "ENEMY_NAME_224",
+      "read_index": "219",
+      "tag_source": "source_en",
+      "source_jp": "ディムスライム",
+      "source_en": "Dim Slime",
+      "text": "Schattenschleim"
+    },
+    {
+      "key": "ENEMY_NAME_225",
+      "read_index": "220",
+      "tag_source": "source_en",
+      "source_jp": "フィンドファイター",
+      "source_en": "Phindymian Fighter",
+      "text": "Phindym-Kämpfer"
+    },
+    {
+      "key": "ENEMY_NAME_226",
+      "read_index": "221",
+      "tag_source": "source_en",
+      "source_jp": "フィンドシーカー",
+      "source_en": "Phindymian Seeker",
+      "text": "Phindym-Kundschafter"
+    },
+    {
+      "key": "ENEMY_NAME_227",
+      "read_index": "222",
+      "tag_source": "source_en",
+      "source_jp": "フィンドハンター",
+      "source_en": "Phindymian Hunter",
+      "text": "Phindym-Jäger"
+    },
+    {
+      "key": "ENEMY_NAME_228",
+      "read_index": "223",
+      "tag_source": "source_en",
+      "source_jp": "フィンドプリースト",
+      "source_en": "Phindymian Priest",
+      "text": "Phindym-Priester"
+    },
+    {
+      "key": "ENEMY_NAME_229",
+      "read_index": "224",
+      "tag_source": "source_en",
+      "source_jp": "フィンドガーダー",
+      "source_en": "Phindymian Defender",
+      "text": "Phindym-Wache"
+    },
+    {
+      "key": "ENEMY_NAME_230",
+      "read_index": "225",
+      "tag_source": "source_en",
+      "source_jp": "フィンドウォリアー",
+      "source_en": "Phindymian Warrior",
+      "text": "Phindym-Krieger"
+    },
+    {
+      "key": "ENEMY_NAME_231",
+      "read_index": "226",
+      "tag_source": "source_en",
+      "source_jp": "フィンドソーサラー",
+      "source_en": "Phindymian Sorcerer",
+      "text": "Phindym-Erzmagier"
+    },
+    {
+      "key": "ENEMY_NAME_232",
+      "read_index": "227",
+      "tag_source": "source_en",
+      "source_jp": "フィンドエレメンター",
+      "source_en": "Phindymian Element Archer",
+      "text": "Phindym-Elementarschütze"
+    },
+    {
+      "key": "ENEMY_NAME_235",
+      "read_index": "228",
+      "tag_source": "source_en",
+      "source_jp": "モス",
+      "source_en": "Moth",
+      "text": "Motte"
+    },
+    {
+      "key": "ENEMY_NAME_237",
+      "read_index": "229",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラ",
+      "source_en": "Mandragora",
+      "text": "Mandragora"
+    },
+    {
+      "key": "ENEMY_NAME_244",
+      "read_index": "234",
+      "tag_source": "source_en",
+      "source_jp": "ゴアキメラ",
+      "source_en": "Gorechimera",
+      "text": "Blutchimäre"
+    },
+    {
+      "key": "ENEMY_NAME_245",
+      "read_index": "235",
+      "tag_source": "source_en",
+      "source_jp": "狂侵グリフィン",
+      "source_en": "Severely Infected Griffin",
+      "text": "Schwer befallener Greif"
+    },
+    {
+      "key": "ENEMY_NAME_247",
+      "read_index": "237",
+      "tag_source": "source_en",
+      "source_jp": "バイルアイ",
+      "source_en": "Vile Eye",
+      "text": "Abscheuliches Auge"
+    },
+    {
+      "key": "ENEMY_NAME_251",
+      "read_index": "241",
+      "tag_source": "source_en",
+      "source_jp": "メドゥーサ",
+      "source_en": "Medusa",
+      "text": "Medusa"
+    },
+    {
+      "key": "ENEMY_NAME_252",
+      "read_index": "242",
+      "tag_source": "source_en",
+      "source_jp": "ゴースト",
+      "source_en": "Ghost",
+      "text": "Geist"
+    },
+    {
+      "key": "ENEMY_NAME_253",
+      "read_index": "243",
+      "tag_source": "source_en",
+      "source_jp": "カースドラゴン",
+      "source_en": "Cursed Dragon",
+      "text": "Verfluchter Drache"
+    },
+    {
+      "key": "ENEMY_NAME_255",
+      "read_index": "245",
+      "tag_source": "source_en",
+      "source_jp": "狂侵ベヘモット",
+      "source_en": "Severely Infected Behemoth",
+      "text": "Schwer befallener Behemoth"
+    },
+    {
+      "key": "ENEMY_NAME_258",
+      "read_index": "247",
+      "tag_source": "source_en",
+      "source_jp": "タラスク",
+      "source_en": "Tarasque",
+      "text": "Tarasque"
+    },
+    {
+      "key": "ENEMY_NAME_260",
+      "read_index": "249",
+      "tag_source": "source_en",
+      "source_jp": "グリゴリ",
+      "source_en": "Grigori",
+      "text": "Grigori"
+    },
+    {
+      "key": "ENEMY_NAME_261",
+      "read_index": "250",
+      "tag_source": "source_en",
+      "source_jp": "狂侵デーモン",
+      "source_en": "Severely Infected Demon",
+      "text": "Schwer befallener Dämon"
+    },
+    {
+      "key": "ENEMY_NAME_264",
+      "read_index": "251",
+      "tag_source": "source_en",
+      "source_jp": "ニワトリ",
+      "source_en": "Chicken",
+      "text": "Huhn"
+    },
+    {
+      "key": "ENEMY_NAME_266",
+      "read_index": "252",
+      "tag_source": "source_en",
+      "source_jp": "ヤギ",
+      "source_en": "Goat",
+      "text": "Ziege"
+    },
+    {
+      "key": "ENEMY_NAME_267",
+      "read_index": "253",
+      "tag_source": "source_en",
+      "source_jp": "カエル",
+      "source_en": "Frog",
+      "text": "Frosch"
+    },
+    {
+      "key": "ENEMY_NAME_269",
+      "read_index": "254",
+      "tag_source": "source_en",
+      "source_jp": "ワイルド・ボア",
+      "source_en": "Wild Boar",
+      "text": "Wildsau"
+    },
+    {
+      "key": "ENEMY_NAME_272",
+      "read_index": "256",
+      "tag_source": "source_en",
+      "source_jp": "スカージ",
+      "source_en": "Scourge",
+      "text": "Geißel"
+    },
+    {
+      "key": "ENEMY_NAME_276",
+      "read_index": "259",
+      "tag_source": "source_en",
+      "source_jp": "精霊竜ウィルミア",
+      "source_en": "Spirit Dragon Willmia",
+      "text": "Geisterdrache Willmia"
+    },
+    {
+      "key": "ENEMY_NAME_277",
+      "read_index": "260",
+      "tag_source": "source_en",
+      "source_jp": "リザードマンセージ",
+      "source_en": "Saurian Sage",
+      "text": "Echsenweiser"
+    },
+    {
+      "key": "ENEMY_NAME_278",
+      "read_index": "261",
+      "tag_source": "source_en",
+      "source_jp": "侵食ホブゴブリンファイター",
+      "source_en": "Infected Hobgoblin Fighter",
+      "text": "Befallener Hobgoblin-Kämpfer"
+    },
+    {
+      "key": "ENEMY_NAME_279",
+      "read_index": "262",
+      "tag_source": "source_en",
+      "source_jp": "侵食スリングホブゴブリン",
+      "source_en": "Infected Sling Hobgoblin",
+      "text": "Befallener Schleuderhobgoblin"
+    },
+    {
+      "key": "ENEMY_NAME_282",
+      "read_index": "265",
+      "tag_source": "source_en",
+      "source_jp": "ビフレスト",
+      "source_en": "Bifrest",
+      "text": "Bifrest"
+    },
+    {
+      "key": "ENEMY_NAME_283",
+      "read_index": "266",
+      "tag_source": "source_en",
+      "source_jp": "触手",
+      "source_en": "Tentacle",
+      "text": "Tentakel"
+    },
+    {
+      "key": "ENEMY_NAME_284",
+      "read_index": "267",
+      "tag_source": "source_en",
+      "source_jp": "侵食オークエイマー",
+      "source_en": "Infected Orc Tosser",
+      "text": "Befallener Orkwerfer"
+    },
+    {
+      "key": "ENEMY_NAME_285",
+      "read_index": "268",
+      "tag_source": "source_en",
+      "source_jp": "侵食オークバンガー",
+      "source_en": "Infected Orc Vanguard",
+      "text": "Befallener Vorhutork"
+    },
+    {
+      "key": "ENEMY_NAME_286",
+      "read_index": "269",
+      "tag_source": "source_en",
+      "source_jp": "アドタラスク",
+      "source_en": "Wisened Tarasque",
+      "text": "Alte Tarasque"
+    },
+    {
+      "key": "ENEMY_NAME_288",
+      "read_index": "271",
+      "tag_source": "source_en",
+      "source_jp": "ピクシービフ",
+      "source_en": "Pixie Biff",
+      "text": "Pixie Biff"
+    },
+    {
+      "key": "ENEMY_NAME_289",
+      "read_index": "272",
+      "tag_source": "source_en",
+      "source_jp": "ピクシーディン",
+      "source_en": "Pixie Din",
+      "text": "Pixie Din"
+    },
+    {
+      "key": "ENEMY_NAME_290",
+      "read_index": "273",
+      "tag_source": "source_en",
+      "source_jp": "ピクシーポウ",
+      "source_en": "Pixie Pow",
+      "text": "Pixie Pow"
+    },
+    {
+      "key": "ENEMY_NAME_291",
+      "read_index": "274",
+      "tag_source": "source_en",
+      "source_jp": "狂侵ピクシー",
+      "source_en": "Severely Infected Pixie",
+      "text": "Schwer befallener Pixie"
+    },
+    {
+      "key": "ENEMY_NAME_294",
+      "read_index": "275",
+      "tag_source": "source_en",
+      "source_jp": "ハイピクシービフ",
+      "source_en": "High Pixie Biff",
+      "text": "Hochpixie Biff"
+    },
+    {
+      "key": "ENEMY_NAME_295",
+      "read_index": "276",
+      "tag_source": "source_en",
+      "source_jp": "ハイピクシーゾルダ",
+      "source_en": "High Pixie Zolda",
+      "text": "Hochpixie Zolda"
+    },
+    {
+      "key": "ENEMY_NAME_296",
+      "read_index": "277",
+      "tag_source": "source_en",
+      "source_jp": "ハイピクシーポウ",
+      "source_en": "High Pixie Pow",
+      "text": "Hochpixie Pow"
+    },
+    {
+      "key": "ENEMY_NAME_297",
+      "read_index": "278",
+      "tag_source": "source_en",
+      "source_jp": "ピクシーキング",
+      "source_en": "Pixie King",
+      "text": "Pixiekönig"
+    },
+    {
+      "key": "ENEMY_NAME_298",
+      "read_index": "279",
+      "tag_source": "source_en",
+      "source_jp": "オークに進化したゴブリン",
+      "source_en": "Goblin Orc",
+      "text": "Zum Ork gewordener Goblin"
+    },
+    {
+      "key": "ENEMY_NAME_299",
+      "read_index": "280",
+      "tag_source": "source_en",
+      "source_jp": "アシッドブロブ",
+      "source_en": "Acid Blob",
+      "text": "Säureblob"
+    },
+    {
+      "key": "ENEMY_NAME_300",
+      "read_index": "281",
+      "tag_source": "source_en",
+      "source_jp": "オイルジェリー",
+      "source_en": "Oil Jelly",
+      "text": "Ölgallerte"
+    },
+    {
+      "key": "ENEMY_NAME_301",
+      "read_index": "282",
+      "tag_source": "source_en",
+      "source_jp": "スカーレットファイター",
+      "source_en": "Scarlet Fighter",
+      "text": "Scharlach-Kämpfer"
+    },
+    {
+      "key": "ENEMY_NAME_302",
+      "read_index": "283",
+      "tag_source": "source_en",
+      "source_jp": "スカーレットシーカー",
+      "source_en": "Scarlet Seeker",
+      "text": "Scharlach-Kundschafter"
+    },
+    {
+      "key": "ENEMY_NAME_303",
+      "read_index": "284",
+      "tag_source": "source_en",
+      "source_jp": "スカーレットハンター",
+      "source_en": "Scarlet Hunter",
+      "text": "Scharlach-Jäger"
+    },
+    {
+      "key": "ENEMY_NAME_304",
+      "read_index": "285",
+      "tag_source": "source_en",
+      "source_jp": "スカーレットヒーラー",
+      "source_en": "Scarlet Healer",
+      "text": "Scharlach-Heiler"
+    },
+    {
+      "key": "ENEMY_NAME_305",
+      "read_index": "286",
+      "tag_source": "source_en",
+      "source_jp": "スカーレットガーダー",
+      "source_en": "Scarlet Defender",
+      "text": "Scharlach-Wache"
+    },
+    {
+      "key": "ENEMY_NAME_306",
+      "read_index": "287",
+      "tag_source": "source_en",
+      "source_jp": "スカーレットメイジ",
+      "source_en": "Scarlet Mage",
+      "text": "Scharlach-Magier"
+    },
+    {
+      "key": "ENEMY_NAME_307",
+      "read_index": "288",
+      "tag_source": "source_en",
+      "source_jp": "スカーレットウォリアー",
+      "source_en": "Scarlet Warrior",
+      "text": "Scharlach-Krieger"
+    },
+    {
+      "key": "ENEMY_NAME_308",
+      "read_index": "289",
+      "tag_source": "source_en",
+      "source_jp": "ラージリザードセージ",
+      "source_en": "Giant Saurian Sage",
+      "text": "Riesenechsenweiser"
+    },
+    {
+      "key": "ENEMY_NAME_309",
+      "read_index": "290",
+      "tag_source": "source_en",
+      "source_jp": "リトルスパイン",
+      "source_en": "Little Spine",
+      "text": "Kleiner Stachelrücken"
+    },
+    {
+      "key": "ENEMY_NAME_310",
+      "read_index": "291",
+      "tag_source": "source_en",
+      "source_jp": "祈りの竜晶",
+      "source_en": "Dragon Crystal of Praying",
+      "text": "Drachenkristall des Gebets"
+    },
+    {
+      "key": "ENEMY_NAME_311",
+      "read_index": "292",
+      "tag_source": "source_en",
+      "source_jp": "うめきの竜晶",
+      "source_en": "Dragon Crystal of Groaning",
+      "text": "Klagender Drachenkristall"
+    },
+    {
+      "key": "ENEMY_NAME_312",
+      "read_index": "293",
+      "tag_source": "source_en",
+      "source_jp": "エリミネーター・スレイ",
+      "source_en": "Eliminator Slayer",
+      "text": "Vernichter (Schlächter)"
+    },
+    {
+      "key": "ENEMY_NAME_313",
+      "read_index": "294",
+      "tag_source": "source_en",
+      "source_jp": "黒騎士・幻影",
+      "source_en": "Black Knight Phantom",
+      "text": "Trugbild des Schwarzen Ritters"
+    },
+    {
+      "key": "ENEMY_NAME_315",
+      "read_index": "296",
+      "tag_source": "source_en",
+      "source_jp": "グリムゴブリンファイター",
+      "source_en": "Grim Goblin Fighter",
+      "text": "Grimmgoblin-Kämpfer"
+    },
+    {
+      "key": "ENEMY_NAME_316",
+      "read_index": "297",
+      "tag_source": "source_en",
+      "source_jp": "スリンググリムゴブリン",
+      "source_en": "Sling Grim Goblin",
+      "text": "Grimmgoblin-Schleuderer"
+    },
+    {
+      "key": "ENEMY_NAME_319",
+      "read_index": "300",
+      "tag_source": "source_en",
+      "source_jp": "ゴブリンエイドシャーマン",
+      "source_en": "Goblin Aid Shaman",
+      "text": "Goblin-Heilschamane"
+    },
+    {
+      "key": "ENEMY_NAME_321",
+      "read_index": "302",
+      "tag_source": "source_en",
+      "source_jp": "ブレイズウルフ",
+      "source_en": "Blaze Wolf",
+      "text": "Flammenwolf"
+    },
+    {
+      "key": "ENEMY_NAME_324",
+      "read_index": "305",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンロード・アビス",
+      "source_en": "Skeleton Lord (Abyss)",
+      "text": "Skelettfürst (Abgrund)"
+    },
+    {
+      "key": "ENEMY_NAME_327",
+      "read_index": "308",
+      "tag_source": "source_en",
+      "source_jp": "戦甲リザードマン",
+      "source_en": "War-Ready Saurian",
+      "text": "Gepanzerter Echsenmensch"
+    },
+    {
+      "key": "ENEMY_NAME_328",
+      "read_index": "309",
+      "tag_source": "source_en",
+      "source_jp": "戦甲ラージリザード",
+      "source_en": "War-Ready Giant Saurian",
+      "text": "Gepanzerte Riesenechse"
+    },
+    {
+      "key": "ENEMY_NAME_329",
+      "read_index": "310",
+      "tag_source": "source_en",
+      "source_jp": "ブレイズハーピー",
+      "source_en": "Blaze Harpy",
+      "text": "Flammenharpyie"
+    },
+    {
+      "key": "ENEMY_NAME_331",
+      "read_index": "311",
+      "tag_source": "source_en",
+      "source_jp": "ストーンブロブ",
+      "source_en": "Stone Blob",
+      "text": "Steinblob"
+    },
+    {
+      "key": "ENEMY_NAME_332",
+      "read_index": "312",
+      "tag_source": "source_en",
+      "source_jp": "ブレイズゴブリン",
+      "source_en": "Blaze Goblin",
+      "text": "Flammengoblin"
+    },
+    {
+      "key": "ENEMY_NAME_333",
+      "read_index": "313",
+      "tag_source": "source_en",
+      "source_jp": "ハバネロ",
+      "source_en": "Habanero",
+      "text": "Habanero"
+    },
+    {
+      "key": "ENEMY_NAME_336",
+      "read_index": "315",
+      "tag_source": "source_en",
+      "source_jp": "フォッデン",
+      "source_en": "Fodden",
+      "text": "Fodden"
+    },
+    {
+      "key": "ENEMY_NAME_337",
+      "read_index": "316",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンサイクロプス",
+      "source_en": "Skeleton Cyclops",
+      "text": "Skelettzyklop"
+    },
+    {
+      "key": "ENEMY_NAME_338",
+      "read_index": "317",
+      "tag_source": "source_en",
+      "source_jp": "戦甲ゴアサイクロプス",
+      "source_en": "War-Ready Gorecyclops",
+      "text": "Gepanzerter Gorezyklop"
+    },
+    {
+      "key": "ENEMY_NAME_342",
+      "read_index": "321",
+      "tag_source": "source_en",
+      "source_jp": "戦甲ナイトメア",
+      "source_en": "War-Ready Nightmare",
+      "text": "Gepanzerter Nachtmahr"
+    },
+    {
+      "key": "ENEMY_NAME_346",
+      "read_index": "324",
+      "tag_source": "source_en",
+      "source_jp": "戦甲オーガ",
+      "source_en": "War-Ready Ogre",
+      "text": "Gepanzerter Oger"
+    },
+    {
+      "key": "ENEMY_NAME_347",
+      "read_index": "325",
+      "tag_source": "source_en",
+      "source_jp": "ミザリーゴースト",
+      "source_en": "Misery Ghost",
+      "text": "Klagegeist"
+    },
+    {
+      "key": "ENEMY_NAME_348",
+      "read_index": "326",
+      "tag_source": "source_en",
+      "source_jp": "グラッジゴースト",
+      "source_en": "Grudge Ghost",
+      "text": "Geist des Grolls"
+    },
+    {
+      "key": "ENEMY_NAME_349",
+      "read_index": "327",
+      "tag_source": "source_en",
+      "source_jp": "ロータスフィン",
+      "source_en": "Lotus Fin",
+      "text": "Lotusflosse"
+    },
+    {
+      "key": "ENEMY_NAME_350",
+      "read_index": "328",
+      "tag_source": "source_en",
+      "source_jp": "ホワイトタラスク",
+      "source_en": "White Tarasque",
+      "text": "Weiße Tarasque"
+    },
+    {
+      "key": "ENEMY_NAME_352",
+      "read_index": "330",
+      "tag_source": "source_en",
+      "source_jp": "斬兵ドワーフオーク",
+      "source_en": "Axe Soldier Dwarf Orc",
+      "text": "Zwergork-Axtkämpfer"
+    },
+    {
+      "key": "ENEMY_NAME_353",
+      "read_index": "331",
+      "tag_source": "source_en",
+      "source_jp": "隊将ドワーフオーク",
+      "source_en": "Squad Leader Dwarf Orc",
+      "text": "Zwergork-Truppführer"
+    },
+    {
+      "key": "ENEMY_NAME_361",
+      "read_index": "339",
+      "tag_source": "source_en",
+      "source_jp": "ブレイズグリゴリ",
+      "source_en": "Blaze Grigori",
+      "text": "Flammen-Grigori"
+    },
+    {
+      "key": "ENEMY_NAME_362",
+      "read_index": "340",
+      "tag_source": "source_en",
+      "source_jp": "バフォメット",
+      "source_en": "Baphomet",
+      "text": "Baphomet"
+    },
+    {
+      "key": "ENEMY_NAME_363",
+      "read_index": "341",
+      "tag_source": "source_en",
+      "source_jp": "イフリート",
+      "source_en": "Ifrit",
+      "text": "Ifrit"
+    },
+    {
+      "key": "ENEMY_NAME_364",
+      "read_index": "342",
+      "tag_source": "source_en",
+      "source_jp": "ウシュムガル",
+      "source_en": "Ushumgal",
+      "text": "Ushumgal"
+    },
+    {
+      "key": "ENEMY_NAME_366",
+      "read_index": "344",
+      "tag_source": "source_en",
+      "source_jp": "打兵ドワーフオーク",
+      "source_en": "Blunt Soldier Dwarf Orc",
+      "text": "Zwergork-Keulenkämpfer"
+    },
+    {
+      "key": "ENEMY_NAME_367",
+      "read_index": "345",
+      "tag_source": "source_en",
+      "source_jp": "重兵ドワーフオーク",
+      "source_en": "Heavy Soldier Dwarf Orc",
+      "text": "Schwerer Zwergork"
+    },
+    {
+      "key": "ENEMY_NAME_368",
+      "read_index": "346",
+      "tag_source": "source_en",
+      "source_jp": "投兵ドワーフオーク",
+      "source_en": "Ranged Soldier Dwarf Orc",
+      "text": "Zwergork-Werfer"
+    },
+    {
+      "key": "ENEMY_NAME_369",
+      "read_index": "347",
+      "tag_source": "source_en",
+      "source_jp": "グリムゴブリンリーダー",
+      "source_en": "Grim Goblin Leader",
+      "text": "Grimmgoblin-Anführer"
+    },
+    {
+      "key": "ENEMY_NAME_372",
+      "read_index": "349",
+      "tag_source": "source_en",
+      "source_jp": "狂侵スカージ",
+      "source_en": "Severely Infected Scourge",
+      "text": "Schwer befallene Geißel"
+    },
+    {
+      "key": "ENEMY_NAME_373",
+      "read_index": "350",
+      "tag_source": "source_en",
+      "source_jp": "レッドズール",
+      "source_en": "Red Zuhl",
+      "text": "Roter Zuhl"
+    },
+    {
+      "key": "ENEMY_NAME_380",
+      "read_index": "351",
+      "tag_source": "source_en",
+      "source_jp": "ブレイズゴブリンリーダー",
+      "source_en": "Blaze Goblin Leader",
+      "text": "Flammengoblin-Anführer"
+    },
+    {
+      "key": "ENEMY_NAME_381",
+      "read_index": "352",
+      "tag_source": "source_en",
+      "source_jp": "ボルトアイ",
+      "source_en": "Volt Eye",
+      "text": "Blitzauge"
+    },
+    {
+      "key": "ENEMY_NAME_382",
+      "read_index": "353",
+      "tag_source": "source_en",
+      "source_jp": "触手",
+      "source_en": "Tentacle",
+      "text": "Tentakel"
+    },
+    {
+      "key": "ENEMY_NAME_383",
+      "read_index": "354",
+      "tag_source": "source_en",
+      "source_jp": "烈火岩",
+      "source_en": "Blazing Boulder",
+      "text": "Glühender Felsbrocken"
+    },
+    {
+      "key": "ENEMY_NAME_384",
+      "read_index": "355",
+      "tag_source": "source_en",
+      "source_jp": "悪しき竜用OM",
+      "source_en": "Evil Dragon Test",
+      "text": "OM für den Bösen Drachen"
+    },
+    {
+      "key": "ENEMY_NAME_385",
+      "read_index": "356",
+      "tag_source": "source_en",
+      "source_jp": "怨塊",
+      "source_en": "Grudge",
+      "text": "Grollklumpen"
+    },
+    {
+      "key": "ENEMY_NAME_386",
+      "read_index": "357",
+      "tag_source": "source_en",
+      "source_jp": "メガド護衛兵",
+      "source_en": "Megado Guard",
+      "text": "Wache aus Megado"
+    },
+    {
+      "key": "ENEMY_NAME_390",
+      "read_index": "358",
+      "tag_source": "source_en",
+      "source_jp": "ヘイト管理用透明敵",
+      "source_en": "Invisible aggro enemy",
+      "text": "Unsichtbarer Gegner zur Aggro-Steuerung"
+    },
+    {
+      "key": "ENEMY_NAME_392",
+      "read_index": "360",
+      "tag_source": "source_en",
+      "source_jp": "デス",
+      "source_en": "Death",
+      "text": "Tod"
+    },
+    {
+      "key": "ENEMY_NAME_394",
+      "read_index": "362",
+      "tag_source": "source_en",
+      "source_jp": "アバドーン",
+      "source_en": "Abaddon",
+      "text": "Abaddon"
+    },
+    {
+      "key": "ENEMY_NAME_395",
+      "read_index": "363",
+      "tag_source": "source_en",
+      "source_jp": "蟲塚",
+      "source_en": "Insect Mound",
+      "text": "Insektenhügel"
+    },
+    {
+      "key": "ENEMY_NAME_396",
+      "read_index": "364",
+      "tag_source": "source_en",
+      "source_jp": "アルベ",
+      "source_en": "Ailbhe",
+      "text": "Ailbhe"
+    },
+    {
+      "key": "ENEMY_NAME_397",
+      "read_index": "365",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンサイクロプス・フロスト",
+      "source_en": "Frost Skeleton Cyclops",
+      "text": "Frost-Skelettzyklop"
+    },
+    {
+      "key": "ENEMY_NAME_398",
+      "read_index": "366",
+      "tag_source": "source_en",
+      "source_jp": "レギオン",
+      "source_en": "Legion",
+      "text": "Legion"
+    },
+    {
+      "key": "ENEMY_NAME_399",
+      "read_index": "367",
+      "tag_source": "source_en",
+      "source_jp": "レギオンリーダー",
+      "source_en": "Legion Leader",
+      "text": "Legionsanführer"
+    },
+    {
+      "key": "ENEMY_NAME_400",
+      "read_index": "368",
+      "tag_source": "source_en",
+      "source_jp": "シャドーグリゴリ",
+      "source_en": "Shadow Grigori",
+      "text": "Schatten-Grigori"
+    },
+    {
+      "key": "ENEMY_NAME_401",
+      "read_index": "369",
+      "tag_source": "source_en",
+      "source_jp": "マーマン",
+      "source_en": "Merman",
+      "text": "Meermann"
+    },
+    {
+      "key": "ENEMY_NAME_402",
+      "read_index": "370",
+      "tag_source": "source_en",
+      "source_jp": "ポイズンマーマン",
+      "source_en": "Poison Merman",
+      "text": "Giftmeermann"
+    },
+    {
+      "key": "ENEMY_NAME_403",
+      "read_index": "371",
+      "tag_source": "source_en",
+      "source_jp": "ダゴン",
+      "source_en": "Dagon",
+      "text": "Dagon"
+    },
+    {
+      "key": "ENEMY_NAME_404",
+      "read_index": "372",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンサイクロプス・ボルト",
+      "source_en": "Bolt Skeleton Cyclops",
+      "text": "Blitz-Skelettzyklop"
+    },
+    {
+      "key": "ENEMY_NAME_405",
+      "read_index": "373",
+      "tag_source": "source_en",
+      "source_jp": "ウコバク",
+      "source_en": "Ukobach",
+      "text": "Ukobach"
+    },
+    {
+      "key": "ENEMY_NAME_406",
+      "read_index": "374",
+      "tag_source": "source_en",
+      "source_jp": "黒竜の覚者",
+      "source_en": "Arisen of the Black Dragon",
+      "text": "Erweckter des Schwarzen Drachen"
+    },
+    {
+      "key": "ENEMY_NAME_407",
+      "read_index": "375",
+      "tag_source": "source_en",
+      "source_jp": "ゴルゴーン",
+      "source_en": "Gorgon",
+      "text": "Gorgone"
+    },
+    {
+      "key": "ENEMY_NAME_408",
+      "read_index": "376",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンサイクロプス・フレイム",
+      "source_en": "Flame Skeleton Cyclops",
+      "text": "Flammen-Skelettzyklop"
+    },
+    {
+      "key": "ENEMY_NAME_409",
+      "read_index": "377",
+      "tag_source": "source_en",
+      "source_jp": "ウァレフォル",
+      "source_en": "Valefar",
+      "text": "Valefar"
+    },
+    {
+      "key": "ENEMY_NAME_411",
+      "read_index": "379",
+      "tag_source": "source_en",
+      "source_jp": "元覚者隊統率レオ",
+      "source_en": "Former Arisen Corps Leader Leo",
+      "text": "Leo, einst Anführer der Erweckten"
+    },
+    {
+      "key": "ENEMY_NAME_412",
+      "read_index": "380",
+      "tag_source": "source_en",
+      "source_jp": "ボルト・マキナ",
+      "source_en": "Bolt Machina",
+      "text": "Blitz-Machina"
+    },
+    {
+      "key": "ENEMY_NAME_413",
+      "read_index": "381",
+      "tag_source": "source_en",
+      "source_jp": "レイジゴースト",
+      "source_en": "Rage Ghost",
+      "text": "Geist des Zorns"
+    },
+    {
+      "key": "ENEMY_NAME_414",
+      "read_index": "382",
+      "tag_source": "source_en",
+      "source_jp": "ギガン・マキナトリニティ",
+      "source_en": "Gigant Machina Trinity",
+      "text": "Gigant-Machina-Trinität"
+    },
+    {
+      "key": "ENEMY_NAME_415",
+      "read_index": "383",
+      "tag_source": "source_en",
+      "source_jp": "フロスト・マキナトリニティ",
+      "source_en": "Frost Machina Trinity",
+      "text": "Frost-Machina-Trinität"
+    },
+    {
+      "key": "ENEMY_NAME_416",
+      "read_index": "384",
+      "tag_source": "source_en",
+      "source_jp": "ボルト・マキナトリニティ",
+      "source_en": "Bolt Machina Trinity",
+      "text": "Blitz-Machina-Trinität"
+    },
+    {
+      "key": "ENEMY_NAME_420",
+      "read_index": "387",
+      "tag_source": "source_en",
+      "source_jp": "強い闇を放つ暗黒竜晶",
+      "source_en": "Darkness Emitting Dragon Crystal",
+      "text": "Dunkler Drachenkristall (starke Aura)"
+    },
+    {
+      "key": "ENEMY_NAME_421",
+      "read_index": "388",
+      "tag_source": "source_en",
+      "source_jp": "シェムハザ",
+      "source_en": "Samyaza",
+      "text": "Samyaza"
+    },
+    {
+      "key": "ENEMY_NAME_422",
+      "read_index": "389",
+      "tag_source": "source_en",
+      "source_jp": "理を破壊する力",
+      "source_en": "That Which Destroys Order",
+      "text": "Kraft, die die Ordnung zerstört"
+    },
+    {
+      "key": "ENEMY_NAME_423",
+      "read_index": "390",
+      "tag_source": "source_en",
+      "source_jp": "黒竜イベント用",
+      "source_en": "Black Dragon (Event)",
+      "text": "Schwarzer Drache (Ereignis)"
+    },
+    {
+      "key": "ENEMY_NAME_424",
+      "read_index": "391",
+      "tag_source": "source_en",
+      "source_jp": "破滅の竜晶",
+      "source_en": "Dragon Crystal of Destruction",
+      "text": "Drachenkristall des Untergangs"
+    },
+    {
+      "key": "ENEMY_NAME_425",
+      "read_index": "392",
+      "tag_source": "source_en",
+      "source_jp": "ゴルゴラン",
+      "source_en": "Golgorran",
+      "text": "Golgorran"
+    },
+    {
+      "key": "ENEMY_NAME_426",
+      "read_index": "393",
+      "tag_source": "source_en",
+      "source_jp": "黒剣",
+      "source_en": "Black Sword",
+      "text": "Schwarzes Schwert"
+    },
+    {
+      "key": "ENEMY_NAME_427",
+      "read_index": "394",
+      "tag_source": "source_en",
+      "source_jp": "束縛の竜晶",
+      "source_en": "Dragon Crystal of Binding",
+      "text": "Drachenkristall der Fesselung"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "gmd_path": "ui\\00_message\\quest_info\\q40000225_00.gmd",
+  "arc_path": "\\quest\\q40000225.arc",
+  "entries": [
+    {
+      "key": "q40000225_00_225",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "退治依頼",
+      "source_en": "Extermination",
+      "text": "Jagdauftrag"
+    },
+    {
+      "key": "q40000225_00_225",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "<LQEM>、<LQVA>体、要退治\r\n怪我人多数",
+      "source_en": "<LQEM>, <LQVA> need to be exterminated. \r\nMany injured.",
+      "text": "Ziel: <LQEM>.\r\nAnzahl: <LQVA>. Viele Verletzte. Erlegen."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "scope": "Cloud-Sichttest – doppelte Questdialogzeilen",
+  "gmd_path": "ui\\00_message\\quest\\q10300300.gmd",
+  "arc_path": "\\quest\\q10300300.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_jp",
+      "source_jp": "\"秘密のスポット\"に到着！\r\nこれはたくさん食料が見つかる予感！",
+      "source_en": "This is the \"secret spot\"!\r\nI think we'll find lots of food here!",
+      "alternate_sources": [
+        {
+          "source_jp": "秘密のスポット\"に到着\"！これはたくさん食料が見つかる予感！",
+          "source_en": "This is the \"secret spot\"! \r\nI think we'll find lots of food here!"
+        }
+      ],
+      "text": "Wir sind am „geheimen Fundort“!\r\nHier finden wir bestimmt reichlich Essen!"
+    }
+  ]
+}

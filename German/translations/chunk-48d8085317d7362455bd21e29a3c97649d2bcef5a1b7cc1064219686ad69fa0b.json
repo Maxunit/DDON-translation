@@ -24,7 +24,7 @@
       "tag_source": "source_jp",
       "source_jp": "密かに内偵を進めましたところ\r\n持ち去られた物資は、一時的に\r\n《<SPOT 1087>》と《<SPOT 1088>》に\r\n集められることがわかりました",
       "source_en": "",
-      "text": "Wir haben die Sache unauffällig untersucht.\r\nOffenbar lagern die Orks die gestohlenen Vorräte\r\nbei <SPOT 1087> und <SPOT 1088>\r\nzwischen, bevor sie sie weitertransportieren."
+      "text": "Unsere Erkundung ergab: Die geraubten\r\nVorräte lagern vorübergehend bei\r\n<SPOT 1087>\r\nund <SPOT 1088>."
     },
     {
       "key": "",
@@ -40,7 +40,7 @@
       "tag_source": "source_jp",
       "source_jp": "このような困難な任務をお任せできるのは\r\n覚者様をおいて他にないという私の判断です\r\nまずはご一同、この場にご参集くださいませ",
       "source_en": "",
-      "text": "Für einen so schwierigen Auftrag kommt nur jemand wie du infrage.\r\nIch möchte ihn dir anvertrauen.\r\nVersammle bitte zuerst deine Gruppe hier."
+      "text": "Für einen so schwierigen Auftrag kommt nur\r\njemand wie du infrage. Ich möchte ihn dir\r\nanvertrauen. Versammle bitte zuerst deine\r\nGruppe hier."
     },
     {
       "key": "",
@@ -56,7 +56,7 @@
       "tag_source": "source_jp",
       "source_jp": "この物資は、王都内に蓄えてあったものが\r\nオーク軍によって持ち去られたもの\r\n覚者様には、この物資をできる限り\r\n取り戻してきていただきたいのです",
       "source_en": "",
-      "text": "Das Material stammt aus den Vorräten der Königsstadt.\r\nDie Orks haben es mitgenommen.\r\nIch möchte dich bitten,\r\nso viel davon wie möglich zurückzuholen."
+      "text": "Das Material stammt aus den Vorräten der\r\nKönigsstadt. Die Orks haben es mitgenommen.\r\nIch möchte dich bitten, so viel davon wie\r\nmöglich zurückzuholen."
     },
     {
       "key": "",
@@ -64,7 +64,7 @@
       "tag_source": "source_jp",
       "source_jp": "このような困難な任務をお任せできるのは\r\n覚者様をおいて他にないという私の判断です\r\nまずはご一同、この場にご参集くださいませ",
       "source_en": "",
-      "text": "Für einen so schwierigen Auftrag kommt nur jemand wie du infrage.\r\nIch möchte ihn dir anvertrauen.\r\nVersammle bitte zuerst deine Gruppe hier."
+      "text": "Für einen so schwierigen Auftrag kommt nur\r\njemand wie du infrage. Ich möchte ihn dir\r\nanvertrauen. Versammle bitte zuerst deine\r\nGruppe hier."
     },
     {
       "key": "",
@@ -88,7 +88,7 @@
       "tag_source": "source_jp",
       "source_jp": "集められた物資は、順次そこから\r\nどこか別の場所へと運ばれていくようでして\r\nオークが増えるほど、<COL ff2600>回収できる物資の\r\n量も減っていく</COL>ということになります",
       "source_en": "",
-      "text": "Die Vorräte bleiben nicht lange dort.\r\nSie werden nach und nach weitertransportiert.\r\nJe mehr Orks auftauchen,<COL ff2600>desto weniger\r\nkönnt ihr zurückholen</COL>."
+      "text": "Die Vorräte bleiben nicht lange dort.\r\nSie werden nach und nach weitertransportiert.\r\nJe mehr Orks auftauchen, <COL ff2600>desto weniger\r\nkönnt ihr zurückholen</COL>."
     },
     {
       "key": "",
@@ -96,7 +96,7 @@
       "tag_source": "source_jp",
       "source_jp": "恐らく、<COL ff2600>スポットボスが現れるまで</COL>には\r\nすべて運ばれていってしまうでしょう\r\n回収すべき物資がなくなったら打ち止めです\r\n速やかに戻り、次の機会をお待ちください",
       "source_en": "",
-      "text": "<COL ff2600>Sobald der Lagerboss auftaucht</COL>,\r\ndürften sie bereits alles weggebracht haben.\r\nWenn keine Vorräte mehr da sind, brecht die Suche ab.\r\nKehrt rasch zurück und wartet auf die nächste Gelegenheit."
+      "text": "Bis <COL ff2600>der Lagerboss auftaucht</COL>, ist wohl alles\r\nweggebracht. Sind keine Vorräte mehr da,\r\nkehrt zurück und wartet auf die nächste\r\nGelegenheit."
     },
     {
       "key": "",
@@ -152,7 +152,7 @@
       "tag_source": "source_jp",
       "source_jp": "自信があるのなら、スポットボスを討伐して\r\n運び手を撤退させるという手も有効だろう\r\nそうなれば状況は変わるはず\r\n討伐できたのなら、また声をかけてくれ",
       "source_en": "",
-      "text": "Wenn du es dir zutraust, kannst du den Lagerboss besiegen.\r\nDann ziehen sich womöglich auch die Orks zurück, die die Vorräte wegbringen.\r\nDas würde die Lage ändern.\r\nSprich mich wieder an, wenn du ihn besiegt hast."
+      "text": "Wenn du es dir zutraust, besieg den\r\nLagerboss. Dann könnten sich die Träger\r\nzurückziehen und die Lage ändern. Sprich\r\nmich nach dem Sieg wieder an."
     },
     {
       "key": "",
@@ -168,7 +168,7 @@
       "tag_source": "source_jp",
       "source_jp": "このまま事態が好転することもなさそうだし\r\n諦めて<NPC 3200>副隊長に\r\nそのように報告してきた方がいいだろうね",
       "source_en": "",
-      "text": "Ich glaube kaum, dass sich die Lage von selbst bessert.\r\nBrich die Suche lieber ab und melde <NPC 3200>,\r\nwas hier passiert ist."
+      "text": "Die Lage bessert sich wohl nicht. Brich ab und\r\nmelde dies Vizekommandantin <NPC 3200>."
     },
     {
       "key": "",
@@ -232,7 +232,7 @@
       "tag_source": "source_jp",
       "source_jp": "オークの数が増えるほど\r\n<COL ff2600>回収できる物資の量も少なくなる</COL>――\r\n逆に言うと、オークの数が少ない時が好機です\r\n将を倒し軍が撤退すれば運び手もいなくなるはずです",
       "source_en": "",
-      "text": "Je mehr Orks auftauchen,\r\n<COL ff2600>desto weniger kannst du zurückholen</COL>.\r\nWarte also, bis nur wenige Orks da sind.\r\nWenn ihr General fällt und das Heer abzieht, dürften sich auch die Träger zurückziehen."
+      "text": "Je mehr Orks auftauchen, <COL ff2600>desto weniger\r\nkannst du zurückholen</COL>. Fällt ihr General und\r\nzieht das Heer ab, ziehen sich wohl auch die\r\nTräger zurück."
     },
     {
       "key": "",
@@ -240,7 +240,7 @@
       "tag_source": "source_jp",
       "source_jp": "差し当たってまず、それぞれの集積場の傍にいる\r\n斥候たちから話をお聞きください\r\n残されている物資の量を教えてくれるでしょう\r\n進退に迷った時は、彼らの話が参考になります",
       "source_en": "",
-      "text": "Sprich zuerst mit den Spähern\r\nbei den jeweiligen Lagern.\r\nSie wissen, wie viel noch da ist.\r\nWenn du unsicher bist, ob du weitergehen sollst, können sie dir Rat geben."
+      "text": "Sprich zuerst mit den Spähern bei den\r\njeweiligen Lagern. Sie wissen, wie viel noch da\r\nist. Wenn du unsicher bist, ob du weitergehen\r\nsollst, können sie dir Rat geben."
     },
     {
       "key": "",
@@ -256,7 +256,7 @@
       "tag_source": "source_jp",
       "source_jp": "お渡しいただいた物資は\r\n私どもが責任をもって、メガド復興のために\r\n役立てさせていただきます\r\nどうか、よろしくお願いいたします",
       "source_en": "",
-      "text": "Wir sorgen persönlich dafür,\r\ndass das Material, das du abgibst,\r\nfür den Wiederaufbau von Megado eingesetzt wird.\r\nDanke für deine Unterstützung."
+      "text": "Wir sorgen persönlich dafür, dass das\r\nMaterial, das du abgibst, für den Wiederaufbau\r\nvon Megado eingesetzt wird. Danke für deine\r\nUnterstützung."
     },
     {
       "key": "",
@@ -272,7 +272,7 @@
       "tag_source": "source_jp",
       "source_jp": "これらの物資は、メガド復興のための\r\n貴重な資金源となります\r\nここから復興資金を捻出することで\r\n市民の負担を少しでも減らす狙いです",
       "source_en": "",
-      "text": "Mit diesen Vorräten können wir\r\neinen Teil des Wiederaufbaus von Megado bezahlen.\r\nWas wir auf diese Weise aufbringen,\r\nmüssen die Bürger nicht selbst tragen."
+      "text": "Mit diesen Vorräten können wir einen Teil des\r\nWiederaufbaus von Megado bezahlen. Was wir\r\nauf diese Weise aufbringen, müssen die\r\nBürger nicht selbst tragen."
     },
     {
       "key": "",
@@ -280,7 +280,7 @@
       "tag_source": "source_jp",
       "source_jp": "また物資の回収にご協力いただけるようであれば\r\n私までお申し付けください\r\nいつでもご案内いたしましょう",
       "source_en": "",
-      "text": "Wenn du uns wieder helfen möchtest, Vorräte zurückzuholen,\r\nsprich mich einfach an.\r\nIch zeige dir jederzeit wieder den Weg."
+      "text": "Wenn du uns wieder helfen möchtest, Vorräte\r\nzurückzuholen, sprich mich einfach an. Ich\r\nzeige dir jederzeit wieder den Weg."
     },
     {
       "key": "",
@@ -352,7 +352,7 @@
       "tag_source": "source_jp",
       "source_jp": "スポットボスさえ倒すことができれば\r\n運び手も撤退して状況が変わるかもしれないが――\r\nどうするかは君次第だ\r\nもし討伐に成功したのなら、また声をかけてくれ",
       "source_en": "",
-      "text": "Wenn du den Lagerboss besiegst,\r\nziehen sich die Träger vielleicht zurück. Das könnte die Lage ändern.\r\nDu musst selbst entscheiden.\r\nSprich mich wieder an, wenn du ihn besiegt hast."
+      "text": "Besiegst du den Lagerboss, ziehen sich die\r\nTräger vielleicht zurück und die Lage ändert\r\nsich. Entscheide selbst. Sprich mich nach dem\r\nSieg wieder an."
     }
   ],
   "schema_version": 1,

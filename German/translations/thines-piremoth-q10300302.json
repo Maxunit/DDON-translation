@@ -1,0 +1,758 @@
+{
+  "gmd_path": "ui\\00_message\\quest\\q10300302.gmd",
+  "arc_path": "\\quest\\q10300302.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "ピレモスの食料支援も順調順調♪\r\n準備できたから行きたいな！",
+      "source_en": "Food aid for Piremoth is on track♪\r\nAll prepped, so let's get going!",
+      "text": "Mit den Lieferungen nach Piremoth\r\nläuft es richtig gut! Ich hab alles\r\nvorbereitet. Können wir los?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "よーし！\r\nそうこなくっちゃね！",
+      "source_en": "All right! That's the way to do it!",
+      "text": "Na also, so mag ich das!"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "アタシはいつでも大丈夫だから\r\n準備できたら声かけてね！",
+      "source_en": "I'm always ready, \r\nso call on me when you are!",
+      "text": "Ich bin jederzeit bereit.\r\nSag einfach Bescheid!"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "あ！もう準備できた？\r\nそれじゃあさっそく出発したいけど\r\nピレモスまでの道だけど――",
+      "source_en": "Oh, you're ready now?\r\nGreat! I'm eager to go, but\r\nabout the road to Piremoth...",
+      "text": "Ah, bist du schon bereit?\r\nDann nichts wie los. Aber wie gehen\r\nwir nach Piremoth?"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "《穏やかな野原》は、砦の近くだし\r\n何度か行ってて安心！\r\nあんまりたくさんの食料は見つからないけどね",
+      "source_en": "[Calm Fields] is close to the fort\r\nand familiar, so it's safe for us!\r\nFood's not very plentiful there, though.",
+      "text": "Die ruhige Wiese ist nah an der\r\nFestung. Da war ich schon öfter.\r\nEs ist sicher, aber viel Essbares\r\nfindet man dort nicht."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "《険しい山道》は、人通りも少ないし\r\nなんだか手強い魔物が出そうだよ――\r\nその分手付かずの食料はたくさん見つかるかも！",
+      "source_en": "[Steep Mountain Path] has few travelers,\r\nand strong monsters might appear—\r\nbut untouched food might be plentiful!",
+      "text": "Auf dem steilen Bergweg kommt kaum\r\njemand vorbei. Dort leben sicher\r\nstarke Monster. Dafür gibt's\r\nvielleicht umso mehr zu sammeln!"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "どっちに行くかは、あなたが決めて！",
+      "source_en": "You decide which way to go!",
+      "text": "Entscheide du, wo wir langgehen!"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "《穏やかな野原》（かんたん）",
+      "source_en": "\"Calm Field\" (Easy)",
+      "text": "Ruhige Wiese (leicht)"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "《険しい山道》（難しい）",
+      "source_en": "\"Steep Mountain Path\" (Hard)",
+      "text": "Steiler Bergweg (schwer)"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "やっぱり、誰でも危ない橋は渡りたくないよね！\r\n野原に橋は掛かってないけど！",
+      "source_en": "Of course, no one likes risks!\r\nBut fields don't even have bridges!",
+      "text": "Wer will schon über eine wacklige\r\nBrücke gehen? Na ja, auf der Wiese\r\ngibt's gar keine Brücke."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "それじゃあ\r\n散歩気分でフラっと出発！",
+      "source_en": "Okay, then!\r\nLet's just head out, nice and easy!",
+      "text": "Das ist ja fast wie ein Spaziergang!"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "何かを得るためには、冒険しないとね！\r\n手ごわい魔物――出ないといいなぁ",
+      "source_en": "Gotta take risks to get somewhere!\r\nHope we don't run into any strong monsters...",
+      "text": "Wer was finden will, muss sich\r\nauch mal was trauen! Hoffentlich\r\nkommen keine starken Monster …"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "あなたの後ろ\r\nピタっと張り付いてくからヨロシクね！",
+      "source_en": "I'll be glued to your back,\r\nso please take care of me!",
+      "text": "Ich bleibe ganz dicht hinter dir, ja?"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "ちょっとこのあたりで食料さがしてみるね！",
+      "source_en": "I'll look for some food around here!",
+      "text": "Ich such hier mal was zu essen."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "ここはもう何もなさそうだね\r\nここから近い場所は――と",
+      "source_en": "Looks like nothing left here.\r\nNearby places... let's see...",
+      "text": "Hier gibt's wohl nichts mehr.\r\nWas liegt denn in der Nähe?"
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "《ブタの鳴く丘》は、魔物が出ることはあるけど\r\nあなただったら\"朝メシ前\"かな！\r\n食料は、あの子たちが食べてるからそんなにないよ！",
+      "source_en": "[Squealing Pig Hill] has monsters sometimes, but\r\nfor you, it'll be a piece of cake!\r\nNot much food left though, they've eaten it!",
+      "text": "Am Schweinehügel gibt's manchmal\r\nMonster. Die schaffst du vor dem\r\nFrühstück! Viel Essbares gibt's\r\ndort aber nicht. Die Schweine fressen\r\nuns alles weg!",
+      "alternate_sources": [
+        {
+          "source_jp": "《ブタの鳴く丘》は、魔物が出ることはあるけど\r\nあなただったら\"朝メシ前\"かな！食料は、あの子たちが食べてるからそんなにないよ！",
+          "source_en": "[Squealing Pig Hill] has monsters sometimes, but\r\nfor you, it'll be a piece of cake!\r\nNot much food left though, they've eaten it!"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "《野営地の外れ》は\r\n魔物がよくいるから注意は必要だけど\r\nそれなりに食料もありそうだね",
+      "source_en": "Monsters often appear at [Camp Outskirts],\r\nso caution is needed, but there should be\r\na decent amount of food there too.",
+      "text": "Am Rand des Lagers gibt's oft\r\nMonster. Da müssen wir aufpassen.\r\nDafür gibt's wohl einiges zu sammeln."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "うーん、今持ってる食料はこれだけあるけど\r\nどっちがいいかな？",
+      "source_en": "Okay, we got this much food so far,\r\nbut which location should we choose?",
+      "text": "Das haben wir bis jetzt gesammelt.\r\nWelchen Weg nehmen wir?"
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "《ブタの鳴く丘》（かんたん）",
+      "source_en": "\"Hill with Oinking Pigs\" (Easy)",
+      "text": "Schweinehügel (leicht)"
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "《野営地の外れ》（ふつう）",
+      "source_en": "\"Camp Outskirts\" (Normal)",
+      "text": "Lagerrand (normal)"
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "あなたって意外と\r\n\"地道にコツコツ派\"\r\nなんだねー",
+      "source_en": "You're surprisingly a\r\n\"slow and steady\" type,\r\naren't you?",
+      "text": "Du gehst also lieber Schritt für\r\nSchritt vor. Hätte ich nicht gedacht!",
+      "alternate_sources": [
+        {
+          "source_jp": "あなたって意外と\r\n\"地道にコツコツ派\"なんだねー",
+          "source_en": "You're surprisingly a\r\n\"slow and steady\" type,\r\naren't you?"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "お！\r\nやっぱ食料、狙いたいよね！",
+      "source_en": "Hey!\r\nYeah, gotta get that food, for sure!",
+      "text": "Oh! Du willst also mehr Essen finden!"
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "魔物に追っかけ回されたけど\r\n隙を見て食料集めといたよ！",
+      "source_en": "Even though monsters were after us,\r\nI grabbed some food when I saw a chance!",
+      "text": "Die Monster sind mir hinterhergerannt.\r\nIch hab trotzdem jede Gelegenheit\r\ngenutzt, etwas Essbares einzusammeln!"
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "ある程度なら、走りながらでも\r\n食料探せるんだよね――アタシ！",
+      "source_en": "\"To a certain extent, you can search for\r\nfood while running\" -Me!",
+      "text": "Ein bisschen was finde ich\r\nsogar im Laufen!"
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "あ、そうそう！\r\nピレモスに行く前に\r\n檻を見に行かない？",
+      "source_en": "Ah, yes!\r\nBefore we go to Piremoth,\r\nwhy don't we go check out the traps?",
+      "text": "Ach ja! Sollen wir nach dem Fangkäfig\r\nsehen, bevor wir nach Piremoth gehen?"
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "ローナに罠を仕掛けてもらったからさ\r\n何か捕れてるかもしれないし！",
+      "source_en": "I had Lorna set traps for me.\r\nMaybe they've caught something!",
+      "text": "Lorna hat die Falle aufgestellt.\r\nVielleicht ist was reingegangen."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "ブタさんたちものんびりお食事中だし\r\n今の所魔物、いなさそうだね",
+      "source_en": "Piggies are enjoying their meal, and\r\nfor now, it looks monster-free.",
+      "text": "Die Schweine fressen ganz in Ruhe.\r\nIm Augenblick sind wohl keine\r\nMonster in der Nähe."
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "よし！　食料探すよ！\r\nブタさんの嗅覚に、負けてられない！",
+      "source_en": "Right! Let's find some food!\r\nMy nose can't be worse than a pig's!",
+      "text": "Also los! Die Schweine sollen mit\r\nihrer feinen Nase nicht alles vor\r\nmir finden!"
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "うーん、少しは食料見つかったけど\r\nやっぱブタさんたちの方が上か！",
+      "source_en": "Ugh... found a bit of food, but\r\npigs are on another level, huh!",
+      "text": "Hm, ein bisschen hab ich gefunden.\r\nDie Schweine haben doch die Nase vorn!"
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "中でも三兄弟の二男坊\"ミディ\"は\r\n食いしん坊だからね――",
+      "source_en": "Especially \"Midi\", the middle child.\r\nHe's a real glutton, you know.",
+      "text": "Vor allem Midi! Er ist der mittlere\r\nvon den dreien und ein richtiger\r\nVielfraß.",
+      "alternate_sources": [
+        {
+          "source_jp": "中でも三兄弟の二男坊\"ミディ\"は食いしん坊だからね――",
+          "source_en": "Especially \"Midi\", the middle child.\r\nHe's a real glutton, you know."
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "ほら、あそこの一番まるっとした子！\r\nあの子が\"ミディ\"で、あとは――",
+      "source_en": "Look, that plump little one over there!\r\nThat one's Midi, and the rest are―",
+      "text": "Schau, der Rundeste da drüben!\r\nDas ist Midi. Und die anderen …",
+      "alternate_sources": [
+        {
+          "source_jp": "\"ほら、あそこの一番まるっとした子！\r\nあの子が\"ミディ\"で、あとは――\"",
+          "source_en": "Look, that plump little one over there!\r\nThat one's Midi, and the rest are―"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "いけない！\r\nこんなことしてる場合じゃないよね！\r\n檻の様子見て来て欲しいって頼まれたんだった！",
+      "source_en": "Oh no! \r\nThis isn't the time for this. \r\nI was supposed to check \r\nthe cage's condition!",
+      "text": "Ach, dafür haben wir keine Zeit!\r\nIch sollte doch nach dem Fangkäfig\r\nsehen!"
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "ローナが罠を仕掛けてくれてさ\r\n何か捕れてるかもしれないって！\r\nピレモス行く前にちょっと寄って行こ！",
+      "source_en": "Lorna set us some traps, maybe\r\nwe caught something! Let's stop\r\nby real quick before Piremoth!",
+      "text": "Lorna hat ihre Falle aufgestellt\r\nund meint, da könnte schon was drin\r\nsein. Schauen wir kurz nach, bevor\r\nwir nach Piremoth gehen!"
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "魔物に追っかけ回されたけど\r\n隙を見て食料集めといたよ！\r\nさて、ここから先だけど――",
+      "source_en": "I got chased around by enemies,\r\nbut I managed to gather some food\r\nwhen they weren't looking! Now,\r\nwhat's next...",
+      "text": "Die Monster sind mir hinterhergerannt.\r\nAber ich hab jede Gelegenheit\r\ngenutzt, etwas einzusammeln!\r\nAlso, wo geht's jetzt weiter?"
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "《ブタの鳴く丘》は、魔物が出ることはあるけど\r\nあなただったら\"朝メシ前\"かな！\r\n食料は、あの子たちが食べてるからそんなにないよ！",
+      "source_en": "Squealing Pig Hill has some monsters, \r\nbut for you, it's a walk in the park! \r\nThere isn't much food left, \r\nsince they ate most of it!",
+      "text": "Am Schweinehügel gibt's manchmal\r\nMonster. Die schaffst du vor dem\r\nFrühstück! Viel Essbares gibt's\r\ndort aber nicht. Die Schweine fressen\r\nuns alles weg!",
+      "alternate_sources": [
+        {
+          "source_jp": "《ブタの鳴く丘》は、魔物が出ることはあるけど\r\nあなただったら\"朝メシ前\"かな！食料は、あの子たちが食べてるからそんなにないよ！",
+          "source_en": "Squealing Pig Hill has some monsters, \r\nbut for you, it's a walk in the park! \r\nThere isn't much food left, \r\nsince they ate most of it!"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "《野営地の外れ》は\r\n強い魔物がいるって話だし――覚悟しなきゃ\r\nその分、食料も期待できるけどね！",
+      "source_en": "[Camp Outskirts] is said to have\r\nstrong enemies. You better be prepared.\r\nBut expect good food too!",
+      "text": "Am Rand des Lagers sollen starke\r\nMonster sein. Da müssen wir uns\r\nvorsehen. Dafür findet man dort\r\nbestimmt mehr zu essen!"
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "うーん、今持ってる食料はこれだけあるけど\r\nどっちがいいかな？",
+      "source_en": "Hmmm, this is all the food I have right now, \r\nwhich would you prefer?",
+      "text": "Das haben wir bis jetzt gesammelt.\r\nWelchen Weg nehmen wir?"
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "《ブタの鳴く丘》（かんたん）",
+      "source_en": "[Squealing Pig Hill] (Easy)",
+      "text": "Schweinehügel (leicht)"
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "《野営地の外れ》（難しい）",
+      "source_en": "\"Camp Outskirts\" (Hard)",
+      "text": "Lagerrand (schwer)"
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "無理は禁物だよね！\r\n肝心の食料がなくなっちゃったら\r\n意味がないし！",
+      "source_en": "Pushing yourself too hard is a bad idea!\r\nIf you run out of supplies,\r\nit's all for nothing!",
+      "text": "Wir sollten es nicht übertreiben!\r\nSonst verlieren wir am Ende\r\nnoch die Vorräte."
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "よ、よし！\r\n行っちゃうか、そっち！\r\n入れるよ！　気合いとド根性！",
+      "source_en": "Okay, alright!\r\nLet's go that way then!\r\nSpirit and guts! We can do it!",
+      "text": "G-Gut, nehmen wir den Weg!\r\nMit ein bisschen Mut krieg ich\r\ndas schon hin!"
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "やっぱり手強いねー\r\nこの辺の魔物！",
+      "source_en": "The enemies around here are\r\ntough after all!",
+      "text": "Die Monster hier sind wirklich zäh!"
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "でも、必死で逃げる中\r\n視界をかすめる食料は見逃さなかったけどね！\r\nほら、そこそこ拾えたし！",
+      "source_en": "But even while desperately fleeing,\r\nI didn't overlook the food that caught my eye!\r\nSee, I managed to gather a decent amount!",
+      "text": "Ich bin um mein Leben gerannt und\r\nhab trotzdem was Essbares gesehen.\r\nSchau, ich hab einiges eingesammelt!"
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "あ、そうそう！\r\nピレモスに行く前に\r\n檻を見に行かない？",
+      "source_en": "Ah, yes!\r\nBefore we go to Piremoth,\r\nwhy don't we go check out the cages?",
+      "text": "Ach ja! Sollen wir nach dem Fangkäfig\r\nsehen, bevor wir nach Piremoth gehen?"
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "ローナに罠を仕掛けてもらったからさ\r\n何か捕れてるかもしれないし！",
+      "source_en": "I had Lorna set a trap for me.\r\nMaybe they've caught something!",
+      "text": "Lorna hat die Falle aufgestellt.\r\nVielleicht ist was reingegangen."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "さてと――\r\nいかにも何か出て来そうな感じだけど\r\n食料探さないと",
+      "source_en": "Right—\r\nGetting a bad feeling here... but we\r\nstill need to look for food.",
+      "text": "Hier könnte jeden Moment etwas\r\nauftauchen. Aber wir müssen\r\nnach Essen suchen."
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "あんまり離れないでね！\r\nアタシから！",
+      "source_en": "Hey, don't get too far away!\r\nI mean it! Stay near me!",
+      "text": "Bleib bitte in meiner Nähe!"
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "このあたりの魔物――やっぱ手強いよね！\r\n食料、無事で良かったぁ",
+      "source_en": "Monsters here are tough, huh!\r\nGlad the food's okay though.",
+      "text": "Die Monster hier sind ganz schön\r\nzäh! Puh, gut, dass die Vorräte\r\nnoch heil sind."
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "あ、そうそう！\r\nピレモスに行く前に\r\n檻を見に行かない？",
+      "source_en": "Ah, yes!\r\nBefore we go to Piremoth,\r\nwhy don't we go check out the cages?",
+      "text": "Ach ja! Sollen wir nach dem Fangkäfig\r\nsehen, bevor wir nach Piremoth gehen?"
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "ローナに罠を仕掛けてもらったからさ\r\n何か捕れてるかもしれないよ！",
+      "source_en": "I had Lorna set traps for me.\r\nMaybe they've caught something!",
+      "text": "Lorna hat die Falle aufgestellt.\r\nVielleicht ist was reingegangen."
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "よーし！\r\n今回は食料も十分！",
+      "source_en": "All right!\r\nWe got enough food this time!",
+      "text": "Geschafft! Diesmal haben wir genug\r\nVorräte."
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "ねぇねぇ、この勢いで――\r\n\"秘密のスポット\"行っちゃわない？",
+      "source_en": "Hey hey, with this momentum—\r\nhow about we hit up that \"secret spot\"?",
+      "text": "Wenn's gerade so gut läuft, sollen\r\nwir zu meinem geheimen Fundort?",
+      "alternate_sources": [
+        {
+          "source_jp": "\"ねぇねぇ、この勢いで――\r\n\"秘密のスポット\"行っちゃわない？\"",
+          "source_en": "Hey hey, with this momentum—\r\nhow about we hit up that \"secret spot\"?"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "行く",
+      "source_en": "Go.",
+      "text": "Hingehen"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "行かない",
+      "source_en": "Don't go.",
+      "text": "Weiter nach Piremoth"
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "何が起きるか分からないからね\r\n気合入れて行くよ！",
+      "source_en": "Who knows what could happen, so\r\nlet's go in fired up!",
+      "text": "Wer weiß, was dort passiert.\r\nIch bin jedenfalls bereit!"
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "そっか――\r\nちょっと残念だけど仕方ないか",
+      "source_en": "Oh, okay...\r\nA bit of a shame, but guess that's how it is.",
+      "text": "Verstehe. Schade, aber gut."
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "じゃあ、このまま\r\nピレモスに行こっか！",
+      "source_en": "Well, let's keep heading to Piremoth!",
+      "text": "Dann gehen wir direkt weiter\r\nnach Piremoth."
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "うーん――\r\nあまり食料はとれなかったけど\r\nそろそろピレモスへ行こっか",
+      "source_en": "Hmmm...\r\nWe didn't get much food, but we should head to\r\nPiremoth soon.",
+      "text": "Hm, wir haben nicht viel gefunden.\r\nAber wir sollten langsam weiter\r\nnach Piremoth, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "次は、別のルートも通ってみたいな！",
+      "source_en": "Next time, I'd like to take a different route!",
+      "text": "Beim nächsten Mal würde ich gern\r\neinen anderen Weg versuchen!"
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "\"秘密のスポット\"に到着！\r\nね――食料の匂い、すごいと思わない？\r\nけど、何が起きるか分かんないから全力で行くよ！",
+      "source_en": "We're at the \"secret spot\"!\r\nWow, smell that food? Incredible, huh?\r\nBut gotta go full force, no telling what's here!",
+      "text": "Wir sind am geheimen Fundort!\r\nRiechst du das Essen? Aber wer weiß,\r\nwas hier passiert. Ich geb alles!",
+      "alternate_sources": [
+        {
+          "source_jp": "\"秘密のスポット\"に到着！ね――食料の匂い、すごいと思わない？けど、何が起きるか分かんないから全力で行くよ！",
+          "source_en": "We're at the \"secret spot\"!\r\nWow, smell that food? Incredible, huh?\r\nBut gotta go full force, no telling what's here!"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "もし魔物が出たら――\r\n限界まで食料探しに粘りたいところだけど\r\nどうしても危なそうだったら、さっさと\r\n脱出するからよろしく！",
+      "source_en": "If any enemies appear—\r\nI'll push my luck for food,\r\nbut if it gets too risky,\r\nI'm bailing out, just so you know!",
+      "text": "Wenn Monster auftauchen, will ich\r\nso lange sammeln wie möglich.\r\nWird es zu gefährlich, müssen wir\r\nschnell weg. Dann brauche ich dich!"
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "逃げる時にはピレモス方面に向かいたいから\r\nアタシとローナを\r\nそこまで連れてってね！",
+      "source_en": "If we need to escape, Piremoth's the direction!\r\nPlease lead Lorna and me there!",
+      "text": "Wenn wir fliehen, geht's in Richtung\r\nPiremoth. Bring Lorna und mich\r\nbis dorthin, ja?"
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "では――\r\n\"食料大量大作戦\"開始！",
+      "source_en": "Well then...\r\nLet the \"Grand Food Gathering Operation\" \r\ncommence!",
+      "text": "Also gut. Die große Futtersuche\r\nkann beginnen!",
+      "alternate_sources": [
+        {
+          "source_jp": "\"では――\r\n\"食料大量大作戦\"開始！\"",
+          "source_en": "Well then...\r\nLet the \"Grand Food Gathering Operation\" \r\ncommence!"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "キャリーがここに来たいって言ってたから\r\n先に準備しといたんだ",
+      "source_en": "Carrie said she wanted to come here,\r\nso I got things ready in advance.",
+      "text": "Carrie wollte unbedingt hierher.\r\nIch hab schon alles vorbereitet."
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "食料の気配を感じてはしゃいでるみたいだけど\r\n――ここって魔物が多いんだよね\r\nこのまま平和に終わることを祈るばかりさ",
+      "source_en": "They seem thrilled by the smell of food, but...\r\nThis spot is known for monsters, you know.\r\nJust gotta hope this ends peacefully...",
+      "text": "Sie ist ganz aufgeregt, weil sie das\r\nEssen schon riecht. Aber hier gibt's\r\nviele Monster. Hoffentlich bleibt\r\nes ruhig."
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "キャリーは食料探しに集中すると\r\n周りが見えなくなるから\r\n何かあったら私たちで守らないとね",
+      "source_en": "When Carrie focuses on finding food,\r\nshe stops paying attention to her\r\nsurroundings. We have to protect her.",
+      "text": "Wenn Carrie nach Essen sucht,\r\nmerkt sie nicht mehr, was ringsum\r\npassiert. Wenn was schiefläuft,\r\nmüssen wir sie beschützen."
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "脱出するときは、覚者さんが\r\n先導してくれるんだっけ？\r\n――ま、しんがりは私に任せて",
+      "source_en": "When we escape, the Arisen will\r\nlead the way, right?\r\n―Leave the rear to me.",
+      "text": "Wenn wir fliehen müssen, gehst du\r\nvoraus, oder, Erweckter?\r\nIch sichere uns den Rücken."
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "あと！　あともうちょっとだけ待って！",
+      "source_en": "Hold on! Just a little longer!",
+      "text": "Warte noch ein ganz kleines bisschen!"
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "よし――いける！　すぐに脱出するよ！",
+      "source_en": "Right—we're good! Escaping now!",
+      "text": "Gut! Ich bin so weit. Nichts wie weg!"
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "ふぅ――\r\nなんとか魔物どもを振り切れたね",
+      "source_en": "Hoo—\r\nWe managed to shake off those monsters.",
+      "text": "Puh. Wir haben die Monster gerade\r\nnoch abgehängt."
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "あれだけの数を前にすると\r\nさすがに生きた心地がしなかったよ",
+      "source_en": "So many of them...\r\nHonestly, I felt like I might not make it.",
+      "text": "Bei so vielen Monstern dachte ich\r\nschon, wir kommen hier nicht heil raus."
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "覚者さんが退路を切り開いてくれなかったら\r\n正直なところ、危なかった――\r\nさすがの腕だね",
+      "source_en": "If Ser Arisen hadn't cleared our retreat,\r\nwe'd have been in real trouble. \r\nYou're very good at what you do.",
+      "text": "Ohne dich hätten wir keinen Weg\r\nnach draußen gefunden. Das war\r\nwirklich knapp. Du kannst was."
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "キャリーを守ってくれてありがとう",
+      "source_en": "Thank you for keeping Carrie safe.",
+      "text": "Danke, dass du Carrie beschützt hast."
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "あー、危ないとこだった！\r\n食料はいっぱいあったけど\r\nその分、命がけって感じだったね――",
+      "source_en": "Whoa, close call there!\r\nLots of food, but\r\nit felt like a life-or-death situation...",
+      "text": "Das war knapp! Es gab so viel Essen,\r\naber wir haben auch unser Leben\r\ndafür riskiert."
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "なんとか食料は守りきったし\r\nピレモスに行こっか！",
+      "source_en": "Well, we managed to protect our food, \r\nso let's go to Piremoth!",
+      "text": "Zum Glück haben wir die Vorräte\r\ngerettet. Auf nach Piremoth!"
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "ふぅー\r\nなんとかピレモスまでたどり着いたね",
+      "source_en": "Phew...\r\nWe managed to make it all the way to Piremoth.",
+      "text": "Puh, wir haben's bis Piremoth geschafft."
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "それじゃ、運んできた食料を整理しておくから\r\n物資管理担当のアンドレアに\r\n一声かけてきてもらっていい？",
+      "source_en": "Then I'll organize the food we brought.\r\nCould you go tell Andrea, the supply\r\nmanager?",
+      "text": "Ich sortiere schon mal die Vorräte.\r\nSprichst du inzwischen mit Andrea?\r\nSie ist für die Vorräte zuständig."
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "こんなところまで\r\n食料を届けに来てくれてありがとう",
+      "source_en": "Thank you for coming all the way here\r\nto deliver food to us.",
+      "text": "Danke, dass du so weit gekommen bist,\r\num uns Essen zu bringen."
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "今は少しでも助けが欲しい時だから\r\n遠慮せず頼らせてもらうわ",
+      "source_en": "I could use a little help right now, so\r\nI won't hesitate to accept assistance.",
+      "text": "Wir brauchen jede Hilfe, die wir\r\nkriegen können. Dein Angebot\r\nnehme ich gern an."
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "キャリーにもお礼を言っておいてね\r\nこの村には動ける人も少ないから\r\n本当に助かってるって！",
+      "source_en": "Make sure to thank Carrie too.\r\nThere are few people in this village \r\nwho can still move around, so this is a huge help!",
+      "text": "Dank auch Carrie von mir.\r\nHier im Dorf können nur wenige\r\nselbst raus. Ihr helft uns damit sehr!"
+    },
+    {
+      "key": "",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "さてと！\r\n無事に食料も渡せたことだし\r\nアタシたちは砦に帰ろっか！",
+      "source_en": "Well then!\r\nWe safely delivered the food,\r\nso let's head back to the fort!",
+      "text": "Die Vorräte sind abgeliefert.\r\nKehren wir zur Festung Thines zurück!"
+    },
+    {
+      "key": "",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "今回は無事に運べてよかったぁ！\r\nピレモスの人たちはまだ困ってると思うから\r\nまた、手伝ってね！",
+      "source_en": "I'm glad we could transport it safely this time!\r\nI know the people of Piremoth are still in trouble,\r\nso please help us out again!",
+      "text": "Gut, dass wir die Vorräte heil\r\nabliefern konnten! Die Leute hier\r\nbrauchen sicher weiter Hilfe.\r\nKommst du wieder mit?"
+    },
+    {
+      "key": "",
+      "read_index": "82",
+      "tag_source": "source_en",
+      "source_jp": "うーん、一番安全なルートで来たけど\r\n食料はそんなに集まらなかったね――",
+      "source_en": "Hmm, we took the safest route here,\r\nbut we didn't gather much food...",
+      "text": "Wir haben den sichersten Weg genommen.\r\nAber viel Essen gab's dort nicht."
+    },
+    {
+      "key": "",
+      "read_index": "83",
+      "tag_source": "source_en",
+      "source_jp": "檻の中もネズミばっかりかぁ\r\n――さすがに食べられないよね",
+      "source_en": "The cage is full of rats, too.\r\nNo way we can eat this...",
+      "text": "Im Fangkäfig sind nur Ratten.\r\nDie kann man wirklich nicht essen."
+    },
+    {
+      "key": "",
+      "read_index": "84",
+      "tag_source": "source_en",
+      "source_jp": "うん！　そこそこ頑張ったよね！\r\nまぁまぁの収穫って感じだわ",
+      "source_en": "Yeah! I did pretty well!\r\nI'd say it was a decent haul.",
+      "text": "Ja, das haben wir ganz gut gemacht!\r\nDie Ausbeute ist gar nicht schlecht."
+    },
+    {
+      "key": "",
+      "read_index": "85",
+      "tag_source": "source_en",
+      "source_jp": "檻にも食べられる動物かかってるし！\r\nでかいネズミもいるけどさ――",
+      "source_en": "There are edible animals in the cages!\r\nThere's big rats too, but...",
+      "text": "Auch im Fangkäfig ist was Essbares.\r\nUnd ein paar dicke Ratten …"
+    },
+    {
+      "key": "",
+      "read_index": "86",
+      "tag_source": "source_en",
+      "source_jp": "わーっ、見て！　ほら、檻！\r\nウサギと、鹿まで入ってるよ！",
+      "source_en": "Wow, look! The cage!\r\nThere's a rabbit and even a deer in there!",
+      "text": "Schau, im Käfig! Kaninchen!\r\nUnd sogar ein Hirsch!"
+    },
+    {
+      "key": "",
+      "read_index": "87",
+      "tag_source": "source_en",
+      "source_jp": "これはかなりの食料になるね！\r\n困難を乗り越えたアタシたちへの\r\nご褒美かな！",
+      "source_en": "That's quite a lot of food!\r\nI guess it's our reward for \r\novercoming hardships!",
+      "text": "Das gibt ordentlich was zu essen!\r\nVielleicht ist das die Belohnung\r\nfür all die Mühe!"
+    }
+  ]
+}

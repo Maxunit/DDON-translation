@@ -1,0 +1,86 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\normal_skill_info_07.gmd",
+  "arc_path": "\\skill\\normal_skill_data_07.arc",
+  "entries": [
+    {
+      "key": "NORMAL_SKILL_INFO_07_103",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "大剣で斬りつける\r\n攻撃を当てることで連続斬りが可能",
+      "source_en": "Deliver slashes with a large sword.\r\nLanding the first hit will allow further consecutive slashes.",
+      "text": "Schlage mit dem Großschwert zu.\r\nNach einem Treffer kannst du nachsetzen."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_07_104",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "大剣で広範囲に対して斬撃を放つ\r\n攻撃を当てることで連続斬りが可能",
+      "source_en": "Deliver slashes over a wide area with a large sword.\r\nLanding the first hit will allow further consecutive slashes.",
+      "text": "Führe einen weiten Hieb aus.\r\nNach einem Treffer kannst du nachsetzen."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_07_105",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "振り上げた大剣に力を溜め、振り下ろす\r\n溜め満了の瞬間にボタンを離すと威力大幅上昇\r\nリベンジゲージ蓄積量に応じて、さらに威力が増加\r\n<COL ffdc78>LV UPでさらに攻撃威力が上昇する\r\n＜真・魔人斬り＞に進化</COL>",
+      "source_en": "Lift and charge greatsword, then swing down.\r\nRelease at max charge for huge damage boost.\r\nDamage rises with revenge gauge level.\r\n<COL ffdc78>LV+: Boosts attack power.\r\nEvolves to Indominitable Lash.</COL>",
+      "text": "Hebe das Großschwert, sammle Kraft\r\nund schlage zu. Lass bei voller Ladung\r\nsofort los, um viel härter zu treffen.\r\nJe voller die Racheleiste, desto mehr Schaden.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nWird zum Vollendeten Berserkerhieb.</COL>"
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_07_106",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "振り上げた大剣に力を溜め、渾身の力で振り下ろす\r\n溜め満了の瞬間にボタンを離すと威力大幅上昇\r\nリベンジゲージ蓄積量に応じて、さらに威力が増加",
+      "source_en": "Charges power into raised greatsword for\r\na mighty downward strike. Releasing at\r\nperfect moment boosts damage. Power\r\nfurther increases with revenge gauge\r\naccumulation.",
+      "text": "Hebe das Großschwert, sammle Kraft\r\nund schlage mit aller Macht zu.\r\nLass bei voller Ladung sofort los,\r\num viel härter zu treffen.\r\nJe voller die Racheleiste, desto mehr Schaden."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_07_107",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "身を固め、敵の攻撃に耐える\r\n攻撃を受けとめるとリベンジゲージが増加する",
+      "source_en": "Steel yourself, and endure an enemy's attack.\r\nIncreases the Revenge Gauge a bit when hit by an attack.",
+      "text": "Stemme dich gegen gegnerische Angriffe.\r\nAbgefangene Treffer füllen die Racheleiste."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_07_108",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "腰を落とした姿勢で構え、\r\n近接してきた仲間を上方に放りあげる",
+      "source_en": "Hold yourself in a crouched position, and toss\r\nnearby allies into the air.",
+      "text": "Geh in die Hocke und wirf Verbündete\r\nin die Luft, sobald sie nahe genug sind."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_07_109",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "空中で大剣の一撃を振るう",
+      "source_en": "Deliver slashes with the blade while in the air.",
+      "text": "Führe in der Luft einen Hieb\r\nmit dem Großschwert aus."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_07_110",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "空中から多段ヒット性能を持つ振り下ろし攻撃を放つ\r\n高所から行うことで威力が上昇する",
+      "source_en": "Slam the blade downward while in the air,\r\ndelivering multiple hits.\r\nDamage rises when performed from high altitudes.",
+      "text": "Schlage aus der Luft nach unten.\r\nDer Hieb kann mehrfach treffen.\r\nAus größerer Höhe steigt der Schaden."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_07_111",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "転倒を回避し体勢を立て直す",
+      "source_en": "Recover from being knocked away while in the air.",
+      "text": "Fange einen Sturz ab und gewinne\r\ndein Gleichgewicht zurück."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_07_112",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "しがみついた状態から力を溜め、\r\n破壊力のある一撃を放つ",
+      "source_en": "While clinging to an enemy, the user readies the\r\nblade briefly, and delivers a single devastating blow.",
+      "text": "Sammle beim Festklammern Kraft\r\nund lande einen wuchtigen Hieb."
+    }
+  ]
+}

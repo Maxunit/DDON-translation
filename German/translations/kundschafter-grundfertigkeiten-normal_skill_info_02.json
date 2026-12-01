@@ -1,0 +1,118 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\normal_skill_info_02.gmd",
+  "arc_path": "\\skill\\normal_skill_data_02.arc",
+  "entries": [
+    {
+      "key": "NORMAL_SKILL_INFO_02_24",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "ダガーによる連撃を繰り出す",
+      "source_en": "Perform consecutive dagger attacks.",
+      "text": "Greife mehrfach mit den Dolchen an."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_02_25",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "攻撃範囲の広い回し蹴りを連続して繰り出す",
+      "source_en": "Perform a wide range of consecutive kicks.",
+      "text": "Führe mehrere weite Drehtritte\r\nhintereinander aus."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_02_26",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "ダガーによる素早い連続斬りを繰り出す\r\nボタンの連打で攻撃回数が増加する\r\n<COL ffdc78>LV UPでより攻撃回数が増加する\r\n＜阿修羅斬り＞に進化</COL>",
+      "source_en": "Perform a series of quick dagger slashes.\r\nThe number of attacks rises with consecutive button presses.\r\n<COL ffdc78>LV ↑: Further increases the number of attacks.\r\nEvolves into (Hundred Kisses).</COL>",
+      "text": "Führe rasch mehrere Dolchschnitte aus.\r\nWiederholtes Drücken bringt mehr Angriffe.\r\n<COL ffdc78>Je Stufe mehr Angriffe.\r\nWird zur Asura-Salve.</COL>"
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_02_27",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "ダガーによるさらに高速の連続斬りを繰り出す\r\nボタンの連打で攻撃回数が増加する",
+      "source_en": "Perform a faster series of quick dagger slashes.\r\nThe number of attacks rises with consecutive button presses.",
+      "text": "Führe noch schnellere Dolchschnitte aus.\r\nWiederholtes Drücken bringt mehr Angriffe."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_02_32",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "空中でダガーによる連撃を繰り出す",
+      "source_en": "Perform consecutive dagger slashes while in the air.",
+      "text": "Führe in der Luft mehrere Dolchschnitte aus."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_02_33",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "空中でダガーによる回転攻撃を繰り出す\r\n高所から行うことで威力が上昇し気絶させやすくなる",
+      "source_en": "Perform a continuous somersault in the air \r\nwith daggers extended. When performed \r\nfrom a high place, the damage increases \r\nand it is easier to stagger enemies.",
+      "text": "Greife in der Luft mit einer Dolchdrehung an.\r\nAus größerer Höhe steigt der Schaden.\r\nDer Gegner lässt sich leichter betäuben."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_02_28",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "シーカーロープを構えて狙いをつける\r\n空中でも発動可能",
+      "source_en": "Hold the Seeker Rope and take aim.\r\nCan be activated even while in the air.",
+      "text": "Halte das Kundschafterseil bereit und ziele.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_02_29",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "構えたシーカーロープを狙った対象に放つ\r\n空中でも発動可能",
+      "source_en": "Throw the seeker rope towards the target aimed at.\r\nCan be activated even while in the air.",
+      "text": "Wirf das bereitgehaltene Seil auf das Ziel.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_02_30",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "身を跳び退かせ、敵の攻撃を避ける",
+      "source_en": "Duck and roll to avoid an enemy attack.",
+      "text": "Weiche einem Angriff mit einer Rolle aus."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_02_31",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "腰を落とした姿勢で構え、\r\n近接してきた仲間を上方に放りあげる",
+      "source_en": "Hold yourself in a crouched position, and toss \r\nnearby allies into the air.",
+      "text": "Geh in die Hocke und wirf einen nahen\r\nVerbündeten nach oben."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_02_36",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "空中で壁蹴りを行い、より遠方にジャンプする",
+      "source_en": "Kick off the wall while airborne, propelling yourself\r\nto further distances.",
+      "text": "Stoße dich in der Luft von einer Wand ab,\r\num weiter zu springen."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_02_37",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "ジャンプ中、再度ジャンプを行う",
+      "source_en": "While jumping, perform a double jump.",
+      "text": "Spring in der Luft ein zweites Mal."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_02_38",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "しがみついた状態から、素早い連続斬りを繰り出す\r\nボタンの連打で攻撃回数が増加する\r\n<COL ffdc78>LV UPでより攻撃回数が増加する\r\n＜大乱斬り＞に進化</COL>",
+      "source_en": "While climbing an enemy, perform a series of quick dagger slashes.\r\nThe number of attacks rises with consecutive button presses.\r\n<COL ffdc78>LV ↑: Further increases the number of attacks.\r\nEvolves into (Hundred Kisses).</COL>",
+      "text": "Beim Festklammern rasche Dolchhiebe.\r\nWiederholtes Drücken bringt mehr Angriffe.\r\n<COL ffdc78>Je Stufe mehr Angriffe.\r\nWird zum Großen Klingenwirbel.</COL>"
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_02_39",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "しがみついた状態から、\r\nより素早い連続斬りを繰り出す\r\nボタンの連打で攻撃回数が増加する",
+      "source_en": "While climbing an enemy, perform a series of quick dagger slashes.\r\nThe number of attacks rises with consecutive button presses.",
+      "text": "Führe beim Festklammern noch schnellere\r\nSchnitte aus. Wiederholtes Drücken\r\nbringt mehr Angriffe."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\normal_skill_info_06.gmd",
+  "arc_path": "\\skill\\normal_skill_data_06.arc",
+  "entries": [
+    {
+      "key": "NORMAL_SKILL_INFO_06_92",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "魔法弾を放つ\r\n空中でも発動可能",
+      "source_en": "Release a magickal bolt.\r\nCan be activated even while in the air.",
+      "text": "Feuere ein Magiegeschoss ab.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_06_93",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "魔法の罠を敵の足元に展開する\r\n空中でも発動可能",
+      "source_en": "Summon a Magickal Trap at an enemy's feet.\r\nCan be activated even while in the air.",
+      "text": "Lege eine Magiefalle zu Füßen des Gegners.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_06_94",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "マジックボールの弾数と\r\nマジックトラップの範囲を上昇させる\r\n空中でも発動可能",
+      "source_en": "Increases the number of Magick Bolts released and\r\nextends the range of Magick Traps.\r\nCan be activated even while in the air.",
+      "text": "Erhöht die Zahl der Magiegeschosse\r\nund den Wirkungsbereich der Magiefalle.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_06_95",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "魔法詠唱中スペルサークルに示される順序で\r\n<PADM>スティック入力<KEYM>マウス移動</KEYM>を行い、魔法の威力を増加させる",
+      "source_en": "Move the <PADM>Right Stick;<KEYM>Mouse</KEYM> in\r\nthe order shown in the magick circle \r\nwhile casting a spell to increase its power.",
+      "text": "Führe beim Zaubern die Bewegungen\r\nim Zauberkreis der Reihe nach aus.\r\n<PADM>Nutze den Stick.<KEYM>Nutze die Maus.</KEYM>\r\nDer Zauber wird dadurch stärker."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_06_96",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "後方にすばやく移動する",
+      "source_en": "Quickly dodge backwards.",
+      "text": "Weiche schnell nach hinten aus."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_06_101",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "ジャンプ中の落下速度を抑制し\r\n滞空時間を延長する",
+      "source_en": "Slow your descent while falling, and\r\nextend the duration you stay in the air.",
+      "text": "Bremse im Sprung deinen Fall,\r\num länger in der Luft zu bleiben."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_06_102",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "しがみついた状態から、敵の体に魔印を刻む\r\n魔印に攻撃を加えると魔法波で敵を攻撃する",
+      "source_en": "While climbing an enemy, place a magickal orb on them\r\nthat when attacked, will explode into waves of powerful magick.",
+      "text": "Präge dem Gegner beim Festklammern\r\nein Zaubermal auf. Trifft ein Angriff\r\ndas Mal, entfesselt es eine magische Welle."
+    }
+  ]
+}

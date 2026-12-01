@@ -1,0 +1,182 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\custom_skill_info_08.gmd",
+  "arc_path": "\\skill\\custom_skill_data_08.arc",
+  "entries": [
+    {
+      "key": "CUSTOM_SKILL_INFO_08_95",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "氷属性の複数の魔矢を一点に集中して放つ\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で魔矢の本数増加（４→６）</COL>",
+      "source_en": "Fire multiple magickal arrows with\r\nthe Ice attribute at a single point.\r\n<COL ffdc78>LV ↑: Increases damage.\r\nLV.6: Increases magickal arrows fired (4→6).</COL>",
+      "text": "Feuere mehrere magische Eispfeile\r\nauf denselben Punkt.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Sechs Eispfeile statt vier.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_92",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "体力回復に加え、物理攻撃力と魔法攻撃力の\r\n強化効果のある魔矢を放つ（対不死には攻撃）\r\n味方に接触させれば魔法球が吸着する\r\n<COL ffdc78>LV UP毎に回復力上昇／展開エリア拡張\r\nLV.６でターゲット数増加（３→７）</COL>",
+      "source_en": "Fires magick arrows that create health- \r\nrestoring fields on impact. Fields \r\ndamage undead enemies in range. \r\n<COL ffdc78>LV↑: Heal strength/area ↑ \r\nLV6: Max targets ↑ (3→7)</COL> ",
+      "text": "Feuere Pfeile, die LP heilen und beide\r\nAngriffswerte erhöhen. Bei einem Treffer\r\nhaftet die Magiekugel am Verbündeten.\r\nSchadet Untoten.\r\n<COL ffdc78>Je Stufe mehr Heilung und größeres Feld.\r\nStufe 6: Sieben Ziele statt drei.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_93",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "一部の状態異常回復に加え、物理防御力と魔法防御力の\r\n強化効果のある魔矢を放つ（対不死には攻撃）\r\n味方に接触させれば魔法球が吸着する\r\n<COL ffdc78>LV UP毎にスタミナ消費減少\r\nLV.６でターゲット数増加（３→７）</COL>",
+      "source_en": "Fires magick arrows emit curative fields on impact: \r\nCures status for allies・Boosts defense・Harms undead \r\n<COL ffdc78>LV+: ↓Stamina use \r\nLV6: ↑Max targets (3→7)</COL> ",
+      "text": "Feuere Pfeile, die manche Zustände heilen\r\nund beide Verteidigungswerte erhöhen.\r\nBei Treffern haftet die Magiekugel\r\nam Verbündeten. Schadet Untoten.\r\n<COL ffdc78>Je Stufe weniger Ausdauerverbrauch.\r\nStufe 6: Sieben Ziele statt drei.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_94",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "起爆性のある魔矢を放つ\r\n敵に刺さった魔矢への攻撃には爆発がともなう\r\n爆発に接触した周囲の敵は中心地に吹き飛ぶ\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で爆発範囲が拡張</COL>",
+      "source_en": "Fires magick arrows that lodge in enemies. \r\nAttacking embedded arrows triggers explosions, \r\nknocking back nearby foes from the blast. \r\n<COL ffdc78>LV↑: +Explosion power \r\nLV6: Blast radius ↑</COL> ",
+      "text": "Feuere Magiepfeile, die im Gegner stecken\r\nbleiben. Trifft ein Angriff einen Pfeil,\r\nexplodiert er. Gegner in der Nähe werden\r\nzur Mitte der Explosion geschleudert.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Größerer Explosionsradius.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_97",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "聖属性の魔矢を放ち、着弾場所に魔法球を\r\n展開する。敵に接触させた場合魔法球が付着し\r\n継続して体力を奪う\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で魔法球継続時間が延長／攻撃ヒット数増加</COL>",
+      "source_en": "Fires holy magick arrows that deploy \r\nspheres on impact. Attached spheres \r\ndrain enemy HP continuously. \r\n<COL ffdc78>LV↑: Damage ↑ \r\nLV6: Duration ↑ + hits ↑</COL> ",
+      "text": "Feuere einen heiligen Magiepfeil, der\r\nbeim Einschlag eine Magiekugel erzeugt.\r\nBei einem Treffer haftet sie am Gegner\r\nund entzieht ihm fortlaufend LP.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Kugel hält länger und trifft öfter.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_98",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "敵の物理攻撃力と魔法攻撃力を\r\n一定時間低下させる魔矢を放つ\r\n<COL ffdc78>LV UP毎に低下力の強化\r\nLV.６でターゲット数増加（３→５）</COL>",
+      "source_en": "Fire magickal arrows that decrease the\r\nPhysical and Magickal attack power of\r\nenemies for a period of time.\r\n<COL ffdc78>LV ↑: Increases the rate of debilitation accumulation.\r\nLV.6: Increases number of targets (3→5).</COL>",
+      "text": "Feuere Magiepfeile, die beide Angriffswerte\r\ndes Gegners vorübergehend senken.\r\n<COL ffdc78>Je Stufe baut sich der Effekt schneller auf.\r\nStufe 6: Fünf Ziele statt drei.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_99",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "敵の物理防御力と魔法防御力を\r\n一定時間低下させる魔矢を放つ\r\n<COL ffdc78>LV UP毎に低下力の強化\r\nLV.６でターゲット数増加（３→５）</COL>",
+      "source_en": "Fire magickal arrows that decrease the\r\nPhysical and Magickal defense of\r\nenemies for a period of time.\r\n<COL ffdc78>LV ↑: Increases the rate of debilitation accumulation.\r\nLV.6: Increases number of targets (3→5).</COL>",
+      "text": "Feuere Magiepfeile, die vorübergehend\r\nbeide Verteidigungswerte senken.\r\n<COL ffdc78>Je Stufe baut sich der Effekt schneller auf.\r\nStufe 6: Fünf Ziele statt drei.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_96",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "壁に反射し、敵を追従する雷属性の魔矢を放つ\r\n反射させる度に威力が上昇する\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で反射回数が増加</COL>",
+      "source_en": "Loose a magickal arrow that increases in\r\npower as it ricochets towards its target.\r\n<COL ffdc78>LV ↑: Increases damage.\r\nLV.6: Increases the number of ricochets.</COL>",
+      "text": "Feuere Blitzpfeile ab, die von Wänden\r\nabprallen und Gegner verfolgen.\r\nJeder Abpraller macht sie stärker.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Pfeile prallen öfter ab.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_100",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "スタミナ回復効果のある魔矢を放つ（対不死には攻撃）\r\n味方に接触させれば魔法球が吸着する\r\n<COL ffdc78>LV UP毎に魔法球継続時間の延長／展開エリア拡張\r\nLV.６で魔力増加速度の上昇／ターゲット数増加（３→７）</COL>",
+      "source_en": "Fires magick arrows that create stamina- \r\nrestoring fields on impact. These fields \r\nalso damage undead enemies in range. \r\n<COL ffdc78>LV↑: Field duration/size ↑ \r\nLV6: Faster recovery + targets (3→7)</COL> ",
+      "text": "Feuere Magiepfeile, die Ausdauer heilen.\r\nBei Verbündeten haftet die Magiekugel.\r\nDie Pfeile schaden Untoten.\r\n<COL ffdc78>Je Stufe längere Dauer und größeres Feld.\r\nStufe 6: Schnellere Aufladung und sieben\r\nZiele statt drei.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_101",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "敵の耐久力を一定時間低下させる魔矢を放つ\r\n<COL ffdc78>LV UP毎に低下力の強化\r\nLV.６で魔力増加速度の上昇／\r\nターゲット数増加（５→７）</COL>",
+      "source_en": "Fire magickal arrows that decrease the\r\nEndurance of enemies for a period of time.\r\n<COL ffdc78>LV ↑: Increases the rate of debilitation accumulation.\r\nLV.6: Increases casting speed.\r\nIncreases number of targets (5→7).</COL>",
+      "text": "Feuere Magiepfeile, die vorübergehend\r\ndie Standfestigkeit von Gegnern senken.\r\n<COL ffdc78>Je Stufe baut sich der Effekt schneller auf.\r\nStufe 6: Schnellere Aufladung und sieben\r\nZiele statt fünf.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_102",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "怒り中の敵のシークレットコアにのみ有効な魔矢\r\n攻撃を加えることで敵スタミナを大幅に低下させる\r\n魔法球を展開する。コアは構え中に発見可能\r\n<COL ffdc78>LV UP毎に低下力の強化\r\nLV.６で魔法球継続時間が延長</COL>",
+      "source_en": "Fires magick arrows that implant magick spheres\r\ninto enraged enemies' Secret Cores. These spheres,\r\nwhen attacked, inflict massive stamina damage.\r\n<COL ffdc78>LV↑: Increases stamina damage dealt \r\nLV6: Extends sphere duration</COL>",
+      "text": "Legt eine Magiekugel auf den verborgenen\r\nKern eines wütenden Gegners. Treffer auf\r\ndie Kugel zehren stark an seiner Ausdauer.\r\nZielhaltung macht den Kern sichtbar.\r\n<COL ffdc78>Je Stufe höherer Ausdauerverlust.\r\nStufe 6: Kugel hält länger.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_103",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "魔力を十分に溜めた後、特大威力の聖属性魔矢を放つ\r\n<PADM>左スティック<KEYM>移動キー</KEYM>で軌道操作可能。威力はスタミナ依存\r\nなお当たった部位は暫く自動的に魔矢の標的になる\r\n<COL ffdc78>LV UP毎に攻撃威力／魔力増加速度の上昇\r\nLV.６で攻撃ヒット数増加</COL>",
+      "source_en": "Fires a massive holy magick arrow after charging. \r\n<PADM>Left stick<KEYM>movement keys</KEYM> steers in flight. \r\nHit body parts become auto-targets. \r\n<COL ffdc78>LV↑: Power/charge speed ↑ \r\nLV6: Max hits ↑</COL> ",
+      "text": "Lade einen mächtigen heiligen Pfeil auf.\r\nSteuere ihn mit <PADM>dem linken Stick<KEYM>Bewegungstasten</KEYM>.\r\nDie Stärke hängt von der Ausdauer ab.\r\nDie Trefferzone wird kurz automatisch\r\nvon Magiepfeilen anvisiert.\r\n<COL ffdc78>Je Stufe mehr Schaden und schneller geladen.\r\nStufe 6: Mehr Treffer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_141",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "癒しの力を込めた魔矢を放ち、上空で起爆させる\r\n矢は起爆時に強い光を放ち、照らされた味方の\r\n体力を一定量回復する（対不死には攻撃）\r\n<COL ffdc78>LV UP毎に回復量上昇\r\nLV.６で起爆時の閃光効果強化</COL>",
+      "source_en": "Fires a healing magick arrow that detonates \r\nmidair, emitting a flash that restores HP \r\nto illuminated allies (damages undead). \r\n<COL ffdc78>LV↑: Heal amount ↑ \r\nLV6: Flash power ↑</COL> ",
+      "text": "Feuere einen Heilpfeil, der in der Luft\r\naufblitzt. Das Licht stellt LP betroffener\r\nVerbündeter wieder her und schadet Untoten.\r\n<COL ffdc78>Je Stufe mehr Heilung.\r\nStufe 6: Stärkerer Heilblitz.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_142",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "魔矢を放ち、接触した敵を引き裂く触手を発生させる\r\n触手は攻撃対象を自ら追尾し、攻撃が連鎖する\r\n連鎖回数は敵の大きさで変動。侵食核の破壊に有効\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で連鎖回数増加</COL>",
+      "source_en": "Fires arrows that sprout tentacles on hit.\r\nTentacles chain attacks between foes.\r\nScales with size. Strong vs Infected Growths.\r\n<COL ffdc78>LV↑: Damage ↑\r\nLV6: Chain attacks ↑</COL>",
+      "text": "Feuere einen Pfeil, der am Ziel Ranken\r\nfür selbsttätige Folgeangriffe erzeugt.\r\nWie oft die Ranken angreifen, hängt\r\nvon der Größe des Gegners ab.\r\nWirkt gut gegen Befallskerne.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Mehr Folgeangriffe.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_184",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nダメージ量が増加\r\n魔矢が刺さった敵の体力を継続して奪う",
+      "source_en": "EX Additional Effects:\r\nIncrease damage.\r\nContinuously cause damage at the point the arrow landed.",
+      "text": "Zusätzliche EX-Effekte\r\nMehr Schaden. Eingebettete Pfeile\r\nentziehen Gegnern fortlaufend LP."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_185",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n魔矢が刺さった敵へ攻撃した際の\r\n状態異常値を増加させる",
+      "source_en": "EX Additional Effects:\r\nIncrease status effect accumulation when attacking enemies hit by\r\nthis skill.",
+      "text": "Zusätzliche EX-Effekte\r\nTreffer gegen Gegner mit eingebettetem\r\nPfeil bauen Zustände schneller auf."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_186",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nダメージが追加\r\n吹き飛ばし力が増加\r\n魔矢の速度が上昇",
+      "source_en": "EX Additional Effects:\r\nAdd damage to the skill.\r\nIncrease Knockdown Power.\r\nIncrease arrow's speed.",
+      "text": "Zusätzliche EX-Effekte\r\nDie Pfeile verursachen Schaden, bekommen\r\nmehr Wucht und fliegen schneller."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_187",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nダメージが追加\r\n封印の状態異常を付与／気絶攻力が増加\r\n魔矢の速度が上昇",
+      "source_en": "EX Additional Effects:\r\nAdd damage to the skill.\r\nAdd Skill Stifling status abnormality\r\nand Stun Power.\r\nIncrease arrow's speed.",
+      "text": "Zusätzliche EX-Effekte\r\nDie Pfeile verursachen Schaden und Siegel.\r\nSie betäuben leichter und fliegen schneller."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_201",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nHP回復量アップ\r\n<COL ff7878>骸骨／腐死／呪詛／霊体系の敵へ\r\n与えるダメージ量と攻撃ヒット数増加</COL>",
+      "source_en": "EX Additional Effects:\r\nIncrease the amount of health recovered.\r\n<COL ff7878>Increase damage and number of hits against\r\nSkeleton/Undead/Cursed/Spirit type enemies</COL>",
+      "text": "Zusätzliche EX-Effekte\r\nStellt mehr LP wieder her.\r\n<COL ff7878>Mehr Schaden und Treffer gegen Skelette,\r\nverwesende Untote, Verfluchte und Geister.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_202",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n治癒上限値を回復する\r\nシークレットコア露出時間／触芽封印時間／\r\n戦甲の修復停止時間が延長",
+      "source_en": "EX Additional Effects:\r\nHeals past Recovery Limit of affected allies.\r\nIncrease duration of Secret Core reveal, Infected seal and\r\nWar-Ready Armor reveal.",
+      "text": "Zusätzliche EX-Effekte\r\nStellt die Heilgrenze wieder her.\r\nVerborgene Kerne bleiben länger sichtbar.\r\nRanken und die Selbstreparatur von\r\nKriegsrüstungen bleiben länger ausgesetzt."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_203",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "【EX追加効果】\r\n闇属性のダメージが追加\r\n溜め時間短縮\r\nターゲット数増加（５→７）",
+      "source_en": "EX Additional Effects:\r\nAdd Dark-attribute damage.\r\nReduce charge time.\r\nIncrease the number of target locks (5→7).",
+      "text": "Zusätzliche EX-Effekte\r\nZusätzlicher Dunkelschaden.\r\nKürzere Ladezeit, sieben Ziele statt fünf."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_08_204",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "【EX追加効果】\r\n最適距離の範囲が拡張\r\n魔道弓に付与されている属性の\r\n防御力を低下させる状態異常を付与",
+      "source_en": "EX Additional Effects:\r\nExtend the optimal range.\r\nAdd Elemental Resist Down accumulation that matches your\r\nweapon's element.",
+      "text": "Zusätzliche EX-Effekte\r\nDie Pfeile wirken aus mehr Distanzen\r\nmit voller Stärke.\r\nSenkt die Resistenz gegen das Element,\r\ndas dem Magiebogen verliehen wurde."
+    }
+  ]
+}

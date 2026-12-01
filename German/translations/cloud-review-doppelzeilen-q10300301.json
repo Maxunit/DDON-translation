@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "scope": "Cloud-Sichttest – doppelte Questdialogzeilen",
+  "gmd_path": "ui\\00_message\\quest\\q10300301.gmd",
+  "arc_path": "\\quest\\q10300301.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_jp",
+      "source_jp": "輸送隊が運んできてくれた食料を\r\n分けてあげたいけど\r\n\"ティネス砦の料理番\"として\r\nそれはできないんだよね",
+      "source_en": "I'd love to share the food \r\nthat the convoy brought to us,\r\nbut as \"Fort Thines' Chef,\"\r\nI can't do that.",
+      "alternate_sources": [
+        {
+          "source_jp": "輸送隊が運んできてくれた食料を\r\n分けてあげたいけど\r\n\"ティネス砦の料理番\"としてそれはできないんだよね",
+          "source_en": "I'd love to share the food \r\nthat the convoy brought to us,\r\nbut as Fort Thines' Chef...\r\nI can't do that."
+        }
+      ],
+      "text": "Ich würde ihnen gern etwas von den Vorräten\r\nabgeben, die der Konvoi gebracht hat.\r\nAber als Köchin von Fort Thines\r\ndarf ich das nicht."
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_jp",
+      "source_jp": "あのね――\r\nちょっと気になってたんだけど\r\n\"覚者\"って何する人なの？",
+      "source_en": "So, um—\r\nI've been curious about this...\r\nWhat does an \"Arisen\" do?",
+      "alternate_sources": [
+        {
+          "source_jp": "あのね――\r\nちょっと気になってたんだけど\r\n\"覚者\"って何する人なの？",
+          "source_en": "You know what?—\r\nI've been wondering about this, but—\r\nWhat exactly do Arisen do?"
+        }
+      ],
+      "text": "Sag mal …\r\nDas frage ich mich schon eine Weile:\r\nWas macht ein Erweckter eigentlich?"
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_jp",
+      "source_jp": "まぁ――\r\n\"戦う理由\"は人それぞれだと思うけどね！",
+      "source_en": "Well...\r\nEveryone's \"reason to fight\"\r\nis different, I reckon!",
+      "alternate_sources": [
+        {
+          "source_jp": "まぁ――\r\n\"戦う理由\"は人それぞれだと思うけどね！",
+          "source_en": "Well...\r\nEveryone's \"reason to fight\" is different  \r\nI reckon!"
+        }
+      ],
+      "text": "Na ja, jeder hat wohl seine eigenen Gründe,\r\nwarum er kämpft!"
+    }
+  ]
+}

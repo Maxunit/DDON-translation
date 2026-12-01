@@ -1,0 +1,126 @@
+{
+  "gmd_path": "ui\\00_message\\common\\evidence_info.gmd",
+  "arc_path": "\\ui\\menu_evidence_list.arc",
+  "entries": [
+    {
+      "key": "EVIDENCE_INFO_1",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "押収した小型のナイフ\r\n刃が鈍いため殺傷能力は低いと思われる\r\n柄に文字が刻んであり、B-A-S-I-Tと読める",
+      "source_en": "Seized small knife.\r\nThe blade appears to be dull, so its killing\r\npower is likely low.\r\nThe handle has the characters engraved, and it\r\ncan be read as B-A-S-I-T.",
+      "text": "Ein kleines beschlagnahmtes Messer.\r\nDie stumpfe Klinge taugt kaum als Waffe.\r\nIn den Griff sind Buchstaben geritzt:\r\nB-A-S-I-T."
+    },
+    {
+      "key": "EVIDENCE_INFO_2",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "メガドのゴロツキリーダーが\r\n自警のため自主的に作成した市民名簿\r\n一般市民だけでなく、闇に生きる\r\nはみ出し者たちまでが網羅されている\r\n本人の超記憶能力と照らし合わせているため\r\n正確性は高いらしい",
+      "source_en": "Megado's Thug Leader created a citizen register\r\nvoluntarily for self-defense.\r\nNot only regular citizens, but also those who\r\nlive in the dark, including outcasts, are\r\nincluded.\r\nDue to their extraordinary memory abilities, the\r\naccuracy of the register is said to be high.",
+      "text": "Der Anführer der Raufbolde hat die\r\nBürgerliste für den Selbstschutz erstellt.\r\nSie erfasst auch die Ausgestoßenen,\r\ndie nachts in Megado unterwegs sind.\r\nEr gleicht die Einträge mit seinem\r\naußergewöhnlich guten Gedächtnis ab.\r\nDie Liste gilt daher als sehr zuverlässig."
+    },
+    {
+      "key": "EVIDENCE_INFO_3",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "メガドを縄張りにする子供から聞いた目撃証言\r\n\" <NPC 691>は数度にわたって彼らの縄張りに\r\n　踏み込み、覚者たちを尾行するための\r\n　事前調査を行っていた \"\r\nという旨の内容",
+      "source_en": "Approximate eyewitness testimony from a child in\r\nthe Megado's territory:\r\n\"<NPC 691> trespassed into their territory\r\nseveral times, conducting preliminary\r\ninvestigations to tail the Arisen Corps members.\"",
+      "text": "Aussage eines Kindes aus Megado.\r\n„<NPC 691> ist öfter in unser Revier gekommen\r\nund hat sich umgeschaut. Er wollte wohl\r\nherausfinden, wie er dem Erweckten\r\nund seinen Leuten folgen kann.“"
+    },
+    {
+      "key": "EVIDENCE_INFO_4",
+      "read_index": "3",
+      "tag_source": "source_jp",
+      "source_jp": "汚い字でメモが書き込んである\r\n\" ＜20時　対象を確認＞\r\n　　場所：メガド居住区侯爵邸前\r\n　　人数：2名\r\n　　報告：ターゲットがレジスタンスと接触\r\n　　　　　隠れ家へ向かうと思われるため\r\n　　　　　引き続き、追跡監視の任務続行 \"\r\n以下、同じような記録が淡々と続いている",
+      "source_en": "The memo is written in messy handwriting.\r\n\"<20:00 Target Confirmation>\r\nLocation: In front of the Megado Residential\r\nDistrict Marquis Mansion\r\nNumber of People: 2\r\nReport: Target has made contact with the\r\nResistance and is believed to be heading towards\r\ntheir hideout. The mission of tracking and\r\nsurveillance will continue.\"\r\nSimilar records continue in a matter-of-fact\r\nmanner.",
+      "text": "Notizen in krakeliger Handschrift.\r\n20 Uhr. Ziel gesichtet.\r\nOrt: Vor dem Anwesen des Markgrafen\r\nAnzahl: Zwei Personen\r\nBericht: Ziel traf auf den Widerstand.\r\nVermutlich auf dem Weg zum Versteck.\r\nVerfolgung und Überwachung fortsetzen.\r\nEs folgen weitere ähnliche Einträge."
+    },
+    {
+      "key": "EVIDENCE_INFO_5",
+      "read_index": "4",
+      "tag_source": "source_jp",
+      "source_jp": "憲兵が落とした日々の巡回記録\r\n複数の憲兵により異なる筆跡で書かれているが\r\nどれも書式は共通している\r\n\" ＜22時　対象を確認＞\r\n　　場所：メガド居住区東小門前\r\n　　人数：5名\r\n　　報告：通報のあった結社集会の現場を発見\r\n　　　　　構成員は全て市民のため\r\n　　　　　その場で拘束・連行し、任務完了 \"\r\n以下、同じような記録が淡々と続いている",
+      "source_en": "Daily Patrol Records Dropped by the Military\r\nPolice.\r\nWritten in different handwriting by multiple\r\nmilitary policemen,\r\nbut all the formats are the same.\r\n\"<22:00 Confirm target>\r\nLocation: Megado Residential Area, East Gate\r\nNumber of people: 5\r\nReport: Discovered the site of a reported\r\nassociation gathering\r\nAll members are citizens\r\nArrested and taken into custody on the spot,\r\nmission complete\"\r\nFollowing that, similar records continue in a\r\nsteady manner.",
+      "text": "Die Militärpolizei hat diese Aufzeichnungen\r\nüber ihre täglichen Streifen verloren.\r\nDie Handschriften sind verschieden,\r\ndoch der Aufbau ist immer gleich.\r\n22 Uhr. Ziel gesichtet.\r\nOrt: Östliches Nebentor im Wohnviertel\r\nAnzahl: Fünf Personen\r\nBericht: Ort des gemeldeten Treffens\r\nausfindig gemacht. Alle Anwesenden\r\nwaren Bürger. Vor Ort festgenommen\r\nund abgeführt. Auftrag abgeschlossen.\r\nEs folgen weitere ähnliche Einträge."
+    },
+    {
+      "key": "EVIDENCE_INFO_6",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "元憲兵の男が、獄中で書いた手記\r\n\" 任務で小さなミスを犯し、侯爵の怒りを\r\n　買ったために投獄された \"\r\nという内容で、獄中の苦しい状況などが\r\n克明に描写されている\r\nところどころがシミで汚れており読みづらい",
+      "source_en": "Memoirs Written by a Former Military Police\r\nOfficer in Prison\r\nThe handwritten memoirs of a former military\r\npolice officer, who was imprisoned after\r\ncommitting a minor mistake on a mission and\r\nincurring the wrath of a nobleman.\r\nThe memoirs vividly depict the harsh conditions\r\nexperienced in prison, although some parts are\r\ndifficult to read due to stains.",
+      "text": "Die Aufzeichnungen eines früheren\r\nMilitärpolizisten aus dem Kerker.\r\nEin kleiner Fehler im Einsatz erzürnte\r\nden Markgrafen, der ihn einsperren ließ.\r\nEr schildert genau, wie schlecht\r\nes ihm dort erging. Flecken machen\r\neinige Stellen schwer lesbar."
+    },
+    {
+      "key": "EVIDENCE_INFO_7",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "連絡が途絶えた一人息子を想う父の\r\n愛情が詰まった手作りのお守り\r\n息子を憲兵隊に送り出す際に\r\n渡し損ねたことを悔やむ日々が\r\n傷だらけの表面に現れている",
+      "source_en": "A handmade amulet filled with a father's love,\r\nyearning for his son who he lost contact with. The\r\ndays of regret for not being able to hand it over\r\nwhen sending his son off to the Military Police\r\nare evident on its scarred surface.",
+      "text": "Ein selbst gefertigtes Amulett. Ein Vater\r\nfertigte es für seinen einzigen Sohn,\r\nvon dem er nichts mehr gehört hat.\r\nBeim Abschied zur Militärpolizei konnte\r\ner es ihm nicht mehr mitgeben.\r\nDie zerkratzte Oberfläche zeugt davon,\r\nwie lange er es schon mit sich trägt."
+    },
+    {
+      "key": "EVIDENCE_INFO_8",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "<NPC 586>と密通していたオークが\r\n持っていた文書\r\nオークの暗号文字で書かれており\r\n読むことはできない",
+      "source_en": "The document was in the possession of an Orc who\r\nwas in secret communication with <NPC 586>.\r\nIt is written in Orc code letters and cannot be\r\nread.",
+      "text": "Diese Nachricht trug ein Ork bei sich,\r\nder heimlich mit <NPC 586> in Kontakt stand.\r\nSie ist in einer Geheimschrift der Orks\r\nverfasst und lässt sich nicht lesen."
+    },
+    {
+      "key": "EVIDENCE_INFO_9",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "オークの専門家が人語に翻訳してくれた\r\nオーク軍の密通文書\r\n\" オーク軍は要請に応え、\r\n　メガドに援軍を手配した \"\r\nという旨の内容",
+      "source_en": "The Orc specialist has translated the\r\nconfidential communication documents of the Orc\r\narmy into human language.\r\n\"Orc Forces responded to the request and arranged\r\nfor reinforcements to be sent to Megado.\"",
+      "text": "Ein Kenner der Orks hat ihre geheime\r\nNachricht in die Sprache der Menschen\r\nübersetzt: „Das Orkheer ist der Bitte\r\nnachgekommen und hat Verstärkung\r\nfür Megado organisiert.“"
+    },
+    {
+      "key": "EVIDENCE_INFO_10",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "オークの被害を受けた少女から聞いた\r\n街に増加するオークについての目撃証言\r\n\" 近頃急速に街中で目撃数が増加している\r\n　オークたちは何かを探している様子\r\n　人なのか物なのか、任務なのかは不明 \"\r\nという旨の内容で、出没し始めた時期は\r\n<NPC 586>の死亡・オークの尋問開始と\r\n重なっている模様",
+      "source_en": "From a girl who was affected by the Orcs'\r\nrampage, an eyewitness account about the\r\nincreasing number of sightings of Orcs in the\r\ncity.\r\n\"The number of sightings in the city has been\r\nrapidly increasing lately. The Orcs seem to be\r\nlooking for something. Whether it's a person or an\r\nobject, or if it's a mission, is unknown.\"\r\nIt seems that their appearance coincides with the\r\ndeath of <NPC 586> and the start of Orc\r\ninterrogations.",
+      "text": "Ein Mädchen, das unter den Orks gelitten\r\nhat, berichtet: „In letzter Zeit sieht man\r\nin der Stadt viel öfter Orks. Sie suchen\r\nwohl etwas. Vielleicht jemanden oder\r\neinen Gegenstand. Vielleicht sind sie\r\nauf einem Auftrag.“ Ihre Ankunft fällt\r\nwohl mit dem Tod von <NPC 586> und\r\ndem Beginn der Orkverhöre zusammen."
+    },
+    {
+      "key": "EVIDENCE_INFO_11",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "<NPC 681>侯爵が描かれた肖像画\r\n高価な貴族画ではなく\r\n個人が安価に所有できる量産品である\r\n雑な取扱いによる傷みはあるが、\r\n顔かたちは十分に確認できる状態",
+      "source_en": "Portrait depicting <NPC 681>, a marquis.\r\nNot an expensive aristocratic painting, but a\r\nmass-produced item that individuals can afford.\r\nThere may be some damage due to rough handling,\r\nbut the facial features are clearly discernible.",
+      "text": "Ein Porträt des Markgrafen <NPC 681>.\r\nEs ist in großer Zahl hergestellt und\r\nauch für einfache Leute erschwinglich.\r\nEs wurde grob behandelt, aber seine\r\nGesichtszüge sind gut zu erkennen."
+    },
+    {
+      "key": "EVIDENCE_INFO_12",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "ある兵士から聞いた、メガド占領時に\r\n<NPC 681>が行った英雄的行為の証言\r\n\" ナヴィド侯爵は死の危険を冒し、果敢にも\r\n  人間への残虐な仕打ちを止めるよう\r\n  オーク軍と交渉した\r\n  その後も市民の統率者として、オーク側との\r\n  橋渡しを行い、犠牲者を抑える功績を残す \"\r\nという旨の内容",
+      "source_en": "Testimony of the heroic deeds performed by <NPC 681>\r\n during the Megado occupation, as told by a\r\nsoldier:\r\n\"Lord Navid bravely risked his life and daringly\r\nnegotiated with the Orc army to put an end to\r\ntheir cruel treatment of humans. Even after that,\r\nas a leader of the citizens, he acted as a bridge\r\nbetween the Orc side, leaving behind the\r\nachievement of minimizing casualties.\"",
+      "text": "Ein Soldat berichtet, was <NPC 681> während\r\nder Besatzung für Megado getan hat.\r\n„Markgraf Navid riskierte sein Leben.\r\nEr verhandelte mit dem Orkheer, um\r\ndie Misshandlung der Menschen zu beenden.\r\nAuch danach vermittelte er zwischen\r\nden Bürgern und den Orks. So rettete er\r\nvielen Menschen das Leben.“"
+    },
+    {
+      "key": "EVIDENCE_INFO_13",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "侯爵家を出入りしていた戦士が\r\n偶然入手した謎の帳簿\r\nかなり使い込まれているようで\r\n几帳面な字で文字と数字が羅列されている\r\n\"オーク\"という言葉が頻出している",
+      "source_en": "A soldier who frequented the Marquis' household\r\nhappened to come across a mysterious ledger.\r\nIt appears to have been heavily used, with neat\r\nhandwriting and a series of characters and numbers\r\nlisted.\r\nThe word \"Orc\" is frequently mentioned.",
+      "text": "Ein Krieger, der beim Markgrafen ein\r\nund aus ging, fand dieses Rechnungsbuch.\r\nEs ist stark abgenutzt. Die Zahlen und\r\nEinträge sind in sauberer Handschrift\r\nnotiert. Das Wort „Ork“ taucht oft auf."
+    },
+    {
+      "key": "EVIDENCE_INFO_14",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "捕えたオークから尋問によって全てを吐かせた\r\n<NPC 681>とオーク軍の機密についての証言\r\n\" メガド陥落は、悲観した<NPC 681>侯爵の\r\n  手引きによって引き起こされた事件であり\r\n  陥落後も彼はオーク軍と取引し\r\n  捕虜の統括に対する報酬を受け取っていた \"\r\nという旨の内容となっている",
+      "source_en": "The capture of <NPC 681> and interrogation of the\r\norc revealed the following confidential\r\ninformation:\r\n'Megado's fall was an event instigated through\r\nthe guidance of the despairing Marquis <NPC 681>.\r\nEven after the fall, he continued to deal with the\r\nOrc army and received rewards for overseeing the\r\nprisoners.'",
+      "text": "Der gefangene Ork hat im Verhör\r\nalles über die Abmachung zwischen\r\n<NPC 681> und dem Orkheer verraten.\r\n„Der verzweifelte Markgraf <NPC 681>\r\nhat Megados Fall eingefädelt. Danach\r\nmachte er weiter Geschäfte mit den Orks.\r\nFür die Aufsicht über die Gefangenen\r\nwurde er bezahlt.“"
+    },
+    {
+      "key": "EVIDENCE_INFO_15",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "監修ガクシャ・制作セリンで捏造した\r\nオーク軍の手配書\r\n\" 人間に寝返った伝令兵を捜索中 \"\r\nという旨の内容になっており\r\n尋問で使用すれば\r\n裏切りに対する報復を恐れるオークを\r\n騙すことが出来るかもしれない",
+      "source_en": "A fabricated wanted poster created by Supervisor\r\nRaksha and produced by Selin,\r\n\"Searching for a defected messenger soldier\"\r\nIt contains a message that may deceive the Orcs,\r\nwho fear retaliation for their betrayal, when used\r\nfor interrogation.",
+      "text": "Selin hat unter Rakshas Anleitung\r\ndiesen Steckbrief des Orkheers gefälscht.\r\nDarauf steht: „Bote gesucht. Er ist zu\r\nden Menschen übergelaufen.“\r\nIm Verhör könnte der Steckbrief den Ork\r\ntäuschen, wenn er Rache fürchtet."
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n1024.gmd",
+  "arc_path": "\\npc\\n1024.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "お休みでしたら、一泊\r\n<VAL PRICE_INN>になります\r\nすっかり疲れは取れますぞ\r\n泊まっていかれますかな？",
+      "source_en": "It will be <VAL PRICE_INN> for a one-night stay.\r\nYou will be completely refreshed!\r\nWould you like to stay?",
+      "text": "Eine Nacht kostet <VAL PRICE_INN>. Danach seid Ihr\r\nwieder ganz bei Kräften. Möchtet Ihr bleiben?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "おお、《弱化の治療》ですかな、では\r\n<VAL PRICE_WEAK>ほど必要となりますが\r\nよろしいですかな？",
+      "source_en": "Ah, [Weakness Treatment]?\r\nThat will be <VAL PRICE_WEAK>.\r\nWhat do you say?",
+      "text": "Ah, Ihr möchtet Eure Schwäche behandeln\r\nlassen. Das kostet <VAL PRICE_WEAK>. Seid Ihr\r\neinverstanden?"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "おや、《弱化》には掛っていないようですぞ\r\n治療の必要はないようですな",
+      "source_en": "Well, You don't seem to be [Weakened] and don't\r\nseem to need any treatment.",
+      "text": "Oh, Ihr seid gar nicht geschwächt. Dann\r\nbraucht Ihr wohl keine Behandlung."
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "長旅前にはゆっくりお休みを取り\r\n万全の状態になされませ",
+      "source_en": "Please take a good night's rest before your long\r\ntrip to and make sure you are in good shape.",
+      "text": "Ruht Euch vor einer langen Reise gut aus,\r\ndamit Ihr bei Kräften bleibt."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "体調不安は旅に響きますぞ\r\n覚者さまとて人間、無理はなさいますな",
+      "source_en": "Poor health hampers journeys. Even you, Arisen,\r\nare human - don't push too hard.",
+      "text": "Wenn Ihr Euch unwohl fühlt, leidet die Reise\r\ndarunter. Auch Erweckte sind Menschen.\r\nÜbernehmt Euch nicht."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "ようこそおいでくださいました\r\nお部屋のご用意はすぐにできますぞ",
+      "source_en": "Welcome to We'll have your room ready for\r\nyou in no time!",
+      "text": "Willkommen! Ein Zimmer ist im Handumdrehen\r\nfür Euch hergerichtet."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "おお、これはこれは覚者さま\r\nジョゼフ神官から事情は聞いておりますぞ\r\nささ、我が家と思いご自由にお休み下され",
+      "source_en": "Oh, well, well, well, my learned friend, I've\r\nheard what's going on from Master Joseph Please,\r\nfeel free to make yourself at home and rest.",
+      "text": "Ah, werter Erweckter! Priester Joseph hat mir\r\nalles erzählt. Fühlt Euch wie daheim und ruht\r\nEuch aus."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "旅先で疲れがたまると、回復魔法だけでは\r\n疲労は取り切れなくなりますぞ",
+      "source_en": "If you're tired from your travels, restorative\r\nmagick alone won't take the fatigue away!",
+      "text": "Wenn sich unterwegs die Müdigkeit in den\r\nKnochen festsetzt, reicht selbst Heilmagie\r\nnicht mehr aus."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "薬でも疲れはとれますが、やはり本調子に\r\n戻るには快眠がいちばんでしょうな",
+      "source_en": "Medication can relieve fatigue, but I think a\r\ngood night's sleep is the best way to\r\nget back on track",
+      "text": "Ein Trank kann gegen die Müdigkeit helfen.\r\nDoch am besten kommt Ihr mit gutem Schlaf\r\nwieder zu Kräften."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "ジュリアのことですか\r\nいつかはこの宿屋の跡を継ぐというものですから\r\nまずは覚者様を自室へご案内するよう頼んだところ\r\nあのように張り切ってしまいましてな――",
+      "source_en": "Is it about Julia?\r\nIt is said that someday she will take over this\r\ninn So she asked if she could show the 'Arisen'\r\nto her room She got so excited and-",
+      "text": "Ach, Julia? Sie will dieses Gasthaus eines\r\nTages übernehmen. Als Erstes sollte sie Euch\r\nEuer Zimmer zeigen. Sie war mit Feuereifer\r\ndabei …"
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "ご迷惑をおかけしていないでしょうか？\r\n良い子なのですが、たまに一生懸命に\r\nなりすぎるきらいがあるもので――",
+      "source_en": "I hope we're not causing any trouble.\r\nShe's a good girl, but sometimes\r\nshe tries too hard -",
+      "text": "Hat sie Euch auch keine Umstände gemacht?\r\nSie ist ein gutes Kind, aber manchmal etwas zu\r\neifrig …"
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "お疲れでしたら、ぜひわが宿で休息を",
+      "source_en": "If you're tired, please rest at our inn.",
+      "text": "Wenn Ihr müde seid, ruht Euch gern in meinem\r\nGasthaus aus."
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "パーティーメンバーの方の部屋を\r\nご訪問されるのでしたら\r\n手配をお手伝いいたしましょう",
+      "source_en": "If you are going to visit the room of the party\r\nmember I will help you make arrangements",
+      "text": "Wenn Ihr das Zimmer eines Gruppenmitglieds\r\nbesuchen möchtet, helfe ich Euch bei den\r\nVorbereitungen."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "パーティーメンバーの参加を待ちましょう\r\nお相手のあることですから\r\n少々時間がかかるかもしれませんな",
+      "source_en": "We'll wait for the party members to join and then\r\nwe'll have a partner It might take a little while.",
+      "text": "Warten wir, bis die anderen Gruppenmitglieder\r\nda sind. Sie müssen erst dazustoßen, das kann\r\neinen Augenblick dauern."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "パーティーリーダーの部屋に行かれるのですかな？",
+      "source_en": "Are you going to the party leader's room?",
+      "text": "Möchtet Ihr das Zimmer der Gruppenleitung\r\nbesuchen?"
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "パーティーリーダーが\r\n部屋への訪問を募集していないようです\r\n――勝手に上がりこむわけにはゆきませんからな",
+      "source_en": "It appears that the party leader is not inviting\r\nvisitors to the room --I'm not going to\r\njust barge in on my own!",
+      "text": "Die Gruppenleitung hat wohl keine Besuche\r\nfreigegeben. Ohne Einladung können wir da\r\nnicht einfach hinein."
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "おや、覚者さま\r\nパーティーメンバーの部屋を訪問するには\r\nまずパーティーを組まねばなりません\r\nでないと、ご案内できませんからな――",
+      "source_en": "Oh, Arisen!\r\nYou must first form a party to visit a party\r\nmember's room, or we can't show you there--!",
+      "text": "Oh, werter Erweckter. Ihr müsst erst einer\r\nGruppe angehören, bevor ich Euch zum\r\nZimmer eines Mitglieds führen kann."
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "――これは失礼いたしました\r\n覚者さまにはまだ《自室》を\r\nご案内していなかったようです",
+      "source_en": "――Oh, I do apologize. It seems I have not yet\r\nshown the Arisen to [Your Room].",
+      "text": "Verzeiht. Offenbar haben wir Euch Euer\r\neigenes Zimmer noch gar nicht gezeigt."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_jp",
+      "source_jp": "そこにおります娘のジュリアが\r\n覚者さまを《自室》へとご案内いたします\r\nまずは自室で一息つかれるとよいでしょう",
+      "source_en": "There is my daughter Julia will\r\nguide the Arisen to your\r\n<span class=\"notranslate\">own room</span> <span class=\"notranslate\">2</span> It would be good to\r\ntake a break in your\r\n<span class=\"notranslate\">own room</span> first",
+      "text": "Meine Tochter Julia bringt Euch zu Eurem\r\nZimmer. Ruht Euch dort erst einmal aus."
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "現在、パーティーメンバーの皆さまに対して\r\n<COL b92828><VAL></COL>\r\nと公表しています\r\n変更をご希望ですかな？",
+      "source_en": "Currently, we have publicly announced\r\nto all party members <COL b92828><VAL></COL>\r\nDo you want any changes?",
+      "text": "Für Eure Gruppe gilt derzeit:\r\n<COL b92828><VAL></COL>. Möchtet Ihr das ändern?"
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "変更しない",
+      "source_en": "Do not change",
+      "text": "Einstellung beibehalten"
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "設定を変更：訪問を許可する",
+      "source_en": "Change setting: Visit Allowed",
+      "text": "Besuche erlauben"
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "設定を変更：訪問を許可しない",
+      "source_en": "Change setting: Visit Denied",
+      "text": "Besuche sperren"
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "ええ、それでは\r\n<COL b92828><VAL></COL>　のままにしておきましょう",
+      "source_en": "Yeah, so let's leave it at\r\n<COL b92828><VAL></COL>",
+      "text": "Gut, dann bleibt es bei <COL b92828><VAL></COL>."
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "わかりました、それでは\r\n<COL b92828><VAL></COL>　に変更しておきましょう",
+      "source_en": "Okay, so let's change it to\r\n<COL b92828><VAL></COL>",
+      "text": "Verstanden. Ich ändere die Einstellung auf\r\n<COL b92828><VAL></COL>."
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_jp",
+      "source_jp": "おや、自室訪問の許可を設定されていませんね\r\n<COL b92828>自室を訪問するには＜自室訪問設定＞から\r\n自室訪問を許可していただく必要がありますぞ</COL>",
+      "source_en": "Oh, it looks like you haven't enabled room\r\nvisit permissions yet.\r\n<COL b92828>To let others visit your room, you need to go to\r\n<My Room Visit Setup>\r\nand set it up.</COL>",
+      "text": "Oh, Ihr habt Besuche noch nicht erlaubt. <COL b92828>Gebt\r\nEuer Zimmer in den „Besuchseinstellungen“\r\nfrei, damit andere Euch besuchen können.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "どちらのお部屋に行かれますかな？",
+      "source_en": "Which room would you like to go to?",
+      "text": "Welches Zimmer möchtet Ihr besuchen?"
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "おお、覚者さま\r\nみなまではお聞きしませぬ\r\nお部屋の準備は整っております",
+      "source_en": "Oh, Arisen, we will not hear from you\r\nuntil your room is ready!",
+      "text": "Werter Erweckter, Ihr braucht nichts weiter zu\r\nsagen. Euer Zimmer ist bereit."
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "覚者の統率でいる重圧もあることでしょう\r\n体調に響かぬよう、休息もお取りください",
+      "source_en": "I'm sure you are under a lot of pressure being\r\nthe leader of the Arisen.\r\nPlease take some rest and don't let\r\nit affect your health!",
+      "text": "Die Erweckten anzuführen lastet sicher schwer\r\nauf Euch. Nehmt Euch Zeit zum Ausruhen, ehe\r\nes Eurer Gesundheit schadet."
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "あの禍々しい《滅びの渦》――\r\nあんなものを作りだす敵に\r\n果たして人の身で敵うものでしょうか",
+      "source_en": "That horrific \"vortex of destruction\"-- I wonder\r\nif a human body can really compete with an enemy\r\nthat can create something like that.",
+      "text": "Dieser unheilvolle Wirbel des Untergangs …\r\nWie soll ein Mensch gegen jemanden\r\nbestehen, der so etwas heraufbeschwören\r\nkann?"
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "十分にお休みいただくほか\r\n何もできないのが歯がゆくもありますな",
+      "source_en": "I hope you have a good night's rest.\r\nI'm sorry I can't do anything for you.",
+      "text": "Es wurmt mich, dass ich nicht mehr für Euch\r\ntun kann, als Euch eine gute Rast zu\r\nermöglichen."
+    }
+  ]
+}

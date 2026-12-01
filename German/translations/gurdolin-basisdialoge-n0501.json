@@ -1,0 +1,662 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n0501.gmd",
+  "arc_path": "\\npc\\n0501.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "おう、そっちはどうだ？　その後",
+      "source_en": "Hey, how's it going over there? What's been\r\nhappening since then?",
+      "text": "Na, wie lief’s bei dir seitdem?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "魔物を倒すだけが覚者の仕事じゃあねぇ\r\nあぁ、お前もそのうち分かるぜ",
+      "source_en": "Being able to defeat monsters is not the only job\r\nof an Arisen, you know. Oh, you'll\r\nunderstand that soon.",
+      "text": "Monster vermöbeln ist nicht alles, was ein\r\nErweckter zu tun hat. Das merkst du schon\r\nnoch."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "言い訳はなしだ、そんなもん考える前に\r\n手と足を動かせよ",
+      "source_en": "Don't make any excuses, just get moving.",
+      "text": "Keine Ausreden. Bevor du dir welche\r\nzurechtlegst, beweg lieber die Arme und\r\nBeine."
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "よう、ちょっとした賭けを――\r\nいや、やめとくわ",
+      "source_en": "Hey, want to make a little bet?\r\nNah, forget it.",
+      "text": "He, wie wär’s mit ’ner kleinen Wette? Ach,\r\nvergiss es."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "金をためてキノザの原泉近くに屋敷を建てるのよ\r\nそれが俺の目下の夢だ",
+      "source_en": "I'll save my money and build a mansion near\r\nKinoza's spring. That's my current dream.",
+      "text": "Ich leg Gold zurück und bau mir ein Anwesen\r\nbei der Therme von Kinoza. Davon träum ich\r\ngerade."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "ばかっ強い魔物と真っ向勝負して連戦連勝",
+      "source_en": "A series of head-to-head battles with the\r\nstrongest monsters and a series of victories.",
+      "text": "Sich mit den übelsten Monstern anlegen und\r\neinen Kampf nach dem andern gewinnen …"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "覚者になった頃はそれでおもしろおかしく\r\n暮らしていけたが、もう、飽きちまった\r\n――これから、どうするよ",
+      "source_en": "When I became an Arisen, I could live with that\r\nand have fun. But, I've grown tired now. What\r\ndo I do from now on?",
+      "text": "Als frischgebackener Erweckter konnt ich so\r\nmeinen Spaß haben. Jetzt hab ich’s satt. Was\r\nmach ich bloß als Nächstes?"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "刺激だぜ、刺激\r\n俺が欲しいのはそれだ――やっとわかった",
+      "source_en": "It's exciting, so exciting. That's what I want—\r\nI finally understand.",
+      "text": "Nervenkitzel! Das ist es, was ich will. Hab’s\r\nendlich kapiert."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "俺はずっとはぐれ覚者のつもりでいたけどよ――\r\nやっぱ、どっかで繋がってんだよな――ケッ！",
+      "source_en": "I've always thought of myself as a lost Arisen,\r\nbut in the end, I guess there's some\r\nconnection somewhere. Damn it!",
+      "text": "Ich dachte immer, ich zieh als Erweckter allein\r\ndurch die Gegend. Aber irgendwie hängen wir\r\ndoch alle zusammen … Pah!"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "柄にもねえこと言っちまったぜ",
+      "source_en": "I said something I shouldn't have.",
+      "text": "Sonst red ich doch nicht so einen Kram."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "まあ、ボチボチやろうぜ\r\n急ぐことはねえさ",
+      "source_en": "Well, let's take it easy. There's no rush.",
+      "text": "Na, eins nach dem andern. Eilt ja nicht."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "あんたの言うことにはなんだって従うつもりで\r\nいるから賭け事禁止だけは言ってくれるなよ",
+      "source_en": "I intend to obey whatever you say, but don't tell\r\nme to stop gambling.",
+      "text": "Ich mach, was du sagst. Aber komm mir bloß\r\nnicht mit einem Wettverbot!"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "俺をウソつきにしたくなかったらよ",
+      "source_en": "If you don't want to make a liar out of me",
+      "text": "Jedenfalls, wenn du mich nicht zum Lügner\r\nmachen willst."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "神殿にいる時くらい、いろんな奴と話しておけよ",
+      "source_en": "You should at least talk to a lot of people when\r\nyou're in the temple.",
+      "text": "Wenn du schon im Tempel bist, red auch mal\r\nmit den anderen Leuten hier."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "俺の見たところ、あんたに話しかけられると\r\nどいつもこいつもうれしそうな顔になる\r\nさぞ名誉なことに違いねえ",
+      "source_en": "From what I've seen, when you talk to them,\r\neveryone gets happy and they all have a delighted\r\nexpression on their faces.",
+      "text": "Wenn du mit ihnen sprichst, strahlen sie alle\r\nübers ganze Gesicht. Muss ja ’ne Riesenehre\r\nfür sie sein."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "ジョゼフのジジイは世の中がざわついている時の方が\r\nいきいきして見えねえか？",
+      "source_en": "Doesn't Joseph's old man look more alive when the\r\nworld is in turmoil?",
+      "text": "Findest du nicht, dass der alte Joseph erst\r\nrichtig auflebt, wenn’s in der Welt drunter\r\nund drüber geht?"
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "魔物の一種かもしれねえぞ",
+      "source_en": "It might be a type of monster.",
+      "text": "Vielleicht ist er ja selbst eine Art Monster."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "はぁ――金がねえ――\r\n負けた――",
+      "source_en": "Huh... no money...\r\nI'm screwed.",
+      "text": "Mann … Kein Gold mehr. Alles verzockt …"
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "あ？　なんだよ",
+      "source_en": "Huh? What's up?",
+      "text": "Hä? Was willst du?"
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "しかし――\r\nなんだって俺が――",
+      "source_en": "But— what the hell am I...",
+      "text": "Aber … Wieso ausgerechnet ich?"
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "俺も覚者の端くれだが\r\nこの場所は息が詰まるぜ",
+      "source_en": "I'm a bit of an Arisen man myself, but this\r\nplace is suffocating.",
+      "text": "Ich bin zwar selber Erweckter, aber hier drin\r\nkrieg ich keine Luft."
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "言うまでもねえが、俺は単純にガシガシと\r\n戦うのが好きだ",
+      "source_en": "There's no need to say it, but I simply\r\nlove a grueling fight.",
+      "text": "Ich brauch wohl nicht zu sagen, was ich am\r\nliebsten tu: draufhauen, bis Ruhe ist."
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "勝敗に金がかかってるのなんて最高だぜ\r\nそんなわけだから、おまえ――\r\nそういう場に、さっさと俺を行かせろよ",
+      "source_en": "There's nothing like winning and losing\r\nwith money on the line.\r\nThat's why you— You better get me to that kind of\r\nplace, and get on with it.",
+      "text": "Und wenn dabei Gold auf dem Spiel steht,\r\numso besser. Also schick mich endlich dahin,\r\nwo’s was zu gewinnen gibt!"
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "侵食魔退治は俺に任せろ\r\nガシガシやっつけておくぜ",
+      "source_en": "Leave the eradication of the Corruption to me.\r\nI'll take care of it, no problem.",
+      "text": "Überlass die Befallenen mir. Ich räum da\r\nordentlich auf."
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "俺はやっぱり戦場の男――",
+      "source_en": "I am a man of the battlefield.",
+      "text": "Ich bin eben fürs Schlachtfeld gemacht …"
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "そう思ってきたが、こう無尽蔵にわくような\r\n侵食魔と戦っていると心の奥底が\r\n凍りつきそうになるぜ\r\n永遠に続くのかよってな",
+      "source_en": "I have come to think so, but deep down in my\r\nheart, when I fight against the seemingly endless\r\ninvading corruption, it feels as if my soul is\r\nabout to freeze. Is this going to last forever?",
+      "text": "Das hab ich jedenfalls immer gedacht. Aber die\r\nBefallenen hören nicht auf nachzurücken. Da\r\nwird mir ganz kalt bei dem Gedanken, dass das\r\newig so weitergeht."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "黒騎士を倒せば何もかも終わりじゃねえのかよ\r\nあとはオマケみたいなものだろ？",
+      "source_en": "I thought defeating the Black Knight was the end\r\nof everything. The rest is kind of a bonus, right?",
+      "text": "Wenn wir den Schwarzen Ritter erledigen, ist\r\ndoch alles vorbei, oder? Der Rest ist dann\r\nbloß Zugabe."
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "島に出たみたいな奴がこれからの相手だとしたら\r\nこっちもよっぽどの精鋭を揃えないと\r\nやられちまうぜ",
+      "source_en": "If the guy who showed up on the island is our\r\nopponent from now on, we have to gather quite an\r\nelite team or we'll be done for.",
+      "text": "Wenn wir’s ab jetzt mit Kerlen wie dem auf\r\nder Insel zu tun haben, brauchen wir die\r\nBesten der Besten. Sonst machen die uns\r\nfertig."
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "レオの野郎――放って置いていいのか？",
+      "source_en": "That bastard Leo, can we afford to\r\nleave him alone?",
+      "text": "Dieser verdammte Leo … Können wir ihn\r\neinfach machen lassen?"
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "口ではなんと言おうと\r\n奴はここでの立場――責任を捨てた男だ\r\nこのままじゃあ、スカッとしねえぞ",
+      "source_en": "No matter what he says, he's a man who has\r\nabandoned his position and responsibility here.\r\nIf things continue like this, it won't be\r\nsatisfying in the least.",
+      "text": "Kann sagen, was er will. Er hat hier seine\r\nStellung und seine Verantwortung\r\nhingeworfen. Das wurmt mich immer noch."
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "さあどうするよ\r\nここでジッとしてるのが仕事か？",
+      "source_en": "What are we going to do? Is our job just to sit\r\nhere and do nothing?",
+      "text": "Na, was machen wir jetzt? Ist unser Auftrag,\r\nhier Däumchen zu drehen?"
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "セシリーが神殿に匿われていること――\r\n黒騎士は知ってると思うか？",
+      "source_en": "Do you think the Black Knight knows that Cecily\r\nis being hidden in the temple?",
+      "text": "Glaubst du, der Schwarze Ritter weiß, dass wir\r\nCecily im Tempel verstecken?"
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "俺と話したって状況は何も変わらない\r\nんなことは、わかってんだろう？",
+      "source_en": "Talking to me won't change anything about the\r\nsituation. You understand that, right?",
+      "text": "Wenn du mit mir quatschst, ändert das gar\r\nnichts an der Lage. Das weißt du, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "侵食魔なんてのはいい加減おさらばしてえよな？\r\nもちろん、黒騎士野郎もな",
+      "source_en": "Don't you think it's about time to say goodbye to\r\nthe infected monsters? And the black\r\nknight too, of course.",
+      "text": "Ich hab genug von den Befallenen, und du\r\nbestimmt auch. Und von diesem Mistkerl von\r\neinem Schwarzen Ritter sowieso."
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "レオはよ――バカだよな\r\n冷めた顔して、熱くなりすぎるんだ\r\nあいつは昔からそうだったぜ",
+      "source_en": "Leo is such an idiot, isn't he? He always looks\r\ncalm, but he gets too heated. He has been\r\nlike that since forever.",
+      "text": "Leo ist schon ein Idiot … Tut immer so kühl\r\nund steigert sich gleich in alles rein. War\r\nschon immer so."
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "俺はもっと賑やかなところが好きだぜ",
+      "source_en": "I like it when it's more lively.",
+      "text": "Ich mag’s lieber, wenn mehr los ist."
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "人でも魔物でも構わねえ\r\nその気になりゃいつでも大騒ぎできる程度に\r\n相手がいるのがいいんだ",
+      "source_en": "It doesn't matter if they're human or monsters.\r\nIt's good to have someone to make a big fuss\r\nwith, whenever we feel like it.",
+      "text": "Leute oder Monster, mir egal. Hauptsache, es\r\nsind genug da, damit man jederzeit ordentlich\r\nRabatz machen kann."
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "ここの連中の頭の固さはジョゼフ以上だが\r\n悪い気はしねえな\r\n連中なりに筋が通っている",
+      "source_en": "The stubbornness of these people here is greater\r\nthan Joseph's, but I don't feel bad about it.\r\nThey have their own way of doing things.",
+      "text": "Die Leute hier sind noch sturer als Joseph.\r\nAber ich nehm’s ihnen nicht übel. Sie bleiben\r\nwenigstens ihren Grundsätzen treu."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "――いや、ジョゼフのことをどうこう言ってる\r\nわけじゃねえぞ",
+      "source_en": "—No, I'm not talking about Joseph.",
+      "text": "Äh … Ich wollt damit nichts gegen Joseph\r\nsagen."
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "聞いたところによると《原始の雫》は\r\nそう簡単に手に入るシロモノじゃねえようだ",
+      "source_en": "According to what I heard, it seems that\r\n[Primeval Drops] is not something that\r\ncan easily be obtained.",
+      "text": "Soweit ich gehört hab, kommt man an diese\r\nUrquelltropfen nicht so leicht ran."
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "となると、相当な手練れじゃないと\r\n無事の帰還は難しいと思うぜ",
+      "source_en": "Then you'd have to be a pretty good hand to make\r\na safe return, I'd think.",
+      "text": "Dann brauchst du schon einiges auf dem\r\nKasten, um von da heil zurückzukommen."
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "俺たちがもう少し早くこのフィンダムに\r\n来ていればな――\r\nそりゃいいっこ無しってか？",
+      "source_en": "If only we'd come to Phindym a little earlier—\r\nNo more of that, huh?",
+      "text": "Wenn wir nur etwas früher nach Phindym\r\ngekommen wären … Ja, ich weiß, bringt jetzt\r\nauch nichts mehr."
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "やっぱり俺はレスタニアの男だ\r\n空気が鼻をスースー通ってくぜ",
+      "source_en": "I'm a Lestanian man after all.\r\nThe air feels sooooooo good\r\ncoming through my nose!",
+      "text": "Ich bin eben ein Kerl aus Lestania. Hier pfeift\r\nmir die Luft wieder so richtig durch die Nase!"
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "寝ても覚めても侵食魔退治よ\r\n身体はキツいが気が楽っちゃあ楽だな",
+      "source_en": "Arisen, whether sleeping or awake, it's all about\r\nfighting the Infected. My body is tired,\r\nbut my mind is at ease.",
+      "text": "Von früh bis spät prügel ich mich mit den\r\nBefallenen. Geht auf die Knochen, aber ich\r\nkrieg den Kopf dabei frei."
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "しっかし、魔物ってのは尽きないよな\r\nこいつらいったい何のためにいるんだとか\r\nテツガク的なことも考えたくなるぜ",
+      "source_en": "Nevertheless, enemies never seem to run out, you\r\nknow? I wonder what they're actually here for. It\r\nmakes me want to think about it from a\r\nphilosophical perspective.",
+      "text": "Diese Monster nehmen echt kein Ende. Da\r\nfrag ich mich schon, wozu’s die Viecher\r\nüberhaupt gibt. Werd hier noch zum\r\nPhilosophen."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "これで何もかも、トントン拍子に上手くいけば\r\nいいんだがな",
+      "source_en": "If everything goes smoothly as planned,\r\nit would be good.",
+      "text": "Jetzt wär’s schön, wenn zur Abwechslung mal\r\nalles glattliefe."
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "敵ってのは、敵らしくあって欲しいぜ\r\n憎らしくて、悪くてよ",
+      "source_en": "Enemies should be like enemies. Hateful and evil.",
+      "text": "Ein Feind soll sich auch wie einer benehmen.\r\nBöse sein und einem ordentlich gegen den\r\nStrich gehen."
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "もう少しここにいるぜ\r\n行く末を見届けたくてよ",
+      "source_en": "I'll be here a little longer just to see\r\nwhere it all goes.",
+      "text": "Ich bleib noch ein bisschen hier. Will\r\nmitkriegen, wie die Sache ausgeht."
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "また留守がちになると思って\r\n部屋を引き払ったぜ\r\nしばらくは宿暮らしだ",
+      "source_en": "I thought I would be gone frequently, so I left\r\nmy room. I will be living in temporary\r\naccommodations for a while.",
+      "text": "Ich bin wohl bald wieder öfter unterwegs. Also\r\nhab ich mein Zimmer aufgegeben. Jetzt wohn\r\nich erst mal im Gasthaus."
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "絶望の大陸アッカーシェランか\r\nでもよ、あのジリアンの目には\r\n光があったよな",
+      "source_en": "Is it the Land of Despair, Acre Selund? But you\r\nknow, in Gillian's eyes, there was\r\nlight, wasn't there?",
+      "text": "Acre Selund, das Land der Verzweiflung also.\r\nAber hast du gesehen? In Gillians Augen war\r\nnoch Licht."
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "王子は１２歳とか言ってたな\r\n自分の頭で考えて行動できる年頃だ",
+      "source_en": "The prince said he was 12 years old; he should be\r\nold enough to think and act for himself.",
+      "text": "Der Prinz ist zwölf, hieß es doch. Alt genug,\r\num selbst zu denken und zu handeln."
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "つまりジッとしてるわけじゃねえ\r\n厄介っちゃあ厄介だな",
+      "source_en": "So, it's not like I'm just sitting still. It's\r\ntroublesome, that's for sure.",
+      "text": "Das heißt, er bleibt nicht einfach sitzen und\r\nwartet ab. Macht die Sache nicht gerade\r\nleichter."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "王子と一緒にいる盗賊ってのは\r\nどんな連中だろうな",
+      "source_en": "I wonder what kind of bandits are with the prince.",
+      "text": "Was für Leute sind wohl diese Diebe, bei\r\ndenen der Prinz ist?"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "義賊みたいなやつらかそれとも\r\nただの山賊集団か――",
+      "source_en": "Those guys are like noble thieves, or maybe\r\njust a group of bandits—",
+      "text": "Sind das Diebe mit Ehrgefühl oder einfach\r\nbloß eine Räuberbande?"
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "敵は\"悪しき竜\"だろ？\r\n盗賊と王家の家臣が揉めている場合じゃねえ\r\n――って言ってこいよ",
+      "source_en": "The enemy is an \"Evil Dragon\", right?\r\nThis is not the time for a fight between a\r\nbandit and a royal vassal.",
+      "text": "Der Feind ist doch der Böse Drache. Da\r\nkönnen sich Diebe und königliche\r\nGefolgsleute keinen Zoff leisten. Geh hin und\r\nsag ihnen das!"
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "俺はオークだのなんだのを引き受けるから\r\n王子は頼むぜ",
+      "source_en": "I'll take care of the orcs and whatnot.\r\nYou take care of the prince.",
+      "text": "Ich kümmer mich um die Orks und was sonst\r\nnoch kommt. Den Prinzen überlass ich dir."
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "緩んでる場合じゃねえと思うけどよ\r\nまあ、それは将軍たちが決めることだな",
+      "source_en": "I don't think it's the time to slack off, but\r\nwell, that's something the generals decide.",
+      "text": "Ich würd jetzt nicht nachlassen. Aber das\r\nmüssen die Generäle entscheiden."
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "覚者になってからこっちずっとオークと\r\n戦って鼻がバカになっちまったが",
+      "source_en": "Since I became an Arisen, I've been fighting Orcs\r\nall this time and now I'm getting all sniffly.",
+      "text": "Seit ich Erweckter bin, kämpf ich dauernd\r\ngegen Orks. Meine Nase ist schon ganz\r\nunempfindlich geworden."
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "アッカーシェランのオークの匂いは\r\nまた独特――新鮮な気分で戦えるぜ",
+      "source_en": "The scent of Acre Selund's Orcs is unique; it\r\nmakes you feel refreshed and ready to fight.",
+      "text": "Aber die Orks in Acre Selund riechen anders.\r\nDa fühlt sich der Kampf gleich ganz frisch an!"
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "面倒な駆け引きはともかく\r\n真っ向ぶつかり合いなら俺に任せろ",
+      "source_en": "Ignoring the troublesome negotiations, Leave it\r\nto me if it comes down to a direct confrontation.",
+      "text": "Mit dem ganzen Taktieren kannst du mich\r\njagen. Wenn’s Mann gegen Mann geht, bin\r\nich dabei."
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "\"悪しき竜\"の目的が自分の力を\r\n誇示するためとは――",
+      "source_en": "The purpose of the \"Evil Dragon\" is to\r\ndemonstrate their own power.",
+      "text": "Der Böse Drache macht das alles nur, um zu\r\nzeigen, wie stark er ist?"
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "そりゃガキ大将の理屈じゃねえか",
+      "source_en": "That's a kid's theory, isn't it?",
+      "text": "Das klingt wie so ’n Raufbold, der meint, ihm\r\ngehört das ganze Dorf."
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "展望城のオークの数も見えてきたな\r\nしかも少しずつだが、減っていやがる",
+      "source_en": "I'm seeing the number of orcs in Lookout Castle\r\nAnd they're getting fewer, little by little.",
+      "text": "Wir wissen jetzt ungefähr, wie viele Orks in\r\nBurg Weitblick sind. Und es werden langsam\r\nweniger."
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "ジリアンたち、いい仕事してるぜ",
+      "source_en": "Gillian and the others are doing a great\r\njob, you know.",
+      "text": "Gillian und ihre Leute machen einen guten\r\nJob."
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "展望城のオークの数も見えてきたな\r\nしかも少しずつだが、減っていやがる",
+      "source_en": "I'm seeing the number of orcs in Lookout Castle\r\nAnd they're getting fewer, little by little.",
+      "text": "Wir wissen jetzt ungefähr, wie viele Orks in\r\nBurg Weitblick sind. Und es werden langsam\r\nweniger."
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "ジリアンたち、いい仕事してるぜ",
+      "source_en": "Gillian and the others are doing a great\r\njob, you know.",
+      "text": "Gillian und ihre Leute machen einen guten\r\nJob."
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "血がよ、ザワザワと沸くようだぜ",
+      "source_en": "My blood is boiling, man.",
+      "text": "Ich spür, wie mir das Blut in den Adern kocht."
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "メイロワ将軍のことだから次から次へと\r\n作戦をぶち上げそうだな",
+      "source_en": "I'm sure General Meirova will be blasting out one\r\noperation after another.",
+      "text": "So wie ich General Meirova kenne, haut er\r\ngleich einen Schlachtplan nach dem andern\r\nraus."
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "少し休ませろって話だ",
+      "source_en": "Time for a rest.",
+      "text": "Gönn mir doch mal ’ne Verschnaufpause."
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "チッ――何をしていても\r\n真っ黒野郎のことを考えちまうぜ",
+      "source_en": "Damn—no matter what I do, I'm always thinking\r\nabout that pitch black bastard.",
+      "text": "Tss … Egal was ich tu, ich denk dauernd an\r\ndiesen rabenschwarzen Mistkerl."
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "くそ――あれこれ雑念が多いな\r\nこのままじゃ目の前の敵に\r\n集中できねえぞ",
+      "source_en": "Damn... there's a lot of distractions.\r\nI can't focus on the enemy in front of me if I\r\nkeep going like this.",
+      "text": "Verdammt … Ich hab zu viel im Kopf. So kann\r\nich mich nicht mal auf den Feind vor meiner\r\nNase konzentrieren."
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "身体の調子はどうだ？",
+      "source_en": "How's your body feeling?",
+      "text": "Wie geht’s dir? Fühlst du dich fit?"
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "俺らにも影響が出ないとは限らねえ\r\n今のうちにやれることやっておかねえと",
+      "source_en": "We can't be sure it won't affect us too.\r\nWe should do what we can while we can.",
+      "text": "Das kann auch uns noch erwischen. Wir\r\nsollten tun, was wir können, solange es noch\r\ngeht."
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "気い抜くと――力も抜けるんだ\r\n気張って行くぜ",
+      "source_en": "When you let your mind wander... your strength\r\nwill wander, too. I'm going in strong.",
+      "text": "Sobald ich unaufmerksam werd, geht mir die\r\nKraft weg. Ich muss die Zähne\r\nzusammenbeißen."
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "足手まといにならねえように\r\nせいぜい気ぃ張るぜ",
+      "source_en": "I'll do my best not to be a liability.",
+      "text": "Ich reiß mich zusammen. Will euch ja nicht zur\r\nLast fallen."
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "話しかけないでくれ\r\n今の俺は憎悪の塊だぜ",
+      "source_en": "Please don't talk to me.\r\nI'm a bundle of hatred right now.",
+      "text": "Red jetzt nicht mit mir. Ich bin gerade nur\r\nnoch voller Hass."
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "あれやこれや、賭けときゃ良かったぜ\r\n大儲けできたろうによ",
+      "source_en": "You should have bet on this, that,\r\nand the other thing.\r\nYou could have made a fortune.",
+      "text": "Hätt ich bloß auf all das gewettet. Da hätt ich\r\nordentlich abräumen können!"
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "そんなにひとりが良いなら\r\nひとりにしてやれよ――ってわけには\r\nいかねえかぁ",
+      "source_en": "If you like to be alone so much, leave him alone.\r\nI don't know.",
+      "text": "Wenn er so gern allein ist, lass ihn doch allein\r\n… Tja, so einfach ist das wohl nicht."
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "これはなんとも歯がゆい状況だな\r\nえ？",
+      "source_en": "This is a very frustrating situation, isn't it?",
+      "text": "Zum Verrücktwerden, die ganze Lage. Findest\r\ndu nicht?"
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "心配事は性に合わねえ\r\n俺は戦闘のあるところへ行かせて\r\nもらうぜ",
+      "source_en": "Yeah, I'll listen if you want to talk.",
+      "text": "Sorgen machen liegt mir nicht. Lass mich\r\ndahin gehen, wo gekämpft wird."
+    },
+    {
+      "key": "",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "まあ、こうなったら深いこと考えずに\r\nガスガスと前に進むしかねえよな\r\n毎度のことだ",
+      "source_en": "Well, in this situation, there's nothing else to\r\ndo but keep moving forward, with gusto. It's\r\nalways the same thing.",
+      "text": "Jetzt hilft nur eins: nicht lange grübeln und mit\r\nKaracho nach vorn. Wie immer."
+    },
+    {
+      "key": "",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "寝るぞ――俺は――ああ、なんなら\r\n十日くらいぶっ通しで眠ってやる",
+      "source_en": "I'm going to sleep—Oh, what the heck, I'll sleep\r\nfor about ten days straight.",
+      "text": "Ich geh pennen … Wenn’s sein muss, schlaf\r\nich zehn Tage am Stück."
+    }
+  ]
+}

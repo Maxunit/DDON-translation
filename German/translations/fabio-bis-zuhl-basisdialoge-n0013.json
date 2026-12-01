@@ -1,0 +1,622 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n0013.gmd",
+  "arc_path": "\\npc\\n0013.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "ふう――覚者でいることは大変だけど\r\nお互い、がんばりましょう",
+      "source_en": "Phew - being an Arisen is tough, but we both just\r\nhave to do our best.",
+      "text": "Puh … Erweckte zu sein ist anstrengend.\r\nGeben wir beide unser Bestes, ja?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "遠くへ行きたいのよ\r\n誰も行ったことがない地へね",
+      "source_en": "I want to go far away. To a place no one\r\nhas ever been before.",
+      "text": "Ich will weit fort. An einen Ort,\r\nan dem noch niemand war."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "覚者っぽくないって言われるけど――\r\nやっぱり、わかっちゃうよね",
+      "source_en": "I'm told that I don't seem like an Arisen, but...\r\nI still understand, you know.",
+      "text": "Man sagt mir, ich würde gar nicht wie eine\r\nErweckte wirken … Merkt man das so sehr?"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "覚者だからって戦いばかりの人は\r\n正直、どうかと思うな",
+      "source_en": "A person who only seeks constant battles just\r\nbecause they are an Arisen, honestly, I think\r\nthat's questionable.",
+      "text": "Nur weil man erweckt worden ist, muss man\r\ndoch nicht dauernd auf einen Kampf aus sein."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "レスタニア中のきれいな風景を見たいけど\r\nそういう場所は魔物が集まりがちだよね",
+      "source_en": "I want to see the beautiful scenery throughout\r\nLestania, but those kinds of places\r\ntend to attract enemies.",
+      "text": "Ich würde gern all die schönen Landschaften\r\nLestanias sehen. Leider wimmelt es gerade\r\ndort oft von Monstern."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "魔物を倒したら\r\n白竜様が毎回ほめてくれる――\r\nそんなのだったら、やりがいあると思わない？",
+      "source_en": "If you defeat the enemy, the White Dragon will\r\npraise you every time— If that's the case, don't\r\nyou think it's rewarding?",
+      "text": "Stell dir vor, der Weiße Drache würde dich\r\nfür jedes besiegte Monster loben. Da hätte\r\nman doch gleich mehr Lust drauf, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "ごきげんよう\r\nさあ、今日はどこへ行こうかな",
+      "source_en": "Hello. Well, where shall we go today?",
+      "text": "Guten Tag! Na, wo soll’s heute hingehen?"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "覚者って――孤独よね\r\n普通の人だった頃が懐かしい\r\n――なんてね",
+      "source_en": "Being Arisen—it's lonely, isn't it? I miss the\r\ntime when I was just a normal person.\r\n—Joking, of course!",
+      "text": "Als Erweckte ist man ganz schön einsam.\r\nManchmal vermisse ich mein Leben\r\nvon früher … Kleiner Scherz."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "覚者の気持ちは覚者にしかわからない\r\nそう思っていたけど――\r\n覚者同士でもわからないこと多いよね",
+      "source_en": "The feelings of an Arisen can only be understood\r\nby another Arisen, or so I thought... But even\r\namong Arisen, there are many things\r\nwe don't understand.",
+      "text": "Ich dachte, nur Erweckte könnten einander\r\nverstehen. Aber selbst unter uns bleibt\r\nso vieles rätselhaft."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "本当なら覚者は世界にひとりしか存在しない\r\nそんな話を聞いたことがあるの\r\nだったら――これからどうなるんだろうな",
+      "source_en": "In reality, there should only be one Arisen in\r\nthe world Have you ever heard such a story? If\r\nso... what will happen from now on?",
+      "text": "Ich hab mal gehört, eigentlich dürfte\r\nes auf der Welt nur einen Erweckten geben.\r\nWas passiert dann jetzt mit uns?"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "隊長、見てこの腕と足の筋肉！\r\nシュッとして、かっこいいと思わない？",
+      "source_en": "Captain, look at these arm and leg muscles! Don't\r\nyou think they look so cool and shapely?",
+      "text": "Hauptmann, schau dir die Muskeln\r\nan meinen Armen und Beinen an!\r\nSehen die nicht gut aus?"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "最近、やたらと声をかけられるんだけど――\r\nわたしも結構名の売れた覚者になったってこと！？",
+      "source_en": "Lately, I've been getting a lot of attention and\r\nbeing approached a lot. Does that mean I've\r\nbecome quite a renowned Arisen?!",
+      "text": "In letzter Zeit sprechen mich dauernd Leute\r\nan … Bin ich inzwischen richtig bekannt?"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "例えば、ヴァネッサなんて\r\n覚者としても女性としてもひとつの理想型でしょ？",
+      "source_en": "For example, someone like Vanessa, isn't she an\r\nideal type both as an Arisen and as a woman?",
+      "text": "Nimm Vanessa. Sie ist doch ein Vorbild,\r\nals Erweckte und auch als Frau, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "だからわたしは、あえてそこは目指さないの",
+      "source_en": "So, I intentionally won't aim for that.",
+      "text": "Genau deshalb möchte ich meinen\r\neigenen Weg gehen."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "覚者になったことを嘆く気持ちが前はあったけど――",
+      "source_en": "I used to feel regret about becoming\r\nan Arisen, but...",
+      "text": "Früher habe ich es manchmal bereut, eine\r\nErweckte geworden zu sein …"
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "今は天職って感じ\r\nま、仕事じゃないけどね",
+      "source_en": "It feels like my calling from heaven now. Well,\r\nit's not really a job though.",
+      "text": "Jetzt fühlt es sich wie meine Berufung an.\r\nNa ja, ein Beruf ist es eigentlich nicht."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "あら、ごきげんよう",
+      "source_en": "Oh, good day.",
+      "text": "Ach, guten Tag!"
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "こうして一気に神殿の中枢に食い込めるなんて\r\nジョゼフ様々！",
+      "source_en": "I can't believe that we can be in the heart of\r\nthe temple all at once like\r\nthis. Thank you Joseph!",
+      "text": "Und plötzlich sind wir mittendrin\r\nim Tempelgeschehen. Joseph sei Dank!"
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "精一杯頑張るから、隊長、ひいきしてよね？",
+      "source_en": "I'll do my best, captain, and you'll\r\npatronize me, right?",
+      "text": "Ich gebe mir alle Mühe, Hauptmann. Dann\r\nhast du sicher ein gutes Wort für mich, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "みんなセシリーセシリーって\r\nどうかしちゃったみたい",
+      "source_en": "Everyone seems to be obsessed with Cecily, Cecily.",
+      "text": "Überall nur noch Cecily hier, Cecily da.\r\nAlle sind ganz aus dem Häuschen."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "まあ、気持ちはわかるけどね\r\nわたしだって、なんとかしてあげたいもの",
+      "source_en": "Well, I can understand their feelings. I also\r\nwant to do something to help.",
+      "text": "Na ja, ich verstehe sie schon. Ich will\r\nihr ja auch irgendwie helfen."
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "時には強く言わないとね\r\nもうお客さんじゃなくて、仲間なんだから\r\nダメなものはダメ",
+      "source_en": "Sometimes you have to say it strongly. You're not\r\na customer anymore, you're a friend. What\r\ndoesn't work doesn't work.",
+      "text": "Manchmal muss man deutlicher werden.\r\nSie ist kein Gast mehr, sie gehört zu uns.\r\nUnd nein heißt eben nein."
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "あ、セシリーの話ね",
+      "source_en": "Ah, it's about Cecily.",
+      "text": "Ach, es geht um Cecily."
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "エリオットの奴、張り切っちゃって\r\nわたしだって負けないから\r\n侵食魔討伐数勝負はわたしのもの！",
+      "source_en": "Elliot is all fired up, but I won't lose either.\r\nThe number of victories in defeating\r\nthe corrupt is mine!",
+      "text": "Elliot ist ganz Feuer und Flamme.\r\nAber ich geb nicht nach. Ich erlege mehr\r\nbefallene Monster als er!"
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "なんだかみんな落ち着いちゃってさ\r\nいいのかな",
+      "source_en": "It seems like everyone has calmed down.\r\nIs it okay?",
+      "text": "Irgendwie haben sich alle wieder beruhigt.\r\nOb das gut ist?"
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "黒騎士は難敵だよね――\r\n闇雲に戦っても勝てないだろうなぁ",
+      "source_en": "The Black Knight is a formidable opponent, huh? I\r\ndon't think you can win by fighting blindly.",
+      "text": "Der Schwarze Ritter ist ein harter Gegner.\r\nWenn wir einfach draufloskämpfen, gewinnen\r\nwir bestimmt nicht."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "ロイグは、わたしたちが看病したり\r\n治療のために奔走するのが不思議で\r\nたまらないみたい",
+      "source_en": "Loeg seems to find it fascinating and\r\nirresistible that we take care of him and go all\r\nout for his treatment.",
+      "text": "Loeg wundert sich wohl, dass wir ihn pflegen\r\nund uns solche Mühe geben, ihn wieder\r\ngesund zu kriegen."
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "人の善意に馴れていないんだね",
+      "source_en": "He's not accustomed to people's goodwill.",
+      "text": "Er ist es nicht gewohnt, dass Leute\r\nes gut mit ihm meinen."
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "もうさ、わたしは戦うの専門でいいかも\r\n腕を磨いて、口出ししないで\r\nひたすら戦うよ",
+      "source_en": "Maybe I'll just specialize in fighting and keep\r\nmy skills sharp and stay out of the\r\nway I'll just fight.",
+      "text": "Vielleicht sollte ich mich aufs Kämpfen\r\nverlegen. Weiter üben, mich aus allem\r\nraushalten und einfach kämpfen."
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "黒騎士が来た時、ロイグは勇敢だったよね\r\n見直しちゃったな",
+      "source_en": "Loeg was brave when the Black Knight came. It\r\nmade me reassess him.",
+      "text": "Loeg war mutig, als der Schwarze Ritter kam.\r\nIch hab ihn wohl unterschätzt."
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "レオを信じる――\r\nうん、わたしはあの人を信じる！\r\n――って、自分に言い聞かせているところ",
+      "source_en": "I believe in Leo—Yeah, I believe in that guy!\r\nThat's what I keep telling myself.",
+      "text": "Ich vertraue Leo. Ja, ich vertraue ihm!\r\nDas sage ich mir jedenfalls die ganze Zeit."
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "隊長、なんだかさ、もう、やるしかないよね！",
+      "source_en": "Captain, I don't know, I'm just going to\r\nhave to do it!",
+      "text": "Hauptmann, jetzt müssen wir einfach\r\nloslegen, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "レオはやっぱりわたしたちのことを考えていて\r\nくれたんだよね",
+      "source_en": "Leo is still thinking about us. He protected us.",
+      "text": "Leo hat also doch an uns gedacht."
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "ううん、やっぱり違う\r\nレオが守ったのは\r\nレスタニア全体の未来だよね？",
+      "source_en": "No, it's different after all. Leo protected the\r\nfuture of Lestania, right?",
+      "text": "Nein, eigentlich ging es um mehr. Leo hat\r\ndie Zukunft von ganz Lestania gerettet, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "隊長、ほら、遠征？　調査？　散歩？\r\nなんでもいいから、行こうよ",
+      "source_en": "Captain, hey, expedition? Survey? Walk?\r\nAnything is fine, let's go.",
+      "text": "Hauptmann, eine Expedition?\r\nEin Erkundungsgang? Ein Spaziergang?\r\nGanz egal, los geht’s!"
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "隊長、レスタニアはどうだった？\r\n問題がないなら、こっちでの任務に専念しない？",
+      "source_en": "Captain, how was Lestania? If everything is okay,\r\nwhy don't we just focus on the mission over here?",
+      "text": "Hauptmann, wie war’s in Lestania?\r\nWenn dort alles in Ordnung ist, kümmern\r\nwir uns um unseren Auftrag hier?"
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "このフィンダムって、単純――\r\nううん、原始的っていうか\r\n洗練されてないっていうか――",
+      "source_en": "This \"Phindym\", it's simple— Well, it's\r\nmore like primitive...\r\nNot refined...",
+      "text": "Phindym ist so einfach … Nein, ursprünglich.\r\nOder vielleicht ein bisschen ungeschliffen …"
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "ちがうな――ああ、素朴！\r\nこの素朴さ、わたしは嫌いじゃないな",
+      "source_en": "No, it's not - ah, rustic!\r\nI don't mind the simplicity.",
+      "text": "Nein, das ist es auch nicht … Ach,\r\nbodenständig! Und das gefällt mir."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "わたしたち、後手後手というか――\r\n遅れちゃってるよね",
+      "source_en": "We're kind of behind the curve...",
+      "text": "Irgendwie reagieren wir immer erst hinterher.\r\nWir sind zu spät dran, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "ねえ、隊長\r\n急いで、事態の先頭に立とうよ",
+      "source_en": "Hey captain, hurry up and take the lead\r\nin the situation!",
+      "text": "Komm, Hauptmann! Beeilen\r\nwir uns und übernehmen endlich die Führung."
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "《原始の雫》を持ち去った犯人は\r\nフィンダムがどうなっても構わない――\r\nやっぱり、幾ら考えても気持がわからないな",
+      "source_en": "The culprit who took away [Primeval Drops]\r\ndoesn't care what happens to Phindym after all— I\r\nstill can't understand their feelings no\r\nmatter how much I think.",
+      "text": "Wer die Urquelltropfen gestohlen hat, dem ist\r\negal, was aus Phindym wird. Ich kann einfach\r\nnicht verstehen, wie jemand so denken kann."
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "ロイグのしたことは許せないけど――",
+      "source_en": "Loeg's actions are unforgivable, but—",
+      "text": "Was Loeg getan hat, kann ich ihm nicht\r\nverzeihen, aber …"
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "わたしは憎めないな\r\nフィンダムの人たちはどう裁くつもりなんだろう",
+      "source_en": "I don't hate. I just wonder how the people of\r\nPhindym are going to judge me.",
+      "text": "Hassen kann ich ihn nicht. Ich frage mich, wie\r\ndie Leute in Phindym über ihn urteilen werden."
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "なんかさ――\r\nセシリーが、すごく遠い人になっちゃった気がする",
+      "source_en": "I feel like— Cecily has become a\r\nvery distant person.",
+      "text": "Irgendwie kommt es mir vor, als wäre Cecily\r\nganz weit weg von uns."
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "でもまあ、仕方ないか\r\nここはあの子の世界だからね",
+      "source_en": "But well, I guess there's no helping it. Because\r\nthis is her world, you know.",
+      "text": "Na ja, ändern können wir das wohl nicht.\r\nDas hier ist ihre Welt."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "連戦連戦だからね――\r\nさすがに疲れちゃったかな",
+      "source_en": "Because it's battle after battle— I suppose I've\r\nfinally worn myself out.",
+      "text": "Ein Kampf nach dem anderen …\r\nLangsam bin ich doch müde."
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "侵食魔退治でも行く？\r\nあー、こんな気持で戦っちゃ\r\n絶対怪我するよね",
+      "source_en": "Do you want to go fight the corrupted monsters?\r\nOh, you shouldn't fight like\r\nthis, you'll get injured.",
+      "text": "Wollen wir ein paar befallene Monster jagen?\r\nAch, wenn ich mit solchen Gedanken kämpfe,\r\nverletze ich mich bestimmt."
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "セシリー、普段と変わらないね\r\nどんな気持ちなのかな――",
+      "source_en": "Cecily, you're still the same as usual. I\r\nwonder how you feel...",
+      "text": "Cecily wirkt ganz wie immer.\r\nWie es ihr wohl wirklich geht?"
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "洞が時々、ふわっと輝くの\r\nまるで何かが始まる予兆みたい",
+      "source_en": "Sometimes the cave's shining softly, as if it's a\r\nprelude to something starting.",
+      "text": "Manchmal leuchtet die Höhle ganz sanft. Als\r\nwäre es ein Zeichen, dass bald etwas beginnt."
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "さあ隊長\r\nどこへでも一緒に行くからね",
+      "source_en": "Alright Captain, I'll go with you wherever you go.",
+      "text": "Los, Hauptmann. Ich komme mit,\r\nwohin du auch gehst."
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "絶望的な状況に呑み込まれてしまう人と\r\n前を向いて進む人の違いって\r\nなんだろうね？",
+      "source_en": "What's the difference between someone who gets\r\nswallowed up in a hopeless situation and\r\nsomeone who moves forward?",
+      "text": "Warum versinken manche in der Verzweiflung,\r\nwährend andere nach vorn schauen\r\nund weitergehen?"
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "解放軍が明るくなったね\r\nメイロワ将軍効果だね",
+      "source_en": "The Liberation Army has brightened up. It's the\r\nGeneral Meirova effect.",
+      "text": "Die Befreiungsarmee ist guter Dinge.\r\nDas liegt sicher an General Meirova."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "王子は身も心も盗賊に染まってしまった――\r\nなんてことはないよね？",
+      "source_en": "The prince became a bandit in body and soul...\r\nIt's not true, right?",
+      "text": "Der Prinz ist doch nicht mit Leib und Seele\r\nzum Räuber geworden … Oder?"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "王子は無事なのかな\r\n居場所よりも安否の確認が先だよね",
+      "source_en": "I wonder if the prince is safe. I'd rather know\r\nif he's safe than where he is.",
+      "text": "Hoffentlich ist der Prinz heil. Das sollten\r\nwir zuerst herausfinden, noch bevor wir nach\r\nseinem Aufenthaltsort fragen."
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "王子の目的は恩人の盗賊ベルタを救うこと\r\nその気持ちは大切にしないとね",
+      "source_en": "The prince's goal is to save his benefactor, the\r\nbandit Bertha. We must cherish that sentiment.",
+      "text": "Der Prinz will Bertha retten, weil sie ihm\r\ngeholfen hat. Dass sie eine Diebin ist, ändert\r\ndaran nichts. Das müssen wir ernst nehmen."
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "ネド王子、守ってあげたくなっちゃう\r\n小さな弟がいるのってこんな気分？",
+      "source_en": "Prince Nedo, I feel like I want to protect you.\r\nIs this what it's like to have a little brother?",
+      "text": "Ich möchte Prinz Nedo am liebsten\r\nbeschützen. Fühlt es sich so an, wenn\r\nman einen kleinen Bruder hat?"
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "ネド王子は前線に立って兵たちを\r\n鼓舞するのが自分の責務だと\r\n考えているみたい",
+      "source_en": "Prince Nedo seems to think that it is his duty to\r\nencourage the soldiers on the front line.",
+      "text": "Prinz Nedo meint wohl, er müsse an die Front,\r\num seinen Soldaten Mut zu machen."
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "空気が汚れた感じがするよね\r\nオークの攻撃臭が漂ってくるからかな",
+      "source_en": "The air feels polluted, doesn't it? Maybe it's\r\nbecause the stench of Orc attacks is\r\nlingering in the air.",
+      "text": "Die Luft ist ganz stickig, oder?\r\nZieht der Gestank der angreifenden\r\nOrks zu uns herüber?"
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "ネド王子、顔がいきいきしてるよ\r\n無理してなければいいけど",
+      "source_en": "Prince Nedo, your face looks so chipper; I hope\r\nyou're not forcing yourself.",
+      "text": "Prinz Nedo sieht ganz lebhaft aus.\r\nHoffentlich verlangt er sich nicht zu viel ab."
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "待機はつらいなぁ",
+      "source_en": "Waiting is tough.",
+      "text": "Warten ist echt schwer."
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "待機はつらいなぁ",
+      "source_en": "Waiting is tough.",
+      "text": "Warten ist echt schwer."
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "ガルドリンやエリオットと一緒だと\r\nなんだか焦っちゃうんだよね",
+      "source_en": "When I'm with Gurdolin and Elliot, I\r\nsomehow get anxious.",
+      "text": "Mit Gurdolin und Elliot an meiner Seite werde\r\nich irgendwie hektisch."
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "あの人たち戦闘中はガツガツするから\r\n調子を乱されちゃうんだ",
+      "source_en": "Those people are too aggressive during combat, so\r\nit throws off my rhythm.",
+      "text": "Die stürzen sich mit solcher Wucht in den\r\nKampf, dass ich ganz aus dem Takt komme."
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "ネド王子にお礼を言われると\r\nうん、お姉ちゃんもっと頑張るよって\r\n気になるんだよね",
+      "source_en": "Now that Prince Nedo's thanked me personally, I\r\nfeel like I need to redouble my\r\nefforts just for him.",
+      "text": "Wenn Prinz Nedo sich bedankt, denke\r\nich gleich: Deine große Schwester wird sich\r\nnoch mehr Mühe geben!"
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "すっかりお姉ちゃん気分",
+      "source_en": "I feel like a big sister now.",
+      "text": "Ich fühl mich schon ganz wie eine\r\ngroße Schwester."
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "気になることはいろいろあるけれど\r\n先に解放軍の目的を果たさなくちゃね",
+      "source_en": "There are various things that I am concerned\r\nabout, but first, I have to accomplish the\r\nobjective of the Liberation Army.",
+      "text": "Mir geht so einiges durch den Kopf.\r\nAber zuerst müssen wir der Befreiungsarmee\r\nhelfen, ihr Ziel zu erreichen."
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "エリオットとも話したんだ\r\n今は王都の敵に集中しようってね",
+      "source_en": "I also talked to Elliot. Now let's focus on the\r\nenemies in the Royal Capital.",
+      "text": "Elliot und ich haben darüber gesprochen.\r\nJetzt kümmern wir uns erst mal um die Feinde\r\nin der Königsstadt."
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "隊長――わたし――ううん、なんでもない",
+      "source_en": "Captain - I - no, it's nothing.",
+      "text": "Hauptmann … Ich … Ach, nichts."
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "だいじょうぶ――だいじょうぶだよ",
+      "source_en": "It's okay... It's okay.",
+      "text": "Schon gut … Es ist schon gut."
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "隊長――わたし、あいつのこと許さないから",
+      "source_en": "Captain - I won't forgive him.",
+      "text": "Hauptmann … Dem verzeihe ich das nie."
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "迷惑かけちゃったよね\r\nこの埋め合わせはするから！",
+      "source_en": "I caused you trouble, didn't I? I will make\r\nit up to you!",
+      "text": "Ich hab dir doch Umstände gemacht.\r\nDas mach ich wieder gut!"
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "はぁ――もっとわたしたちを\r\n信じてほしいよねえ",
+      "source_en": "Haa—I wish they'd believe in us a bit\r\nmore, you know.",
+      "text": "Ach … Ich wünschte, sie würden\r\nuns ein bisschen mehr vertrauen."
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "ネド王子と再会したら\r\nわたし、ちょっとお説教しちゃうかも？",
+      "source_en": "If I were to meet Prince Nedo again, I might give\r\nhim a little sermon.",
+      "text": "Wenn ich Prinz Nedo wiedersehe, halte\r\nich ihm vielleicht eine kleine Standpauke."
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "王子のことは心配だけど\r\nメイロワ将軍たちに任せておけば\r\n大丈夫だよね",
+      "source_en": "I'm worried about the prince, but if we leave it\r\nto General Meirova and the others, it\r\nshould be fine, right?",
+      "text": "Ich mache mir Sorgen um den Prinzen.\r\nAber bei General Meirova und den anderen\r\nist er bestimmt gut aufgehoben, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "エリオットさあ、大丈夫大丈夫って言い過ぎ！\r\nその方が気になっちゃうじゃない",
+      "source_en": "Elliot, come on, you say it's okay too much!\r\nYou're making me nervous.",
+      "text": "Elliot sagt viel zu oft, dass alles gut ist.\r\nGenau davon werde ich erst recht nervös."
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "ネド王子はいつか竜になるんだよね",
+      "source_en": "Prince Nedo will become a dragon someday.",
+      "text": "Prinz Nedo wird eines Tages ein Drache, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "どんな感じなのかな\r\nセシリーとは違うのかな",
+      "source_en": "I wonder what it feels like. How is it\r\ndifferent from Cecily?",
+      "text": "Wie sich das wohl anfühlt? Ob es anders\r\nsein wird als bei Cecily?"
+    }
+  ]
+}

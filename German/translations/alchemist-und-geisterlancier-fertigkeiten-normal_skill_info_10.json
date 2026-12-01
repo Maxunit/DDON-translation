@@ -1,0 +1,110 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\normal_skill_info_10.gmd",
+  "arc_path": "\\skill\\normal_skill_data_10.arc",
+  "entries": [
+    {
+      "key": "NORMAL_SKILL_INFO_10_149",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "槍による連撃を繰り出す",
+      "source_en": "Stab continuously with the lance.",
+      "text": "Führe mehrere Lanzenstiche in Folge aus."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_10_150",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "槍を振り払う広範囲攻撃を繰り出す",
+      "source_en": "Swing the lance continuously over a wide range.",
+      "text": "Schwinge die Lanze und triff\r\nGegner in einem weiten Bereich."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_10_158",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "空中から槍を地面に突き立てる\r\n高所から行うことで威力が上昇する",
+      "source_en": "Stab the lance into the ground from above.\r\nThe power of the attack increases when \r\nperformed from higher altitudes.",
+      "text": "Ramme die Lanze aus der Luft\r\nin den Boden. Je größer die Fallhöhe,\r\ndesto mehr Schaden richtet sie an."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_10_159",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "空中で槍を振り払う",
+      "source_en": "Swing the lance in mid-air.",
+      "text": "Schwinge die Lanze in der Luft."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_10_151",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "体力回復効果のある霊球を展開する\r\n敵に接近して使用すると敵に吸着させることが可能\r\n空中発動可能\r\n<COL ffdc78>LV UPで展開時間が延長される\r\n＜エイド・モール＞に進化</COL>",
+      "source_en": "Deploy a spiritual sphere that recovers health.\r\nThe sphere will stick to enemies when cast nearby them.\r\nCan be used mid-air.\r\n<COL ffdc78>LV ↑: Becomes Aid Mor and sphere duration is\r\nextended.</COL>",
+      "text": "Erschaffe eine heilende Geisterkugel.\r\nNahe beim Gegner kann die Kugel\r\nan ihm haften. Auch in der Luft einsetzbar.\r\n<COL ffdc78>Die Aufwertung zu „Heilfeld Mór“\r\nlässt das Feld länger bestehen.</COL>"
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_10_152",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "体力回復効果のある霊球を\r\nより長時間展開する\r\n敵に接近して使用すると敵に吸着させることが可能\r\n空中でも発動可能",
+      "source_en": "Deploy a spiritual sphere that recovers health.\r\nThe sphere will stick to enemies when cast nearby them.\r\nThe duration of the sphere is extended.\r\nCan be used mid-air.",
+      "text": "Erschaffe eine Geisterkugel, die\r\nlänger heilt. Nahe beim Gegner kann\r\ndie Kugel an ihm haften.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_10_161",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "敵に吹き飛ばされた際に転倒を回避する",
+      "source_en": "Recover quickly from being knocked down by an enemy.",
+      "text": "Fange einen Sturz ab, nachdem\r\ndich ein Gegner weggeschleudert hat."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_10_153",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "身を屈めて敵の攻撃を避ける\r\n直前で回避することで霊力を溜めることも可能\r\nアタックブースト／ヒールブーストで\r\n移動距離上昇",
+      "source_en": "Duck and avoid enemy attacks.\r\nIt is possible to increase the Spirit Gauge by\r\navoiding attacks with decent timing.\r\nEvasive distance is increased while in\r\nAttack Boost/Heal Boost.",
+      "text": "Ducke dich, um auszuweichen.\r\nKnappes Ausweichen bringt Geisterkraft.\r\nBei aktiver Verstärkung weichst du\r\nweiter aus."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_10_155",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "一時的に自身の攻撃スキルの性能を強化する",
+      "source_en": "Temporarily enhance attack skills.",
+      "text": "Verstärke deine Angriffsfertigkeiten\r\nfür kurze Zeit."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_10_156",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "一時的に自身の支援スキルに\r\n攻撃力強化の効果を上乗せする\r\nまた、発動すると味方全員の体力を回復すると\r\n同時に全状態異常耐性を大幅に強化する",
+      "source_en": "Temporarily enhances support\r\nskills. When activated, restores\r\nally health and significantly\r\nstrengthens status resistance.",
+      "text": "Deine Hilfsfertigkeiten erhöhen kurz\r\nauch die Angriffskraft. Beim Aktivieren\r\nheilst du alle Verbündeten und steigerst\r\nihren Widerstand gegen alle Zustände stark."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_10_162",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "霊力を一定量消費し、ブーストを解除する",
+      "source_en": "Consume a portion of the Spirit Gauge,\r\nand cancel the active boost.",
+      "text": "Beende die aktive Verstärkung.\r\nDas kostet etwas Geisterkraft."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_10_160",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "しがみついた状態から、槍を突き刺す\r\nボタン連打で攻撃回数が増加する",
+      "source_en": "While climbing an enemy, pierce them with\r\nthe lance. Pressing the button repeatedly increases the \r\nnumber of attacks.",
+      "text": "Stich beim Festklammern mit der Lanze zu.\r\nDrücke wiederholt für mehr Stiche."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_10_163",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "霊力を一定量消費し、ブーストを解除する",
+      "source_en": "Consume a portion of the Spirit Gauge,\r\nand cancel the active boost.",
+      "text": "Beende die aktive Verstärkung.\r\nDas kostet etwas Geisterkraft."
+    }
+  ]
+}

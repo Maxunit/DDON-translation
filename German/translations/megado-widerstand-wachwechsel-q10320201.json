@@ -1,0 +1,758 @@
+{
+  "gmd_path": "ui\\00_message\\quest\\q10320201.gmd",
+  "arc_path": "\\quest\\q10320201.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_jp",
+      "source_jp": "今日も引き続き、<NPC 681>の元へ\r\n《潜入調査》を頼む",
+      "source_en": "",
+      "text": "Ermittle auch heute wieder verdeckt\r\nbei <NPC 681>."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "ヤツはお前を信頼しているような面をしているが\r\n腹の底では邪魔だと思っていることを忘れるな\r\n特に、憲兵には用心しろ――",
+      "source_en": "",
+      "text": "Er tut so, als würde er dir vertrauen.\r\nVergiss nicht, dass du ihm in Wahrheit\r\nim Weg bist. Und pass besonders\r\nbei der Militärpolizei auf."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "準備ができたら、声をかけてくれ",
+      "source_en": "",
+      "text": "Sag Bescheid, sobald du bereit bist."
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "さて、それじゃ――\r\n昼の《潜入調査》を開始するか？",
+      "source_en": "",
+      "text": "Also dann. Fangen wir mit den verdeckten\r\nErmittlungen an?"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "十分な準備をしておけ\r\n場合によっては戦闘の可能性もある",
+      "source_en": "",
+      "text": "Bereite dich gut vor.\r\nEs könnte zum Kampf kommen."
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_jp",
+      "source_jp": "よし、分かった\r\n<STG 473>までの近道を教えてやろう\r\nそれから、これは大事なことだが――",
+      "source_en": "",
+      "text": "Gut. Dann zeige ich dir eine Abkürzung\r\nzum <STG 473>.\r\nUnd jetzt hör gut zu."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_jp",
+      "source_jp": "この任務中に<COL ff2600>《リム転移》を行うと\r\n任務領域範囲外へ出たことになり、任務は失敗する </COL>\r\n目立つ行動は避ける必要があるんだ――\r\n気を付けてくれ ",
+      "source_en": "",
+      "text": "<COL ff2600>Bei einem Rift-Transport verlässt du\r\ndas Einsatzgebiet. Damit scheitert der Auftrag.</COL>\r\nDu darfst kein Aufsehen erregen. Pass auf."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_jp",
+      "source_jp": "だが、<COL ff2600>任務を中断したいときは例外だ\r\n覚者の力を使って、自力で帰ってきてくれ\r\n</COL>俺には導いてやることができないからな",
+      "source_en": "",
+      "text": "Eine Ausnahme gibt es. <COL ff2600>Willst du den\r\nAuftrag abbrechen, kehr mit deiner Kraft\r\nals Erweckter selbst zurück.</COL>\r\nIch kann dir den Rückweg nicht zeigen."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "これはこれは覚者殿！",
+      "source_en": "",
+      "text": "Ah, werter Erweckter!"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "また来てくださったということは\r\n執政業務の手伝いの件、引き受けて\r\nくださるということでよろしいかな？",
+      "source_en": "",
+      "text": "Ihr seid also wieder da! Darf ich daraus\r\nschließen, dass Ihr mich bei den\r\nRegierungsgeschäften unterstützen wollt?"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "いやいや、これはめでたいことです！\r\n英雄である覚者殿と、街の執政者たる\r\nクルト家が心を一つにしたとなれば\r\n民たちもより心強く思うことでしょう",
+      "source_en": "",
+      "text": "Das freut mich außerordentlich!\r\nWenn Ihr als Held von Megado und wir\r\nals Regenten der Stadt an einem Strang\r\nziehen, wird das den Bürgern Mut machen."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "それでは早速ですが、一つ\r\nお願いできますかな？",
+      "source_en": "",
+      "text": "Dann gleich zur Sache.\r\nDürfte ich Euch um etwas bitten?"
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "昨日のオーク騒動を受け、急遽\r\n街の警備兵の交代時間を変更しましてな\r\n覚者殿には、兵たちにその変更を\r\n通達に行っていただきたいのです",
+      "source_en": "",
+      "text": "Nach dem gestrigen Aufruhr mit den Orks\r\nhaben wir die Zeiten für den Wachwechsel\r\nin aller Eile geändert. Bitte teilt den\r\nWachen die neuen Zeiten mit."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "百戦錬磨の覚者殿にこのような\r\n些事をお願いして申し訳ない\r\nいかんせん人手が足りておらず――",
+      "source_en": "",
+      "text": "Verzeiht, dass ich einen so erfahrenen\r\nKämpfer mit einer solchen Kleinigkeit\r\nbemühe. Uns fehlen schlicht die Leute."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "覚者殿に通達をお任せしたい兵士は\r\n＜３＞名おります\r\n警備箇所を地図に記してさしあげましょう",
+      "source_en": "",
+      "text": "Ihr sollt drei Wachen benachrichtigen.\r\nIch zeichne ihre Posten auf Eurer Karte ein."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "その他、なにか出来事がございましたら\r\nご報告よろしくお願いいたしますぞ",
+      "source_en": "",
+      "text": "Sollte Euch unterwegs etwas auffallen,\r\nberichtet mir bitte davon."
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "昨日のオーク騒動を受け、急遽\r\n街の警備兵の交代時間を変更しましてな\r\n覚者殿には、兵たちにその変更を\r\n通達に行っていただきたいのです",
+      "source_en": "",
+      "text": "Nach dem gestrigen Aufruhr mit den Orks\r\nhaben wir die Zeiten für den Wachwechsel\r\nin aller Eile geändert. Bitte teilt den\r\nWachen die neuen Zeiten mit."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "百戦錬磨の覚者殿にこのような\r\n些事をお願いして申し訳ない\r\nいかんせん人手が足りておらず――",
+      "source_en": "",
+      "text": "Verzeiht, dass ich einen so erfahrenen\r\nKämpfer mit einer solchen Kleinigkeit\r\nbemühe. Uns fehlen schlicht die Leute."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "覚者殿に通達をお任せしたい兵士は\r\n＜３＞名おります\r\n警備箇所を地図に記してさしあげましょう",
+      "source_en": "",
+      "text": "Ihr sollt drei Wachen benachrichtigen.\r\nIch zeichne ihre Posten auf Eurer Karte ein."
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "その他、なにか出来事がございましたら\r\nご報告よろしくお願いいたしますぞ",
+      "source_en": "",
+      "text": "Sollte Euch unterwegs etwas auffallen,\r\nberichtet mir bitte davon."
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "おや、あなたは――！\r\n何か私にご用でしょうか？",
+      "source_en": "",
+      "text": "Ach, Ihr seid es!\r\nKann ich etwas für Euch tun?"
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "警備交代時間の変更、ですか――？\r\nなんと、そんな業務連絡を\r\n英雄である覚者殿がわざわざ！？",
+      "source_en": "",
+      "text": "Die Zeiten für den Wachwechsel ändern sich?\r\nUnd für so eine Nachricht kommt\r\nder Held von Megado eigens zu mir?"
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "――いえいえ、ありがとうございます！\r\n確かにご連絡承りました！",
+      "source_en": "",
+      "text": "Vielen Dank! Ich habe mir\r\ndie neuen Zeiten gemerkt."
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "はっ！\r\n――って、あ、あなたは\r\nあのメガドを解放した覚者様！？",
+      "source_en": "",
+      "text": "Zu Befehl! Äh, Moment …\r\nSeid Ihr der Erweckte,\r\nder Megado befreit hat?"
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "お、お、お会いできて光栄です！\r\nあの、自分、覚者様に憧れて\r\n少しでも近づきたくて兵士に志願したんです",
+      "source_en": "",
+      "text": "E-Es ist mir eine Ehre!\r\nIch hab Euch immer bewundert, wisst Ihr.\r\nWegen Euch bin ich Soldat geworden.\r\nIch wollte Euch nacheifern."
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "――はっ！　す、すみません\r\n自分に何かご用だったんでしょうか",
+      "source_en": "",
+      "text": "Ach! V-Verzeihung.\r\nWolltet Ihr etwas von mir?"
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "――警備交代時間の変更？\r\nわ、わざわざすみません！\r\nあの、確かに承りました！",
+      "source_en": "",
+      "text": "Die Zeiten für den Wachwechsel ändern sich?\r\nVielen Dank für Eure Mühe!\r\nIch merk sie mir!"
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_jp",
+      "source_jp": "メガドの英雄であるあの方に\r\nこんなお使いをさせるなんて\r\nやはり<NPC 681>様はすごいお方なんだ――",
+      "source_en": "",
+      "text": "Den Helden von Megado mit so einem\r\nBotengang zu betrauen …\r\nHerr <NPC 681> muss wirklich jemand sein."
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "――は！？\r\nこ、こ、これは覚者殿！\r\nお勤めご苦労様です！",
+      "source_en": "",
+      "text": "Was? W-Werter Erweckter!\r\nDanke für Euren Einsatz!"
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_jp",
+      "source_jp": "母ちゃんに教えてやらなきゃな――\r\n<NPC 681>様、俺が覚者さんに\r\n憧れてたの知ってて会わせてくれたのかな？",
+      "source_en": "",
+      "text": "Das muss ich Mutter erzählen!\r\nWusste Herr <NPC 681>, dass ich den Erweckten\r\nbewundere? Hat er das extra eingefädelt?"
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "――――\r\nうわ！\r\nまだいらっしゃったんですか！？",
+      "source_en": "",
+      "text": "…\r\nHuch! Ihr seid noch hier?"
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "おいおい、そいつが\r\nぶつかってきたんだ！",
+      "source_en": "",
+      "text": "He, der ist doch in mich reingelaufen!"
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "全く、憲兵ってのは王国兵と違って\r\n前を見て歩くこともできねえのか？",
+      "source_en": "",
+      "text": "Können die Leute von der Militärpolizei\r\nim Gegensatz zu den königlichen Soldaten\r\nnicht mal geradeaus gucken?"
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "あなたは――覚者様？\r\nちょうど良かった！",
+      "source_en": "",
+      "text": "Seid Ihr … der Erweckte?\r\nIhr kommt wie gerufen!"
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "実は今、市民と憲兵が揉めていて\r\n止めようにも止められなくて\r\n困っていたんです！",
+      "source_en": "",
+      "text": "Ein Bürger streitet sich mit\r\nder Militärpolizei. Ich weiß nicht,\r\nwie ich die beiden beruhigen soll!"
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "憲兵は侯爵様直属の私兵なので\r\nどのように対応したらいいか\r\n私一人では判断しかねていたのです――",
+      "source_en": "",
+      "text": "Die Militärpolizei untersteht allein\r\ndem Markgrafen. Ich kann schlecht\r\nauf eigene Faust entscheiden,\r\nwie ich mit ihr umgehen soll."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "覚者様、申し訳ありませんが\r\n私が応援を呼びに行っている間に\r\n乱闘にならないよう治めていてください！\r\nお願いします！",
+      "source_en": "",
+      "text": "Erweckter, könnt Ihr aufpassen,\r\ndass es hier keine Schlägerei gibt?\r\nIch hole Verstärkung. Bitte!"
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "盗賊風情が――\r\nあまり憲兵隊を舐めるなよ？\r\n俺が一つ命令しさえすれば、お前など\r\n一生牢獄暮らしなんだぞ！",
+      "source_en": "",
+      "text": "Du kleiner Dieb. Unterschätze\r\ndie Militärpolizei lieber nicht.\r\nEin Befehl von mir und du verbringst\r\nden Rest deines Lebens im Kerker!"
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "――あ？\r\nなんだ貴様は、見世物じゃないぞ！",
+      "source_en": "",
+      "text": "Was willst du denn? Hier gibt's nichts\r\nzu glotzen!"
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "コイツが先にぶつかってきたんスよ\r\nしかも謝りもしねえ――",
+      "source_en": "",
+      "text": "Der da hat mich zuerst angerempelt!\r\nUnd sich nicht mal entschuldigt."
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "おいコイツまさか――\r\n噂の\"レジスタンス\" とかいう\r\n奴なんじゃねえか！？",
+      "source_en": "",
+      "text": "He, ist das da vielleicht einer\r\nvon diesem Widerstand, von dem alle reden?"
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "覚者さん、あんた――\r\n面倒事に引き寄せられちまう体質か？",
+      "source_en": "",
+      "text": "Erweckter, zieht dich Ärger\r\neigentlich magisch an?"
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "この件にあんたは関係ないんだ\r\n早いとこ、立ち去った方がいいぜ\r\n下手するとあんたまで――\r\nこのイカれた憲兵どもに捕まっちまう",
+      "source_en": "",
+      "text": "Das hier hat nichts mit dir zu tun.\r\nDu solltest lieber verschwinden, sonst\r\nnehmen dich diese Irren auch noch fest."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "憲兵ってのは自分の裁量で\r\n一般人を逮捕できるのさ\r\nだがそうする基準は曖昧で悪質だ――\r\n王国兵も関わりたがらねぇ",
+      "source_en": "",
+      "text": "Die Militärpolizei darf Leute nach\r\neigenem Ermessen festnehmen. Was als\r\nGrund durchgeht, entscheidet sie selbst.\r\nDie königlichen Soldaten halten sich da raus."
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "装備や見た目は似ているが全く違うモンさ\r\nなんでこんな奴らを飼ってる侯爵が\r\nあれだけ敬われてるんだか――",
+      "source_en": "",
+      "text": "Die Uniformen sehen fast gleich aus,\r\naber die Leute sind ganz anders.\r\nWie kann der Markgraf so beliebt sein,\r\nwenn er sich solche Kerle hält?"
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "なんだ、貴様――",
+      "source_en": "",
+      "text": "Was willst du?"
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "まさか――そこの無礼な盗賊を\r\n庇うつもりじゃないだろうな\r\n一緒に執行妨害で連行されたいのか？",
+      "source_en": "",
+      "text": "Du willst doch wohl nicht diesen frechen\r\nDieb in Schutz nehmen?\r\nSollen wir dich wegen Behinderung\r\nder Amtsausübung gleich mitnehmen?"
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "<NPC 3259>を庇う",
+      "source_en": "Stick up for <NPC 3259>",
+      "text": "<NPC 3259> in Schutz nehmen"
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "そっとしておく",
+      "source_en": "Keep silent",
+      "text": "Sich heraushalten"
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "――あ！\r\nせ、先輩――覚者はやばいッス",
+      "source_en": "",
+      "text": "Ach! H-Hör mal, mit dem Erweckten\r\nsollten wir uns nicht anlegen."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "確か、侯爵の屋敷に\r\n直接出入りしてたような――\r\nこれが侯爵の耳に入ったらまずいッスよ",
+      "source_en": "",
+      "text": "Der geht doch beim Markgrafen ein und aus.\r\nWenn der davon erfährt, gibt's Ärger."
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "フン、臆病者め",
+      "source_en": "",
+      "text": "Pah, du Feigling."
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "ほう――いい度胸だな\r\n憲兵に楯突くとどうなるか教えてやる！",
+      "source_en": "",
+      "text": "Du hast Nerven. Ich zeig dir, was es heißt,\r\nsich mit der Militärpolizei anzulegen!"
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "あぁ、そんな――\r\n一歩遅かったか",
+      "source_en": "",
+      "text": "O nein. Ich komme zu spät."
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_jp",
+      "source_jp": "でも覚者様、あなたが治めて\r\nくださったんですね\r\n<NPC 3259>が無事で良かった――",
+      "source_en": "",
+      "text": "Aber Ihr habt den Streit geschlichtet!\r\nZum Glück ist <NPC 3259> heil davongekommen."
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "いやぁ、実は憲兵の横暴には\r\n辟易していたんですよね\r\n立場的にあんまり大きな声では\r\n言えないんですけど――",
+      "source_en": "",
+      "text": "Ich habe die Willkür der Militärpolizei\r\nehrlich gesagt gründlich satt.\r\nIn meiner Stellung kann ich das\r\nnur schlecht laut sagen."
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "そういえば、覚者様は\r\nなぜこんな場所に？",
+      "source_en": "",
+      "text": "Was führt Euch eigentlich hierher,\r\nErweckter?"
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "――え\r\n警備交代時間の変更？\r\nなんだ、そんなことだったんですね",
+      "source_en": "",
+      "text": "Wie bitte? Die Zeiten für den Wachwechsel\r\nändern sich? Ach, deshalb seid Ihr hier."
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "こんな騒動に巻き込んですみません――\r\n確かに承りました\r\nありがとうございます！",
+      "source_en": "",
+      "text": "Verzeiht, dass Ihr da hineingeraten seid.\r\nIch habe die neuen Zeiten zur Kenntnis\r\ngenommen. Vielen Dank!"
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "あんた、余計なことにばかり\r\n首を突っ込んでたら、いつか死ぬぜ？\r\n――でも、今回は助かった",
+      "source_en": "",
+      "text": "Wenn du dich dauernd in fremde Sachen\r\neinmischst, kostet dich das irgendwann\r\ndas Leben. Aber diesmal hast du mir geholfen."
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "俺はこう見えて\r\n結構義理堅い方なんだ\r\n次会った時には、借りを返すよ",
+      "source_en": "",
+      "text": "Ich seh vielleicht nicht so aus,\r\naber ich vergesse eine Gefälligkeit nicht.\r\nBeim nächsten Mal revanchier ich mich."
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "覚者様\r\nあなたが治めてくださったんですね\r\nさすがです――！",
+      "source_en": "",
+      "text": "Erweckter, Ihr habt den Streit geschlichtet!\r\nAuf Euch ist wirklich Verlass!"
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "憲兵は確かに疎まれてますけど\r\nあそこまで感じの悪い奴なんて珍しいんですよ\r\nあれじゃ、まるでゴロツキだ――！",
+      "source_en": "",
+      "text": "Die Militärpolizei ist bei uns unbeliebt,\r\naber so einer ist selbst dort selten.\r\nDer hat sich aufgeführt wie ein Raufbold!"
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "くそ――！\r\n覚えてろよ",
+      "source_en": "",
+      "text": "Verdammt! Das wirst du bereuen!"
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "せ、せんぱぁーい！",
+      "source_en": "",
+      "text": "W-Warte auf mich!"
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "ちょっと、何があったのぉ？\r\n騒がしいったらありゃしないわ",
+      "source_en": "",
+      "text": "Was ist denn hier los?\r\nSo ein Lärm!"
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "――ははぁ、また憲兵の奴らね？\r\n最近デカい顔しちゃって\r\n嫌～な感じなのよねぇ",
+      "source_en": "",
+      "text": "Ach, wieder die Militärpolizei?\r\nDie spielen sich in letzter Zeit so auf.\r\nDas geht mir auf die Nerven."
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "この間も、「髪が短すぎる」とか\r\n「首飾りが派手すぎる」とか――\r\n口うるさいのよね\r\n放っておいてよ、ってカンジ！",
+      "source_en": "",
+      "text": "Neulich hieß es, meine Haare seien zu kurz\r\nund meine Halskette zu auffällig.\r\nDie sollen mich endlich in Ruhe lassen!"
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "だいたい、侯爵様がちゃんと\r\n管理しないから――\r\n――アラやだ",
+      "source_en": "",
+      "text": "Und alles nur, weil der Herr Markgraf\r\nden Laden nicht im Griff hat …\r\nAch du je!"
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "今のは内緒にしてねぇ\r\n今度お店に来てくれた時に\r\nネイルケアでもサービスするから！",
+      "source_en": "",
+      "text": "Behalt das bitte für dich, ja?\r\nWenn du das nächste Mal vorbeischaust,\r\nmach ich dir kostenlos die Nägel!"
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "確かに憲兵のやり方は厳しく見えるが\r\nああいう態度になってしまうのも\r\n仕方ないんだ",
+      "source_en": "",
+      "text": "Die Militärpolizei wirkt vielleicht streng,\r\naber ihre Haltung ist verständlich."
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "またいつオークが攻めてくるとも\r\n分からないだろう？",
+      "source_en": "",
+      "text": "Wer weiß schon, wann die Orks\r\nwieder angreifen?"
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "だから、人間たちの団結を乱すような\r\n行いを戒める機関は必要なんだ\r\n少し過剰なようにも思えるが――",
+      "source_en": "",
+      "text": "Wir brauchen eine Truppe, die einschreitet,\r\nwenn jemand den Zusammenhalt gefährdet.\r\nVielleicht geht sie etwas zu weit …"
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_jp",
+      "source_jp": "きっと<NPC 681>様もそのような\r\nお考えで、憲兵に強い権限を\r\n与えているのだろう",
+      "source_en": "",
+      "text": "Herr <NPC 681> denkt bestimmt genauso.\r\nDarum hat er der Militärpolizei\r\nso viele Befugnisse eingeräumt."
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "なんです、一体なんなんです？\r\nジャンと憲兵さんが揉めてたとか？",
+      "source_en": "",
+      "text": "Was ist denn passiert?\r\nHat sich Jan mit der Militärpolizei gestritten?"
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "それならきっと憲兵さんのせいでしょう\r\nジャンはああ見えて\r\n結構優しいんですよ～\r\n自分から喧嘩を売るような人じゃないわ",
+      "source_en": "",
+      "text": "Dann hat bestimmt die Militärpolizei\r\nangefangen. Jan ist eigentlich ganz lieb,\r\nauch wenn man's ihm nicht ansieht.\r\nEr fängt doch keinen Streit an."
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "ああそうそう、わたしも一度\r\n憲兵に絡まれたことがあるんです\r\nちょっと捻り上げたら泣いて逃げていきましたけど",
+      "source_en": "",
+      "text": "Ach ja, mich hat auch mal einer\r\nvon denen angepöbelt. Ich hab ihm\r\nden Arm verdreht, da ist er heulend\r\ndavongelaufen."
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "王国兵はわれ関せず、って感じで\r\n頼りにならないし――\r\n自分の身は自分で守れってことですね～",
+      "source_en": "",
+      "text": "Die königlichen Soldaten tun,\r\nals ginge sie das nichts an.\r\nAuf die kann man sich nicht verlassen.\r\nDa muss man selber auf sich aufpassen."
+    },
+    {
+      "key": "",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "ふむ、そんなことが――\r\nまたしても覚者殿のおかげ\r\nという訳ですね",
+      "source_en": "",
+      "text": "Verstehe. Dann verdanken wir es\r\nwieder einmal Euch, dass die Sache\r\ngut ausgegangen ist."
+    },
+    {
+      "key": "",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "そのゴロツキまがいの憲兵は\r\nこちらで調査し、処罰いたします\r\n本当に――お手数おかけしましたな",
+      "source_en": "",
+      "text": "Ich gehe dem Verhalten dieses Raufbolds\r\nin Uniform nach und werde ihn bestrafen.\r\nVerzeiht, dass ich Euch damit bemüht habe."
+    },
+    {
+      "key": "",
+      "read_index": "82",
+      "tag_source": "source_en",
+      "source_jp": "いやはや、実は私が直々に管理している憲兵隊も\r\n志願者が日々増加しておりましてな\r\n一人一人の教育までは行き届いていないと\r\n言わざるを得ない状況なのです",
+      "source_en": "",
+      "text": "Bei der Militärpolizei unter meinem\r\npersönlichen Kommando melden sich täglich\r\nneue Freiwillige. Ich fürchte, bei der\r\nAusbildung kommen wir kaum noch hinterher."
+    },
+    {
+      "key": "",
+      "read_index": "83",
+      "tag_source": "source_en",
+      "source_jp": "市民を団結させ、悪の芽を未然に\r\n摘み取ることが憲兵隊の存在意義――\r\nそれを理解しないまま志願する者が\r\nいるのは残念なことです",
+      "source_en": "",
+      "text": "Ihre Aufgabe ist es, die Bürger zu einen\r\nund Unheil im Keim zu ersticken.\r\nBedauerlich, dass manche Freiwillige\r\ndas offenbar nicht begreifen."
+    },
+    {
+      "key": "",
+      "read_index": "84",
+      "tag_source": "source_en",
+      "source_jp": "話が長くなりましたな\r\nお帰りでしたら、お送りいたしますぞ",
+      "source_en": "",
+      "text": "Nun habe ich Euch lange aufgehalten.\r\nWenn Ihr gehen möchtet, lasse ich\r\nEuch zurückbringen."
+    },
+    {
+      "key": "",
+      "read_index": "85",
+      "tag_source": "source_en",
+      "source_jp": "――――――",
+      "source_en": "",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "86",
+      "tag_source": "source_en",
+      "source_jp": "エニス、エニス！\r\nお客人がお帰りだ！\r\n――送迎の用意を！！",
+      "source_en": "",
+      "text": "Ennis! Ennis! Unser Gast möchte aufbrechen!\r\nBereite alles für seine Rückkehr vor!"
+    },
+    {
+      "key": "",
+      "read_index": "87",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "88",
+      "tag_source": "source_en",
+      "source_jp": "――――\r\n――ふむ",
+      "source_en": "",
+      "text": "…\r\nHm."
+    },
+    {
+      "key": "",
+      "read_index": "89",
+      "tag_source": "source_en",
+      "source_jp": "あくまで憲兵隊の存在は\r\n市民のためと言い張るつもりか――\r\nクソ、偽善者め！",
+      "source_en": "",
+      "text": "Er will uns immer noch weismachen,\r\ndie Militärpolizei sei für die Bürger da?\r\nVerdammter Heuchler!"
+    },
+    {
+      "key": "",
+      "read_index": "90",
+      "tag_source": "source_jp",
+      "source_jp": "しかし、その話を聞いた感じだと\r\nジャンとかいう奴を始め――\r\n<NPC 681>どもに反発心を抱く者は\r\n多そうだな",
+      "source_en": "",
+      "text": "Wenn ich dich richtig verstehe,\r\nsind Leute wie dieser Jan längst\r\nnicht die Einzigen, die genug von\r\n<NPC 681> und seinen Leuten haben."
+    },
+    {
+      "key": "",
+      "read_index": "91",
+      "tag_source": "source_jp",
+      "source_jp": "真昼間の勧誘はさすがに危険だが――\r\n<COL ff2600>夜の《諜報活動》中、仲間になりそうな者を\r\n見つけたら迷わず勧誘してくれ</COL>",
+      "source_en": "",
+      "text": "Bei Tag wäre es zu gefährlich.\r\n<COL ff2600>Wenn du nachts beim Spähauftrag\r\njemanden findest, der zu uns passen\r\nkönnte, sprich ihn gleich darauf an.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "92",
+      "tag_source": "source_en",
+      "source_jp": "彼らは街で情報収集や\r\n諜報の手助けをしてくれるはずだ",
+      "source_en": "",
+      "text": "Solche Leute können uns in der Stadt helfen,\r\nInformationen zu sammeln und zu spionieren."
+    },
+    {
+      "key": "",
+      "read_index": "93",
+      "tag_source": "source_jp",
+      "source_jp": "引き続き、<NPC 681>の元で\r\n情報を集め続けてくれ\r\n――レジスタンスのことは口外するなよ",
+      "source_en": "",
+      "text": "Sammle weiter Informationen bei <NPC 681>.\r\nUnd denk dran. Kein Wort\r\nüber den Widerstand."
+    }
+  ]
+}

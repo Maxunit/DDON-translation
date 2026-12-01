@@ -16,7 +16,7 @@
       "read_index": "20",
       "source_jp": "チェックを付けていない報酬は売却されます\r\n(未選択の選択報酬は破棄されます)\r\nよろしいですか？\r\n売却合計額：<VAL G>",
       "source_en": "Random Rewards that were not checked\r\nwill be sold.\r\n(Select Rewards not checked will be lost.)\r\nAre you sure?\r\nTotal Sale: <VAL G>",
-      "text": "Ungewählte Zufallsbelohnungen werden verkauft.\r\nUngewählte Auswahlbelohnungen verfallen.\r\nFortfahren? Erlös: <VAL G>"
+      "text": "Nicht markierte Belohnungen werden verkauft.\r\nNicht gewählte Auswahlbelohnungen verfallen.\r\nFortfahren? Erlös: <VAL G>"
     },
     {
       "key": "REWARD_MSG_YES",
@@ -30,14 +30,14 @@
       "read_index": "28",
       "source_jp": "選択報酬が選ばれていないため\r\n「全て受け取り」ができません",
       "source_en": "Some Select Rewards were not checked.\r\nNot all items will be received.",
-      "text": "Deine Auswahl ist noch nicht vollständig.\r\nDu erhältst nur die gewählten Belohnungen."
+      "text": "Auswahlbelohnung noch nicht gewählt.\r\nAlles auf einmal anzunehmen ist nicht möglich."
     },
     {
       "key": "REWARD_MSG_STOP_ITEMOVER",
       "read_index": "29",
       "source_jp": "保管ボックスが入りきらないため\r\n「全て受け取り」ができません",
       "source_en": "The storage box is full.\r\nNot all items will be received.",
-      "text": "Die Lagerkiste ist voll.\r\nDu erhältst nur die Gegenstände, die hineinpassen."
+      "text": "Nicht genug Platz in der Lagerkiste.\r\nAlles auf einmal anzunehmen ist nicht möglich."
     },
     {
       "key": "REWARD_MSG_KIND_RANKING",
@@ -58,7 +58,7 @@
       "read_index": "33",
       "source_jp": "チェックを付けていない報酬は売却されます\r\n(未選択の選択報酬は破棄されます)\r\nよろしいですか？\r\n売却合計額：<VAL GOLD>",
       "source_en": "Random Rewards that were not checked\r\nwill be sold.\r\n(Select Rewards not checked will be lost.)\r\nAre you sure?\r\nTotal Sale: <VAL GOLD>",
-      "text": "Ungewählte Zufallsbelohnungen werden verkauft.\r\nUngewählte Auswahlbelohnungen verfallen.\r\nFortfahren? Erlös: <VAL GOLD>"
+      "text": "Nicht markierte Belohnungen werden verkauft.\r\nNicht gewählte Auswahlbelohnungen verfallen.\r\nFortfahren? Erlös: <VAL GOLD>"
     },
     {
       "key": "REWARD_MSG_KIND_SUPPORT",

@@ -1,0 +1,1558 @@
+{
+  "gmd_path": "ui\\00_message\\quest\\q10310101.gmd",
+  "arc_path": "\\quest\\q10310101.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "やぁ、キミか！\r\nこの間の潜入任務のときは助かったよ",
+      "source_en": "",
+      "text": "Ah, da bist du ja!\r\nBei der Erkundung neulich warst du mir\r\neine große Hilfe."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "敵戦力の現状も目の当たりにしたし\r\n《第一防衛区画》の攻略を進めないとね",
+      "source_en": "",
+      "text": "Jetzt wissen wir, wie stark der Feind ist.\r\nZeit, den Ersten Verteidigungsbezirk\r\nStück für Stück zurückzuerobern."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "もちろん！\r\n今回もキミの席は空けてあるから\r\n心配は無用さ！",
+      "source_en": "",
+      "text": "Na klar! Ich hab wieder einen Platz\r\nfür dich freigehalten. Keine Sorge!"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "受注キャンセル時会話（仮）",
+      "source_en": "",
+      "text": "Dialog bei abgebrochener Questannahme\r\n(vorläufig)"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "ようし、まだまだやることはたくさんあるが\r\nまずは奴らの戦力を削ることが先決だ",
+      "source_en": "",
+      "text": "Wir haben noch viel zu tun.\r\nZuerst müssen wir den Feind schwächen."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "潜入の準備はできている\r\n戦いの方は――まだちょっと遠慮したいけどね",
+      "source_en": "",
+      "text": "Zum Einschleichen bin ich bereit.\r\nMit dem Kämpfen würd ich noch warten."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "さて、今回はどうするかな――",
+      "source_en": "",
+      "text": "Was nehmen wir uns diesmal vor?"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "《兵舎》を攻略する",
+      "source_en": "Capture \"Barracks\"",
+      "text": "Kaserne einnehmen"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "《集会場》を攻略する",
+      "source_en": "Capture \"Assembly Hall\"",
+      "text": "Versammlungshalle einnehmen"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "準備に戻る",
+      "source_en": "Return to preparation",
+      "text": "Zur Vorbereitung zurück"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "《兵舎》は敵の寝床のようだね\r\n兵隊にとって\"睡眠\"は重要だ",
+      "source_en": "",
+      "text": "In der Kaserne schläft der Feind.\r\nUnd Schlaf ist für Soldaten wichtig."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "どんなに屈強なオークと言えど――\r\n快適な睡眠なくして\r\n最大限の力は発揮できないだろう",
+      "source_en": "",
+      "text": "Selbst der stärkste Ork bringt\r\nohne erholsamen Schlaf\r\nkeine volle Leistung."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "作戦のポイントはそこにある\r\nさぁ、行こう！",
+      "source_en": "",
+      "text": "Genau da setzt mein Plan an.\r\nLos geht's!"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "《集会場》は敵が多く集まる場所だ\r\n危険ではあるが、戦力を一気に削るチャンスが\r\nどこかにあるはずだ",
+      "source_en": "",
+      "text": "In der Versammlungshalle kommen viele\r\nFeinde zusammen. Das ist gefährlich,\r\naber dort können wir ihnen vielleicht\r\nauf einen Schlag viel Schaden zufügen."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "潜入し、その糸口を探す\r\nさぁ、行こう！",
+      "source_en": "",
+      "text": "Wir schleichen uns rein und suchen\r\nnach einer Gelegenheit. Los geht's!"
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "この潜入任務では、ボクとキミの二人だけだ\r\n他に頼れる者はいない\r\nしっかり準備してきてくれよ",
+      "source_en": "",
+      "text": "Bei diesem Einsatz sind nur wir zwei\r\nunterwegs. Auf andere können wir\r\nuns nicht verlassen. Bereite dich gut vor!"
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "よし――敵の気配はない\r\n今のうちに、すばやく行動に移ろう",
+      "source_en": "",
+      "text": "Gut, kein Feind zu sehen.\r\nBringen wir's schnell hinter uns."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "ここにある３つのテントそれぞれに\r\nボクが\"ちょっとした細工\"を施す",
+      "source_en": "",
+      "text": "Ich werde an jedem der drei Zelte\r\neine kleine Änderung vornehmen."
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "平たく言えば――\r\n\"寝心地を悪くしてオークくんの睡眠を妨害する\"\r\nという、とてもシンプルな作戦さ",
+      "source_en": "",
+      "text": "Kurz gesagt: Wir machen den Orks\r\ndas Bett so unbequem, dass sie\r\nkein Auge zutun. Einfach, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "兵士にとって、睡眠不足は大敵だからね\r\n地味だけど、確実に戦力を削れること間違いなし！\r\nというわけさ",
+      "source_en": "",
+      "text": "Für Soldaten ist Schlafmangel\r\nder schlimmste Feind. Das klingt\r\nunspektakulär, aber es schwächt sie\r\nganz bestimmt!"
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "テントの細工はボクが担当する\r\n昨晩「どうすれば寝心地が悪くなるか」を考えるのが\r\nあまりに楽しくて、ちょっと寝不足気味だけどね",
+      "source_en": "",
+      "text": "Ich kümmere mich um die Zelte.\r\nIch hab mir gestern so gern ausgemalt,\r\nwie ich den Orks den Schlaf raube,\r\ndass ich selbst kaum geschlafen hab."
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "そうそう、重要なことを言い忘れていた\r\nボクは１つのことに集中してると\r\n周りのことはまったく見えなくてね",
+      "source_en": "",
+      "text": "Ach ja, etwas Wichtiges noch.\r\nWenn ich mich auf etwas konzentriere,\r\nkrieg ich um mich herum nichts mehr mit."
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "キミは、敵が来たらボクの所へ来て知らせて欲しい\r\n近づいて話しかけてくれれば、テントの中に隠れるよ",
+      "source_en": "",
+      "text": "Wenn Feinde kommen, sag mir Bescheid.\r\nKomm zu mir und sprich mich an.\r\nDann versteck ich mich im Zelt."
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "隠れている間は当然細工はできない\r\n安全を確認したら、またボクにタッチしてくれ\r\nテントの外に出て、細工を再開するのでね",
+      "source_en": "",
+      "text": "Im Versteck kann ich nicht arbeiten.\r\nWenn die Luft rein ist, sprich mich wieder\r\nan. Dann komm ich raus und mach weiter."
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "それと、もう一つ頼みたいことがあるんだ\r\n向こうで話そう",
+      "source_en": "",
+      "text": "Ich hätte noch eine Bitte.\r\nKomm mal mit da rüber."
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "テントの細工はボクに任せてくれ\r\n《生乾きの布》を探すのは、キミに任せるとしよう",
+      "source_en": "",
+      "text": "Überlass mir das Zelt.\r\nDu kannst nach feuchtem Stoff suchen."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "よしよし、いいかい？\r\n昨晩いろいろと考えていたのだが――",
+      "source_en": "",
+      "text": "Also, pass auf. Ich hab mir gestern Abend\r\nein paar Gedanken gemacht …"
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "《生乾きの布》――\r\nこいつに可能性を感じるんだよね\r\nボクの中で\"使い方\"のイメージはすでにある",
+      "source_en": "",
+      "text": "Feuchter Stoff … Daraus lässt sich\r\nwas machen! Ich weiß schon genau,\r\nwofür ich ihn verwenden kann."
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "とにかく、近くにある\"布\"を探して\r\n使えそうなものがあれば持って来て欲しい",
+      "source_en": "",
+      "text": "Such hier in der Nähe nach Stoff.\r\nWenn du etwas Brauchbares findest,\r\nbring es mir."
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "オークくんが巡回してることもあるだろうから\r\n見つからないように気をつけてくれ",
+      "source_en": "",
+      "text": "Hier patrouillieren bestimmt Orks.\r\nLass dich nicht erwischen."
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "もちろん、ボクのことも気にかけてくれよ！\r\nどちらかが見つかっても、戦闘は避けられないからね",
+      "source_en": "",
+      "text": "Und pass auch auf mich auf!\r\nWenn einer von uns entdeckt wird,\r\nmüssen wir wohl oder übel kämpfen."
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "それじゃあ、作戦開始だ！",
+      "source_en": "",
+      "text": "Dann los!"
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "よし、小さいテントはこんなもんかな！\r\nキミが持って来た\"アレ\"がいい仕事をしたよ\r\nまぁ、詳しくは聞かない方がいいだろうね！",
+      "source_en": "",
+      "text": "Gut, das kleine Zelt wäre fertig!\r\nDas Zeug, das du mir gebracht hast,\r\nhat gute Dienste getan.\r\nFrag mich lieber nicht, wie genau."
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "さて、今のところ敵の姿はないようだが――",
+      "source_en": "",
+      "text": "Bis jetzt ist kein Feind zu sehen …"
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "《兵舎》に残って作戦を続ける",
+      "source_en": "Remain in \"Barracks\" and continue the tactics",
+      "text": "In der Kaserne weitermachen"
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "《第一の門》を攻略する",
+      "source_en": "Capture \"First Gate\"",
+      "text": "Erstes Tor einnehmen"
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "撤退して成果を確認する",
+      "source_en": "Withdraw and review results",
+      "text": "Zurückziehen und Ergebnis prüfen"
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "そうだね、もう少しだけ粘ろう！\r\n次は――あの中くらいのテントにしよう",
+      "source_en": "",
+      "text": "Ja, bleiben wir noch ein bisschen.\r\nJetzt ist das mittlere Zelt dran."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "要領は先ほどと同じだ\r\nどれどれ、まずは\"寝床チェック\"を――",
+      "source_en": "",
+      "text": "Genau wie vorhin.\r\nSchauen wir uns erst mal das Bett an …"
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "ちょうどボクも、同じことを考えていたところさ！\r\nこれまでの作戦の成果で十分弱体化されていれば\r\n少数の戦力でも勝てる見込みはある",
+      "source_en": "",
+      "text": "Daran hab ich auch schon gedacht!\r\nWenn wir den Feind genug geschwächt haben,\r\nkönnen wir auch zu zweit gewinnen."
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "さ、気を引き締めて行こう！",
+      "source_en": "",
+      "text": "Also, Augen auf und los!"
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "そうだね、確かに無理は禁物だ\r\nこの作戦は少しずつの積み重ねが重要だからね\r\n今回はこれで引き上げるとしよう",
+      "source_en": "",
+      "text": "Stimmt. Übertreiben bringt nichts.\r\nBei dem Plan zählt jeder kleine Erfolg.\r\nFür diesmal ziehen wir uns zurück."
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "テントの細工はボクに任せてくれ\r\n今必要なのは《オオワラカミツキ》だ\r\n\"わら\"の中を探すといい",
+      "source_en": "",
+      "text": "Überlass mir das Zelt.\r\nJetzt brauche ich einen Großen Strohbeißer.\r\nSuch im Stroh danach."
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "よしよし、いいかい？\r\nこれはさっき\"わら\"に突っ込んでいて\r\n思いついたんだけど――",
+      "source_en": "",
+      "text": "Pass auf. Ich war eben ganz im Stroh\r\nverschwunden, und da kam mir eine Idee …"
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "《オオワラカミツキ》――\r\nこいつが効果的だと思うんだよね\r\n\"使い方\"のイメージがどんどん膨らんでいる",
+      "source_en": "",
+      "text": "Der Große Strohbeißer könnte\r\nuns gute Dienste leisten. Mir fallen\r\nimmer mehr Verwendungsmöglichkeiten ein."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "え！知らないのかい？！\r\n《オオワラカミツキ》を！\r\nここアッカーシェランじゃおなじみのヤツさ",
+      "source_en": "",
+      "text": "Wie, du kennst den Großen Strohbeißer\r\nnicht?! Hier in Acre Selund kennt\r\nihn doch jeder!"
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "そうだな――\r\nそいつは\"わら\"の中でよく見かけるが\r\n良く似た種がいるから注意が必要だ",
+      "source_en": "",
+      "text": "Man findet ihn oft im Stroh.\r\nAber pass auf, es gibt ein paar Arten,\r\ndie ihm zum Verwechseln ähnlich sehen."
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "《ワラカミツキモドキ》",
+      "source_en": "",
+      "text": "Strohbeißer-Nachahmer"
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "《ワラカミツキモドキ》\r\n《ニセワラカミツキ》",
+      "source_en": "",
+      "text": "Strohbeißer-Nachahmer\r\nFalscher Strohbeißer"
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "《ワラカミツキモドキ》\r\n《ニセワラカミツキ》\r\n《ワラカミツキダマシ》",
+      "source_en": "",
+      "text": "Strohbeißer-Nachahmer\r\nFalscher Strohbeißer\r\nTrugstrohbeißer"
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "こいつらではダメだ\r\nなんていうか――\r\nその時の\"インパクト\"が今ひとつでね！",
+      "source_en": "",
+      "text": "Mit denen kann ich nichts anfangen.\r\nBeim Anblick haut's einen nun mal\r\nnicht so richtig vom Hocker!"
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "必要なのは本家本元の\r\n《オオワラカミツキ》さ！\r\n大丈夫、実際見れば一発でわかるよ",
+      "source_en": "",
+      "text": "Wir brauchen das Original.\r\nDen Großen Strohbeißer! Keine Sorge,\r\ndu erkennst ihn sofort, wenn du ihn siehst."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "もちろん、ボクのことも気にかけてくれよ！\r\nどちらかが見つかっても、戦闘は避けられないからね",
+      "source_en": "",
+      "text": "Und pass auch auf mich auf!\r\nWenn einer von uns entdeckt wird,\r\nmüssen wir wohl oder übel kämpfen."
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "それじゃあ、作戦開始だ！",
+      "source_en": "",
+      "text": "Dann los!"
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "よし、中くらいのテントはこんなもんかな！\r\nキミが持って来た\"アレ\"がね――\r\nいやいや、この話は後にしよう",
+      "source_en": "",
+      "text": "Gut, das mittlere Zelt wäre fertig!\r\nDas Ding, das du mir gebracht hast …\r\nAch, das erzähl ich dir später."
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "さて、今のところ敵の姿はないようだが――",
+      "source_en": "",
+      "text": "Bis jetzt ist kein Feind zu sehen …"
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "《兵舎》に残って作戦を続ける",
+      "source_en": "Remain in \"Barracks\" and continue the tactics",
+      "text": "In der Kaserne weitermachen"
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "《第一の門》を攻略する",
+      "source_en": "Capture \"First Gate\"",
+      "text": "Erstes Tor einnehmen"
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "撤退して成果を確認する",
+      "source_en": "Withdraw and review results",
+      "text": "Zurückziehen und Ergebnis prüfen"
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "そうだね、もう少しだけ粘ろう！\r\n最後は――いよいよあの一番大きなテントだ",
+      "source_en": "",
+      "text": "Ja, bleiben wir noch ein bisschen.\r\nJetzt ist das größte Zelt dran."
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "要領は先ほどと同じだ\r\nどれどれ、まずは\"寝床チェック\"を――",
+      "source_en": "",
+      "text": "Genau wie vorhin.\r\nSchauen wir uns erst mal das Bett an …"
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "ちょうどボクも、同じことを考えていたところさ！\r\nこれまでの作戦の成果で十分弱体化されていれば\r\n少数の戦力でも勝てる見込みはある",
+      "source_en": "",
+      "text": "Daran hab ich auch schon gedacht!\r\nWenn wir den Feind genug geschwächt haben,\r\nkönnen wir auch zu zweit gewinnen."
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "さ、気を引き締めて行こう！",
+      "source_en": "",
+      "text": "Also, Augen auf und los!"
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "そうだね、確かに無理は禁物だ\r\nこの作戦は少しずつの積み重ねが重要だからね\r\n今回はこれで引き上げるとしよう",
+      "source_en": "",
+      "text": "Stimmt. Übertreiben bringt nichts.\r\nBei dem Plan zählt jeder kleine Erfolg.\r\nFür diesmal ziehen wir uns zurück."
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "テントの細工はもちろんボクがやる\r\n《熟成爆弾カボチャ》、こいつを探して来てくれ",
+      "source_en": "",
+      "text": "Das Zelt übernehm natürlich ich.\r\nSuch nach einem gereiften Bombenkürbis."
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "よしよし、いいかい？\r\nこれは試してみる価値はあると思うんだが――",
+      "source_en": "",
+      "text": "Pass auf. Das hier ist einen Versuch wert …"
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "《熟成爆弾カボチャ》――\r\nこいつの存在は無視できないね！\r\nたまに自分の想像力が恐ろしくなるくらいさ",
+      "source_en": "",
+      "text": "Einen gereiften Bombenkürbis darf man\r\nnicht unterschätzen! Manchmal macht\r\nmir meine eigene Fantasie Angst."
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "え？　さすがにこんなとこに\r\nそんなものあるわけないって？",
+      "source_en": "",
+      "text": "Wie bitte? Du glaubst, so etwas\r\nfindet man hier nicht?"
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "実はね――\r\n作戦の一環として何日か前に\r\nいくつか展望城から投げ込んでおいたのさ！",
+      "source_en": "",
+      "text": "Tja, vor ein paar Tagen hab ich schon\r\nein paar von der Burg hier rübergeworfen.\r\nWar alles Teil des Plans!"
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "ボクが扉越しにこの耳で集めた情報から\r\nやつらは\"カボチャが嫌い\"と踏んでいてね\r\nこの日のために準備をしておいた",
+      "source_en": "",
+      "text": "Was ich an der Tür mitgehört hab,\r\nhat mich auf eine Idee gebracht. Ich glaube,\r\ndie Orks hassen Kürbisse. Deshalb hab ich\r\nfür heute vorgesorgt."
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "おそらくだけど――\r\nこの辺りに落ちたはずだからさ\r\n探して来ておくれよ！",
+      "source_en": "",
+      "text": "Ein paar müsste es hier in die Gegend\r\nverschlagen haben. Such doch mal danach!"
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "いつも通り、オークの巡回には注意してくれ\r\nそれじゃあ、作戦開始だ！",
+      "source_en": "",
+      "text": "Pass wie immer auf die Orkpatrouillen\r\nauf. Und los!"
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "よしよし！　万事、うまくいったぞ！\r\nすべてのテントへの細工が完了さ！\r\nこれでまた、奴らの戦力は弱体化される",
+      "source_en": "",
+      "text": "Sehr gut, hat alles geklappt!\r\nAlle Zelte sind präpariert.\r\nDas wird die Orks weiter schwächen."
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "そろそろ城へ帰還する頃合いだが\r\nさて、どうしたものか――",
+      "source_en": "",
+      "text": "Zeit, zur Burg zurückzukehren.\r\nOder hast du noch was vor?"
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "帰還して成果を確認する",
+      "source_en": "Return and review results",
+      "text": "Zurückkehren und Ergebnis prüfen"
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "《第一の門》を攻略する",
+      "source_en": "Capture \"First Gate\"",
+      "text": "Erstes Tor einnehmen"
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "今回は十分な成果を出せたし\r\nこの作戦は少しずつの積み重ねが重要だからね\r\nさぁ、城へ戻ろう！",
+      "source_en": "",
+      "text": "Wir haben genug erreicht. Bei dem Plan\r\nzählt jeder kleine Erfolg.\r\nKehren wir zur Burg zurück!"
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "ちょうどボクも、同じことを考えていたところさ！\r\nこれまでの作戦の成果で十分弱体化されていれば\r\n少数の戦力でも勝てる見込みはある",
+      "source_en": "",
+      "text": "Daran hab ich auch schon gedacht!\r\nWenn wir den Feind genug geschwächt haben,\r\nkönnen wir auch zu zweit gewinnen."
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "さ、気を引き締めて行こう！",
+      "source_en": "",
+      "text": "Also, Augen auf und los!"
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "今回の《兵舎》の攻略はこれで完了だ\r\n少しずつではあるが、敵の戦力も弱体化してきている\r\nこの調子でよろしく頼むよ！",
+      "source_en": "",
+      "text": "Die Kaserne hätten wir fürs Erste.\r\nDie Feinde werden nach und nach schwächer.\r\nMachen wir weiter so!"
+    },
+    {
+      "key": "",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "《集会所》は、この《第一防衛区画》の中で\r\n最も防備が手厚い",
+      "source_en": "",
+      "text": "Die Versammlungshalle ist am besten\r\nbewacht. Zumindest hier im Ersten\r\nVerteidigungsbezirk."
+    },
+    {
+      "key": "",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "だからこそ、ここを攻略することは\r\n大きな意味がある",
+      "source_en": "",
+      "text": "Deshalb ist es so wichtig,\r\ndass wir sie einnehmen."
+    },
+    {
+      "key": "",
+      "read_index": "82",
+      "tag_source": "source_en",
+      "source_jp": "もちろん正面突破は不可能だから\r\n潜入しながら何か作戦を立てるしかないな",
+      "source_en": "",
+      "text": "Frontal kommen wir nicht durch.\r\nWir schleichen uns rein und sehen dann,\r\nwas sich machen lässt."
+    },
+    {
+      "key": "",
+      "read_index": "83",
+      "tag_source": "source_en",
+      "source_jp": "櫓に見張りのオークもいるし\r\nここは固まって動くと却って目立ってしまう",
+      "source_en": "",
+      "text": "Auf dem Turm steht eine Orkwache.\r\nWenn wir zusammenbleiben,\r\nfallen wir nur umso mehr auf."
+    },
+    {
+      "key": "",
+      "read_index": "84",
+      "tag_source": "source_en",
+      "source_jp": "キミは自分のタイミングで潜入してくれ\r\nボクは、ボクなりの方法で潜入を試みる",
+      "source_en": "",
+      "text": "Schleich dich rein, wenn die Zeit\r\ngünstig ist. Ich versuch's auf meine Weise."
+    },
+    {
+      "key": "",
+      "read_index": "85",
+      "tag_source": "source_en",
+      "source_jp": "この奥に同志らしき姿があるが、見えるかい？\r\n彼の身形、解放軍の兵士だ\r\nなんとか接触できればいいのだが――",
+      "source_en": "",
+      "text": "Siehst du den da hinten?\r\nSeiner Kleidung nach ist er ein Soldat\r\nder Befreiungsarmee. Wir müssten nur\r\nirgendwie an ihn rankommen …"
+    },
+    {
+      "key": "",
+      "read_index": "86",
+      "tag_source": "source_en",
+      "source_jp": "キミは自分のタイミングで潜入してくれ\r\nボクは、ボクなりの方法で潜入を試みる",
+      "source_en": "",
+      "text": "Schleich dich rein, wenn die Zeit\r\ngünstig ist. Ich versuch's auf meine Weise."
+    },
+    {
+      "key": "",
+      "read_index": "87",
+      "tag_source": "source_en",
+      "source_jp": "この奥に同志らしき姿があるが、見えるかい？\r\n彼の身形、解放軍の兵士だ\r\nなんとか接触できればいいのだが――",
+      "source_en": "",
+      "text": "Siehst du den da hinten?\r\nSeiner Kleidung nach ist er ein Soldat\r\nder Befreiungsarmee. Wir müssten nur\r\nirgendwie an ihn rankommen …"
+    },
+    {
+      "key": "",
+      "read_index": "88",
+      "tag_source": "source_en",
+      "source_jp": "早く探ってきてくれよ（仮）",
+      "source_en": "",
+      "text": "Schau schnell nach! (vorläufig)"
+    },
+    {
+      "key": "",
+      "read_index": "89",
+      "tag_source": "source_en",
+      "source_jp": "ここには誰もいないよ！\r\n他の\"わら\"をあたってくれたまえ！",
+      "source_en": "",
+      "text": "Hier ist keiner!\r\nSuch in einem anderen Strohhaufen!"
+    },
+    {
+      "key": "",
+      "read_index": "90",
+      "tag_source": "source_en",
+      "source_jp": "――え、なんだキミか？\r\n脅かさないでくれよ",
+      "source_en": "",
+      "text": "Ach, du bist's!\r\nJag mir doch keinen Schreck ein."
+    },
+    {
+      "key": "",
+      "read_index": "91",
+      "tag_source": "source_en",
+      "source_jp": "見ての通り、身を隠してるわけだが\r\n\"存在感\"までは隠しきれなかったようだね",
+      "source_en": "",
+      "text": "Wie du siehst, verstecke ich mich.\r\nMeine Ausstrahlung lässt sich wohl\r\nnur schwer verbergen."
+    },
+    {
+      "key": "",
+      "read_index": "92",
+      "tag_source": "source_en",
+      "source_jp": "なんだって、火薬庫を見つけた？\r\nふむふむなるほど――",
+      "source_en": "",
+      "text": "Du hast ein Pulverlager gefunden?\r\nHm, interessant …"
+    },
+    {
+      "key": "",
+      "read_index": "93",
+      "tag_source": "source_en",
+      "source_jp": "そいつは確かに使えそうだが\r\n見張りがいて近づけない――か",
+      "source_en": "",
+      "text": "Das könnten wir brauchen.\r\nDie Wache lässt uns aber nicht ran,\r\nsagst du?"
+    },
+    {
+      "key": "",
+      "read_index": "94",
+      "tag_source": "source_en",
+      "source_jp": "その見張りを何とかする方法があればいいが\r\nとにかく今は、もう少し辺りを調べてみよう",
+      "source_en": "",
+      "text": "Vielleicht können wir sie ablenken.\r\nSehen wir uns erst noch etwas\r\nin der Gegend um."
+    },
+    {
+      "key": "",
+      "read_index": "95",
+      "tag_source": "source_en",
+      "source_jp": "あ、あんたは――\r\nこんなオークだらけの場所にいったいどうやって",
+      "source_en": "",
+      "text": "W-wer bist du …?\r\nWie bist du an all den Orks\r\nvorbeigekommen?"
+    },
+    {
+      "key": "",
+      "read_index": "96",
+      "tag_source": "source_en",
+      "source_jp": "なんだって！\r\nソネル様とここを奪還しに来た？！",
+      "source_en": "",
+      "text": "Was? Du und Sonel wollt\r\ndiesen Ort zurückerobern?!"
+    },
+    {
+      "key": "",
+      "read_index": "97",
+      "tag_source": "source_en",
+      "source_jp": "そうだったのか――\r\n俺はエルマー、解放軍の兵士だ\r\n展望城脱出の際に捕まってしまったんだ",
+      "source_en": "",
+      "text": "Verstehe. Ich bin Elmer, Soldat\r\nder Befreiungsarmee. Sie haben mich\r\nauf der Flucht aus Burg Weitblick erwischt."
+    },
+    {
+      "key": "",
+      "read_index": "98",
+      "tag_source": "source_en",
+      "source_jp": "情けない話だが――\r\n今は、敵の武具の整備をさせられている\r\n他にも捕虜がいて、俺だけここに連れて来られた",
+      "source_en": "",
+      "text": "Es ist eine Schande. Ich muss die Waffen\r\nund Rüstungen der Orks in Schuss halten.\r\nEs gibt noch andere Gefangene,\r\naber nur mich haben sie hergebracht."
+    },
+    {
+      "key": "",
+      "read_index": "99",
+      "tag_source": "source_en",
+      "source_jp": "人質を取られて、こうする他なかったんだ\r\n俺がいなくなったと知られれば\r\n今度は彼らの命が危険に去らされてしまう",
+      "source_en": "",
+      "text": "Sie haben Geiseln genommen.\r\nMir blieb nichts anderes übrig.\r\nWenn ich verschwinde und sie's merken,\r\nbringen sie die anderen um."
+    },
+    {
+      "key": "",
+      "read_index": "100",
+      "tag_source": "source_en",
+      "source_jp": "俺だけ逃げるわけにはいかない\r\nしかし、今の俺にできることがあるなら\r\nなんでも協力するんだが――",
+      "source_en": "",
+      "text": "Ich kann nicht einfach allein fliehen.\r\nAber wenn ich irgendwas für euch\r\ntun kann, sagt mir Bescheid."
+    },
+    {
+      "key": "",
+      "read_index": "101",
+      "tag_source": "source_en",
+      "source_jp": "ああ、あんたか\r\n気持ちはありがたいが――",
+      "source_en": "",
+      "text": "Ah, du bist's.\r\nIch find's gut, dass du helfen willst …"
+    },
+    {
+      "key": "",
+      "read_index": "102",
+      "tag_source": "source_en",
+      "source_jp": "俺だけ逃げるわけにはいかない\r\nしかし、今の俺にできることがあるなら\r\nなんでも協力するんだが――",
+      "source_en": "",
+      "text": "Ich kann nicht einfach allein fliehen.\r\nAber wenn ich irgendwas für euch\r\ntun kann, sagt mir Bescheid."
+    },
+    {
+      "key": "",
+      "read_index": "103",
+      "tag_source": "source_en",
+      "source_jp": "あんたは――\r\n助けに来てくれたのはありがたいが\r\n俺はここを動くことはできないんだ",
+      "source_en": "",
+      "text": "Du schon wieder …\r\nDanke, dass du gekommen bist.\r\nAber ich kann hier nicht weg."
+    },
+    {
+      "key": "",
+      "read_index": "104",
+      "tag_source": "source_en",
+      "source_jp": "解放軍の兵士として\r\n敵の武具を整備させられるのは屈辱だが\r\n人質を取られていては逆らえない",
+      "source_en": "",
+      "text": "Für einen Soldaten der Befreiungsarmee\r\nist es erniedrigend, die Waffen der Orks\r\nzu pflegen. Aber sie haben Geiseln.\r\nIch kann mich ihnen nicht widersetzen."
+    },
+    {
+      "key": "",
+      "read_index": "105",
+      "tag_source": "source_en",
+      "source_jp": "こんな俺にでも、何かできるといいんだが――",
+      "source_en": "",
+      "text": "Wenn ich doch wenigstens\r\nirgendwie helfen könnte …"
+    },
+    {
+      "key": "",
+      "read_index": "106",
+      "tag_source": "source_en",
+      "source_jp": "何？　火薬庫を――なるほど\r\nそれはなかなか名案\r\nさすがはソネル様だ",
+      "source_en": "",
+      "text": "Was, das Pulverlager? Verstehe.\r\nGar keine schlechte Idee.\r\nTypisch Sonel!"
+    },
+    {
+      "key": "",
+      "read_index": "107",
+      "tag_source": "source_en",
+      "source_jp": "火薬庫の見張りをしてる奴は\r\n俺に武具整備を押し付けた張本人でな\r\nどうも下っ端らしい",
+      "source_en": "",
+      "text": "Der Ork, der das Pulverlager bewacht,\r\nhat mir die Arbeit aufgehalst.\r\nEr ist wohl einer von den kleinen Fischen."
+    },
+    {
+      "key": "",
+      "read_index": "108",
+      "tag_source": "source_en",
+      "source_jp": "雑用ばかりさせられてるみたいだ――\r\nまぁ、これもその１つなんだろうが",
+      "source_en": "",
+      "text": "Der kriegt ständig irgendwelche\r\nDrecksarbeit aufgebrummt.\r\nDie Wache gehört wohl auch dazu."
+    },
+    {
+      "key": "",
+      "read_index": "109",
+      "tag_source": "source_en",
+      "source_jp": "そこのテントの中にある張り紙で\r\n\"仕事\"が伝達されているらしい",
+      "source_en": "",
+      "text": "Im Zelt dort hängt ein Zettel,\r\nauf dem sie ihre Aufträge verteilen."
+    },
+    {
+      "key": "",
+      "read_index": "110",
+      "tag_source": "source_en",
+      "source_jp": "そいつを換えてやれば\r\n奴を火薬庫の前から引き離すのは容易さ\r\n確か、ちょうどいいのがあったはず――",
+      "source_en": "",
+      "text": "Tausch den Zettel aus. Damit lockst du\r\nihn leicht vom Pulverlager weg.\r\nIch müsste was Passendes haben …"
+    },
+    {
+      "key": "",
+      "read_index": "111",
+      "tag_source": "source_en",
+      "source_jp": "――ほら、こいつを持って行ってくれ\r\n奴が櫓上の見張りをしたときの張り紙さ\r\nいつか使えねぇかと、失敬しておいたんだ",
+      "source_en": "",
+      "text": "Hier, nimm das. Ein alter Befehl,\r\ner soll oben auf dem Turm Wache halten.\r\nIch hab ihn eingesteckt, falls er uns\r\neinmal nützen könnte."
+    },
+    {
+      "key": "",
+      "read_index": "112",
+      "tag_source": "source_en",
+      "source_jp": "さ、こんなとこに長居は無用だ\r\nあんたはそれを持ってテントへ行ってくれ\r\n――頼んだぜ",
+      "source_en": "",
+      "text": "Bleib besser nicht länger hier.\r\nBring das zum Zelt.\r\nIch zähl auf dich."
+    },
+    {
+      "key": "",
+      "read_index": "113",
+      "tag_source": "source_en",
+      "source_jp": "さ、こんなとこに長居は無用だ\r\nあんたはその張り紙を持ってテントへ行ってくれ\r\n――頼んだぜ",
+      "source_en": "",
+      "text": "Bleib besser nicht länger hier.\r\nBring den Zettel zum Zelt.\r\nIch zähl auf dich."
+    },
+    {
+      "key": "",
+      "read_index": "114",
+      "tag_source": "source_en",
+      "source_jp": "キミならここを見つけてくれると思ってたよ\r\n一部始終は把握している\r\nボクは耳がいいからね！",
+      "source_en": "",
+      "text": "Ich wusste, dass du mich hier findest.\r\nIch hab alles mitbekommen.\r\nIch hab gute Ohren!"
+    },
+    {
+      "key": "",
+      "read_index": "115",
+      "tag_source": "source_en",
+      "source_jp": "やっかいな見張りくんの新しいお仕事は\r\n\"櫓の上の見張り\"か――\r\nなるほど、こいつはちょうどいい",
+      "source_en": "",
+      "text": "Unser lieber Wachposten soll jetzt\r\nauf dem Turm Wache halten?\r\nDas passt ja ausgezeichnet."
+    },
+    {
+      "key": "",
+      "read_index": "116",
+      "tag_source": "source_en",
+      "source_jp": "その櫓を今から吹っ飛ばすのが作戦だからね！",
+      "source_en": "",
+      "text": "Genau den Turm wollen wir nämlich\r\ngleich in die Luft jagen!"
+    },
+    {
+      "key": "",
+      "read_index": "117",
+      "tag_source": "source_en",
+      "source_jp": "さ、見張りくんがいなくなったのを確認したら\r\n火薬庫へ向かってくれ",
+      "source_en": "",
+      "text": "Wenn die Wache weg ist,\r\ngeh zum Pulverlager."
+    },
+    {
+      "key": "",
+      "read_index": "118",
+      "tag_source": "source_en",
+      "source_jp": "これをこうして――いや\r\nせっかくだし派手にいこう――\r\nよしよし、これで完了だ",
+      "source_en": "",
+      "text": "Das kommt da hin … Ach was.\r\nWenn schon, dann richtig!\r\nSo, fertig."
+    },
+    {
+      "key": "",
+      "read_index": "119",
+      "tag_source": "source_en",
+      "source_jp": "櫓を吹っ飛ばすには少々火力不足だったんでね\r\nちょっと細工をしておいたよ\r\nさ、爆発するぞ、安全な場所まで離れよう",
+      "source_en": "",
+      "text": "Für den Turm hat der Wumms nicht\r\ngereicht. Ich hab etwas nachgeholfen.\r\nDas geht gleich hoch. Suchen wir Deckung!"
+    },
+    {
+      "key": "",
+      "read_index": "120",
+      "tag_source": "source_en",
+      "source_jp": "はっはっは！",
+      "source_en": "",
+      "text": "Ha, ha, ha!"
+    },
+    {
+      "key": "",
+      "read_index": "121",
+      "tag_source": "source_en",
+      "source_jp": "いやぁ、実に爽快！",
+      "source_en": "",
+      "text": "Na, das hat gutgetan!"
+    },
+    {
+      "key": "",
+      "read_index": "122",
+      "tag_source": "source_en",
+      "source_jp": "ボクの本気の魔法よりかは\r\n少々派手さと気品に欠けるが――\r\n櫓ごと奴らを吹っ飛ばすにはこれで十分だ",
+      "source_en": "",
+      "text": "Meine stärksten Zauber sind natürlich\r\nnoch etwas eindrucksvoller und eleganter.\r\nAber um die Orks samt Turm wegzufegen,\r\nhat's allemal gereicht."
+    },
+    {
+      "key": "",
+      "read_index": "123",
+      "tag_source": "source_en",
+      "source_jp": "キミの協力のおかげで\r\n奴らに大打撃を与えられたよ\r\n作戦は大成功さ！",
+      "source_en": "",
+      "text": "Dank dir haben wir ihnen\r\neinen ordentlichen Schlag verpasst.\r\nDer Einsatz war ein voller Erfolg!"
+    },
+    {
+      "key": "",
+      "read_index": "124",
+      "tag_source": "source_en",
+      "source_jp": "こいつはたまげたな！\r\nさすがはソネル様だ",
+      "source_en": "",
+      "text": "Das war ja unglaublich!\r\nAuf Sonel ist Verlass!"
+    },
+    {
+      "key": "",
+      "read_index": "125",
+      "tag_source": "source_en",
+      "source_jp": "どうやら、あの下っ端もろとも\r\nふっ飛ばしてくれたようだな\r\n感謝するよ",
+      "source_en": "",
+      "text": "Den kleinen Wachposten habt ihr wohl\r\ngleich mit hochgejagt.\r\nIch danke euch!"
+    },
+    {
+      "key": "",
+      "read_index": "126",
+      "tag_source": "source_en",
+      "source_jp": "この混乱に乗じて、俺も脱出できそうだ\r\n戻ってソネル様に話したいこともあるしな",
+      "source_en": "",
+      "text": "In dem Chaos könnte ich entkommen.\r\nIch hab in der Burg ohnehin\r\nmit Sonel zu reden."
+    },
+    {
+      "key": "",
+      "read_index": "127",
+      "tag_source": "source_en",
+      "source_jp": "あんたにも礼を言わせてもらうよ\r\nとにかくありがとう！",
+      "source_en": "",
+      "text": "Auch dir möchte ich danken.\r\nWirklich, vielen Dank!"
+    },
+    {
+      "key": "",
+      "read_index": "128",
+      "tag_source": "source_en",
+      "source_jp": "これで制圧完了だ。次に行こうか（仮）",
+      "source_en": "",
+      "text": "Alles eingenommen. Gehen wir weiter?\r\n(vorläufig)"
+    },
+    {
+      "key": "",
+      "read_index": "129",
+      "tag_source": "source_en",
+      "source_jp": "実に見事な潜入任務だった！\r\nあの広場の敵を一掃したことで\r\n結構な損害を与えたはずさ",
+      "source_en": "",
+      "text": "Ein toller Einsatz! Wir haben den Platz\r\nvom Feind gesäubert. Das hat ihnen\r\nbestimmt ordentlich zugesetzt."
+    },
+    {
+      "key": "",
+      "read_index": "130",
+      "tag_source": "source_en",
+      "source_jp": "成果は着実に出ている\r\n焦らず、この調子で\r\n《第一防衛区画》を攻略していこう！",
+      "source_en": "",
+      "text": "Wir machen gute Fortschritte.\r\nWir haben keine Eile. Wenn wir so\r\nweitermachen, nehmen wir den Ersten\r\nVerteidigungsbezirk ein!"
+    },
+    {
+      "key": "",
+      "read_index": "131",
+      "tag_source": "source_en",
+      "source_jp": "よしよし！　万事、うまくいったぞ！\r\nこれでまた、奴らの戦力は確実に弱体化される",
+      "source_en": "",
+      "text": "Sehr gut, hat alles geklappt!\r\nDamit haben wir den Feind wieder\r\nein Stück mehr geschwächt."
+    },
+    {
+      "key": "",
+      "read_index": "132",
+      "tag_source": "source_en",
+      "source_jp": "《第一の門》の状況は気になるが――\r\nさて、どうするかな",
+      "source_en": "",
+      "text": "Mich würde interessieren, wie's am Ersten\r\nTor aussieht. Was meinst du?"
+    },
+    {
+      "key": "",
+      "read_index": "133",
+      "tag_source": "source_en",
+      "source_jp": "《第一の門》を攻略する",
+      "source_en": "Capture \"First Gate\"",
+      "text": "Erstes Tor einnehmen"
+    },
+    {
+      "key": "",
+      "read_index": "134",
+      "tag_source": "source_en",
+      "source_jp": "帰還して成果を確認する",
+      "source_en": "Return and review results",
+      "text": "Zurückkehren und Ergebnis prüfen"
+    },
+    {
+      "key": "",
+      "read_index": "135",
+      "tag_source": "source_en",
+      "source_jp": "そうだね、今回の任務の成果はこれで十分だ\r\n同志を一人救出できたし、一旦城へ戻ろう！",
+      "source_en": "",
+      "text": "Stimmt. Für diesmal haben wir genug\r\nerreicht. Wir konnten einen Kameraden\r\nretten. Kehren wir erst mal zurück!"
+    },
+    {
+      "key": "",
+      "read_index": "136",
+      "tag_source": "source_en",
+      "source_jp": "この勢いをムダにしたくないからね！\r\nオークと鉄は熱いうちに打てだ\r\nよし、行くぞ！",
+      "source_en": "",
+      "text": "Wir sollten den Schwung ausnutzen!\r\nMan muss Orks wie Eisen schmieden,\r\nsolange sie heiß sind. Los geht's!"
+    },
+    {
+      "key": "",
+      "read_index": "137",
+      "tag_source": "source_en",
+      "source_jp": "見てくれ、敵は明らかに弱っている\r\n兵の数も、防衛設備もすでにガタガタだ",
+      "source_en": "",
+      "text": "Schau, der Feind ist angeschlagen.\r\nSie haben weniger Leute, und ihre\r\nVerteidigung steht kurz vor dem Kollaps."
+    },
+    {
+      "key": "",
+      "read_index": "138",
+      "tag_source": "source_en",
+      "source_jp": "ここまでくれば、十分勝機はある\r\nさ、一気に行くぞ！",
+      "source_en": "",
+      "text": "Jetzt haben wir eine gute Chance.\r\nHolen wir uns das Tor in einem Zug!"
+    },
+    {
+      "key": "",
+      "read_index": "139",
+      "tag_source": "source_en",
+      "source_jp": "見てくれ、敵陣の様子が少し変わっている\r\nボクらの潜入作戦は\r\n確実に奴らの戦力を弱体化させているようだ",
+      "source_en": "",
+      "text": "Schau, beim Feind hat sich etwas getan.\r\nUnsere heimlichen Einsätze haben sie\r\noffenbar wirklich geschwächt."
+    },
+    {
+      "key": "",
+      "read_index": "140",
+      "tag_source": "source_en",
+      "source_jp": "今なら、なんとかなるかもしれない\r\nだが、敵もそう簡単には\r\nここを明け渡してはくれないだろう",
+      "source_en": "",
+      "text": "Jetzt könnten wir es schaffen.\r\nAber freiwillig überlassen sie uns\r\ndas Tor bestimmt nicht."
+    },
+    {
+      "key": "",
+      "read_index": "141",
+      "tag_source": "source_en",
+      "source_jp": "ボクが危険と判断したら撤退する\r\n制圧に失敗しても、今回与えた損害は\r\n成果として残せるから、全力で挑もう！",
+      "source_en": "",
+      "text": "Wenn's zu gefährlich wird, brechen wir ab.\r\nSelbst wenn wir das Tor nicht einnehmen,\r\nhaben wir den Feind geschwächt.\r\nAlso geben wir alles!"
+    },
+    {
+      "key": "",
+      "read_index": "142",
+      "tag_source": "source_en",
+      "source_jp": "敵の戦力はまだまだ健在か――\r\nこいつは厳しい戦いになる",
+      "source_en": "",
+      "text": "Die haben immer noch viele Truppen …\r\nDas wird ein harter Kampf."
+    },
+    {
+      "key": "",
+      "read_index": "143",
+      "tag_source": "source_en",
+      "source_jp": "ボクが危険と判断したら撤退する\r\n制圧に失敗しても、今回与えた損害は\r\n成果として残せるから、全力で挑もう！",
+      "source_en": "",
+      "text": "Wenn's zu gefährlich wird, brechen wir ab.\r\nSelbst wenn wir das Tor nicht einnehmen,\r\nhaben wir den Feind geschwächt.\r\nAlso geben wir alles!"
+    },
+    {
+      "key": "",
+      "read_index": "144",
+      "tag_source": "source_en",
+      "source_jp": "よし！　《第一の門》は制圧したぞ！",
+      "source_en": "",
+      "text": "Geschafft! Das Erste Tor gehört uns!"
+    },
+    {
+      "key": "",
+      "read_index": "145",
+      "tag_source": "source_en",
+      "source_jp": "かなり厳しい戦いだったが\r\nキミの目を見張る活躍、この目で見させてもらったよ",
+      "source_en": "",
+      "text": "Das war ein harter Kampf.\r\nUnd ich hab mit eigenen Augen gesehen,\r\nwas du geleistet hast!"
+    },
+    {
+      "key": "",
+      "read_index": "146",
+      "tag_source": "source_en",
+      "source_jp": "聞いていた以上の実力だ\r\n今のボクの魔法だけでは\r\nこの数の敵は相手にできなかった――",
+      "source_en": "",
+      "text": "Du bist noch stärker, als man sagt.\r\nMit meiner Magie allein wär ich\r\nmit so vielen Feinden gerade\r\nnicht fertiggeworden."
+    },
+    {
+      "key": "",
+      "read_index": "147",
+      "tag_source": "source_en",
+      "source_jp": "ありがとう！\r\nさ、一旦城に戻ろう\r\n兵にここの防衛を任せる準備も必要だ",
+      "source_en": "",
+      "text": "Danke! Kehren wir erst mal zur Burg\r\nzurück. Wir müssen vorbereiten,\r\ndass unsere Soldaten hier Wache halten."
+    },
+    {
+      "key": "",
+      "read_index": "148",
+      "tag_source": "source_en",
+      "source_jp": "ありがとう！\r\n《第一防衛区画》の奪還作戦も軌道に乗って来た\r\nこれもキミのおかげさ",
+      "source_en": "",
+      "text": "Danke! Die Rückeroberung des Ersten\r\nVerteidigungsbezirks kommt gut voran.\r\nDas verdanken wir dir!"
+    },
+    {
+      "key": "",
+      "read_index": "149",
+      "tag_source": "source_en",
+      "source_jp": "ボクは次の作戦の準備をしておこう\r\nまた、力を貸してくれないかな？\r\nよろしく頼んだよ！",
+      "source_en": "",
+      "text": "Ich bereite den nächsten Einsatz vor.\r\nHilfst du uns dann wieder?\r\nIch zähl auf dich!"
+    },
+    {
+      "key": "",
+      "read_index": "150",
+      "tag_source": "source_en",
+      "source_jp": "これをこうして――うんうん、いいね",
+      "source_en": "",
+      "text": "Das dahin … Ja, genau so."
+    },
+    {
+      "key": "",
+      "read_index": "151",
+      "tag_source": "source_en",
+      "source_jp": "よし、あともう少しだ",
+      "source_en": "",
+      "text": "Gut, fast fertig."
+    },
+    {
+      "key": "",
+      "read_index": "152",
+      "tag_source": "source_en",
+      "source_jp": "お！\r\nそいつは《生乾きの布》じゃないか！",
+      "source_en": "",
+      "text": "Oh, das ist doch feuchter Stoff!"
+    },
+    {
+      "key": "",
+      "read_index": "153",
+      "tag_source": "source_en",
+      "source_jp": "さっそくそいつを渡してくれ！\r\n――キミ、よくこれを平気な顔して持てるね！",
+      "source_en": "",
+      "text": "Gib ihn mir gleich!\r\nWie kannst du das Ding so seelenruhig\r\nin der Hand halten?!"
+    },
+    {
+      "key": "",
+      "read_index": "154",
+      "tag_source": "source_en",
+      "source_jp": "よしよし、これをこうして――\r\nふふふ――やっぱりボクは天才だね！",
+      "source_en": "",
+      "text": "Sehr gut. Das also hierhin …\r\nHehe, ich bin einfach ein Genie!"
+    },
+    {
+      "key": "",
+      "read_index": "155",
+      "tag_source": "source_en",
+      "source_jp": "実にすばらしい仕上がり――\r\n１つめのテントの細工は完了だ！",
+      "source_en": "",
+      "text": "Hervorragend. Das erste Zelt\r\nist präpariert!"
+    },
+    {
+      "key": "",
+      "read_index": "156",
+      "tag_source": "source_en",
+      "source_jp": "お！\r\nそいつは《オオワラカミツキ》じゃないか！",
+      "source_en": "",
+      "text": "Oh, der Große Strohbeißer!"
+    },
+    {
+      "key": "",
+      "read_index": "157",
+      "tag_source": "source_en",
+      "source_jp": "さっそくそいつを渡してくれ！\r\n――ちょっとちょっと！\r\nその持ち方で渡されたら\r\nまずボクが危ないじゃないか！",
+      "source_en": "",
+      "text": "Gib ihn mir gleich!\r\nHalt, Moment! Wenn du ihn mir so\r\nreichst, beißt er mich als Erstes!"
+    },
+    {
+      "key": "",
+      "read_index": "158",
+      "tag_source": "source_en",
+      "source_jp": "よしよし、こいつをここに――\r\nおっと、あぶないあぶない！\r\nふぅ――このスリルがたまらないね",
+      "source_en": "",
+      "text": "Gut. Den packen wir hierhin …\r\nHuch, das war knapp!\r\nPuh, was für ein Nervenkitzel!"
+    },
+    {
+      "key": "",
+      "read_index": "159",
+      "tag_source": "source_en",
+      "source_jp": "まさに命がけの芸術――\r\n２つめのテントの細工は完了だ！",
+      "source_en": "",
+      "text": "Kunst unter Einsatz des eigenen Lebens.\r\nDas zweite Zelt ist präpariert!"
+    },
+    {
+      "key": "",
+      "read_index": "160",
+      "tag_source": "source_en",
+      "source_jp": "お！\r\nそいつは《熟成爆弾カボチャ》じゃないか！\r\nやっぱりこの辺にあったね",
+      "source_en": "",
+      "text": "Oh, ein gereifter Bombenkürbis!\r\nIch wusste, dass hier noch einer liegt."
+    },
+    {
+      "key": "",
+      "read_index": "161",
+      "tag_source": "source_en",
+      "source_jp": "さっそくそいつを渡してくれ！\r\nこの辺のカボチャは頑丈な皮が特徴でね\r\n限界まで熟成させると爆弾のようになるのさ",
+      "source_en": "",
+      "text": "Gib ihn mir gleich! Die Kürbisse hier\r\nhaben eine besonders harte Schale.\r\nLässt man sie bis zum Äußersten reifen,\r\nwerden daraus regelrechte Bomben."
+    },
+    {
+      "key": "",
+      "read_index": "162",
+      "tag_source": "source_en",
+      "source_jp": "ただ置くだけじゃつまらないからね\r\nさらに工夫してこう――\r\nキミも子供の頃、よくこうやって遊んだだろ？",
+      "source_en": "",
+      "text": "Ihn einfach hinzulegen wär zu langweilig.\r\nDa fällt mir noch was ein. Hast du\r\nals Kind auch damit gespielt?"
+    },
+    {
+      "key": "",
+      "read_index": "163",
+      "tag_source": "source_en",
+      "source_jp": "まさに伝統の秘密兵器――\r\n最後のテントの細工は完了だ！",
+      "source_en": "",
+      "text": "Eine Geheimwaffe mit Tradition!\r\nDas letzte Zelt ist präpariert."
+    },
+    {
+      "key": "",
+      "read_index": "164",
+      "tag_source": "source_en",
+      "source_jp": "お、キミか\r\n何か使えそうな物は見つかったかい？",
+      "source_en": "",
+      "text": "Ah, da bist du ja.\r\nHast du was Brauchbares gefunden?"
+    },
+    {
+      "key": "",
+      "read_index": "165",
+      "tag_source": "source_en",
+      "source_jp": "整備中の大砲か――悪くはないが\r\nここで修理するわけにもいかないだろう",
+      "source_en": "",
+      "text": "Eine Kanone in Wartung? Keine üble Idee.\r\nAber reparieren können wir sie hier\r\nwohl kaum."
+    },
+    {
+      "key": "",
+      "read_index": "166",
+      "tag_source": "source_en",
+      "source_jp": "え？　そんなところで何をしてるかって？",
+      "source_en": "",
+      "text": "Was ich denn da treibe?"
+    },
+    {
+      "key": "",
+      "read_index": "167",
+      "tag_source": "source_en",
+      "source_jp": "見ての通り\"ボクなりの潜入方法\"というやつさ\r\nキミもこれくらいの気持ちでやりたまえよ！",
+      "source_en": "",
+      "text": "Wie du siehst, schleiche ich mich auf\r\nmeine ganz eigene Art ein.\r\nDas solltest du auch mal versuchen!"
+    },
+    {
+      "key": "",
+      "read_index": "168",
+      "tag_source": "source_en",
+      "source_jp": "なんだキミか\r\nボクはね、今隠れるので忙しいんだ",
+      "source_en": "",
+      "text": "Ach, du bist's. Ich hab gerade\r\nmit Verstecken alle Hände voll zu tun."
+    },
+    {
+      "key": "",
+      "read_index": "169",
+      "tag_source": "source_en",
+      "source_jp": "そこにある攻城槌なら\r\nボクら二人で動かすのは不可能だ",
+      "source_en": "",
+      "text": "Den Rammbock da können\r\nwir zu zweit nicht bewegen."
+    },
+    {
+      "key": "",
+      "read_index": "170",
+      "tag_source": "source_en",
+      "source_jp": "そもそも、それは頑丈な門などを\r\n地味にコツコツ破壊するための兵器だしね",
+      "source_en": "",
+      "text": "Außerdem ist er dafür gedacht, sich\r\nStück für Stück durch feste Tore und\r\ndergleichen zu arbeiten."
+    },
+    {
+      "key": "",
+      "read_index": "171",
+      "tag_source": "source_en",
+      "source_jp": "この状況で有効に使うのは難しいよ",
+      "source_en": "",
+      "text": "Hier hilft uns das kaum weiter."
+    },
+    {
+      "key": "",
+      "read_index": "172",
+      "tag_source": "source_en",
+      "source_jp": "ふぅ――\r\n見張りはなんとかなったが\r\n少々騒ぎを起こし過ぎてしまったな",
+      "source_en": "",
+      "text": "Puh … Mit den Wachen sind wir fertig\r\ngeworden. Aber wir haben etwas\r\nzu viel Aufsehen erregt."
+    },
+    {
+      "key": "",
+      "read_index": "173",
+      "tag_source": "source_en",
+      "source_jp": "なぁに、焦ることはないさ\r\n日々少しずつ損害を与えれば\r\nかならず敵は弱体化する",
+      "source_en": "",
+      "text": "Keine Eile. Wenn wir ihnen jeden Tag\r\nein bisschen Schaden zufügen,\r\nschwächen wir sie mit der Zeit."
+    },
+    {
+      "key": "",
+      "read_index": "174",
+      "tag_source": "source_en",
+      "source_jp": "今日は、ここで切り上げるとしよう\r\nさ、展望城に帰ろうじゃないか",
+      "source_en": "",
+      "text": "Für heute reicht's. Kehren wir\r\nzur Burg Weitblick zurück."
+    },
+    {
+      "key": "",
+      "read_index": "175",
+      "tag_source": "source_en",
+      "source_jp": "くっ―――\r\nまだ攻略出来ないみたいだね―――\r\nここはいったん出直して、準備を整えよう",
+      "source_en": "",
+      "text": "Verdammt … Das Tor kriegen wir wohl\r\nnoch nicht. Wir ziehen uns zurück\r\nund bereiten uns besser vor."
+    },
+    {
+      "key": "",
+      "read_index": "176",
+      "tag_source": "source_en",
+      "source_jp": "潜入の準備はできている\r\n戦いの方は――まだちょっと遠慮したいけどね",
+      "source_en": "",
+      "text": "Zum Einschleichen bin ich bereit.\r\nMit dem Kämpfen würd ich noch warten."
+    },
+    {
+      "key": "",
+      "read_index": "177",
+      "tag_source": "source_en",
+      "source_jp": "さて、今回はどうするかな――",
+      "source_en": "",
+      "text": "Was nehmen wir uns diesmal vor?"
+    },
+    {
+      "key": "",
+      "read_index": "178",
+      "tag_source": "source_en",
+      "source_jp": "《兵舎》を攻略する",
+      "source_en": "Capture \"Barracks\"",
+      "text": "Kaserne einnehmen"
+    },
+    {
+      "key": "",
+      "read_index": "179",
+      "tag_source": "source_en",
+      "source_jp": "《集会所》を攻略する",
+      "source_en": "",
+      "text": "Versammlungshalle einnehmen"
+    },
+    {
+      "key": "",
+      "read_index": "180",
+      "tag_source": "source_en",
+      "source_jp": "準備に戻る",
+      "source_en": "Return to preparation",
+      "text": "Zur Vorbereitung zurück"
+    },
+    {
+      "key": "",
+      "read_index": "181",
+      "tag_source": "source_en",
+      "source_jp": "潜入の準備はできている\r\n戦いの方は――まだちょっと遠慮したいけどね",
+      "source_en": "",
+      "text": "Zum Einschleichen bin ich bereit.\r\nMit dem Kämpfen würd ich noch warten."
+    },
+    {
+      "key": "",
+      "read_index": "182",
+      "tag_source": "source_en",
+      "source_jp": "さて、今回はどうするかな――",
+      "source_en": "",
+      "text": "Was nehmen wir uns diesmal vor?"
+    },
+    {
+      "key": "",
+      "read_index": "183",
+      "tag_source": "source_en",
+      "source_jp": "《兵舎》を攻略する",
+      "source_en": "Capture \"Barracks\"",
+      "text": "Kaserne einnehmen"
+    },
+    {
+      "key": "",
+      "read_index": "184",
+      "tag_source": "source_en",
+      "source_jp": "《集会所》を攻略する",
+      "source_en": "",
+      "text": "Versammlungshalle einnehmen"
+    },
+    {
+      "key": "",
+      "read_index": "185",
+      "tag_source": "source_en",
+      "source_jp": "準備に戻る",
+      "source_en": "Return to preparation",
+      "text": "Zur Vorbereitung zurück"
+    },
+    {
+      "key": "",
+      "read_index": "186",
+      "tag_source": "source_en",
+      "source_jp": "《兵舎》での作戦はもう十分だろう\r\nこれ以上やると、せっかく奪還しても\r\nあの辺に近づけなくなるからね！",
+      "source_en": "",
+      "text": "In der Kaserne haben wir genug getan.\r\nNoch mehr davon, und wir trauen uns\r\nnach der Rückeroberung selbst nicht\r\nmehr in die Nähe!"
+    },
+    {
+      "key": "",
+      "read_index": "187",
+      "tag_source": "source_en",
+      "source_jp": "次の目標はいよいよ《集会場》さ",
+      "source_en": "",
+      "text": "Als Nächstes nehmen wir uns endlich\r\ndie Versammlungshalle vor."
+    },
+    {
+      "key": "",
+      "read_index": "188",
+      "tag_source": "source_en",
+      "source_jp": "《集会場》のオークくん達は\r\n櫓と一緒にふっ飛ばしたじゃないか",
+      "source_en": "",
+      "text": "Die Orks an der Versammlungshalle\r\nhaben wir doch schon samt Wachturm\r\nin die Luft gejagt!"
+    },
+    {
+      "key": "",
+      "read_index": "189",
+      "tag_source": "source_en",
+      "source_jp": "次の目標は《兵舎》の攻略さ",
+      "source_en": "",
+      "text": "Als Nächstes nehmen wir die Kaserne ein."
+    },
+    {
+      "key": "",
+      "read_index": "190",
+      "tag_source": "source_en",
+      "source_jp": "え、見つかった！？",
+      "source_en": "Wait, it was found!?",
+      "text": "Was, sie haben uns entdeckt?!"
+    },
+    {
+      "key": "",
+      "read_index": "191",
+      "tag_source": "source_en",
+      "source_jp": "ふぅ――\r\n見張りはなんとかなったが\r\nテントの細工が完了する前に見つかってしまったか",
+      "source_en": "",
+      "text": "Puh, die Wachen sind wir los.\r\nAber sie haben uns erwischt, bevor\r\nich die Zelte fertig hatte."
+    },
+    {
+      "key": "",
+      "read_index": "192",
+      "tag_source": "source_en",
+      "source_jp": "騒ぎを聞いて増援が駆けつけてくるだろうから\r\nこのまま作戦を続行するのは危険だ",
+      "source_en": "",
+      "text": "Bei dem Lärm wird bestimmt Verstärkung\r\nanrücken. Es wäre zu gefährlich, jetzt\r\nweiterzumachen."
+    },
+    {
+      "key": "",
+      "read_index": "193",
+      "tag_source": "source_en",
+      "source_jp": "一度、展望城に戻って仕切り直すとしよう",
+      "source_en": "",
+      "text": "Kehren wir erst mal zur Burg Weitblick\r\nzurück und versuchen's später noch mal."
+    }
+  ]
+}

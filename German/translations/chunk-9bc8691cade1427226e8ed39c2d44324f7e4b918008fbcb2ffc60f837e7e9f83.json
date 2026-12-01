@@ -16,7 +16,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME PLAYER>が行動不能になりました",
       "source_en": "<NAME PLAYER>\r\nhas been incapacitated.",
-      "text": "<NAME PLAYER>\r\nwurde handlungsunfähig."
+      "text": "<NAME PLAYER> wurde handlungsunfähig."
     },
     {
       "key": "syslog_status_down_pawn",
@@ -32,7 +32,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET>が行動不能になりました",
       "source_en": "<NAME TARGET>\r\nhas been incapacitated.",
-      "text": "<NAME TARGET>\r\nwurde handlungsunfähig."
+      "text": "<NAME TARGET> wurde handlungsunfähig."
     },
     {
       "key": "syslog_status_resurrection_me",
@@ -40,7 +40,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME PLAYER>が復活しました",
       "source_en": "<NAME PLAYER>\r\nhas been resurrected.",
-      "text": "<NAME PLAYER>\r\nwurde wiederbelebt."
+      "text": "<NAME PLAYER> wurde wiederbelebt."
     },
     {
       "key": "syslog_status_resurrection_pawn",
@@ -56,7 +56,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET>が復活しました",
       "source_en": "<NAME TARGET>\r\nhas been resurrected.",
-      "text": "<NAME TARGET>\r\nwurde wiederbelebt."
+      "text": "<NAME TARGET> wurde wiederbelebt."
     },
     {
       "key": "syslog_success_input_eventcode",
@@ -80,7 +80,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET>に追従オートランしました",
       "source_en": "You began following \r\n<NAME TARGET> with autorun.",
-      "text": "Du folgst nun automatisch\r\n<NAME TARGET>."
+      "text": "Du folgst nun automatisch <NAME TARGET>."
     },
     {
       "key": "syslog_tp_get",
@@ -136,7 +136,7 @@
       "tag_source": "source_en",
       "source_jp": "同一のテキストは連続して発言できません",
       "source_en": "Please wait a moment before speaking again.",
-      "text": "Warte einen Moment, bevor du erneut sprichst."
+      "text": "Du kannst denselben Text nicht zweimal hintereinander senden."
     }
   ],
   "schema_version": 1,

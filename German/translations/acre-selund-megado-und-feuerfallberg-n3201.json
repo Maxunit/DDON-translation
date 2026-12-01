@@ -1,0 +1,134 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n3201.gmd",
+  "arc_path": "\\npc\\n3201.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "ここまでよく来てくれた\r\n薄暗いところだが、今のところは安全だ\r\n少し足を休めていくといい",
+      "source_en": "You've come here quite far.\r\nIt's dimly lit, but for now, it's safe.\r\nTake a moment to rest your legs.",
+      "text": "Gut, dass du es bis hierher geschafft hast. Es\r\nist dunkel hier, aber vorerst sicher. Ruh dich\r\nein wenig aus."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "こんなことを言うのも気が引けるが\r\n隠れ潜むのも楽なことではない――\r\n寝床の代価として<VAL PRICE_INN>を\r\n貰えないだろうか",
+      "source_en": "While I may be hesitant to say such things, it is\r\nalso not easy to beat around the bush— Could I\r\nreceive <VAL PRICE_INN> as compensation for the use of\r\nmy sleeping quarters?",
+      "text": "Ich frag nicht gern danach, aber sich zu\r\nverstecken ist nicht leicht. Könnte ich\r\n<VAL PRICE_INN> für den Schlafplatz bekommen?"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "魔軍だらけのなか、よくぞ無事で\r\nエリ警備塔まで辿り着いてくれた――\r\n我々も数が減って寝床が余っている状態だ\r\n自由に休んでいってくれ",
+      "source_en": "Amidst the sea of demon soldiers, it is truly\r\nremarkable that you have safely made it to\r\nthe Eli Guard Tower.\r\nWe, too, have fewer numbers and more empty beds.\r\nPlease feel free to rest.",
+      "text": "Gut, dass du trotz der Dämonenarmee heil zum\r\nWachturm Eli gekommen bist. Wir sind weniger\r\ngeworden, also sind Betten frei. Ruh dich aus."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》か――\r\n治療には物資を使わねばならない\r\n<VAL PRICE_WEAK>あれば\r\n準備できるが、それでもいいのか？",
+      "source_en": "[Weakness Treatment]? Alas, the\r\nprocedure requires resources.\r\nIf <VAL PRICE_WEAK> is available we can prepare,\r\nbut is that acceptable?",
+      "text": "Du willst deine Schwäche behandeln lassen?\r\nDafür brauche ich Vorräte. Für <VAL PRICE_WEAK> kann\r\nich sie besorgen. Einverstanden?"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》は必要ないな\r\nここへ来るまでに治ったんだろう",
+      "source_en": "There is no need to perform the procedure. You\r\nmust have recovered before coming here.",
+      "text": "Du bist nicht mehr geschwächt. Das ist wohl\r\nauf dem Weg hierher vergangen."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "――シッ\r\n外は魔物だらけだ\r\n少し声を落としてくれ",
+      "source_en": "Shh, there be monsters out there.\r\nLower your voice a little.",
+      "text": "Pst. Draußen wimmelt es von Monstern. Sprich\r\netwas leiser."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "王宮が――メガドが魔軍の手に堕ちた時――\r\n一刻も早く周辺領の諸侯たちに伝えなければと\r\nひたすらに走ったんだ",
+      "source_en": "The Royal Palace—when Megado—fell into the hands\r\nof the demon army, I ran tirelessly, knowing that\r\nI had to inform the feudal lords of the\r\nsurrounding territories as soon as possible.",
+      "text": "Als der Königspalast und Megado fielen, bin\r\nich losgerannt, um die Fürsten der\r\numliegenden Gebiete so schnell wie möglich\r\nzu warnen."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "だが、そうする必要も無いことに\r\nすぐに気付いた",
+      "source_en": "But soon I realized that I didn't have to.",
+      "text": "Aber bald hab ich gemerkt, dass das gar nicht\r\nmehr nötig war."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "危機にあったのはメガドだけではなく――\r\n戦火はアッカーシェラン全土から\r\n上がっていたからな",
+      "source_en": "It was not just Megado that was in crisis - the\r\nflames of war were rising from\r\nall over Acre Selund.",
+      "text": "Nicht nur Megado war in Gefahr. Überall in\r\nAcre Selund loderte der Krieg."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "何が起ころうとも\r\nメガドを見放さないと決めたのは\r\nドリス副隊長だ\r\n――俺も同じ気持ちだった",
+      "source_en": "No matter what happens, Vice Captain Doris made\r\nthe decision to never abandon Megado.\r\nI felt the same way.",
+      "text": "Doris, unsere stellvertretende Hauptfrau,\r\nwollte Megado um keinen Preis aufgeben. Mir\r\nging es genauso."
+    }
+  ]
+}

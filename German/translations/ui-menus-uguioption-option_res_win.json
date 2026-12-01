@@ -548,14 +548,14 @@
       "read_index": "91",
       "source_jp": "右スティックでの上下操作反転",
       "source_en": "Invert Vertical Map",
-      "text": "Karte vertikal umkehren"
+      "text": "Rechten Stick vertikal umkehren"
     },
     {
       "key": "OPTION_MSG_ISMAPFLATINVERCE",
       "read_index": "92",
       "source_jp": "右スティックでの左右操作反転",
       "source_en": "Invert Horizontal Map",
-      "text": "Karte horizontal umkehren"
+      "text": "Rechten Stick horizontal umkehren"
     },
     {
       "key": "OPTION_MSG_ISMAPTEXT",
@@ -744,14 +744,14 @@
       "read_index": "129",
       "source_jp": "ファミリーネームを頭文字のみ",
       "source_en": "First Initial and Last Name",
-      "text": "Vornamenskürzel und Nachname"
+      "text": "Vorname und Nachnamenskürzel"
     },
     {
       "key": "OPTION_MSG_CHOICE_F_FIRST1",
       "read_index": "130",
       "source_jp": "ファーストネームを頭文字のみ",
       "source_en": "First Name and Last Initial",
-      "text": "Vorname und Nachnamenskürzel"
+      "text": "Vornamenskürzel und Nachname"
     },
     {
       "key": "OPTION_MSG_CHOICE_FAMILY1",
@@ -919,7 +919,7 @@
       "read_index": "161",
       "source_jp": "変更を適用していない項目があります\r\nこのまま終了しますか？",
       "source_en": "There are settings that have been changed.\r\nAre you sure you want to exit configuration?",
-      "text": "Du hast Einstellungen geändert.\r\nMöchtest du das Menü verlassen?"
+      "text": "Nicht alle Änderungen wurden übernommen.\r\nMöchtest du das Menü verlassen?"
     },
     {
       "key": "OPTION_MSG_EXIT_APLLY",
@@ -1024,7 +1024,7 @@
       "read_index": "176",
       "source_jp": "このカテゴリの設定を初期状態に戻します\r\nよろしいですか？",
       "source_en": "Are you sure you want to reset to defaults?",
-      "text": "Standardeinstellungen wiederherstellen?"
+      "text": "Standardeinstellungen dieser Kategorie\r\nwiederherstellen?"
     },
     {
       "key": "OPTION_MSG_INIT_YES",
@@ -1213,7 +1213,7 @@
       "read_index": "214",
       "source_jp": "ボタンの配置",
       "source_en": "Calibration",
-      "text": "Kalibrieren"
+      "text": "Tastenbelegung"
     },
     {
       "key": "OPTION_MSG_CAPTION_CHARGE",
@@ -1283,7 +1283,7 @@
       "read_index": "232",
       "source_jp": "最高",
       "source_en": "High",
-      "text": "Hoch"
+      "text": "Sehr hoch"
     },
     {
       "key": "OPTION_MSG_ANTI_ALIASE",
@@ -1451,7 +1451,7 @@
       "read_index": "274",
       "source_jp": "最高",
       "source_en": "High",
-      "text": "Hoch"
+      "text": "Sehr hoch"
     },
     {
       "key": "OPTION_MSG_GRASS_EFFECTIVERENGTH",

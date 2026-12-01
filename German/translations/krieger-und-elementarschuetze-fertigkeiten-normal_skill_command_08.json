@@ -1,0 +1,110 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\normal_skill_command_08.gmd",
+  "arc_path": "\\skill\\normal_skill_data_08.arc",
+  "entries": [
+    {
+      "key": "NORMAL_SKILL_COMMAND_08_113",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "<PADM><KC WEAPON_SUB>を押す<KEYM><KC HOLD_BOW>を押して構えてから<ICON MOUSE_WHL_4>で構え切替（初期設定の場合）",
+      "source_en": "<PADM>Press <KC WEAPON_SUB>.<KEYM>Press and hold <KC HOLD_BOW>, then <ICON MOUSE_WHL_4> (default setting)\r\nto switch stance.",
+      "text": "<PADM><KC WEAPON_SUB> drücken.<KEYM>Mit <KC HOLD_BOW> den Bogen heben.\r\nMit <ICON MOUSE_WHL_4> Haltung wechseln\r\n(Standardbelegung)."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_08_114",
+      "read_index": "1",
+      "tag_source": "source_jp",
+      "source_jp": "<PADM><KC WEAPON_SUB>を押しながら右スティックを倒す<KEYM>闘波の構え中にマウス移動",
+      "source_en": "<PADM>Press and hold <KC WEAPON_SUB>, then move the right stick<KEYM>During Seeker Stance, move the mouse</KEYM>.",
+      "text": "<PADM><KC WEAPON_SUB> halten und\r\nden rechten Stick bewegen.<KEYM>In Angriffshaltung die Maus bewegen."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_08_115",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "闘波の構え中に<KC SHOOT>を押す",
+      "source_en": "During Seeker Stance, press <KC SHOOT>.",
+      "text": "In Angriffshaltung\r\n<KC SHOOT> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_08_116",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "敵を狙って集中しジャストタイミングで矢を放つ",
+      "source_en": "Focus concentration on enemies and fire arrows\r\nwith perfect timing.",
+      "text": "Gegner anvisieren und konzentrieren.\r\nIm richtigen Moment schießen."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_08_117",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "<PADM><KC WEAPON_MAIN>を押す<KEYM><KC HOLD_BOW>を押して構えてから<ICON MOUSE_WHL_4>で構え切替（初期設定の場合）",
+      "source_en": "<PADM>Press <KC WEAPON_MAIN>.<KEYM>Press and hold <KC HOLD_BOW>, then <ICON MOUSE_WHL_4> (default setting)\r\nto switch stance.",
+      "text": "<PADM><KC WEAPON_MAIN> drücken.<KEYM>Mit <KC HOLD_BOW> den Bogen heben.\r\nMit <ICON MOUSE_WHL_4> Haltung wechseln\r\n(Standardbelegung)."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_08_118",
+      "read_index": "5",
+      "tag_source": "source_jp",
+      "source_jp": "<PADM><KC WEAPON_MAIN>を押しながら右スティックを倒す<KEYM>助真の構え中にマウス移動",
+      "source_en": "<PADM>Press and hold <KC WEAPON_MAIN>, then move the right stick<KEYM>During True Aid Stance, move the mouse</KEYM>.",
+      "text": "<PADM><KC WEAPON_MAIN> halten und\r\nden rechten Stick bewegen.<KEYM>In Hilfshaltung die Maus bewegen."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_08_119",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "助真の構え中に<KC SHOOT>を押す",
+      "source_en": "During True Aid Stance, press <KC SHOOT>.",
+      "text": "In Hilfshaltung <KC SHOOT> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_08_120",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "味方を狙って集中しジャストタイミングで矢を放つ",
+      "source_en": "Focus concentration on allies and fire arrows\r\nwith perfect timing.",
+      "text": "Verbündete anvisieren und konzentrieren.\r\nIm richtigen Moment schießen."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_08_121",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "<KC ATTACK1>を押す",
+      "source_en": "Press <KC ATTACK1>.",
+      "text": "<KC ATTACK1> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_08_122",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "<KC CHANGE_ARROW>を押す",
+      "source_en": "Press <KC CHANGE_ARROW>.",
+      "text": "<KC CHANGE_ARROW> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_08_123",
+      "read_index": "10",
+      "tag_source": "source_jp",
+      "source_jp": "<PADM><KC WEAPON_SUB>または<KC WEAPON_MAIN>を押しながら右スティックを倒す<KEYM>闘波／助真の構え中にマウス移動",
+      "source_en": "<PADM>Press and hold <KC WEAPON_SUB> or <KC WEAPON_MAIN>, then move the right stick<KEYM>During Seeker/True Aid Stance, move the mouse</KEYM>.",
+      "text": "<PADM><KC WEAPON_SUB> oder\r\n<KC WEAPON_MAIN> halten und\r\nden rechten Stick bewegen.<KEYM>In Angriffs- oder Hilfshaltung\r\ndie Maus bewegen."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_08_135",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "しがみつき中に<KC ATTACK1>を押す",
+      "source_en": "While climbing an enemy,\r\npress <KC ATTACK1>.",
+      "text": "Beim Festklammern\r\n<KC ATTACK1> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_08_178",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "<KC RELOAD>を押す",
+      "source_en": "Press <KC RELOAD>.",
+      "text": "<KC RELOAD> drücken."
+    }
+  ]
+}

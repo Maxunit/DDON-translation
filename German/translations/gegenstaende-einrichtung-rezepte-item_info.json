@@ -1,0 +1,1814 @@
+{
+  "gmd_path": "ui\\00_message\\common\\item_info.gmd",
+  "arc_path": "\\ui\\item_info.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "20967",
+      "tag_source": "source_en",
+      "source_jp": "書斎の机に隣接して設置できるミニテーブル",
+      "source_en": "Mini Table that can be installed next to the desk\r\nin the Study.",
+      "text": "Ein kleiner Tisch neben dem Schreibtisch\r\nim Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "20968",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できるキャビネット",
+      "source_en": "Cabinet that can be installed in the Study.",
+      "text": "Ein Schrank für das Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "20969",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる深紅の絨毯",
+      "source_en": "Crimson Carpet that can be set up in the Study.",
+      "text": "Ein tiefroter Teppich fürs Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "20971",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる本棚",
+      "source_en": "Bookshelves that can be installed in the Study.",
+      "text": "Ein Bücherregal für das Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "20973",
+      "tag_source": "source_en",
+      "source_jp": "キッチンに設置できるレンガ造りの調理設備",
+      "source_en": "Brick Cooking Station that can be installed in\r\nthe Kitchen.",
+      "text": "Eine gemauerte Kochstelle für die Küche."
+    },
+    {
+      "key": "",
+      "read_index": "20974",
+      "tag_source": "source_en",
+      "source_jp": "キッチンに設置できる食事セット",
+      "source_en": "Meal set that can be placed in the kitchen.",
+      "text": "Ein gedecktes Festmahl für die Küche."
+    },
+    {
+      "key": "",
+      "read_index": "20977",
+      "tag_source": "source_en",
+      "source_jp": "キッチンに設置できる食材収納ラック",
+      "source_en": "Foodstuff Storage Rack that can be installed in\r\nthe Kitchen.",
+      "text": "Ein Regal für Lebensmittel in der Küche."
+    },
+    {
+      "key": "",
+      "read_index": "20982",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアの職人の協力によって\r\n作成できるようになったパペット\r\n何段にも積み上げられる絶妙なバランスが持ち味",
+      "source_en": "Thanks to the collaboration of Lestania's\r\ncraftsmen, the puppets that can be created have a\r\nunique feature of being able to be stacked in\r\nmultiple layers with exquisite balance.",
+      "text": "Eine Puppe von Handwerkern aus Lestania.\r\nSie ist so gut ausbalanciert, dass sich\r\nmehrere übereinander stapeln lassen."
+    },
+    {
+      "key": "",
+      "read_index": "20983",
+      "tag_source": "source_en",
+      "source_jp": "室内を優しい光で照らすルームランプ",
+      "source_en": "Room lamps that illuminate the room with gentle\r\nlight.",
+      "text": "Eine Lampe mit sanftem Licht fürs Zimmer."
+    },
+    {
+      "key": "",
+      "read_index": "20984",
+      "tag_source": "source_en",
+      "source_jp": "室内を清涼感のある光で照らすルームランプ",
+      "source_en": "Room lamp that illuminates the interior with a\r\nrefreshing light.",
+      "text": "Eine Lampe mit kühlem, frischem Licht."
+    },
+    {
+      "key": "",
+      "read_index": "20985",
+      "tag_source": "source_en",
+      "source_jp": "室内を明るい光で照らすルームランプ",
+      "source_en": "Room lamp that illuminates the interior with\r\nbright light.",
+      "text": "Eine Lampe, die den Raum hell erleuchtet."
+    },
+    {
+      "key": "",
+      "read_index": "20987",
+      "tag_source": "source_en",
+      "source_jp": "テーブルに設置できる食事セット",
+      "source_en": "Meal set that can be placed on the table.",
+      "text": "Ein Gedeck für eine leichte Mahlzeit,\r\ndas sich auf den Tisch stellen lässt."
+    },
+    {
+      "key": "",
+      "read_index": "20990",
+      "tag_source": "source_en",
+      "source_jp": "チェストの横に設置できるクローゼット",
+      "source_en": "Closet that can be placed next to a Chest.",
+      "text": "Ein Kleiderschrank, der neben die Truhe passt."
+    },
+    {
+      "key": "",
+      "read_index": "20992",
+      "tag_source": "source_jp",
+      "source_jp": "キノザ鉱泉の≪豊穣の泉≫の効能が楽しめるお風呂",
+      "source_en": "Bath where you can enjoy the effects of the\r\n<Spring of Abundance> at Kinoza Mineral Springs.",
+      "text": "Dieses Bad bietet die Wirkung der Quelle\r\nder Fülle aus der Therme von Kinoza."
+    },
+    {
+      "key": "",
+      "read_index": "20993",
+      "tag_source": "source_en",
+      "source_jp": "キノザ鉱泉の≪活力の泉≫の効能が楽しめるお風呂",
+      "source_en": "Bath where you can enjoy the effects of the\r\n≪Spring of Vitality≫ at Kinoza Mineral Springs.",
+      "text": "Dieses Bad bietet die Wirkung der Quelle\r\nder Vitalität aus der Therme von Kinoza."
+    },
+    {
+      "key": "",
+      "read_index": "20994",
+      "tag_source": "source_en",
+      "source_jp": "キノザ鉱泉の≪豊穣の泉≫と≪活力の泉≫の効能が\r\n一度に楽しめる特別なお風呂",
+      "source_en": "A special bath where you can enjoy the effects of\r\nKinoza Mineral Springs' [Spring of Abundance] and\r\n[Spring of Vitality] all at once.",
+      "text": "Dieses Bad vereint die Wirkung der Quellen\r\nder Fülle und der Vitalität aus Kinoza."
+    },
+    {
+      "key": "",
+      "read_index": "20995",
+      "tag_source": "source_en",
+      "source_jp": "トリック・オア・トリート！\r\n室内をハロウィン気分で盛り上げる飾り",
+      "source_en": "Trick or Treat!\r\nDecorate the room with a Halloween mood.",
+      "text": "Süßes oder Saures!\r\nMit dieser Dekoration kommt im Zimmer\r\nHalloween-Stimmung auf."
+    },
+    {
+      "key": "",
+      "read_index": "20996",
+      "tag_source": "source_en",
+      "source_jp": "室内をハッピーな光で照らすルームランプ",
+      "source_en": "Room lamps that illuminate the room with a happy\r\nlight.",
+      "text": "Eine Lampe, die den Raum mit\r\nfröhlichem Licht erfüllt."
+    },
+    {
+      "key": "",
+      "read_index": "20997",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアの職人の協力によって\r\n作成できるようになった特殊なパペット\r\nチェストの上に置ける大きめサイズ",
+      "source_en": "Through the cooperation of Lestanian artisans.\r\nA special puppet can now be created.\r\nLarge size to be put on a chest.",
+      "text": "Eine besondere Puppe von Handwerkern\r\naus Lestania. Sie ist groß genug\r\nfür einen Platz auf der Truhe."
+    },
+    {
+      "key": "",
+      "read_index": "20998",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアの職人の協力によって\r\n作成できるようになった特殊なパペット\r\nベッドに置くのにちょうど良いサイズ",
+      "source_en": "Through the cooperation of Lestanian artisans.\r\nA special puppet can now be created.\r\nJust the right size to be put on the bed.",
+      "text": "Eine besondere Puppe von Handwerkern\r\naus Lestania. Sie passt genau aufs Bett."
+    },
+    {
+      "key": "",
+      "read_index": "20999",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できるハロウィンカーペット",
+      "source_en": "Halloween carpet that can be set up in the study.",
+      "text": "Ein Halloween-Teppich fürs Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21000",
+      "tag_source": "source_en",
+      "source_jp": "1周年を祝うルームランプ",
+      "source_en": "Room lamp that celebrates the first anniversary.",
+      "text": "Eine Zimmerleuchte zum ersten Jubiläum."
+    },
+    {
+      "key": "",
+      "read_index": "21001",
+      "tag_source": "source_en",
+      "source_jp": "1周年を祝う豪華なケーキ",
+      "source_en": "Gorgeous cake that celebrates the first\r\nanniversary.",
+      "text": "Eine prächtige Torte zum ersten Jubiläum."
+    },
+    {
+      "key": "",
+      "read_index": "21002",
+      "tag_source": "source_en",
+      "source_jp": "1周年を祝う飾り",
+      "source_en": "Decoration that celebrates the first anniversary.",
+      "text": "Eine Dekoration zum ersten Jubiläum."
+    },
+    {
+      "key": "",
+      "read_index": "21003",
+      "tag_source": "source_en",
+      "source_jp": "ホリデーシーズンを堪能できる飾り",
+      "source_en": "Holiday Season Decoration.",
+      "text": "Eine Dekoration für die Festtage."
+    },
+    {
+      "key": "",
+      "read_index": "21018",
+      "tag_source": "source_en",
+      "source_jp": "楽譜や、シークレットアビリティを\r\n再生することができる家具",
+      "source_en": "Furniture that can play sheet music and Secret\r\nAugments.",
+      "text": "Mit diesem Möbelstück spielst du Stücke\r\nvon Notenblättern oder aus geheimen\r\nBegabungen ab."
+    },
+    {
+      "key": "",
+      "read_index": "21019",
+      "tag_source": "source_en",
+      "source_jp": "シャンデリアタイプのルームライト",
+      "source_en": "Chandelier Type Room Light.",
+      "text": "Ein Kronleuchter für dein Zimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21020",
+      "tag_source": "source_en",
+      "source_jp": "明るいタイプのルームライト",
+      "source_en": "Bright-type room light.",
+      "text": "Eine helle Leuchte für dein Zimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21021",
+      "tag_source": "source_en",
+      "source_jp": "クールなタイプのルームライト",
+      "source_en": "Cool Type Room Light.",
+      "text": "Eine Zimmerleuchte mit kühlem Licht."
+    },
+    {
+      "key": "",
+      "read_index": "21022",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる\r\nエレガントなカーペット",
+      "source_en": "Elegant Carpet that can be set up in the Study.",
+      "text": "Ein eleganter Teppich für das Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21023",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる\r\nエキゾチックなカーペット",
+      "source_en": "Exotic Carpet that can be installed in the Study.",
+      "text": "Ein exotischer Teppich für das Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21024",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる\r\nゴージャスなカーペット",
+      "source_en": "Gorgeous Carpet that can be installed in the\r\nStudy.",
+      "text": "Ein prächtiger Teppich für das Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21025",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる\r\nクラシックなカーペット",
+      "source_en": "Classic Carpet that can be installed in the Study.",
+      "text": "Ein klassischer Teppich für das Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21026",
+      "tag_source": "source_en",
+      "source_jp": "風格のある者が座るにふさわしい\r\n椅子を備えた家具",
+      "source_en": "Furniture with a dignified design suitable for\r\nsomeone of elegance to sit on.",
+      "text": "Ein stattlicher Schreibtisch mit einem\r\nSessel, der dazu passt."
+    },
+    {
+      "key": "",
+      "read_index": "21027",
+      "tag_source": "source_en",
+      "source_jp": "情熱的な色のダイニングテーブル",
+      "source_en": "Passionate-colored Dining Table.",
+      "text": "Ein Esstisch in kräftigem Rot."
+    },
+    {
+      "key": "",
+      "read_index": "21028",
+      "tag_source": "source_en",
+      "source_jp": "神秘的な色のダイニングテーブル",
+      "source_en": "A dining table with mysterious colors.",
+      "text": "Ein Esstisch in geheimnisvollem Blau."
+    },
+    {
+      "key": "",
+      "read_index": "21029",
+      "tag_source": "source_en",
+      "source_jp": "ダイニングを彩るフラワーポット",
+      "source_en": "Flower pots that adorn the dining area.",
+      "text": "Ein Blumentopf, der den Essbereich schmückt."
+    },
+    {
+      "key": "",
+      "read_index": "21036",
+      "tag_source": "source_en",
+      "source_jp": "フィンダム拠点に設置されている\r\nモノリスのレプリカ",
+      "source_en": "Replica of Monoliths installed at Phindym Hall.",
+      "text": "Eine Nachbildung des Monoliths, der\r\nim Stützpunkt von Phindym steht."
+    },
+    {
+      "key": "",
+      "read_index": "21037",
+      "tag_source": "source_en",
+      "source_jp": "フィンダム拠点に設置されている\r\nモノリスのレプリカだが強力な力が宿っている",
+      "source_en": "The replica of the Monolith, installed in the\r\nPhindym Hall, houses a powerful force.",
+      "text": "Eine Nachbildung des Monoliths im\r\nStützpunkt von Phindym. Sie birgt\r\neine gewaltige Kraft."
+    },
+    {
+      "key": "",
+      "read_index": "21038",
+      "tag_source": "source_en",
+      "source_jp": "室内を安らぐ光で照らすルームランプ",
+      "source_en": "Room lamp that illuminates the interior with\r\nsoothing light.",
+      "text": "Eine Zimmerleuchte mit beruhigendem Licht."
+    },
+    {
+      "key": "",
+      "read_index": "21039",
+      "tag_source": "source_en",
+      "source_jp": "情熱的な色のテーブル",
+      "source_en": "Passionate-colored Table.",
+      "text": "Ein Tisch in kräftigem Rot."
+    },
+    {
+      "key": "",
+      "read_index": "21040",
+      "tag_source": "source_en",
+      "source_jp": "神秘的な色のテーブル",
+      "source_en": "A table with mysterious colors.",
+      "text": "Ein Tisch in geheimnisvollem Blau."
+    },
+    {
+      "key": "",
+      "read_index": "21041",
+      "tag_source": "source_en",
+      "source_jp": "テーブルを彩るフラワーポット",
+      "source_en": "Flower pot that adorns the table.",
+      "text": "Ein Blumentopf, der den Tisch schmückt."
+    },
+    {
+      "key": "",
+      "read_index": "21042",
+      "tag_source": "source_en",
+      "source_jp": "レスタニア天気予報",
+      "source_en": "Lestania Weather Forecast.",
+      "text": "Zeigt den Wetterbericht für Lestania an."
+    },
+    {
+      "key": "",
+      "read_index": "21043",
+      "tag_source": "source_en",
+      "source_jp": "ハートがかわいいカーペット",
+      "source_en": "Cute carpet with hearts.",
+      "text": "Ein hübscher Teppich mit Herzmotiv."
+    },
+    {
+      "key": "",
+      "read_index": "21044",
+      "tag_source": "source_en",
+      "source_jp": "ハートがかわいいカーペット",
+      "source_en": "Cute carpet with hearts.",
+      "text": "Ein hübscher Teppich mit Herzmotiv."
+    },
+    {
+      "key": "",
+      "read_index": "21045",
+      "tag_source": "source_en",
+      "source_jp": "エンジェルがアクセントのハッピーな飾り",
+      "source_en": "Happy decoration with angel accents.",
+      "text": "Ein fröhlicher Ziergegenstand mit Engel."
+    },
+    {
+      "key": "",
+      "read_index": "21046",
+      "tag_source": "source_en",
+      "source_jp": "エンジェルがアクセントのハッピーな飾り",
+      "source_en": "Happy decoration with angel accents.",
+      "text": "Ein fröhlicher Ziergegenstand mit Engel."
+    },
+    {
+      "key": "",
+      "read_index": "21047",
+      "tag_source": "source_en",
+      "source_jp": "ビターな色合いのダイニングテーブル",
+      "source_en": "Bitter-colored Dining Table.",
+      "text": "Ein Esstisch in dunklem Schokoladenbraun."
+    },
+    {
+      "key": "",
+      "read_index": "21048",
+      "tag_source": "source_en",
+      "source_jp": "スィートな色合いのダイニングテーブル",
+      "source_en": "Sweet-colored Dining Table.",
+      "text": "Ein Esstisch in zartem, hellem Farbton."
+    },
+    {
+      "key": "",
+      "read_index": "21049",
+      "tag_source": "source_en",
+      "source_jp": "ハートがかわいいクッション",
+      "source_en": "Cute Heart Cushion.",
+      "text": "Ein hübsches Kissen mit Herzmotiv."
+    },
+    {
+      "key": "",
+      "read_index": "21050",
+      "tag_source": "source_en",
+      "source_jp": "ハートがかわいいクッション",
+      "source_en": "Cute Heart Cushion.",
+      "text": "Ein hübsches Kissen mit Herzmotiv."
+    },
+    {
+      "key": "",
+      "read_index": "21051",
+      "tag_source": "source_en",
+      "source_jp": "ハートがかわいいシェードランプ",
+      "source_en": "Cute Heart Shade Lamp.",
+      "text": "Eine Lampe mit Herzen auf dem Schirm."
+    },
+    {
+      "key": "",
+      "read_index": "21052",
+      "tag_source": "source_en",
+      "source_jp": "ハートがかわいいシェードランプ",
+      "source_en": "Cute Heart Shade Lamp.",
+      "text": "Eine Lampe mit Herzen auf dem Schirm."
+    },
+    {
+      "key": "",
+      "read_index": "21053",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラが添えられた\r\nチョコレートファウンテン",
+      "source_en": "A Chocolate Fountain adorned with Mandragora.",
+      "text": "Ein Schokobrunnen, geschmückt\r\nmit einer Mandragora."
+    },
+    {
+      "key": "",
+      "read_index": "21054",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラが添えられた\r\nホワイトチョコレートファウンテン",
+      "source_en": "A White Chocolate Fountain with Mandragora\r\ngarnish.",
+      "text": "Ein Brunnen mit weißer Schokolade,\r\ngeschmückt mit einer Mandragora."
+    },
+    {
+      "key": "",
+      "read_index": "21071",
+      "tag_source": "source_en",
+      "source_jp": "お風呂に設置できる\r\n優雅な気分にひたれるキメラ型の湯口",
+      "source_en": "An elegant Chimera-shaped spout that can be\r\ninstalled in the bath, allowing you to immerse\r\nyourself in a graceful atmosphere.",
+      "text": "Ein edler Wasserauslauf fürs Bad\r\nin Gestalt einer Chimäre."
+    },
+    {
+      "key": "",
+      "read_index": "21072",
+      "tag_source": "source_en",
+      "source_jp": "お風呂に設置できる\r\n優雅な気分にひたれるマンティコア型の湯口",
+      "source_en": "A Manticore-shaped spout that can be installed in\r\nthe bath, allowing you to immerse yourself in an\r\nelegant atmosphere.",
+      "text": "Ein edler Wasserauslauf fürs Bad\r\nin Gestalt eines Mantikors."
+    },
+    {
+      "key": "",
+      "read_index": "21073",
+      "tag_source": "source_en",
+      "source_jp": "お風呂に設置できる\r\n優雅な気分にひたれるグリフィン型の湯口",
+      "source_en": "A Griffin-shaped spout that can be installed in\r\nthe bath, allowing you to immerse yourself in an\r\nelegant atmosphere.",
+      "text": "Ein edler Wasserauslauf fürs Bad\r\nin Gestalt eines Greifen."
+    },
+    {
+      "key": "",
+      "read_index": "21074",
+      "tag_source": "source_en",
+      "source_jp": "お風呂に設置できる\r\n優雅な気分にひたれるナイトメア型の湯口",
+      "source_en": "A Nightmare-shaped spout that can be installed in\r\nthe bath, allowing you to immerse yourself in an\r\nelegant atmosphere.",
+      "text": "Ein edler Wasserauslauf fürs Bad\r\nin Gestalt eines Nachtmahrs."
+    },
+    {
+      "key": "",
+      "read_index": "21075",
+      "tag_source": "source_en",
+      "source_jp": "お風呂に設置できる\r\n優雅な気分にひたれるコカトリス型の湯口",
+      "source_en": "A Cockatrice-shaped spout that can be installed\r\nin the bath, allowing you to immerse yourself in\r\nan elegant atmosphere.",
+      "text": "Ein edler Wasserauslauf fürs Bad\r\nin Gestalt einer Kokatris."
+    },
+    {
+      "key": "",
+      "read_index": "21076",
+      "tag_source": "source_en",
+      "source_jp": "お風呂に設置できる\r\n優雅な気分にひたれるアングルス型の湯口",
+      "source_en": "A spout in the form of Angules that can be\r\ninstalled in the bath, allowing you to immerse\r\nyourself in an elegant atmosphere.",
+      "text": "Ein edler Wasserauslauf fürs Bad\r\nin Gestalt eines Angules."
+    },
+    {
+      "key": "",
+      "read_index": "21077",
+      "tag_source": "source_en",
+      "source_jp": "お風呂に設置できる\r\n優雅な気分にひたれるリンドブルム型の湯口",
+      "source_en": "A Lindwurm-shaped spout that can be installed in\r\nthe bath, allowing you to immerse yourself in an\r\nelegant atmosphere.",
+      "text": "Ein edler Wasserauslauf fürs Bad\r\nin Gestalt eines Lindwurms."
+    },
+    {
+      "key": "",
+      "read_index": "21078",
+      "tag_source": "source_en",
+      "source_jp": "お風呂に設置できる\r\n優雅な気分にひたれるウィルム型の湯口",
+      "source_en": "A Wyrm-shaped spout that can be installed in the\r\nbath, allowing you to immerse yourself in an\r\nelegant atmosphere.",
+      "text": "Ein edler Wasserauslauf fürs Bad\r\nin Gestalt eines Wyrms."
+    },
+    {
+      "key": "",
+      "read_index": "21079",
+      "tag_source": "source_en",
+      "source_jp": "お風呂に設置できる\r\n優雅な気分にひたれるドレイク型の湯口",
+      "source_en": "A Drake-shaped spout that can be installed in the\r\nbath, allowing you to immerse yourself in an\r\nelegant atmosphere.",
+      "text": "Ein edler Wasserauslauf fürs Bad\r\nin Gestalt eines Drakes."
+    },
+    {
+      "key": "",
+      "read_index": "21080",
+      "tag_source": "source_en",
+      "source_jp": "お風呂に設置できる\r\n優雅な気分にひたれるベヘモット型の湯口",
+      "source_en": "A Behemoth-shaped spout that can be installed in\r\nthe bath, allowing you to immerse yourself in an\r\nelegant atmosphere.",
+      "text": "Ein edler Wasserauslauf fürs Bad\r\nin Gestalt eines Behemoths."
+    },
+    {
+      "key": "",
+      "read_index": "21081",
+      "tag_source": "source_en",
+      "source_jp": "お風呂に設置できる\r\n優雅な気分にひたれるマンイーター型の湯口",
+      "source_en": "A spout in the form of a Maneater that can be\r\ninstalled in the bath, allowing you to immerse\r\nyourself in an elegant atmosphere.",
+      "text": "Ein edler Wasserauslauf fürs Bad\r\nin Gestalt eines Menschenfressers."
+    },
+    {
+      "key": "",
+      "read_index": "21082",
+      "tag_source": "source_en",
+      "source_jp": "自室の壁を白色に塗り替えることができる",
+      "source_en": "You can repaint the walls of your room in white\r\ncolor.",
+      "text": "Färbt die Wände deines Zimmers weiß."
+    },
+    {
+      "key": "",
+      "read_index": "21083",
+      "tag_source": "source_en",
+      "source_jp": "自室の壁を黒色に塗り替えることができる",
+      "source_en": "You can repaint the walls of your room in black\r\ncolor.",
+      "text": "Färbt die Wände deines Zimmers schwarz."
+    },
+    {
+      "key": "",
+      "read_index": "21084",
+      "tag_source": "source_en",
+      "source_jp": "自室の壁を赤色に塗り替えることができる",
+      "source_en": "You can repaint the walls of your room in red\r\ncolor.",
+      "text": "Färbt die Wände deines Zimmers rot."
+    },
+    {
+      "key": "",
+      "read_index": "21085",
+      "tag_source": "source_en",
+      "source_jp": "自室の壁を青色に塗り替えることができる",
+      "source_en": "You can repaint the walls of your room in blue\r\ncolor.",
+      "text": "Färbt die Wände deines Zimmers blau."
+    },
+    {
+      "key": "",
+      "read_index": "21086",
+      "tag_source": "source_en",
+      "source_jp": "自室の壁を緑色に塗り替えることができる",
+      "source_en": "You can repaint the walls of your room in green\r\ncolor.",
+      "text": "Färbt die Wände deines Zimmers grün."
+    },
+    {
+      "key": "",
+      "read_index": "21087",
+      "tag_source": "source_en",
+      "source_jp": "自室の壁をレンガ風に塗り替えることができる",
+      "source_en": "You can repaint the walls of your room in brick\r\nstyle.",
+      "text": "Verleiht den Wänden deines Zimmers\r\neine Ziegeloptik."
+    },
+    {
+      "key": "",
+      "read_index": "21088",
+      "tag_source": "source_en",
+      "source_jp": "自室の壁をレスタニア風に塗り替えることができる",
+      "source_en": "You can repaint the walls of your room in\r\nLestania style.",
+      "text": "Gestaltet die Wände deines Zimmers\r\nim Stil Lestanias."
+    },
+    {
+      "key": "",
+      "read_index": "21089",
+      "tag_source": "source_en",
+      "source_jp": "自室の壁をフィンダム風に塗り替えることができる",
+      "source_en": "You can repaint the\r\nwalls of your room in Phindym style.",
+      "text": "Gestaltet die Wände deines Zimmers\r\nim Stil Phindyms."
+    },
+    {
+      "key": "",
+      "read_index": "21090",
+      "tag_source": "source_en",
+      "source_jp": "DDONが受賞された\r\n記念のトロフィー",
+      "source_en": "DDON was awarded\r\na commemorative trophy.",
+      "text": "Eine Trophäe zur Erinnerung an die\r\nAuszeichnung von Dragon’s Dogma Online."
+    },
+    {
+      "key": "",
+      "read_index": "21091",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる\r\n白色の毛織りカーペット",
+      "source_en": "You can place\r\nwhite fur carpets in your study.",
+      "text": "Ein weißer Wollteppich fürs Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21092",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる\r\n黒色の毛織りカーペット",
+      "source_en": "You can place\r\nblack fur carpets in your study.",
+      "text": "Ein schwarzer Wollteppich fürs Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21093",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる\r\n赤色の毛織りカーペット",
+      "source_en": "You can place\r\nred fur carpets in your study.",
+      "text": "Ein roter Wollteppich fürs Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21094",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる\r\n青色の毛織りカーペット",
+      "source_en": "You can place\r\nblue fur carpets in your study.",
+      "text": "Ein blauer Wollteppich fürs Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21095",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる\r\n緑色の毛織りカーペット",
+      "source_en": "You can place\r\ngreen fur carpets in your study.",
+      "text": "Ein grüner Wollteppich fürs Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21097",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる本棚（左）",
+      "source_en": "Bookshelf (Left) that can be installed in the\r\nStudy.",
+      "text": "Ein Bücherregal für die linke Seite\r\ndes Arbeitszimmers."
+    },
+    {
+      "key": "",
+      "read_index": "21105",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる本棚（右）",
+      "source_en": "Bookshelf (Right) that can be installed in the\r\nStudy.",
+      "text": "Ein Bücherregal für die rechte Seite\r\ndes Arbeitszimmers."
+    },
+    {
+      "key": "",
+      "read_index": "21108",
+      "tag_source": "source_en",
+      "source_jp": "リビングに設置できる\r\nクラシックな置き時計",
+      "source_en": "A classic clock that can be installed in the\r\nliving room.",
+      "text": "Eine klassische Standuhr fürs Wohnzimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21114",
+      "tag_source": "source_en",
+      "source_jp": "リビングに設置できる\r\nベーシックなカーペット",
+      "source_en": "A basic carpet that can be installed in the\r\nLiving Room.",
+      "text": "Ein schlichter Teppich fürs Wohnzimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21115",
+      "tag_source": "source_en",
+      "source_jp": "ポーンに戦術を指南する時に\r\n使う呼び鈴",
+      "source_en": "When teaching tactics to Pawns, use the Summoning\r\nBell.",
+      "text": "Mit dieser Glocke rufst du Vasallen,\r\num ihnen taktische Anweisungen zu geben."
+    },
+    {
+      "key": "",
+      "read_index": "21116",
+      "tag_source": "source_en",
+      "source_jp": "時を知らせる仕掛け時計",
+      "source_en": "A clockwork device that tells the time.",
+      "text": "Ein Uhrwerk mit einem Kuckuck,\r\nder die Zeit ansagt."
+    },
+    {
+      "key": "",
+      "read_index": "21117",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラ鉢植え①ノーマル",
+      "source_en": "Mandragora Potted Plant 1 (Normal).",
+      "text": "Eine Mandragora im Topf (Standardvariante 1)."
+    },
+    {
+      "key": "",
+      "read_index": "21118",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラ鉢植え②パスポート",
+      "source_en": "Mandragora Potted Plant 2 (Passport).",
+      "text": "Eine Mandragora im Topf (Passvariante 2)."
+    },
+    {
+      "key": "",
+      "read_index": "21119",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラ鉢植え③パスポート",
+      "source_en": "Mandragora Potted Plant 3 (Passport).",
+      "text": "Eine Mandragora im Topf (Passvariante 3)."
+    },
+    {
+      "key": "",
+      "read_index": "21120",
+      "tag_source": "source_en",
+      "source_jp": "パペット・ミカサ",
+      "source_en": "Puppet - Mikasa.",
+      "text": "Eine Stoffpuppe, die Mikasa darstellt."
+    },
+    {
+      "key": "",
+      "read_index": "21121",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアンパペット・リヴァイ",
+      "source_en": "Lestanian Puppet - Levi.",
+      "text": "Eine in Lestania gefertigte Levi-Puppe."
+    },
+    {
+      "key": "",
+      "read_index": "21122",
+      "tag_source": "source_en",
+      "source_jp": "2周年を祝うルームランプ",
+      "source_en": "A room lamp that celebrates the second anniversary.",
+      "text": "Eine Zimmerleuchte zum zweiten Jubiläum."
+    },
+    {
+      "key": "",
+      "read_index": "21123",
+      "tag_source": "source_en",
+      "source_jp": "2周年を祝う豪華なケーキ",
+      "source_en": "A luxurious cake that celebrates the second\r\nanniversary.",
+      "text": "Eine prächtige Torte zum zweiten Jubiläum."
+    },
+    {
+      "key": "",
+      "read_index": "21124",
+      "tag_source": "source_en",
+      "source_jp": "2周年を祝う飾り",
+      "source_en": "Decoration that celebrates the second anniversary.",
+      "text": "Eine Dekoration zum zweiten Jubiläum."
+    },
+    {
+      "key": "",
+      "read_index": "21125",
+      "tag_source": "source_en",
+      "source_jp": "2周年を祝う可愛いパペット\r\nチェストの上に置ける大きめサイズ",
+      "source_en": "A cute puppet to celebrate the 2nd anniversary,\r\ncan be placed on top of a\r\nchest.",
+      "text": "Eine niedliche Puppe zum zweiten Jubiläum.\r\nDas große Modell passt auf die Truhe."
+    },
+    {
+      "key": "",
+      "read_index": "21126",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる\r\n2周年を祝うタペストリー（右）",
+      "source_en": "A tapestry (right) that can be installed in the\r\nStudy to celebrate the 2nd anniversary.",
+      "text": "Ein Wandteppich zum zweiten Jubiläum\r\nfür die rechte Seite des Arbeitszimmers."
+    },
+    {
+      "key": "",
+      "read_index": "21127",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる\r\n2周年を祝うタペストリー（左）",
+      "source_en": "A tapestry (left) that can be installed in the\r\nStudy to celebrate the 2nd anniversary.",
+      "text": "Ein Wandteppich zum zweiten Jubiläum\r\nfür die linke Seite des Arbeitszimmers."
+    },
+    {
+      "key": "",
+      "read_index": "21128",
+      "tag_source": "source_en",
+      "source_jp": "キノザ鉱泉の≪豊穣の泉≫と\r\n≪活力の泉≫を超える効能が\r\n一度に楽しめる特別なお風呂",
+      "source_en": "A special bath where you can experience the\r\neffects that surpass the [Spring of Abundance] and\r\n[Spring of Vitality] of Kinoza Mineral Springs all\r\nat once.",
+      "text": "Ein besonderes Bad. Es verbindet die\r\nWirkungen der Quellen der Fülle und\r\nder Vitalität aus Kinoza und übertrifft sie."
+    },
+    {
+      "key": "",
+      "read_index": "21129",
+      "tag_source": "source_en",
+      "source_jp": "自室に飾ることができるオブジェ\r\nレスタニアを守護する白竜の姿を模っている",
+      "source_en": "An object that can be displayed in your room,\r\nresembling the form of the White Dragon, the\r\nprotector of Lestania.",
+      "text": "Eine Statue des Weißen Drachen,\r\nder Lestania beschützt. Du kannst sie\r\nin deinem Zimmer aufstellen."
+    },
+    {
+      "key": "",
+      "read_index": "21130",
+      "tag_source": "source_en",
+      "source_jp": "自室に飾ることができるオブジェ\r\nフィンダムを守護する精霊竜の姿を模っている",
+      "source_en": "This is an object that can be displayed in your\r\nroom, modeled after the appearance of a Spirit\r\nDragon that protects Phindym.",
+      "text": "Eine Statue des Geisterdrachen,\r\nder Phindym beschützt. Du kannst sie\r\nin deinem Zimmer aufstellen."
+    },
+    {
+      "key": "",
+      "read_index": "21131",
+      "tag_source": "source_en",
+      "source_jp": "自室に飾ることができるオブジェ\r\nアッカーシェランを守護する火竜の姿を模っている",
+      "source_en": "An object that can be displayed in your room,\r\nmodeled after the form of the Fire Dragon, the\r\nprotector of Acre Selund.",
+      "text": "Eine Statue des Feuerdrachen,\r\nder Acre Selund beschützt. Du kannst\r\nsie in deinem Zimmer aufstellen."
+    },
+    {
+      "key": "",
+      "read_index": "21132",
+      "tag_source": "source_en",
+      "source_jp": "自室で楽しめる投影機",
+      "source_en": "A projector that you can enjoy in your room.",
+      "text": "Ein Projektor für Lichtbilder in deinem Zimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21133",
+      "tag_source": "source_en",
+      "source_jp": "キッチンに設置できる食事セット\r\nホラーナイトメニュー",
+      "source_en": "Meal Set that can be installed in the kitchen\r\nHorror Night Menu.",
+      "text": "Ein gedecktes Festmahl für die Küche\r\nmit Speisen zur Gruselnacht."
+    },
+    {
+      "key": "",
+      "read_index": "21136",
+      "tag_source": "source_en",
+      "source_jp": "自室の庭に設置できるオブジェ",
+      "source_en": "An object that can be installed in your room's\r\ngarden.",
+      "text": "Ein Ziergegenstand für deinen Garten."
+    },
+    {
+      "key": "",
+      "read_index": "21137",
+      "tag_source": "source_en",
+      "source_jp": "自室の壁をホラーナイト仕様に\r\n塗り替えることができる",
+      "source_en": "You can paint the walls of your room in a Horror\r\nNight style.",
+      "text": "Gestaltet die Wände deines Zimmers\r\npassend zur Gruselnacht."
+    },
+    {
+      "key": "",
+      "read_index": "21138",
+      "tag_source": "source_en",
+      "source_jp": "テーブルに設置できる食事セット\r\nホラーナイトメニュー",
+      "source_en": "Meal Set for Table Installation\r\nHorror Night Menu.",
+      "text": "Ein Gedeck für den Tisch mit einer\r\nleichten Mahlzeit zur Gruselnacht."
+    },
+    {
+      "key": "",
+      "read_index": "21139",
+      "tag_source": "source_en",
+      "source_jp": "気軽に一休みできるベッド",
+      "source_en": "A bed where you can take a light rest.",
+      "text": "Ein Bett für eine kurze Pause."
+    },
+    {
+      "key": "",
+      "read_index": "21140",
+      "tag_source": "source_en",
+      "source_jp": "気軽に一休みできるベッド",
+      "source_en": "A bed where you can take a light rest.",
+      "text": "Ein Bett für eine kurze Pause."
+    },
+    {
+      "key": "",
+      "read_index": "21142",
+      "tag_source": "source_en",
+      "source_jp": "自室の壁をクリスマス仕様に\r\n塗り替えることができる",
+      "source_en": "You can paint the walls of your room in a\r\nChristmas style.",
+      "text": "Verleiht den Wänden deines Zimmers\r\neinen weihnachtlichen Anstrich."
+    },
+    {
+      "key": "",
+      "read_index": "21143",
+      "tag_source": "source_en",
+      "source_jp": "リビングに設置できる\r\nホラーナイトにぴったりなカーペット",
+      "source_en": "A carpet that is perfect for Horror Night and can\r\nbe placed in the living room.",
+      "text": "Ein Teppich fürs Wohnzimmer, der gut\r\nzur Gruselnacht passt."
+    },
+    {
+      "key": "",
+      "read_index": "21144",
+      "tag_source": "source_en",
+      "source_jp": "リビングに設置できる\r\nハートが可愛いカーペット",
+      "source_en": "A cute carpet with hearts that can be placed in\r\nthe living room.",
+      "text": "Ein hübscher Herzteppich fürs Wohnzimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21145",
+      "tag_source": "source_en",
+      "source_jp": "リビングに設置できる\r\nハートが可愛いカーペット",
+      "source_en": "A cute carpet with hearts that can be placed in\r\nthe living room.",
+      "text": "Ein hübscher Herzteppich fürs Wohnzimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21147",
+      "tag_source": "source_en",
+      "source_jp": "自室の庭に設置できるオブジェ",
+      "source_en": "An object that can be installed in your room's\r\ngarden.",
+      "text": "Ein Ziergegenstand für deinen Garten."
+    },
+    {
+      "key": "",
+      "read_index": "21149",
+      "tag_source": "source_en",
+      "source_jp": "タペストリー・オーバーロード",
+      "source_en": "Tapestry - Overlord.",
+      "text": "Ein Wandteppich zu Overlord."
+    },
+    {
+      "key": "",
+      "read_index": "21150",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できるタペストリー（右）\r\nDDON総選挙2位　レオ",
+      "source_en": "Tapestry (Right) that can be placed in the study\r\n2nd place in the DDON General Election: Leo.",
+      "text": "Rechter Wandteppich fürs Arbeitszimmer.\r\nLeo belegte Platz 2 bei der DDON-Wahl."
+    },
+    {
+      "key": "",
+      "read_index": "21151",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できるタペストリー（右）\r\nDDON総選挙3位　リズ",
+      "source_en": "Tapestry (Right) that can be placed in the study\r\n3rd place in the DDON General Election: Lise.",
+      "text": "Rechter Wandteppich fürs Arbeitszimmer.\r\nLise belegte Platz 3 bei der DDON-Wahl."
+    },
+    {
+      "key": "",
+      "read_index": "21152",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できるタペストリー（左）\r\nDDON総選挙1位　セシリー",
+      "source_en": "Tapestry (Left) that can be placed in the study\r\n1st place in the DDON General Election: Cecily.",
+      "text": "Linker Wandteppich fürs Arbeitszimmer.\r\nCecily belegte Platz 1 bei der DDON-Wahl."
+    },
+    {
+      "key": "",
+      "read_index": "21153",
+      "tag_source": "source_en",
+      "source_jp": "リビングに設置できる\r\nクリスマスを満喫するためのカーペット",
+      "source_en": "A carpet that can be placed in the Living Room to\r\nfully enjoy Christmas.",
+      "text": "Ein festlicher Teppich fürs Wohnzimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21154",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる\r\nクリスマスを満喫するためのカーペット",
+      "source_en": "Carpet to fully enjoy Christmas that can be\r\nplaced in the study.",
+      "text": "Ein festlicher Teppich fürs Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21166",
+      "tag_source": "source_en",
+      "source_jp": "自室の壁をバレンタイン仕様に\r\n塗り替えることができる",
+      "source_en": "You can repaint your room's walls in a\r\nValentine's Day theme.",
+      "text": "Verleiht den Wänden deines Zimmers\r\neinen Anstrich zum Valentinstag."
+    },
+    {
+      "key": "",
+      "read_index": "21167",
+      "tag_source": "source_en",
+      "source_jp": "バレンタインの甘～い雰囲気が楽しめるお風呂",
+      "source_en": "A bath where you can enjoy a sweet Valentine's\r\natmosphere.",
+      "text": "Ein Bad für süße Stunden zum Valentinstag."
+    },
+    {
+      "key": "",
+      "read_index": "21168",
+      "tag_source": "source_en",
+      "source_jp": "ビターな色合いのリビングテーブル",
+      "source_en": "A living room table with a bitter color scheme.",
+      "text": "Ein Wohnzimmertisch in dunklem\r\nSchokoladenbraun."
+    },
+    {
+      "key": "",
+      "read_index": "21170",
+      "tag_source": "source_en",
+      "source_jp": "自室の壁をホワイトデー仕様に\r\n塗り替えることができる",
+      "source_en": "You can repaint your room's walls in a White Day\r\ntheme.",
+      "text": "Gestaltet die Wände deines Zimmers\r\npassend zum White Day."
+    },
+    {
+      "key": "",
+      "read_index": "21171",
+      "tag_source": "source_en",
+      "source_jp": "ホワイトデーの甘～い雰囲気が楽しめるお風呂",
+      "source_en": "A bath where you can enjoy a sweet White Day\r\natmosphere.",
+      "text": "Ein Bad für süße Stunden zum White Day."
+    },
+    {
+      "key": "",
+      "read_index": "21172",
+      "tag_source": "source_en",
+      "source_jp": "スィートな色合いのリビングテーブル",
+      "source_en": "A living room table with a sweet color scheme.",
+      "text": "Ein Wohnzimmertisch in hellem,\r\nzartem Farbton."
+    },
+    {
+      "key": "",
+      "read_index": "21173",
+      "tag_source": "source_en",
+      "source_jp": "キッチンに設置できる食事セット\r\nバレンタインメニュー",
+      "source_en": "Meal set that can be installed in the kitchen\r\nValentine's Day menu.",
+      "text": "Ein Gedeck für die Küche mit\r\nsüßen Speisen zum Valentinstag."
+    },
+    {
+      "key": "",
+      "read_index": "21174",
+      "tag_source": "source_en",
+      "source_jp": "キッチンに設置できる食事セット\r\nホワイトデーメニュー",
+      "source_en": "Meal set that can be installed in the kitchen\r\nWhite Day menu.",
+      "text": "Ein Gedeck für die Küche mit\r\nsüßen Speisen zum White Day."
+    },
+    {
+      "key": "",
+      "read_index": "21175",
+      "tag_source": "source_en",
+      "source_jp": "地獄の釜で茹でられているかのような気分を\r\n味わえる特別なお風呂",
+      "source_en": "A special bath where you can experience the\r\nfeeling of being boiled in a hellish cauldron.",
+      "text": "In diesem besonderen Bad fühlst du dich\r\nwie im brodelnden Höllenkessel."
+    },
+    {
+      "key": "",
+      "read_index": "21177",
+      "tag_source": "source_en",
+      "source_jp": "3周年を祝うルームランプ",
+      "source_en": "Room lamp that celebrates the 3rd anniversary.",
+      "text": "Eine Zimmerleuchte zum dritten Jubiläum."
+    },
+    {
+      "key": "",
+      "read_index": "21178",
+      "tag_source": "source_en",
+      "source_jp": "3周年を祝う豪華なケーキ",
+      "source_en": "Luxurious cake that celebrates the 3rd anniversary.",
+      "text": "Eine prächtige Torte zum dritten Jubiläum."
+    },
+    {
+      "key": "",
+      "read_index": "21179",
+      "tag_source": "source_en",
+      "source_jp": "3周年を祝う飾り",
+      "source_en": "Decoration that celebrates the 3rd anniversary.",
+      "text": "Eine Dekoration zum dritten Jubiläum."
+    },
+    {
+      "key": "",
+      "read_index": "21180",
+      "tag_source": "source_en",
+      "source_jp": "3周年を祝う可愛いパペット\r\nチェストの上に置ける大きめサイズ",
+      "source_en": "Cute puppet that celebrates the 3rd anniversary\r\ncan be placed on top of the chest in a larger size.",
+      "text": "Eine niedliche Puppe zum dritten Jubiläum.\r\nDas große Modell passt auf die Truhe."
+    },
+    {
+      "key": "",
+      "read_index": "21181",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる\r\n3周年を祝うタペストリー（右）",
+      "source_en": "A tapestry (right) to celebrate the 3rd\r\nanniversary that can be installed in the study.",
+      "text": "Ein Wandteppich zum dritten Jubiläum\r\nfür die rechte Seite des Arbeitszimmers."
+    },
+    {
+      "key": "",
+      "read_index": "21182",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる\r\n3周年を祝うタペストリー（左）",
+      "source_en": "A tapestry (left) to celebrate the 3rd\r\nanniversary that can be installed in the study.",
+      "text": "Ein Wandteppich zum dritten Jubiläum\r\nfür die linke Seite des Arbeitszimmers."
+    },
+    {
+      "key": "",
+      "read_index": "21183",
+      "tag_source": "source_en",
+      "source_jp": "ホラーナイトにぴったりな\r\nぬいぐるみ",
+      "source_en": "A plush toy that's perfect for Horror Night.",
+      "text": "Ein Plüschtier, das gut zur Gruselnacht passt."
+    },
+    {
+      "key": "",
+      "read_index": "21184",
+      "tag_source": "source_en",
+      "source_jp": "ホラーナイトにぴったりな\r\nクッション",
+      "source_en": "A cushion perfect for Horror Night.",
+      "text": "Ein Kissen, das gut zur Gruselnacht passt."
+    },
+    {
+      "key": "",
+      "read_index": "21185",
+      "tag_source": "source_en",
+      "source_jp": "ホラーナイトにぴったりな\r\n調理器具セット",
+      "source_en": "A cookware set perfect for Horror Night.",
+      "text": "Kochgeschirr, das gut zur Gruselnacht passt."
+    },
+    {
+      "key": "",
+      "read_index": "21186",
+      "tag_source": "source_en",
+      "source_jp": "ホラーナイトなムードのお風呂",
+      "source_en": "A bath with a Horror Night atmosphere.",
+      "text": "Ein Bad mit passender Gruselstimmung."
+    },
+    {
+      "key": "",
+      "read_index": "21187",
+      "tag_source": "source_en",
+      "source_jp": "覇王の卵",
+      "source_en": "Egg of the Supreme King.",
+      "text": "Das Ei des Herrschers."
+    },
+    {
+      "key": "",
+      "read_index": "21188",
+      "tag_source": "source_en",
+      "source_jp": "タペストリー・鷹の団",
+      "source_en": "Tapestry - Band of the Falcon.",
+      "text": "Ein Wandteppich der Falkenbande."
+    },
+    {
+      "key": "",
+      "read_index": "21189",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアの職人の協力によって\r\n作成できるようになったパペット\r\n",
+      "source_en": "Through the cooperation of Lestanian artisans, a\r\npuppet has been created that can be placed on top\r\nof a chest, in a larger size.\r\n",
+      "text": "Eine Puppe von Handwerkern aus Lestania."
+    },
+    {
+      "key": "",
+      "read_index": "21190",
+      "tag_source": "source_en",
+      "source_jp": "クリスマスにぴったりな\r\nホワイトランプ",
+      "source_en": "Recipe for a\r\nWhite Lamp that is perfect for Christmas.",
+      "text": "Eine weiße Leuchte für die Weihnachtszeit."
+    },
+    {
+      "key": "",
+      "read_index": "21192",
+      "tag_source": "source_en",
+      "source_jp": "クリスマスを祝うごちそう",
+      "source_en": "A feast to celebrate Christmas.",
+      "text": "Ein gedecktes Festmahl zu Weihnachten."
+    },
+    {
+      "key": "",
+      "read_index": "21193",
+      "tag_source": "source_en",
+      "source_jp": "クリスマスを祝うごちそう",
+      "source_en": "A feast to celebrate Christmas.",
+      "text": "Ein gedecktes Festmahl zu Weihnachten."
+    },
+    {
+      "key": "",
+      "read_index": "21195",
+      "tag_source": "source_en",
+      "source_jp": "タペストリー・オーバーロードⅢ・B",
+      "source_en": "Tapestry - Overlord III (B).",
+      "text": "Ein Wandteppich zu Overlord III (B)."
+    },
+    {
+      "key": "",
+      "read_index": "21196",
+      "tag_source": "source_en",
+      "source_jp": "タペストリー・オーバーロードⅢ・A",
+      "source_en": "Tapestry - Overlord III (A).",
+      "text": "Ein Wandteppich zu Overlord III (A)."
+    },
+    {
+      "key": "",
+      "read_index": "21266",
+      "tag_source": "source_en",
+      "source_jp": "思い出を振り返ることができる家具",
+      "source_en": "Furniture that allows you to look back on your\r\nmemories.",
+      "text": "Mit dieser Kristallkugel kannst du\r\nvergangene Ereignisse noch einmal ansehen."
+    },
+    {
+      "key": "",
+      "read_index": "21267",
+      "tag_source": "source_en",
+      "source_jp": "書斎の机に隣接して設置できるミニテーブル\r\nの作り方が書かれたレシピ",
+      "source_en": "Recipe for a Mini Table that can be placed next\r\nto the study desk.",
+      "text": "Bauplan für einen kleinen Beistelltisch,\r\nder neben den Schreibtisch passt."
+    },
+    {
+      "key": "",
+      "read_index": "21268",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できるキャビネット\r\nの作り方が書かれたレシピ",
+      "source_en": "Recipe for a Cabinet that can be placed in the\r\nstudy.",
+      "text": "Bauplan für einen Schrank\r\nfür das Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21269",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる深紅の絨毯\r\nの作り方が書かれたレシピ",
+      "source_en": "Recipe for a Crimson Carpet that can be placed in\r\nthe study.",
+      "text": "Bauplan für einen tiefroten Teppich\r\nfür das Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21270",
+      "tag_source": "source_en",
+      "source_jp": "書斎に設置できる本棚\r\nの作り方が書かれたレシピ",
+      "source_en": "A recipe for creating Bookshelves that can be\r\ninstalled in the Study.",
+      "text": "Bauplan für ein Bücherregal\r\nfür das Arbeitszimmer."
+    },
+    {
+      "key": "",
+      "read_index": "21271",
+      "tag_source": "source_en",
+      "source_jp": "キッチンに設置できるレンガ造りの調理設備\r\nの作り方が書かれたレシピ",
+      "source_en": "Recipe for a Brick Cooking Station that can be\r\ninstalled in the Kitchen.",
+      "text": "Bauplan für eine gemauerte Kochstelle\r\nfür die Küche."
+    },
+    {
+      "key": "",
+      "read_index": "21272",
+      "tag_source": "source_en",
+      "source_jp": "キッチンに設置できる食事セット\r\nの作り方が書かれたレシピ",
+      "source_en": "Recipe for a meal set that can be installed in\r\nthe kitchen.",
+      "text": "Anleitung für ein gedecktes Festmahl\r\nfür die Küche."
+    },
+    {
+      "key": "",
+      "read_index": "21273",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアの職人の協力によって\r\n作成できるようになったパペット\r\nキッチンのイスに座らせられるパペット\r\nの作り方が書かれたレシピ",
+      "source_en": "A recipe detailing how to create a puppet, which\r\ncan be seated on a kitchen chair, thanks to the\r\ncooperation of Lestanian artisans.",
+      "text": "Bauplan für eine Orkpuppe, entwickelt mit\r\nHandwerkern aus Lestania. Sie passt\r\nauf einen Küchenstuhl."
+    },
+    {
+      "key": "",
+      "read_index": "21274",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアの職人の協力によって\r\n作成できるようになったパペット\r\nキッチンのイスに座らせられるパペット\r\nの作り方が書かれたレシピ",
+      "source_en": "A recipe detailing how to create a puppet, which\r\ncan be seated on a kitchen chair, thanks to the\r\ncooperation of Lestanian artisans.",
+      "text": "Bauplan für eine Mogok-Puppe, entwickelt mit\r\nHandwerkern aus Lestania. Sie passt\r\nauf einen Küchenstuhl."
+    },
+    {
+      "key": "",
+      "read_index": "21275",
+      "tag_source": "source_en",
+      "source_jp": "キッチンに設置できる食材収納棚\r\nの作り方が書かれたレシピ",
+      "source_en": "Recipe for a food storage shelf that can be\r\ninstalled in the kitchen.",
+      "text": "Bauplan für ein Vorratsregal für die Küche."
+    },
+    {
+      "key": "",
+      "read_index": "21276",
+      "tag_source": "source_en",
+      "source_jp": "キッチンに設置できる調理器具セット\r\nの作り方が書かれたレシピ",
+      "source_en": "Recipe for a Cookware Set that can be installed\r\nin the Kitchen.",
+      "text": "Anleitung zur Herstellung von Kochgeschirr\r\nfür die Küche."
+    },
+    {
+      "key": "",
+      "read_index": "21277",
+      "tag_source": "source_en",
+      "source_jp": "天蓋付きでゆったりサイズのベッド\r\nの作り方が書かれたレシピ",
+      "source_en": "A recipe that explains how to make a spacious bed\r\nwith a canopy.",
+      "text": "Bauplan für ein geräumiges Bett\r\nmit Baldachin."
+    },
+    {
+      "key": "",
+      "read_index": "21278",
+      "tag_source": "source_en",
+      "source_jp": "ベッドに置くのにちょうど良い大きさのパペット\r\nの作り方が書かれたレシピ",
+      "source_en": "A recipe is written on how to make a puppet of\r\njust the right size to put on a bed.",
+      "text": "Bauplan für eine Zyklopenpuppe,\r\ndie genau aufs Bett passt."
+    },
+    {
+      "key": "",
+      "read_index": "21279",
+      "tag_source": "source_en",
+      "source_jp": "何段も積み上げられる絶妙なバランスのパペット\r\nの作り方が書かれたレシピ",
+      "source_en": "A recipe that describes the process of creating\r\npuppets with an exquisite balance that can be\r\nstacked in multiple layers.",
+      "text": "Bauplan für eine gut ausbalancierte Puppe,\r\ndie sich mit anderen stapeln lässt."
+    },
+    {
+      "key": "",
+      "read_index": "21280",
+      "tag_source": "source_en",
+      "source_jp": "室内を優しい光で照らすルームランプ\r\nの作り方が書かれたレシピ",
+      "source_en": "A recipe that explains how to make a room lamp\r\nthat illuminates the interior with gentle light.",
+      "text": "Bauplan für eine Leuchte, die den Raum\r\nin sanftes Licht taucht."
+    },
+    {
+      "key": "",
+      "read_index": "21281",
+      "tag_source": "source_en",
+      "source_jp": "室内を清涼感のある光で照らすルームランプ\r\nの作り方が書かれたレシピ",
+      "source_en": "Recipe for making a room lamp that illuminates\r\nthe interior with a refreshing light.",
+      "text": "Bauplan für eine Leuchte mit kühlem,\r\nfrischem Licht."
+    },
+    {
+      "key": "",
+      "read_index": "21282",
+      "tag_source": "source_en",
+      "source_jp": "室内を明るい光で照らすルームランプ\r\nの作り方が書かれたレシピ",
+      "source_en": "Recipe for making a room lamp that illuminates\r\nthe interior with bright light.",
+      "text": "Bauplan für eine Leuchte, die den Raum\r\nhell erleuchtet."
+    },
+    {
+      "key": "",
+      "read_index": "21283",
+      "tag_source": "source_en",
+      "source_jp": "テーブルに設置できる食事セット\r\nの作り方が書かれたレシピ",
+      "source_en": "Recipe for a meal set that can be placed on a\r\ntable.",
+      "text": "Anleitung für ein Gedeck mit einer leichten\r\nMahlzeit, das sich auf den Tisch stellen lässt."
+    },
+    {
+      "key": "",
+      "read_index": "21284",
+      "tag_source": "source_en",
+      "source_jp": "チェストの上に置ける大きなパペット\r\nの作り方が書かれたレシピ",
+      "source_en": "Recipe for making a large puppet that can be\r\nplaced on top of a chest.",
+      "text": "Bauplan für eine große Puppe,\r\ndie auf eine Truhe passt."
+    },
+    {
+      "key": "",
+      "read_index": "21285",
+      "tag_source": "source_en",
+      "source_jp": "チェストの横に設置できるクローゼット\r\nの作り方が書かれたレシピ",
+      "source_en": "Recipe for making a closet that can be placed\r\nnext to a chest.",
+      "text": "Bauplan für einen Kleiderschrank,\r\nder neben die Truhe passt."
+    },
+    {
+      "key": "",
+      "read_index": "21286",
+      "tag_source": "source_jp",
+      "source_jp": "キノザ鉱泉の≪豊穣の泉≫の効能が楽しめるお風呂\r\nの作り方が書かれたレシピ",
+      "source_en": "Recipe for creating a bath where you can enjoy\r\nthe effects of the <Spring of Abundance> at\r\nKinoza Mineral Springs.",
+      "text": "Bauplan für ein Bad mit der Wirkung\r\nder Quelle der Fülle aus Kinoza."
+    },
+    {
+      "key": "",
+      "read_index": "21287",
+      "tag_source": "source_jp",
+      "source_jp": "キノザ鉱泉の≪活力の泉≫の効能が楽しめるお風呂\r\nの作り方が書かれたレシピ",
+      "source_en": "Recipe for creating a bath where you can enjoy\r\nthe effects of the <Spring of Vitality> at\r\nKinoza Mineral Springs.",
+      "text": "Bauplan für ein Bad mit der Wirkung\r\nder Quelle der Vitalität aus Kinoza."
+    },
+    {
+      "key": "",
+      "read_index": "21323",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴランタンのレシピ",
+      "source_en": "Recipe for Mandragora Lantern.",
+      "text": "Anleitung zur Herstellung von\r\n„Mandragora-Laterne“."
+    },
+    {
+      "key": "",
+      "read_index": "21324",
+      "tag_source": "source_en",
+      "source_jp": "特製チョコレートのレシピ",
+      "source_en": "Recipe for Special Chocolate.",
+      "text": "Anleitung zur Herstellung von\r\n„Festschokolade“."
+    },
+    {
+      "key": "",
+      "read_index": "21325",
+      "tag_source": "source_en",
+      "source_jp": "白い壁紙のレシピ",
+      "source_en": "Recipe for White Wallpaper.",
+      "text": "Anleitung zur Herstellung von\r\n„Weiße Tapete“."
+    },
+    {
+      "key": "",
+      "read_index": "21326",
+      "tag_source": "source_en",
+      "source_jp": "黒い壁紙のレシピ",
+      "source_en": "Recipe for Black Wallpaper.",
+      "text": "Anleitung zur Herstellung von\r\n„Schwarze Tapete“."
+    },
+    {
+      "key": "",
+      "read_index": "21327",
+      "tag_source": "source_en",
+      "source_jp": "ウォールペイント・レッドのレシピ",
+      "source_en": "Recipe for Wall Paint - Red.",
+      "text": "Anleitung zur Herstellung von\r\n„Wandfarbe – Rot“."
+    },
+    {
+      "key": "",
+      "read_index": "21328",
+      "tag_source": "source_en",
+      "source_jp": "レンガ柄の壁紙のレシピ",
+      "source_en": "Recipe: Brick Pattern Wallpaper.",
+      "text": "Anleitung zur Herstellung von\r\n„Tapete in Ziegeloptik“."
+    },
+    {
+      "key": "",
+      "read_index": "21329",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアの壁紙のレシピ",
+      "source_en": "Recipe: Lestania Wallpaper.",
+      "text": "Anleitung zur Herstellung von\r\n„Lestania-Tapete“."
+    },
+    {
+      "key": "",
+      "read_index": "21330",
+      "tag_source": "source_en",
+      "source_jp": "鳩時計のレシピ",
+      "source_en": "Recipe: Cuckoo Clock.",
+      "text": "Anleitung zur Herstellung von\r\n„Kuckucksuhr“."
+    },
+    {
+      "key": "",
+      "read_index": "21331",
+      "tag_source": "source_en",
+      "source_jp": "アンティークの机・ナチュラルのレシピ",
+      "source_en": "Recipe: Antique Desk - Natural.",
+      "text": "Anleitung zur Herstellung von\r\n„Antiker Schreibtisch – Natur“."
+    },
+    {
+      "key": "",
+      "read_index": "21332",
+      "tag_source": "source_en",
+      "source_jp": "アンティークの机・スノウのレシピ",
+      "source_en": "Recipe: Antique Desk - Snow.",
+      "text": "Anleitung zur Herstellung von\r\n„Antiker Schreibtisch – Schnee“."
+    },
+    {
+      "key": "",
+      "read_index": "21333",
+      "tag_source": "source_en",
+      "source_jp": "アンティークの机・チャコールのレシピ",
+      "source_en": "Recipe: Antique Desk - Charcoal.",
+      "text": "Anleitung zur Herstellung von\r\n„Antiker Schreibtisch – Anthrazit“."
+    },
+    {
+      "key": "",
+      "read_index": "21334",
+      "tag_source": "source_en",
+      "source_jp": "アンティークの机・ローズのレシピ",
+      "source_en": "Recipe: Antique Desk - Rose.",
+      "text": "Anleitung zur Herstellung von\r\n„Antiker Schreibtisch – Rose“."
+    },
+    {
+      "key": "",
+      "read_index": "21335",
+      "tag_source": "source_en",
+      "source_jp": "山羊毛織のカーペット・ホワイトのレシピ",
+      "source_en": "Recipe: Woolen Carpet - White.",
+      "text": "Anleitung zur Herstellung von\r\n„Ziegenwollteppich – Weiß“."
+    },
+    {
+      "key": "",
+      "read_index": "21336",
+      "tag_source": "source_en",
+      "source_jp": "山羊毛織のカーペット・ブラックのレシピ",
+      "source_en": "Recipe: Woolen Carpet - Black.",
+      "text": "Anleitung zur Herstellung von\r\n„Ziegenwollteppich – Schwarz“."
+    },
+    {
+      "key": "",
+      "read_index": "21337",
+      "tag_source": "source_en",
+      "source_jp": "毛織りのカーペット・ローズのレシピ",
+      "source_en": "Woolen Carpet - Rose Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Wollteppich – Rose“."
+    },
+    {
+      "key": "",
+      "read_index": "21338",
+      "tag_source": "source_en",
+      "source_jp": "タペストリー・レスタニアのレシピ",
+      "source_en": "Tapestry - Lestania Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Wandteppich – Lestania“."
+    },
+    {
+      "key": "",
+      "read_index": "21339",
+      "tag_source": "source_en",
+      "source_jp": "タペストリー・プライドのレシピ",
+      "source_en": "Tapestry - Pride Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Wandteppich – Stolz“."
+    },
+    {
+      "key": "",
+      "read_index": "21340",
+      "tag_source": "source_en",
+      "source_jp": "タペストリー・ドラゴンのレシピ",
+      "source_en": "Tapestry - Dragon Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Wandteppich – Drache“."
+    },
+    {
+      "key": "",
+      "read_index": "21341",
+      "tag_source": "source_en",
+      "source_jp": "タペストリー・フィンダムのレシピ",
+      "source_en": "Recipe: Tapestry - Phindym's.",
+      "text": "Anleitung zur Herstellung von\r\n„Wandteppich – Phindym“."
+    },
+    {
+      "key": "",
+      "read_index": "21342",
+      "tag_source": "source_en",
+      "source_jp": "クロステーブル・フォレストのレシピ",
+      "source_en": "Cross Table - Forest Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Tisch mit Läufer – Wald“."
+    },
+    {
+      "key": "",
+      "read_index": "21343",
+      "tag_source": "source_en",
+      "source_jp": "クロステーブル・ローズのレシピ",
+      "source_en": "Cross Table - Rose Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Tisch mit Läufer – Rose“."
+    },
+    {
+      "key": "",
+      "read_index": "21344",
+      "tag_source": "source_en",
+      "source_jp": "クロステーブル・チャコールのレシピ",
+      "source_en": "Cross Table - Charcoal Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Tisch mit Läufer – Anthrazit“."
+    },
+    {
+      "key": "",
+      "read_index": "21345",
+      "tag_source": "source_en",
+      "source_jp": "柱時計のレシピ",
+      "source_en": "Wall Clock Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Standuhr“."
+    },
+    {
+      "key": "",
+      "read_index": "21346",
+      "tag_source": "source_en",
+      "source_jp": "毛織のリビングカーペット・ホワイトのレシピ",
+      "source_en": "Wool Living Room Carpet - White Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Wohnzimmer-Wollteppich – Weiß“."
+    },
+    {
+      "key": "",
+      "read_index": "21347",
+      "tag_source": "source_en",
+      "source_jp": "毛織のリビングカーペット・ブラックのレシピ",
+      "source_en": "Black Woven Living Room Carpet Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Wohnzimmer-Wollteppich – Schwarz“."
+    },
+    {
+      "key": "",
+      "read_index": "21348",
+      "tag_source": "source_en",
+      "source_jp": "毛織りのリビングカーペット・ローズのレシピ",
+      "source_en": "Rose Woven Living Room Carpet Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Wohnzimmer-Wollteppich – Rose“."
+    },
+    {
+      "key": "",
+      "read_index": "21349",
+      "tag_source": "source_en",
+      "source_jp": "アリストクラットバス・キメラのレシピ",
+      "source_en": "Aristocrat Bath - Chimera Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Adelsbad – Chimäre“."
+    },
+    {
+      "key": "",
+      "read_index": "21350",
+      "tag_source": "source_en",
+      "source_jp": "アリストクラットバス・グリフィンのレシピ",
+      "source_en": "Aristocrat Bath - Griffin Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Adelsbad – Greif“."
+    },
+    {
+      "key": "",
+      "read_index": "21351",
+      "tag_source": "source_en",
+      "source_jp": "アリストクラットバス・ウィルムのレシピ",
+      "source_en": "Aristocrat Bath - Wyrm Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Adelsbad – Wyrm“."
+    },
+    {
+      "key": "",
+      "read_index": "21352",
+      "tag_source": "source_en",
+      "source_jp": "アリストクラットバス・ドレイクのレシピ",
+      "source_en": "Aristocrat Bath - Drake Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Adelsbad – Drake“."
+    },
+    {
+      "key": "",
+      "read_index": "21353",
+      "tag_source": "source_en",
+      "source_jp": "アリストクラットバス・マンイーターのレシピ",
+      "source_en": "Aristocrat Bath - Maneater Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Adelsbad – Menschenfresser“."
+    },
+    {
+      "key": "",
+      "read_index": "21354",
+      "tag_source": "source_en",
+      "source_jp": "エレガントテーブル・ローズのレシピ",
+      "source_en": "Elegant Table - Rose Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Eleganter Tisch – Rose“."
+    },
+    {
+      "key": "",
+      "read_index": "21355",
+      "tag_source": "source_en",
+      "source_jp": "ダイニングテーブル・チャコールのレシピ",
+      "source_en": "Dining Table - Charcoal Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Esstisch – Anthrazit“."
+    },
+    {
+      "key": "",
+      "read_index": "21356",
+      "tag_source": "source_en",
+      "source_jp": "サイクロランタンのレシピ",
+      "source_en": "Recipe for Cyclops Lantern.",
+      "text": "Anleitung zur Herstellung von\r\n„Zyklopenlaterne“."
+    },
+    {
+      "key": "",
+      "read_index": "21357",
+      "tag_source": "source_en",
+      "source_jp": "サイクロランタン【銀】のレシピ",
+      "source_en": "Recipe for Cyclops Lantern (Silver).",
+      "text": "Anleitung zur Herstellung von\r\n„Zyklopenlaterne (Silber)“."
+    },
+    {
+      "key": "",
+      "read_index": "21358",
+      "tag_source": "source_en",
+      "source_jp": "精霊竜像のレシピ",
+      "source_en": "Recipe for Spirit Dragon Statue.",
+      "text": "Anleitung zur Herstellung von\r\n„Statue des Geisterdrachen“."
+    },
+    {
+      "key": "",
+      "read_index": "21359",
+      "tag_source": "source_en",
+      "source_jp": "タペストリー・ルインズのレシピ",
+      "source_en": "Recipe: Tapestry - Ruins.",
+      "text": "Anleitung zur Herstellung von\r\n„Wandteppich – Ruinen“."
+    },
+    {
+      "key": "",
+      "read_index": "21360",
+      "tag_source": "source_en",
+      "source_jp": "アリストクラットバス・コカトリスのレシピ",
+      "source_en": "Recipe for Aristocrat Bath Cockatrice.",
+      "text": "Anleitung zur Herstellung von\r\n„Adelsbad – Kokatris“."
+    },
+    {
+      "key": "",
+      "read_index": "21361",
+      "tag_source": "source_en",
+      "source_jp": "立体映像投影機のレシピ",
+      "source_en": "Recipe for Holographic Projection Device.",
+      "text": "Anleitung zur Herstellung von\r\n„Hologrammprojektor“."
+    },
+    {
+      "key": "",
+      "read_index": "21362",
+      "tag_source": "source_en",
+      "source_jp": "タペストリー・ワイルドのレシピ",
+      "source_en": "Recipe for Tapestry Wild.",
+      "text": "Anleitung zur Herstellung von\r\n„Wandteppich – Wildnis“."
+    },
+    {
+      "key": "",
+      "read_index": "21363",
+      "tag_source": "source_en",
+      "source_jp": "アリストクラットバス・アングルスのレシピ",
+      "source_en": "Recipe for Aristocrat Bath - Angules.",
+      "text": "Anleitung zur Herstellung von\r\n„Adelsbad – Angules“."
+    },
+    {
+      "key": "",
+      "read_index": "21364",
+      "tag_source": "source_en",
+      "source_jp": "タペストリー・アルケムのレシピ",
+      "source_en": "Recipe: Tapestry - Alchemic.",
+      "text": "Anleitung zur Herstellung von\r\n„Wandteppich – Alchemie“."
+    },
+    {
+      "key": "",
+      "read_index": "21365",
+      "tag_source": "source_en",
+      "source_jp": "火竜像のレシピ",
+      "source_en": "Recipe for Fire Dragon Statue.",
+      "text": "Anleitung zur Herstellung von\r\n„Statue des Feuerdrachen“."
+    },
+    {
+      "key": "",
+      "read_index": "21366",
+      "tag_source": "source_en",
+      "source_jp": "ゴールデンアイランタンのレシピ",
+      "source_en": "Recipe for Golden Eye Lantern.",
+      "text": "Anleitung zur Herstellung von\r\n„Goldaugen-Laterne“."
+    },
+    {
+      "key": "",
+      "read_index": "21367",
+      "tag_source": "source_en",
+      "source_jp": "探究者の眼鏡のレシピ",
+      "source_en": "Recipe for the Explorer's Glasses.",
+      "text": "Anleitung zur Herstellung von\r\n„Brille des Entdeckers“."
+    },
+    {
+      "key": "",
+      "read_index": "21409",
+      "tag_source": "source_en",
+      "source_jp": "ラフィネサークレットのレシピ",
+      "source_en": "Recipe for the Refined Circlet.",
+      "text": "Anleitung zur Herstellung von\r\n„Feiner Stirnreif“."
+    },
+    {
+      "key": "",
+      "read_index": "21410",
+      "tag_source": "source_en",
+      "source_jp": "ラフィネビジューのレシピ",
+      "source_en": "Recipe for Refined Bijoux.",
+      "text": "Anleitung zur Herstellung von\r\n„Feines Schmuckgewand“."
+    },
+    {
+      "key": "",
+      "read_index": "21411",
+      "tag_source": "source_en",
+      "source_jp": "ラフィネアームのレシピ",
+      "source_en": "Recipe for Refined Arms.",
+      "text": "Anleitung zur Herstellung von\r\n„Feine Armschienen“."
+    },
+    {
+      "key": "",
+      "read_index": "21412",
+      "tag_source": "source_en",
+      "source_jp": "ラフィネレッグスのレシピ",
+      "source_en": "Recipe for Refined Legs.",
+      "text": "Anleitung zur Herstellung von\r\n„Feine Beinschienen“."
+    },
+    {
+      "key": "",
+      "read_index": "21413",
+      "tag_source": "source_en",
+      "source_jp": "ノブルサークレットのレシピ",
+      "source_en": "Recipe for the Noble Circlet.",
+      "text": "Anleitung zur Herstellung von\r\n„Edler Stirnreif“."
+    },
+    {
+      "key": "",
+      "read_index": "21414",
+      "tag_source": "source_en",
+      "source_jp": "ノブルビジューのレシピ",
+      "source_en": "Noble Bijoux's Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Edles Schmuckgewand“."
+    },
+    {
+      "key": "",
+      "read_index": "21415",
+      "tag_source": "source_en",
+      "source_jp": "ノブルアームのレシピ",
+      "source_en": "Recipe for Noble Arms.",
+      "text": "Anleitung zur Herstellung von\r\n„Edle Armschienen“."
+    },
+    {
+      "key": "",
+      "read_index": "21416",
+      "tag_source": "source_en",
+      "source_jp": "ノブルレッグスのレシピ",
+      "source_en": "Recipe for the Noble Leggings.",
+      "text": "Anleitung zur Herstellung von\r\n„Edle Beinschienen“."
+    },
+    {
+      "key": "",
+      "read_index": "21417",
+      "tag_source": "source_en",
+      "source_jp": "ヴォルカニックスパークルのレシピ",
+      "source_en": "Recipe for Volcanic Sparkle.",
+      "text": "Anleitung zur Herstellung von\r\n„Vulkanfunkeln“."
+    },
+    {
+      "key": "",
+      "read_index": "21418",
+      "tag_source": "source_en",
+      "source_jp": "ヴォルカニックカラーのレシピ",
+      "source_en": "Volcanic Collar's Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Vulkankragen“."
+    },
+    {
+      "key": "",
+      "read_index": "21419",
+      "tag_source": "source_en",
+      "source_jp": "ヴォルカニックグラブのレシピ",
+      "source_en": "Volcanic Gloves Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Vulkanhandschuhe“."
+    },
+    {
+      "key": "",
+      "read_index": "21420",
+      "tag_source": "source_en",
+      "source_jp": "ヴォルカニックハイブーツのレシピ",
+      "source_en": "Volcanic High Boots Recipe.",
+      "text": "Anleitung zur Herstellung von\r\n„Hohe Vulkanstiefel“."
+    }
+  ]
+}

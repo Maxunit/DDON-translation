@@ -1,0 +1,118 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n2953.gmd",
+  "arc_path": "\\npc\\n2953.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "疲れてるなら一眠りしていくか？\r\nここは静かだし、見た目よりは\r\n寝心地も悪くないぜ",
+      "source_en": "If you're tired, would you like to take a nap?\r\nIt's quiet here, and the sleeping conditions\r\naren't as bad as they may look.",
+      "text": "Willst du dich hinlegen, wenn du müde bist?\r\nHier ist's ruhig, und man schläft besser, als es\r\naussieht."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "よし、一休みするなら<VAL PRICE_INN>だ\r\n――これで金儲けしようってんじゃない\r\n寝床を整える手間賃みたいなもんだよ\r\nで、休んでいくのか？",
+      "source_en": "Alright, if you're going to take a break, it's\r\n<VAL PRICE_INN>.\r\nThis is not about making money.\r\nIt's more like a fee for preparing a comfortable\r\nplace to sleep. So, are you going to rest?",
+      "text": "Eine Rast kostet <VAL PRICE_INN>. Ich will daran\r\nnichts verdienen. Das ist bloß für die Mühe mit\r\ndem Bett. Willst du dich hinlegen?"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "ああ、今なら好きに休んでいっていいぜ\r\nあんたも覚者とはいえ、疲れ溜まってんだろ？",
+      "source_en": "Ah, if you feel like it, you can take a break\r\nhowever you want, you know?\r\nEven though you're an Arisen, you\r\nmust be tired, right?",
+      "text": "Gerade kannst du dich hier einfach ausruhen.\r\nAuch ein Erweckter ist irgendwann mal müde,\r\noder?"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》か\r\nいや、できるんだが俺たちのルールで\r\n<VAL PRICE_WEAK>もらうことにしてるんだ\r\n手持ちはあるのか？",
+      "source_en": "[Weakening Treatment,] you say?\r\nWell, I can do it, but we've decided to charge\r\n<VAL PRICE_WEAK> for it according to our rules.\r\nDo you have enough on hand?",
+      "text": "Deine Schwäche behandeln? Kann ich\r\nmachen, aber nach unseren Regeln kostet das\r\n<VAL PRICE_WEAK>. Hast du genug dabei?"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "ん？　弱化してるヤツってのは\r\nもっと弱弱しい感じになるんだぜ\r\nあんた、強いみたいだが演技はまだまだだな",
+      "source_en": "Huh? [Weakened] people tend to\r\nlook weaker, you know?\r\nYou seem strong, but your acting still needs work.",
+      "text": "Hm? Wer geschwächt ist, wirkt viel weniger\r\nkräftig. Stark bist du ja, aber als Schauspieler\r\nmusst du noch üben."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "寝床がもっとたくさんあれば\r\n保護してる人たちもゆっくり休ませてやれるんだが",
+      "source_en": "If we had more beds, we could let the people\r\nwe're protecting rest more comfortably.",
+      "text": "Mit mehr Betten könnten sich die Leute, die\r\nwir hier aufgenommen haben, besser\r\nausruhen."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "まぁ、どう言いつくろっても盗賊だから\r\n外でさ迷ってる人に声をかけても\r\n逃げられることの方が多くて――",
+      "source_en": "Well, even though I may act as a bandit, I've\r\noften talked to people wandering outside.\r\nMost times, they just run away.",
+      "text": "Wie man's auch dreht, wir sind Räuber. Wenn\r\nwir draußen jemanden ansprechen, der\r\nherumirrt, läuft er uns meistens davon …"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "俺たち盗賊団ほど自由な集まりは無いと思うぜ\r\n色んなところへフラフラ行っちまうヤツが\r\n結構多いから、外でも見かけるかもな",
+      "source_en": "I don't think there's a gathering as\r\nfree as our thief gang.\r\nThere are quite a few people who wander around in\r\nvarious places, so you might see them outside too.",
+      "text": "Bei uns in der Bande ist jeder so frei, wie er\r\nsein will. Viele ziehen ständig herum. Vielleicht\r\ntriffst du draußen ein paar."
+    }
+  ]
+}

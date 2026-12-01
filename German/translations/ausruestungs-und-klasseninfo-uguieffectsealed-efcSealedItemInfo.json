@@ -1,0 +1,1766 @@
+{
+  "gmd_path": "ui\\00_message\\common\\efcSealedItemInfo.gmd",
+  "arc_path": "\\ui\\uGUIEffectSealed.arc",
+  "entries": [
+    {
+      "key": "IDX_124",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "物理攻撃力を上昇させる",
+      "source_en": "Increase Physical Damage.",
+      "text": "Erhöht den physischen Angriff."
+    },
+    {
+      "key": "IDX_149",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "状態異常【物防低下】\r\nを付加する",
+      "source_en": "Debilitation [Physical Defense Down] added.",
+      "text": "Senkt die physische Verteidigung des Ziels."
+    },
+    {
+      "key": "IDX_126",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "物理防御力を上昇させる",
+      "source_en": "Increase Physical Defense.",
+      "text": "Erhöht die physische Verteidigung."
+    },
+    {
+      "key": "IDX_125",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "魔法攻撃力を上昇させる",
+      "source_en": "Increase Magick Damage.",
+      "text": "Erhöht den magischen Angriff."
+    },
+    {
+      "key": "IDX_150",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "状態異常【魔防低下】\r\nを付加する",
+      "source_en": "Debilitation [Magick Defense Down] added.",
+      "text": "Senkt die magische Verteidigung des Ziels."
+    },
+    {
+      "key": "IDX_127",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "魔法防御力を上昇させる",
+      "source_en": "Increase Magick Defense.",
+      "text": "Erhöht die magische Verteidigung."
+    },
+    {
+      "key": "IDX_142",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "状態異常【黄金化】\r\nを付加する",
+      "source_en": "Debilitation [Gilded]\r\nadded.",
+      "text": "Fügt den Zustand „Vergoldung“ hinzu."
+    },
+    {
+      "key": "IDX_132",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "吹き飛ばし力を上昇させる",
+      "source_en": "Increase knockback power.",
+      "text": "Erhöht die Wucht."
+    },
+    {
+      "key": "IDX_128",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "体力を上昇させる",
+      "source_en": "Increase maximum HP.",
+      "text": "Erhöht die maximalen LP."
+    },
+    {
+      "key": "IDX_143",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "状態異常【睡眠】\r\nを付加する",
+      "source_en": "Debilitation [Sleep]\r\nadded.",
+      "text": "Fügt den Zustand „Schlaf“ hinzu."
+    },
+    {
+      "key": "IDX_135",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "気絶攻力を上昇させる",
+      "source_en": "Increase Stun Power.",
+      "text": "Erhöht die Betäubungskraft."
+    },
+    {
+      "key": "IDX_129",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "スタミナを上昇させる",
+      "source_en": "Increase stamina.",
+      "text": "Erhöht die maximale Ausdauer."
+    },
+    {
+      "key": "IDX_144",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "状態異常【石化】\r\nを付加する",
+      "source_en": "Debilitation [Petrification]\r\nadded.",
+      "text": "Fügt den Zustand „Versteinerung“ hinzu."
+    },
+    {
+      "key": "IDX_147",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "状態異常【物攻低下】\r\nを付加する",
+      "source_en": "Debilitation [Physical Attack Down]\r\nadded.",
+      "text": "Senkt den physischen Angriff des Ziels."
+    },
+    {
+      "key": "IDX_130",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "生命治癒力を上昇させる",
+      "source_en": "Increase Recovery Limit.",
+      "text": "Erhöht das Heilvermögen."
+    },
+    {
+      "key": "IDX_145",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "状態異常【遅延】\r\nを付加する",
+      "source_en": "Debilitation [Slow]\r\nadded.",
+      "text": "Fügt den Zustand „Verlangsamung“ hinzu."
+    },
+    {
+      "key": "IDX_148",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "状態異常【魔攻低下】\r\nを付加する",
+      "source_en": "Debilitation [Magick Attack Down]\r\nadded.",
+      "text": "Senkt den magischen Angriff des Ziels."
+    },
+    {
+      "key": "IDX_131",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "耐久力を上昇させる",
+      "source_en": "Increase durability.",
+      "text": "Erhöht die Standfestigkeit."
+    },
+    {
+      "key": "IDX_146",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "状態異常【軟化】\r\nを付加する",
+      "source_en": "Debilitation [Frail]\r\nadded.",
+      "text": "Fügt den Zustand „Erweichung“ hinzu."
+    },
+    {
+      "key": "IDX_137",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "状態異常【延焼】【炎防低下】【油濡れ】\r\nを付加する\r\n※【延焼】は攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する",
+      "source_en": "Inflicts the debilitations 'Burning',\r\n'Fire Resist Down' and 'Tarred'.\r\n*'Burning' is only inflicted when attacks\r\nor magicks match Fire attribute.",
+      "text": "Fügt Brand, gesenkte Feuerresistenz und Öl\r\nhinzu.\r\nBrand setzt nur ein, wenn der Angriff oder\r\nStatuseffekt das Element Feuer hat."
+    },
+    {
+      "key": "IDX_154",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【巨人】を付加する",
+      "source_en": "[Giant Slayer] added.",
+      "text": "Erhöht den Schaden gegen Riesen."
+    },
+    {
+      "key": "IDX_162",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【腐死】を付加する",
+      "source_en": "[Undead Slayer] added.",
+      "text": "Erhöht den Schaden gegen Untote."
+    },
+    {
+      "key": "IDX_138",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "状態異常【凍結】【氷防低下】【水濡れ】\r\nを付加する\r\n※【凍結】は攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する",
+      "source_en": "Inflicts the debilitations 'Frozen',\r\n'Ice Resist Down' and 'Drenched'.\r\n*'Frozen' is only inflicted when attacks\r\nor magicks match Ice attribute.",
+      "text": "Fügt Eisstarre, gesenkte Eisresistenz und\r\nNässe hinzu.\r\nEisstarre setzt nur ein, wenn der Angriff oder\r\nStatuseffekt das Element Eis hat."
+    },
+    {
+      "key": "IDX_155",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【呪詛】を付加する",
+      "source_en": "[Cursed Slayer] added.",
+      "text": "Erhöht den Schaden gegen Verfluchte."
+    },
+    {
+      "key": "IDX_163",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【魔族】を付加する",
+      "source_en": "[Fiend Slayer] added.",
+      "text": "Erhöht den Schaden gegen Dämonen."
+    },
+    {
+      "key": "IDX_139",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "状態異常【感電】【雷防低下】【水濡れ】\r\nを付加する\r\n※【感電】は攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する",
+      "source_en": "Inflicts the debilitations 'Shocked',\r\n'Lightning Resist Down' and 'Drenched'.\r\n*'Shocked' is only inflicted when attacks\r\nor magicks match Lightning attribute.",
+      "text": "Fügt Stromschlag, gesenkte Blitzresistenz und\r\nNässe hinzu.\r\nStromschlag setzt nur ein, wenn der Angriff\r\noder Statuseffekt das Element Blitz hat."
+    },
+    {
+      "key": "IDX_156",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【獣】を付加する",
+      "source_en": "[Beast Slayer] added.",
+      "text": "Erhöht den Schaden gegen Bestien."
+    },
+    {
+      "key": "IDX_164",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【有翼】を付加する",
+      "source_en": "[Winged Slayer] added.",
+      "text": "Erhöht den Schaden gegen geflügelte Gegner."
+    },
+    {
+      "key": "IDX_140",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "状態異常【聖吸】【聖防低下】【スキル封印】\r\nを付加する\r\n※【聖吸】は攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する",
+      "source_en": "Inflicts the debilitations 'Holy Drain',\r\n'Holy Resist Down' and 'Skills Stifled'.\r\n*'Holy Drain' is only inflicted when\r\nattacks or magicks match Holy attribute.",
+      "text": "Fügt Lichtzehrung, gesenkte Heiligresistenz\r\nund Fertigkeitssiegel hinzu.\r\nLichtzehrung setzt nur ein, wenn der Angriff\r\noder Statuseffekt das Element Heilig hat."
+    },
+    {
+      "key": "IDX_157",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【侵食】を付加する",
+      "source_en": "[Corrupted Slayer] added.",
+      "text": "Erhöht den Schaden gegen Verderbte."
+    },
+    {
+      "key": "IDX_165",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【竜族】を付加する",
+      "source_en": "[Dragonkin Slayer] added.",
+      "text": "Erhöht den Schaden gegen Drachenartige."
+    },
+    {
+      "key": "IDX_141",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "状態異常【闇霧】【闇防低下】【毒】\r\nを付加する\r\n※【闇霧】は攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する",
+      "source_en": "Inflicts the debilitations 'Blinded',\r\n'Dark Resist Down' and 'Poison'.\r\n*'Blinded' is only inflicted when attacks\r\nor magicks match Dark attribute.",
+      "text": "Fügt Dunkelnebel, gesenkte Dunkelresistenz\r\nund Gift hinzu.\r\nDunkelnebel setzt nur ein, wenn der Angriff\r\noder Statuseffekt das Element Dunkel hat."
+    },
+    {
+      "key": "IDX_158",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【人間】を付加する",
+      "source_en": "[Human Slayer] added.",
+      "text": "Erhöht den Schaden gegen Menschen."
+    },
+    {
+      "key": "IDX_166",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【霊体】を付加する",
+      "source_en": "[Spirit Slayer] added.",
+      "text": "Erhöht den Schaden gegen Geister."
+    },
+    {
+      "key": "IDX_151",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【亜人】を付加する",
+      "source_en": "[Demihuman Slayer] added.",
+      "text": "Erhöht den Schaden gegen Halbmenschen."
+    },
+    {
+      "key": "IDX_159",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【戦甲】を付加する",
+      "source_en": "[War-Ready Slayer] added.",
+      "text": "Erhöht den Schaden gegen Kampfrüstungen."
+    },
+    {
+      "key": "IDX_167",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【錬金】を付加する",
+      "source_en": "[Alchemy Slayer] added.",
+      "text": "Erhöht den Schaden gegen\r\nalchemistische Gegner."
+    },
+    {
+      "key": "IDX_152",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【骸骨】を付加する",
+      "source_en": "[Skeleton Slayer] added.",
+      "text": "Erhöht den Schaden gegen Skelette."
+    },
+    {
+      "key": "IDX_160",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【造魔】を付加する",
+      "source_en": "[Magickal Constructs Slayer] added.",
+      "text": "Erhöht den Schaden gegen\r\nmagische Konstrukte."
+    },
+    {
+      "key": "IDX_161",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【軟体】を付加する",
+      "source_en": "[Formless Slayer] added.",
+      "text": "Erhöht den Schaden gegen formlose Gegner."
+    },
+    {
+      "key": "IDX_153",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "対敵特効【鬼人】を付加する",
+      "source_en": "[Ogrekin Slayer] added.",
+      "text": "Erhöht den Schaden gegen Ogerartige."
+    },
+    {
+      "key": "IDX_168",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "斬り崩しの予備動作が短縮され\r\nより素早く剣を振り下ろすことができる\r\n<COL ffdc78>LV毎に予備動作さらに短縮</COL>",
+      "source_en": "Decreases charge time of Guard Break,\r\nallowing for a quicker downswing.\r\n<COL ffdc78>LV UP: Decreases charge time further.</COL>",
+      "text": "Führe den Deckungsbrecher schneller aus.\r\n<COL ffdc78>Je Stufe kürzere Vorbereitung.</COL>"
+    },
+    {
+      "key": "IDX_169",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "えぐり突き時の攻撃速度が上昇する\r\n<COL ffdc78>LV毎に攻撃速度がより上昇</COL>",
+      "source_en": "Attack speed ↑ when using Gouge.\r\n<COL ffdc78>LV UP: Increases attack speed further.</COL>",
+      "text": "Stich beim „Aufreißen“ schneller zu.\r\n<COL ffdc78>Je Stufe schneller.</COL>"
+    },
+    {
+      "key": "IDX_170",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "盾弾きの発動時に敵の体勢を崩しやすくなる\r\n<COL ffdc78>LV毎に吹き飛ばし力がより増加</COL>",
+      "source_en": "Shield counters deal up to 45% more\r\nKnockdown Power, making it easier to\r\nthrow enemies off balance.\r\n<COL ffdc78>LV UP: Further increases Knockdown\r\nPower.</COL>",
+      "text": "Mit „Abwehren“ bringst du Gegner leichter\r\naus dem Gleichgewicht.\r\n<COL ffdc78>Je Stufe mehr Wucht.</COL>"
+    },
+    {
+      "key": "IDX_171",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "盾弾きの発動時に敵を気絶させやすくなる\r\n<COL ffdc78>LV毎に気絶攻力がより増加</COL>",
+      "source_en": "Stun Power ↑ from Perfect Blocks.\r\n<COL ffdc78>LV UP: Further increases Stun Power.</COL>",
+      "text": "Mit „Abwehren“ betäubst du Gegner leichter.\r\n<COL ffdc78>Je Stufe mehr Betäubungskraft.</COL>"
+    },
+    {
+      "key": "IDX_172",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "盾弾きの発動時にスタミナが一定量回復する\r\n<COL ffdc78>LV毎にスタミナ回復量がより増加</COL>",
+      "source_en": "Allows Stamina to recover from Perfect\r\nBlocks.\r\n<COL ffdc78>LV UP: Increases Stamina recovery\r\nfurther.</COL>",
+      "text": "„Abwehren“ stellt einen Teil deiner Ausdauer\r\nwieder her.\r\n<COL ffdc78>Je Stufe mehr Ausdauer.</COL>"
+    },
+    {
+      "key": "IDX_173",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "筋力が増加する\r\n<COL ffdc78>LV毎に筋力がより増加</COL>",
+      "source_en": "Increases Strength.\r\n<COL ffdc78>LV UP: Further increases Strength.</COL>",
+      "text": "Deine Stärke steigt.\r\n<COL ffdc78>Je Stufe mehr Stärke.</COL>"
+    },
+    {
+      "key": "IDX_174",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "打属性攻撃によって\r\n受けるダメージ量が軽減される\r\n<COL ffdc78>LV毎にダメージさらに軽減</COL>",
+      "source_en": "Reduces damage taken from striking\r\nattacks.\r\n<COL ffdc78>LV UP: Further reduces damage taken.</COL>",
+      "text": "Verringert den erlittenen Schlagschaden.\r\n<COL ffdc78>Je Stufe stärkere Schadensminderung.</COL>"
+    },
+    {
+      "key": "IDX_175",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "弓の移動射ちの際、矢が照準からぶれなくなる\r\n<COL ffdc78>LV毎にぶれ幅がさらに軽減</COL>",
+      "source_en": "Reduces deviation of arrows fired whilst in\r\nmotion.\r\n<COL ffdc78>LV UP: Further decreases deviation.</COL>",
+      "text": "Pfeile weichen beim Schießen in Bewegung\r\nweniger vom Ziel ab.\r\n<COL ffdc78>Je Stufe geringere Abweichung.</COL>"
+    },
+    {
+      "key": "IDX_176",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "一度に矢筒に補充できる矢の本数が増加する\r\n<COL ffdc78>LV毎に矢の装填数がより増加</COL>",
+      "source_en": "Increases the number of arrows held by\r\nthe quiver, holding up to 12 arrows at\r\na time.\r\n<COL ffdc78>LV UP: Increases quiver capacity by 2.</COL>",
+      "text": "Lade mehr Pfeile auf einmal nach.\r\n<COL ffdc78>Je Stufe mehr Pfeile.</COL>"
+    },
+    {
+      "key": "IDX_177",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "達人装填の成功時にスタミナが回復する\r\n<COL ffdc78>LV毎にスタミナ回復量がより増加</COL>",
+      "source_en": "Recover Stamina when performing a\r\nmaster reload.\r\n<COL ffdc78>LV UP: Increases recovered Stamina\r\nfurther.</COL>",
+      "text": "Erfolgreiches „Gekonntes Nachladen“ stellt\r\nAusdauer wieder her.\r\n<COL ffdc78>Je Stufe mehr Ausdauer.</COL>"
+    },
+    {
+      "key": "IDX_178",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "状態異常を引き起こす矢の威力が増加する\r\n<COL ffdc78>LV毎に状態異常値がより増加</COL>",
+      "source_en": "Increases the effectiveness of status\r\neffect-inducing arrows.\r\n<COL ffdc78>LV UP: Further increases status\r\neffectiveness.</COL>",
+      "text": "Pfeile, die Zustände auslösen, bauen diese\r\nstärker auf.\r\n<COL ffdc78>Je Stufe stärkerer Aufbau.</COL>"
+    },
+    {
+      "key": "IDX_179",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "達人装填のジャストタイミングの受付時間が\r\n延長されより成功率が上昇する\r\n<COL ffdc78>LV毎に受付時間がより延長</COL>",
+      "source_en": "Extends the time window for a master\r\nreload.\r\n<COL ffdc78>LV UP: Extends time window further.</COL>",
+      "text": "Vergrößert beim „Gekonnten Nachladen“ das\r\nZeitfenster für die perfekte Eingabe.\r\n<COL ffdc78>Je Stufe größeres Zeitfenster.</COL>"
+    },
+    {
+      "key": "IDX_180",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "吹き飛ばし力が上昇し、\r\n敵の体勢を崩しやすくなる\r\n<COL ffdc78>LV毎に吹き飛ばし力がより増加</COL>",
+      "source_en": "Up to +30 Knockdown Power,\r\nmaking it easier to stagger enemies.\r\n<COL ffdc78>LV UP: Further increases Knockdown\r\nPower.</COL>",
+      "text": "Du bringst Gegner mit mehr Wucht leichter aus\r\ndem Gleichgewicht.\r\n<COL ffdc78>Je Stufe mehr Wucht.</COL>"
+    },
+    {
+      "key": "IDX_181",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "射属性攻撃によって\r\n受けるダメージ量が軽減される\r\n<COL ffdc78>LV毎にダメージさらに軽減</COL>",
+      "source_en": "Reduces damage taken from Projectiles\r\nup to 15%.\r\n<COL ffdc78>LV UP: Further reduces damage taken.</COL>",
+      "text": "Verringert den erlittenen Stichschaden.\r\n<COL ffdc78>Je Stufe stärkere Schadensminderung.</COL>"
+    },
+    {
+      "key": "IDX_182",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "ヒールオーラ、セイントオーラ展開時の\r\nスタミナ消費量が軽減される\r\n<COL ffdc78>LV毎にスタミナ消費がさらに減少</COL>",
+      "source_en": "Decreases Stamina consumption while\r\nchanneling Heal Aura or Holy Aura.\r\n<COL ffdc78>LV UP: Decreases Stamina consumption\r\nfurther.</COL>",
+      "text": "Heilaura und Heilige Aura verbrauchen beim\r\nWirken weniger Ausdauer.\r\n<COL ffdc78>Je Stufe weniger Ausdauerverbrauch.</COL>"
+    },
+    {
+      "key": "IDX_183",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "フィールドシフト時に\r\n敵の注目を集めにくくする\r\n<COL ffdc78>LV毎に敵からの注目度がさらに減少</COL>",
+      "source_en": "Decreases the attention of enemies while\r\nusing Field Shift.\r\n<COL ffdc78>LV UP: Decreases attention further.</COL>",
+      "text": "Mit „Aura übertragen“ ziehst du weniger\r\nAufmerksamkeit auf dich.\r\n<COL ffdc78>Je Stufe weniger Aufmerksamkeit.</COL>"
+    },
+    {
+      "key": "IDX_184",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "ヒールオーラ展開時に\r\n敵から注目されにくくなる\r\n<COL ffdc78>LV毎に敵からの注目度がさらに減少</COL>",
+      "source_en": "Reduces threat generation from deploying\r\nHeal Aura.\r\n<COL ffdc78>LV UP: Further reduces threat\r\ngeneration.</COL>",
+      "text": "Eine aktive Heilaura lenkt weniger\r\nAufmerksamkeit auf dich.\r\n<COL ffdc78>Je Stufe weniger Aufmerksamkeit.</COL>"
+    },
+    {
+      "key": "IDX_185",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "表出させたシークレットコア出現時間が\r\n延長される\r\n<COL ffdc78>LV毎に出現時間がより延長</COL>",
+      "source_en": "Increases the duration of secret cores up to 150% longer.\r\n<COL ffdc78>LV UP: Further increases duration.</COL>",
+      "text": "Von dir aufgedeckte verborgene Kerne bleiben\r\nlänger sichtbar.\r\n<COL ffdc78>Je Stufe länger sichtbar.</COL>"
+    },
+    {
+      "key": "IDX_186",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "助け起こしたパーティーメンバーの\r\n最大体力が一定時間増加する\r\n<COL ffdc78>LV毎に効果持続時間がより延長</COL>",
+      "source_en": "Temporarily increases the maximum health\r\nof allies you revive.\r\n<COL ffdc78>LV UP: Further increases effect\r\nduration.</COL>",
+      "text": "Hilfst du einem Gruppenmitglied auf, steigen\r\nseine maximalen LP kurzzeitig.\r\n<COL ffdc78>Je Stufe längere Dauer.</COL>"
+    },
+    {
+      "key": "IDX_187",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "受けるダメージ量が軽減される\r\n<COL ffdc78>LV毎にダメージさらに軽減</COL>",
+      "source_en": "Reduces damage taken.\r\n<COL ffdc78>LV UP: Further reduces damage\r\ntaken.</COL>",
+      "text": "Verringert den erlittenen Schaden.\r\n<COL ffdc78>Je Stufe stärkere Schadensminderung.</COL>"
+    },
+    {
+      "key": "IDX_188",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "アトラクト発動時に\r\nより敵の注目を集めるようになる\r\n<COL ffdc78>LV毎に敵からの注目度がより増加</COL>",
+      "source_en": "Increases the rate at which Attract\r\ngenerates enemy attention.\r\n<COL ffdc78>LV UP: Further increases\r\nattention.</COL>",
+      "text": "Provozieren lenkt Gegner stärker auf dich.\r\n<COL ffdc78>Je Stufe steigt ihre Aufmerksamkeit.</COL>"
+    },
+    {
+      "key": "IDX_189",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "フォースバーストで\r\nより敵を状態異常にかかりやすくする\r\n<COL ffdc78>LV毎に状態異常値がより増加</COL>",
+      "source_en": "Increases the rate at which Force Burst\r\napplies elemental debilitations.\r\n<COL ffdc78>LV UP: Increases debilitation rate\r\nfurther.</COL>",
+      "text": "Kraftstoß baut Zustände schneller auf.\r\n<COL ffdc78>Je Stufe wird der Aufbau stärker.</COL>"
+    },
+    {
+      "key": "IDX_190",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "フォースエンチャントほか、エンチャント系\r\nスキルの効果持続時間が延長される\r\n<COL ffdc78>LV毎に効果持続時間がより延長</COL>",
+      "source_en": "Increases the effect duration of Force\r\nEnchantment & Rex Elementa to a\r\nmaximum of 120 seconds longer.\r\n<COL ffdc78>LV UP: Increases duration further by\r\n20 seconds.</COL>",
+      "text": "„Element verleihen“ und ähnliche\r\nVerzauberungen halten länger an.\r\n<COL ffdc78>Je Stufe verlängert sich die Dauer.</COL>"
+    },
+    {
+      "key": "IDX_191",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "シールドシーケンスを行ったときに\r\nスタミナが回復する\r\n<COL ffdc78>LV毎にスタミナ回復量がより増加</COL>",
+      "source_en": "Recovers your stamina after executing\r\nShield Sequence.\r\n<COL ffdc78>LV UP: Further increases stamina\r\nrecovered.</COL>",
+      "text": "Die Schildfolge stellt Ausdauer wieder her.\r\n<COL ffdc78>Je Stufe kehrt mehr Ausdauer zurück.</COL>"
+    },
+    {
+      "key": "IDX_192",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "フォースゲージの消費時に少しゲージが残る\r\n<COL ffdc78>LV毎にゲージ残量が増加</COL>",
+      "source_en": "Allows some Force Gauge to remain after\r\nyour gauge is consumed.\r\n<COL ffdc78>LV UP: Increases the amount\r\nfurther.</COL>",
+      "text": "Nach Kraftverbrauch bleibt ein kleiner\r\nRest in der Kraftanzeige.\r\n<COL ffdc78>Je Stufe bleibt mehr Kraft übrig.</COL>"
+    },
+    {
+      "key": "IDX_193",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "物理防御力と魔法防御力が増加する\r\n<COL ffdc78>LV毎に物理/魔法防御力がより増加</COL>",
+      "source_en": "Physical Defense & Magick Defense ↑ by +12 max.\r\n<COL ffdc78>LV UP: Further increases defenses.</COL>",
+      "text": "Erhöht die physische und magische Abwehr.\r\n<COL ffdc78>Je Stufe steigt die Abwehr weiter.</COL>"
+    },
+    {
+      "key": "IDX_194",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "最大体力が増加する\r\n<COL ffdc78>LV毎に最大体力がより増加</COL>",
+      "source_en": "Increases maximum Health up to +300.\r\n<COL ffdc78>LV UP: Further increases maximum\r\nHealth.</COL>",
+      "text": "Erhöht die maximalen LP.\r\n<COL ffdc78>Je Stufe steigen die maximalen LP weiter.</COL>"
+    },
+    {
+      "key": "IDX_195",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "白竜神殿から出てしばらくの間\r\n最大体力が増加する\r\n<COL ffdc78>LV毎に最大体力がより増加</COL>",
+      "source_en": "Increases your Health after leaving\r\nthe White Dragon Temple for 30 minutes.\r\n<COL ffdc78>LV UP: Increases health further.</COL>",
+      "text": "Nach dem Verlassen des Tempels des\r\nWeißen Drachen steigen vorübergehend\r\ndie maximalen LP.\r\n<COL ffdc78>Je Stufe steigen die maximalen LP weiter.</COL>"
+    },
+    {
+      "key": "IDX_196",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "斬属性攻撃によって\r\n受けるダメージ量が軽減される\r\n<COL ffdc78>LV毎にダメージさらに軽減</COL>",
+      "source_en": "Reduces damage taken from\r\nSlash-attribute attacks.\r\n<COL ffdc78>LV UP: Further reduces damage taken.</COL>",
+      "text": "Schnittangriffe verursachen weniger Schaden.\r\n<COL ffdc78>Je Stufe sinkt der Schaden weiter.</COL>"
+    },
+    {
+      "key": "IDX_197",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "シーカーロープの飛距離が延長される\r\n<COL ffdc78>LV毎に飛距離がより延長</COL>",
+      "source_en": "Extends the range of Seeker Rope.\r\n<COL ffdc78>LV UP: Extends the distance further.</COL>",
+      "text": "Dein Seilwurf reicht weiter.\r\n<COL ffdc78>Je Stufe höhere Reichweite.</COL>"
+    },
+    {
+      "key": "IDX_198",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "シーカーロープでの移動後、接触時に繰り出す\r\n打撃攻撃で敵の体勢を崩しやすくなる\r\n<COL ffdc78>LV毎に吹き飛ばし力がより増加</COL>",
+      "source_en": "Up to +50% Knockdown Power of\r\nSeeker's Rope, increasing the likelihood\r\nof breaking enemy posture.\r\n<COL ffdc78>LV UP: Further increases Knockdown\r\nPower.</COL>",
+      "text": "Zieht dich der Seilwurf zu einem Gegner,\r\nbringt ihn der Treffer beim Aufprall\r\nleichter aus dem Gleichgewicht.\r\n<COL ffdc78>Je Stufe mehr Wucht.</COL>"
+    },
+    {
+      "key": "IDX_199",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "転身の旋回速度が上昇する\r\n<COL ffdc78>LV毎に速度がより上昇</COL>",
+      "source_en": "Increases the speed of Roll.\r\n<COL ffdc78>LV UP: Further increases speed.</COL>",
+      "text": "Bei „Ausweichrolle“ drehst du dich schneller.\r\n<COL ffdc78>Je Stufe schnellere Drehung.</COL>"
+    },
+    {
+      "key": "IDX_200",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "二段跳びの高度が上昇する\r\n<COL ffdc78>LV毎に高度がより上昇</COL>",
+      "source_en": "Increases the height of Double Jump.\r\n<COL ffdc78>LV UP: Further increases vaulting\r\ndistance.</COL>",
+      "text": "Mit dem Doppelsprung kommst du höher.\r\n<COL ffdc78>Je Stufe größere Sprunghöhe.</COL>"
+    },
+    {
+      "key": "IDX_202",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "しがみつき時に与えるダメージ量が\r\n大きく増加する\r\n<COL ffdc78>LV毎にダメ―ジがより増加</COL>",
+      "source_en": "Increases damage dealt when climbing\r\nonto enemies, up to +11%.\r\n<COL ffdc78>LV UP: Further increases damage dealt.</COL>",
+      "text": "Beim Festklammern an Gegnern richtest du\r\ndeutlich mehr Schaden an.\r\n<COL ffdc78>Je Stufe mehr Schaden.</COL>"
+    },
+    {
+      "key": "IDX_203",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "怒り状態の敵にしがみついたとき\r\n揺さぶりによって敵のスタミナを\r\nより奪いやすくなる\r\n<COL ffdc78>LV毎に奪う敵スタミナ量がより増加</COL>",
+      "source_en": "Increases the rate at which shaking an\r\nenraged enemy drains their stamina.\r\n<COL ffdc78>LV UP: Further increases stamina\r\ndrain.</COL>",
+      "text": "Klammerst du dich an einen Gegner in Rage,\r\nraubst du ihm beim Rütteln mehr Ausdauer.\r\n<COL ffdc78>Je Stufe mehr Ausdauerentzug.</COL>"
+    },
+    {
+      "key": "IDX_204",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "しがみつき時に受けるダメージ量が軽減される\r\n<COL ffdc78>LV毎にダメージさらに軽減</COL>",
+      "source_en": "Reduces damage taken while grabbing onto an enemy.\r\n<COL ffdc78>LV UP: Further reduces damage\r\ntaken.</COL>",
+      "text": "Du nimmst beim Festklammern\r\nweniger Schaden.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "IDX_201",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "ノーマルスキルでの回避行動時に\r\n移動距離が延長される\r\n<COL ffdc78>LV毎に移動距離がより延長</COL>",
+      "source_en": "Increases the distance of evasion actions.\r\nWorks for Backdash, Alchemical Fuga,\r\nScáth Move and Roll.\r\n<COL ffdc78>LV UP: Further increases distance.</COL>",
+      "text": "Du legst mit Grundfertigkeiten zum\r\nAusweichen mehr Strecke zurück.\r\n<COL ffdc78>Je Stufe größere Ausweichdistanz.</COL>"
+    },
+    {
+      "key": "IDX_205",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "空中攻撃の威力が増加する\r\n<COL ffdc78>LV毎に威力がより増加</COL>",
+      "source_en": "Increases damage of aerial attacks by up\r\nto 20%.\r\n<COL ffdc78>LV UP: Further increases damage dealt.</COL>",
+      "text": "Deine Angriffe in der Luft sind stärker.\r\n<COL ffdc78>Je Stufe mehr Schaden.</COL>"
+    },
+    {
+      "key": "IDX_206",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "高所からのジャンプ降下時、\r\n落差が大きいほど空中攻撃力の増加幅が\r\n拡張される\r\n<COL ffdc78>LV毎に増加幅がより拡張</COL>",
+      "source_en": "When jumping down from a high altitude,\r\nthe greater the drop, the greater the\r\nincrease in aerial attack power.\r\n<COL ffdc78>LV UP: Further increases aerial\r\nattack power.</COL>",
+      "text": "Springst du von einer erhöhten Stelle ab,\r\nrichtet dein Luftangriff umso mehr Schaden\r\nan, je tiefer du fällst.\r\n<COL ffdc78>Je Stufe mehr Zusatzschaden.</COL>"
+    },
+    {
+      "key": "IDX_207",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "マジックトラップの展開時に\r\nより敵の体勢を崩しやすくなる\r\n<COL ffdc78>LV毎に吹き飛ばし力がより増加</COL>",
+      "source_en": "Increases the Knockdown Power of Magick\r\nTrap, doubling it at max level.\r\n<COL ffdc78>LV UP: Further increases Knockdown\r\nPower.</COL>",
+      "text": "Deine Magiefalle bringt Gegner leichter\r\naus dem Gleichgewicht.\r\n<COL ffdc78>Je Stufe mehr Wucht.</COL>"
+    },
+    {
+      "key": "IDX_208",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "スペリング入力の成功時にスタミナが回復する\r\n<COL ffdc78>LV毎にスタミナ回復量がより増加</COL>",
+      "source_en": "Restores Stamina upon successful spell\r\ninputs.\r\n<COL ffdc78>LV UP: Increases Stamina restored\r\nfurther.</COL>",
+      "text": "Erfolgreiche Eingaben bei „Zauberzeichen“\r\nstellen Ausdauer wieder her.\r\n<COL ffdc78>Je Stufe mehr Ausdauer.</COL>"
+    },
+    {
+      "key": "IDX_209",
+      "read_index": "82",
+      "tag_source": "source_en",
+      "source_jp": "スペリングの入力難度が低くなり\r\n魔法効果増大が狙いやすくなる\r\n<COL ffdc78>LV毎に難度がより低下</COL>",
+      "source_en": "Decreases the difficulty of doing Chanting\r\ninputs, making it easier to add magickal\r\npotency to spells.\r\n<COL ffdc78>LV UP: Further decreases input difficulty.</COL>",
+      "text": "Die Eingaben bei „Zauberzeichen“ fallen dir\r\nleichter. So verstärkst du deine Zauber öfter.\r\n<COL ffdc78>Je Stufe einfachere Eingabe.</COL>"
+    },
+    {
+      "key": "IDX_210",
+      "read_index": "83",
+      "tag_source": "source_en",
+      "source_jp": "バックムーブが魔法詠唱中でも\r\n行えるようになり\r\n詠唱ゲージを一定量保持して詠唱を継続できる\r\n<COL ffdc78>LV毎にゲージ保持量がより増加</COL>",
+      "source_en": "Allows use of Back Move while charging\r\nmagick, but suffer spell pushback without\r\ndisrupting the chant.\r\n<COL ffdc78>LV UP: Further decreases penalty to the\r\nchant gauge.</COL>",
+      "text": "Beim Zaubern kannst du den Rückschritt\r\nnutzen. Ein Teil der Zauberleiste bleibt dabei\r\nerhalten, und du kannst weiterzaubern.\r\n<COL ffdc78>Je Stufe mehr erhaltener Fortschritt.</COL>"
+    },
+    {
+      "key": "IDX_212",
+      "read_index": "84",
+      "tag_source": "source_en",
+      "source_jp": "火属性攻撃によって\r\n与えるダメージ量が増加する\r\n<COL ffdc78>LV毎にダメ―ジがより増加</COL>",
+      "source_en": "Up to +35 STR/MGK when using\r\nFire-based attacks.\r\n<COL ffdc78>LV UP: Increases damage further.</COL>",
+      "text": "Feuerangriffe richten mehr Schaden an.\r\n<COL ffdc78>Je Stufe mehr Schaden.</COL>"
+    },
+    {
+      "key": "IDX_213",
+      "read_index": "85",
+      "tag_source": "source_en",
+      "source_jp": "氷属性攻撃によって\r\n与えるダメージ量が増加する\r\n<COL ffdc78>LV毎にダメ―ジがより増加</COL>",
+      "source_en": "Up to +35 STR/MGK when using\r\nIce-based attacks.\r\n<COL ffdc78>LV UP: Increases damage further.</COL>",
+      "text": "Deine Eisangriffe verursachen mehr Schaden.\r\n<COL ffdc78>Je Stufe mehr Schaden.</COL>"
+    },
+    {
+      "key": "IDX_214",
+      "read_index": "86",
+      "tag_source": "source_en",
+      "source_jp": "雷属性攻撃によって\r\n与えるダメージ量が増加する\r\n<COL ffdc78>LV毎にダメ―ジがより増加</COL>",
+      "source_en": "Up to +35 STR/MGK when using\r\nLightning-based attacks.\r\n<COL ffdc78>LV UP: Increases damage further.</COL>",
+      "text": "Deine Blitzangriffe verursachen mehr Schaden.\r\n<COL ffdc78>Je Stufe mehr Schaden.</COL>"
+    },
+    {
+      "key": "IDX_215",
+      "read_index": "87",
+      "tag_source": "source_en",
+      "source_jp": "聖属性攻撃によって\r\n与えるダメージ量が増加する\r\n<COL ffdc78>LV毎にダメ―ジがより増加</COL>",
+      "source_en": "Up to +35 STR/MGK when using\r\nHoly-based attacks.\r\n<COL ffdc78>LV UP: Increases damage further.</COL>",
+      "text": "Heiligangriffe richten mehr Schaden an.\r\n<COL ffdc78>Je Stufe mehr Schaden.</COL>"
+    },
+    {
+      "key": "IDX_216",
+      "read_index": "88",
+      "tag_source": "source_en",
+      "source_jp": "闇属性攻撃によって\r\n与えるダメージ量が増加する\r\n<COL ffdc78>LV毎にダメ―ジがより増加</COL>",
+      "source_en": "Up to +35 STR/MGK when using\r\nDark-based attacks.\r\n<COL ffdc78>LV UP: Increases damage further.</COL>",
+      "text": "Dunkelangriffe richten mehr Schaden an.\r\n<COL ffdc78>Je Stufe mehr Schaden.</COL>"
+    },
+    {
+      "key": "IDX_217",
+      "read_index": "89",
+      "tag_source": "source_en",
+      "source_jp": "魔力が増加する\r\n<COL ffdc78>LV毎に魔力がより増加</COL>",
+      "source_en": "Up to +18 MGK.\r\n<COL ffdc78>LV UP: Further increases MGK.</COL>",
+      "text": "Deine Magie steigt.\r\n<COL ffdc78>Je Stufe mehr Magie.</COL>"
+    },
+    {
+      "key": "IDX_211",
+      "read_index": "90",
+      "tag_source": "source_en",
+      "source_jp": "魔法詠唱中にスタミナが回復する\r\n<COL ffdc78>LV毎にスタミナ回復量がより増加</COL>",
+      "source_en": "Recovers stamina while casting spells.\r\n<COL ffdc78>LV UP: Further increases stamina\r\nrecovery.</COL>",
+      "text": "Beim Zaubern erholt sich deine Ausdauer.\r\n<COL ffdc78>Je Stufe mehr Ausdauer.</COL>"
+    },
+    {
+      "key": "IDX_218",
+      "read_index": "91",
+      "tag_source": "source_jp",
+      "source_jp": "魔眼により複数の攻撃対象を捕捉した際、\r\n魔力増加速度が上昇する\r\n<COL ffdc78>LV毎に増加速度がより上昇</COL>",
+      "source_en": "Increases the rate at which Magick\r\ncharges from capturing multiple targets\r\nwithin Magick Eye.\r\n<COL ffdc78>LV UP: Further increases Magick charge rate.</COL>\r\n<COL B6FF01>Cost: 8</COL>",
+      "text": "Erfasst du mit dem Magieauge mehrere Ziele,\r\nlädt sich deine Magie schneller auf.\r\n<COL ffdc78>Je Stufe schnellere Aufladung.</COL>"
+    },
+    {
+      "key": "IDX_219",
+      "read_index": "92",
+      "tag_source": "source_en",
+      "source_jp": "魔眼による捕捉時間２周目満了時、\r\n強力な魔矢を放てるジャストタイミングが\r\n延長され、成功率が上がる\r\n<COL ffdc78>LV毎に受付時間がより延長</COL>",
+      "source_en": "When the Magick Eye cycles a second\r\ntime, the just timing window to fire a\r\nmore powerful bolt is extended,\r\nincreasing the success rate.\r\n<COL ffdc78>LV UP: Further increases timing window.</COL>",
+      "text": "Nach der zweiten Zielrunde des Magieauges\r\nhast du mehr Zeit, um den verstärkten\r\nMagiepfeil im richtigen Moment loszulassen.\r\n<COL ffdc78>Je Stufe größeres Zeitfenster.</COL>"
+    },
+    {
+      "key": "IDX_220",
+      "read_index": "93",
+      "tag_source": "source_en",
+      "source_jp": "魔矢の飛行速度が上昇する\r\n<COL ffdc78>LV毎に速度がより上昇</COL>",
+      "source_en": "Increases the flight speed of your magick\r\narrows.\r\n<COL ffdc78>LV UP: Further increases flight\r\nspeed.</COL>",
+      "text": "Deine Magiepfeile fliegen schneller.\r\n<COL ffdc78>Je Stufe höhere Pfeilgeschwindigkeit.</COL>"
+    },
+    {
+      "key": "IDX_221",
+      "read_index": "94",
+      "tag_source": "source_en",
+      "source_jp": "回復・治療系の作用を持つ魔矢から\r\n生み出された魔法球の効果持続時間が\r\n延長される\r\n<COL ffdc78>LV毎に持続時間がより延長</COL>",
+      "source_en": "Increases the duration of the spheres left\r\nby magick arrows with healing or recovery\r\nproperties.\r\n<COL ffdc78>LV UP: Further increases sphere\r\nduration.</COL>",
+      "text": "Magiekugeln aus heilenden oder reinigenden\r\nMagiepfeilen halten länger an.\r\n<COL ffdc78>Je Stufe längere Dauer.</COL>"
+    },
+    {
+      "key": "IDX_222",
+      "read_index": "95",
+      "tag_source": "source_en",
+      "source_jp": "癒しの装の回復効果が上昇する\r\n<COL ffdc78>LV毎に回復力がより上昇</COL>",
+      "source_en": "Increases the amount healed by your\r\nHealing Shroud.\r\n<COL ffdc78>LV UP: Further healing power.</COL>",
+      "text": "„Heilschleier“ stellt mehr LP wieder her.\r\n<COL ffdc78>Je Stufe mehr Heilung.</COL>"
+    },
+    {
+      "key": "IDX_223",
+      "read_index": "96",
+      "tag_source": "source_en",
+      "source_jp": "敵にダメージを与えた時、体力が回復する\r\n<COL ffdc78>LV毎に回復力がより上昇</COL>",
+      "source_en": "Recovers health when damaging enemies.\r\n<COL ffdc78>LV UP: Further increases health\r\nrecovered.</COL>",
+      "text": "Verursachst du bei einem Gegner Schaden,\r\ngewinnst du LP zurück.\r\n<COL ffdc78>Je Stufe mehr Heilung.</COL>"
+    },
+    {
+      "key": "IDX_224",
+      "read_index": "97",
+      "tag_source": "source_en",
+      "source_jp": "生命治癒力が増加し、\r\n体力の治癒上限値が低下しにくくなる\r\n<COL ffdc78>LV毎に生命治癒力がより増加</COL>",
+      "source_en": "Recovery Limit ↑,\r\nthe upper HP limit is less likely to dwindle.\r\n<COL ffdc78>LV UP: Further increases Recovery Limit.</COL>",
+      "text": "Dein Heilvermögen steigt. Deine Heilgrenze\r\nsinkt bei Treffern weniger stark.\r\n<COL ffdc78>Je Stufe mehr Heilvermögen.</COL>"
+    },
+    {
+      "key": "IDX_225",
+      "read_index": "98",
+      "tag_source": "source_en",
+      "source_jp": "炎属性攻撃を対象に当てた際\r\n延焼の状態異常にかかりやすくなる\r\n<COL ffdc78>LV毎に状態異常値がより増加</COL>",
+      "source_en": "Increases chance to inflict 'Burning'\r\nwhen striking foes with Fire-based\r\nattacks.\r\n<COL ffdc78>LV UP: Further increases affliction rate.</COL>",
+      "text": "Feuerangriffe setzen Gegner leichter in Brand.\r\n<COL ffdc78>Je Stufe stärkerer Brandaufbau.</COL>"
+    },
+    {
+      "key": "IDX_226",
+      "read_index": "99",
+      "tag_source": "source_en",
+      "source_jp": "氷属性攻撃を対象に当てた際\r\n凍結の状態異常にかかりやすくなる\r\n<COL ffdc78>LV毎に状態異常値がより増加</COL>",
+      "source_en": "Increases chance to inflict 'Frozen'\r\nwhen striking foes with Ice-based\r\nattacks.\r\n<COL ffdc78>LV UP: Further increases affliction rate.</COL>",
+      "text": "Eisangriffe frieren Gegner leichter ein.\r\n<COL ffdc78>Je Stufe stärkerer Aufbau.</COL>"
+    },
+    {
+      "key": "IDX_227",
+      "read_index": "100",
+      "tag_source": "source_en",
+      "source_jp": "雷属性攻撃を対象に当てた際\r\n感電の状態異常にかかりやすくなる\r\n<COL ffdc78>LV毎に状態異常値がより増加</COL>",
+      "source_en": "Increases chance to inflict 'Shocked'\r\nwhen striking foes with Lightning-based\r\nattacks.\r\n<COL ffdc78>LV UP: Further increases affliction rate.</COL>",
+      "text": "Blitzangriffe lösen leichter Stromschlag aus.\r\n<COL ffdc78>Je Stufe stärkerer Aufbau.</COL>"
+    },
+    {
+      "key": "IDX_228",
+      "read_index": "101",
+      "tag_source": "source_en",
+      "source_jp": "聖属性攻撃を対象に当てた際\r\n聖吸の状態異常にかかりやすくなる\r\n<COL ffdc78>LV毎に状態異常値がより増加</COL>",
+      "source_en": "Increases chance to inflict 'Holy Drain'\r\nwhen striking foes with Holy-based\r\nattacks.\r\n<COL ffdc78>LV UP: Further increases affliction rate.</COL>",
+      "text": "Heiligangriffe lösen leichter Lichtzehrung aus.\r\n<COL ffdc78>Je Stufe stärkerer Aufbau.</COL>"
+    },
+    {
+      "key": "IDX_229",
+      "read_index": "102",
+      "tag_source": "source_en",
+      "source_jp": "闇属性攻撃を対象に当てた際\r\n闇霧の状態異常にかかりやすくなる\r\n<COL ffdc78>LV毎に状態異常値がより増加</COL>",
+      "source_en": "Increases chance to inflict 'Blinded'\r\nwhen striking foes with Dark-based\r\nattacks.\r\n<COL ffdc78>LV UP: Further increases affliction rate.</COL>",
+      "text": "Angriffe mit Dunkelheit lösen leichter\r\nDunkelnebel aus.\r\n<COL ffdc78>Je Stufe stärkerer Aufbau.</COL>"
+    },
+    {
+      "key": "IDX_230",
+      "read_index": "103",
+      "tag_source": "source_en",
+      "source_jp": "カウンター攻撃でリベンジゲージが\r\nたまりやすくなる\r\n<COL ffdc78>LV毎にゲージ蓄積量がより増加</COL>",
+      "source_en": "Revenge gained ↑ from counter attacks.\r\n<COL ffdc78>LV UP: Further increases Revenge gains.</COL>",
+      "text": "Deine Konter füllen die Racheleiste stärker.\r\n<COL ffdc78>Je Stufe füllt sich die Leiste stärker.</COL>"
+    },
+    {
+      "key": "IDX_231",
+      "read_index": "104",
+      "tag_source": "source_en",
+      "source_jp": "リベンジゲージ最大時に防御力が増加し、\r\n攻撃を受けても体勢を崩されにくくなる\r\n<COL ffdc78>LV毎に物理防御力/耐久力がより増加</COL>",
+      "source_en": "Defense & Endurance ↑ at Max Revenge.\r\nBecome less likely to lose balance when\r\nattacked.\r\n<COL ffdc78>LV UP: Further increases Defense and\r\nEndurance.</COL>",
+      "text": "Bei voller Racheleiste hältst du mehr aus\r\nund gerätst bei Treffern seltener ins Wanken.\r\n<COL ffdc78>Je Stufe mehr physische Verteidigung\r\nund Standfestigkeit.</COL>"
+    },
+    {
+      "key": "IDX_232",
+      "read_index": "105",
+      "tag_source": "source_en",
+      "source_jp": "魔人斬り、真・魔人斬りの溜め満了\r\nジャストタイミングが延長され、\r\n成功率が上がる\r\n<COL ffdc78>LV毎に受付時間がより延長</COL>",
+      "source_en": "Extends the just timing window for\r\nSavage Lash and Indomitable Lash.\r\n<COL ffdc78>LV UP: Further extends window.</COL>",
+      "text": "Beim Aufladen des Berserkerhiebs und\r\ndes Vollendeten Berserkerhiebs hast du\r\nmehr Zeit für die perfekte Auslösung.\r\n<COL ffdc78>Je Stufe größeres Zeitfenster.</COL>"
+    },
+    {
+      "key": "IDX_233",
+      "read_index": "106",
+      "tag_source": "source_en",
+      "source_jp": "リベンジゲージ満了時、\r\n魔人斬り、真・魔人斬りで\r\n繰り出す初動攻撃の吹き飛ばし力が増加する\r\n<COL ffdc78>LV毎に吹き飛ばし力がより増加</COL>",
+      "source_en": "When Revenge Gauge is consumed,\r\nthe first strike of Savage and Indomitable\r\nLash gain up to 30% Knockdown Power.\r\n<COL ffdc78>LV UP: Further increases Knockdown\r\nPower.</COL>",
+      "text": "Bei voller Racheleiste hat der erste Treffer\r\ndes Berserkerhiebs und des Vollendeten\r\nBerserkerhiebs mehr Wucht.\r\n<COL ffdc78>Je Stufe mehr Wucht.</COL>"
+    },
+    {
+      "key": "IDX_235",
+      "read_index": "107",
+      "tag_source": "source_en",
+      "source_jp": "気絶攻力が上昇し、敵を気絶させやすくなる\r\n<COL ffdc78>LV毎に気絶攻力がより増加</COL>",
+      "source_en": "Up to +12 Stun Power.\r\n<COL ffdc78>LV UP: Further increases Stun Power.</COL>",
+      "text": "Deine Betäubungskraft steigt. Du betäubst\r\nGegner leichter.\r\n<COL ffdc78>Je Stufe mehr Betäubungskraft.</COL>"
+    },
+    {
+      "key": "IDX_236",
+      "read_index": "108",
+      "tag_source": "source_en",
+      "source_jp": "チャンス攻力が上昇し、怒り状態の強敵を\r\nダウンさせやすくなる\r\n<COL ffdc78>LV毎にチャンス攻力がより増加</COL>",
+      "source_en": "Up to +15 Chance Attack, making it easier\r\nto down enraged enemies.\r\n<COL ffdc78>LV UP: Further increases Chance Attack.</COL>",
+      "text": "Mehr Chancenkraft. Starke Gegner in Rage\r\ngehen dadurch leichter zu Boden.\r\n<COL ffdc78>Je Stufe mehr Chancenkraft.</COL>"
+    },
+    {
+      "key": "IDX_237",
+      "read_index": "109",
+      "tag_source": "source_en",
+      "source_jp": "耐久力が上昇し、体勢を崩されにくくなる\r\n<COL ffdc78>LV毎に耐久力がより増加</COL>",
+      "source_en": "Endurance ↑, making you harder to\r\nstagger.\r\n<COL ffdc78>LV UP: Further increases Endurance.</COL>",
+      "text": "Deine Standfestigkeit steigt. Treffer\r\nbringen dich seltener aus dem Gleichgewicht.\r\n<COL ffdc78>Je Stufe mehr Standfestigkeit.</COL>"
+    },
+    {
+      "key": "IDX_234",
+      "read_index": "110",
+      "tag_source": "source_en",
+      "source_jp": "溜め攻撃で、より敵の体勢を崩しやすくなる\r\n<COL ffdc78>LV毎に吹き飛ばし力がより増加</COL>",
+      "source_en": "Up to +30 Knockdown Power for charged attacks.\r\n<COL ffdc78>LV UP: Further increases Knockdown\r\nPower.</COL>",
+      "text": "Aufgeladene Angriffe bringen Gegner\r\nleichter aus dem Gleichgewicht.\r\n<COL ffdc78>Je Stufe mehr Wucht.</COL>"
+    },
+    {
+      "key": "IDX_238",
+      "read_index": "111",
+      "tag_source": "source_en",
+      "source_jp": "攻撃時に、敵に与える錬成値が上昇する\r\n<COL ffdc78>LV毎に錬成値がより増加</COL>",
+      "source_en": "Increases the rate at which you alchemize\r\nenemies with your attacks.\r\n<COL ffdc78>LV UP: Further increases alchemize\r\nrate.</COL>",
+      "text": "Deine Angriffe erhöhen den Alchemiewert\r\nam Gegner stärker.\r\n<COL ffdc78>Je Stufe mehr Alchemiewert.</COL>"
+    },
+    {
+      "key": "IDX_239",
+      "read_index": "112",
+      "tag_source": "source_en",
+      "source_jp": "エリクシル発動時、\r\n変換する状態異常値が上昇する\r\n<COL ffdc78>LV毎に状態異常値がより増加</COL>",
+      "source_en": "Increases effectiveness of your chosen\r\nstatus when activating Elixir.\r\n<COL ffdc78>LV UP: Further increases status\r\neffectiveness.</COL>",
+      "text": "Löst du ein Elixier aus, steigt der Wert\r\ndes Zustands, den es auslöst.\r\n<COL ffdc78>Je Stufe stärkerer Zustandsaufbau.</COL>"
+    },
+    {
+      "key": "IDX_240",
+      "read_index": "113",
+      "tag_source": "source_en",
+      "source_jp": "アルケム・フーガで配置される錬成物質の\r\n持続時間が延長される\r\n<COL ffdc78>LV毎に持続時間がより延長</COL>",
+      "source_en": "Extends the duration of the catalyst left by\r\nAlchem Fuga.\r\n<COL ffdc78>LV UP: Further extends duration.</COL>",
+      "text": "Das Alchemiematerial aus „Alchem-Fuga“\r\nbleibt länger bestehen.\r\n<COL ffdc78>Je Stufe längere Dauer.</COL>"
+    },
+    {
+      "key": "IDX_241",
+      "read_index": "114",
+      "tag_source": "source_en",
+      "source_jp": "エリクシル発動の予備動作が短縮される\r\n<COL ffdc78>LV毎に予備動作さらに短縮</COL>",
+      "source_en": "Decreases the time required to prepare\r\nyour Elixir.\r\n<COL ffdc78>LV UP: Further decreases preparation\r\ntime.</COL>",
+      "text": "Du kannst dein Elixier schneller auslösen.\r\n<COL ffdc78>Je Stufe kürzere Vorbereitung.</COL>"
+    },
+    {
+      "key": "IDX_242",
+      "read_index": "115",
+      "tag_source": "source_en",
+      "source_jp": "アルケム・フーガ成功時にスタミナが回復する\r\n<COL ffdc78>LV毎にスタミナ回復量がより増加</COL>",
+      "source_en": "Recovers your stamina upon a successful\r\nAlchem Fuga.\r\n<COL ffdc78>LV UP: Further increases stamina\r\nrecovery.</COL>",
+      "text": "Eine gelungene „Alchem-Fuga“ stellt\r\nAusdauer wieder her.\r\n<COL ffdc78>Je Stufe mehr Ausdauer.</COL>"
+    },
+    {
+      "key": "IDX_243",
+      "read_index": "116",
+      "tag_source": "source_en",
+      "source_jp": "スタミナの回復速度が上昇する\r\n<COL ffdc78>LV毎にスタミナ回復速度がより上昇</COL>",
+      "source_en": "Increases stamina recovery rate.\r\n<COL ffdc78>LV UP: Further increases stamina\r\nrecovery rate.</COL>",
+      "text": "Deine Ausdauer erholt sich schneller.\r\n<COL ffdc78>Je Stufe schnellere Erholung.</COL>"
+    },
+    {
+      "key": "IDX_244",
+      "read_index": "117",
+      "tag_source": "source_en",
+      "source_jp": "カスタムスキル使用時の\r\nスタミナ消費量が軽減される\r\n<COL ffdc78>LV毎にスタミナ消費がさらに減少</COL>",
+      "source_en": "Reduces stamina consumed by custom\r\nskills.\r\n<COL ffdc78>LV UP: Further reduces stamina\r\nconsumption.</COL>",
+      "text": "Spezialfertigkeiten kosten weniger Ausdauer.\r\n<COL ffdc78>Je Stufe geringere Ausdauerkosten.</COL>"
+    },
+    {
+      "key": "IDX_245",
+      "read_index": "118",
+      "tag_source": "source_en",
+      "source_jp": "最大スタミナが増加する\r\n<COL ffdc78>LV毎に最大スタミナがより増加</COL>",
+      "source_en": "Increases your maximum stamina.\r\n<COL ffdc78>LV UP: Further increases maximum\r\nstamina.</COL>",
+      "text": "Deine maximale Ausdauer steigt.\r\n<COL ffdc78>Je Stufe mehr maximale Ausdauer.</COL>"
+    },
+    {
+      "key": "IDX_246",
+      "read_index": "119",
+      "tag_source": "source_en",
+      "source_jp": "各種回復アイテムを使ったときに\r\nより高い効果が得られる\r\n<COL ffdc78>LV毎に効果がより上昇</COL>",
+      "source_en": "Increases the effect of healing items.\r\n<COL ffdc78>LV UP: Further increases effect.</COL>",
+      "text": "Heilgegenstände wirken stärker.\r\n<COL ffdc78>Je Stufe stärkere Wirkung.</COL>"
+    },
+    {
+      "key": "IDX_247",
+      "read_index": "120",
+      "tag_source": "source_en",
+      "source_jp": "ブースト中のスピリットゲージ減少速度が\r\n低下する\r\n<COL ffdc78>LV毎により減少速度がさらに低下</COL>",
+      "source_en": "Decreases the rate at which the spirit\r\ngauge drops during boost mode.\r\n<COL ffdc78>LV UP: Further decreases reduction\r\nrate.</COL>",
+      "text": "Während der Verstärkung leert sich deine\r\nGeisterkraftleiste langsamer.\r\n<COL ffdc78>Je Stufe leert sie sich langsamer.</COL>"
+    },
+    {
+      "key": "IDX_248",
+      "read_index": "121",
+      "tag_source": "source_en",
+      "source_jp": "敵の攻撃をスカー・ムーヴで回避すると\r\nスタミナが回復する\r\n<COL ffdc78>LV毎にスタミナ回復量がより増加</COL>",
+      "source_en": "Recover stamina when avoiding enemy\r\nattacks with Scáth Move.\r\n<COL ffdc78>LV UP: Increases recovered Stamina\r\nfurther.</COL>",
+      "text": "Weichst du mit „Schattenschritt“ einem\r\nAngriff aus, gewinnst du Ausdauer zurück.\r\n<COL ffdc78>Je Stufe mehr Ausdauer.</COL>"
+    },
+    {
+      "key": "IDX_249",
+      "read_index": "122",
+      "tag_source": "source_en",
+      "source_jp": "エイド／エイド・モールの展開時間が\r\n延長される\r\n<COL ffdc78>LV毎に展開時間がより延長</COL>",
+      "source_en": "Extends the duration of Aid/Aid Mór.\r\n<COL ffdc78>LV UP: Increases effect duration\r\nfurther.</COL>",
+      "text": "Heilfeld und Heilfeld Mór bleiben länger\r\nbestehen.\r\n<COL ffdc78>Je Stufe längere Wirkungsdauer.</COL>"
+    },
+    {
+      "key": "IDX_250",
+      "read_index": "123",
+      "tag_source": "source_en",
+      "source_jp": "ブーストを発動すると\r\n物理防御力と魔法防御力を一定時間上昇させる\r\n<COL ffdc78>LV毎に効果時間がより上昇</COL>",
+      "source_en": "When a boost is activated, Physical and\r\nMagick Defense are increased for a\r\nperiod of time.\r\n<COL ffdc78>LV UP: Increases effect duration.</COL>",
+      "text": "Die Verstärkung erhöht kurz deine physische\r\nund magische Verteidigung.\r\n<COL ffdc78>Je Stufe längere Dauer.</COL>"
+    },
+    {
+      "key": "IDX_251",
+      "read_index": "124",
+      "tag_source": "source_en",
+      "source_jp": "敵の攻撃をスカー・ムーヴで回避した場合の\r\nスピリットゲージの上昇量が増加する\r\n<COL ffdc78>LV毎にスピリットゲージがより増加</COL>",
+      "source_en": "Gain a portion of spirit when avoiding\r\nenemy attacks with Scáth Move.\r\n<COL ffdc78>LV UP: Increase gained amount\r\nfurther.</COL>",
+      "text": "Weichst du mit „Schattenschritt“ aus,\r\nfüllt sich deine Geisterkraftleiste stärker.\r\n<COL ffdc78>Je Stufe füllt sich die Leiste stärker.</COL>"
+    },
+    {
+      "key": "IDX_252",
+      "read_index": "125",
+      "tag_source": "source_jp",
+      "source_jp": "エンチャントを受けた際に\r\n敵に与えるダメージ量がより増加する\r\n<COL ffdc78>LV毎にダメージがより増加</COL>",
+      "source_en": "While enchanted (10% damage boost),\r\ndeal up to +10% more damage with\r\nweapon attacks.\r\n<COL ffdc78>LV UP: Further increases damage dealt.</COL>",
+      "text": "Bei aktiver Verzauberung verursachst du\r\nmehr Schaden.\r\n<COL ffdc78>Je Stufe mehr Schaden.</COL>"
+    },
+    {
+      "key": "IDX_253",
+      "read_index": "126",
+      "tag_source": "source_en",
+      "source_jp": "魔力スタックが2以上の時に、\r\n筋力と魔力が増加する\r\n<COL ffdc78>LV毎に筋力と魔力がより増加</COL>",
+      "source_en": "Up to +25 STR/MGK while above 2 or\r\nmore Magick stacks.\r\n<COL ffdc78>LV UP: Further increases STR/MGK.</COL>",
+      "text": "Ab zwei Magieladungen steigen\r\nStärke und Magie.\r\n<COL ffdc78>Je Stufe steigen beide Werte weiter.</COL>"
+    },
+    {
+      "key": "IDX_254",
+      "read_index": "127",
+      "tag_source": "source_en",
+      "source_jp": "魔印の減退速度が低下する\r\n<COL ffdc78>LV毎により減退速度がさらに低下</COL>",
+      "source_en": "Slows the drain of Magick Glyph.\r\n<COL ffdc78>LV UP: Further decreases the\r\ndrain.</COL>",
+      "text": "Das Zaubermal verblasst langsamer.\r\n<COL ffdc78>Je Stufe verblasst es noch langsamer.</COL>"
+    },
+    {
+      "key": "IDX_255",
+      "read_index": "128",
+      "tag_source": "source_en",
+      "source_jp": "属性の付与されたルイン・ブレードで\r\nより敵を状態異常にかかりやすくする\r\n<COL ffdc78>LV毎に状態異常値がより増加</COL>",
+      "source_en": "Ruin Blade accumulates element faster\r\nwhen enchanted.\r\n<COL ffdc78>LV UP: Increases status effect\r\naccumulation.</COL>",
+      "text": "Eine elementar verstärkte Verderbensklinge\r\nbaut den entsprechenden Zustand\r\nam Gegner schneller auf.\r\n<COL ffdc78>Je Stufe wird der Aufbau stärker.</COL>"
+    },
+    {
+      "key": "IDX_256",
+      "read_index": "129",
+      "tag_source": "source_jp",
+      "source_jp": "全ての純魔法の消費時に少し魔力が残る\r\n<COL ffdc78>LV毎に魔力残量がより増加</COL>",
+      "source_en": "Retain up to 25% of the Magick gauge\r\nwhen using pure Magick.\r\n<COL ffdc78>LV UP: Further increases retained gauge.</COL>",
+      "text": "Wenn du reine Magie wirkst, bleibt ein Teil\r\ndeiner Magieleiste erhalten.\r\n<COL ffdc78>Je Stufe mehr verbleibende Magie.</COL>"
+    },
+    {
+      "key": "IDX_257",
+      "read_index": "130",
+      "tag_source": "source_jp",
+      "source_jp": "全ての補助魔法の消費時に少し魔力が残る\r\n<COL ffdc78>LV毎に魔力残量がより増加</COL>",
+      "source_en": "Retain up to 25% of the Magick gauge\r\nwhen using support Magick.\r\n<COL ffdc78>LV UP: Further increases retained gauge.</COL>",
+      "text": "Wenn du Hilfsmagie wirkst, bleibt ein Teil\r\ndeiner Magieleiste erhalten.\r\n<COL ffdc78>Je Stufe mehr verbleibende Magie.</COL>"
+    },
+    {
+      "key": "IDX_258",
+      "read_index": "131",
+      "tag_source": "source_en",
+      "source_jp": "スタミナを一定量消費するスキルを\r\n使用した際に一定確率で消費を無効にする\r\n<COL ffdc78>LV毎に無効になる確率がより増加</COL>",
+      "source_en": "Has a chance to not consume stamina\r\nwhen you use custom skills.\r\n<COL ffdc78>LV UP: Further increases chance.</COL>",
+      "text": "Fertigkeiten, die Ausdauer verbrauchen,\r\nkönnen ohne Ausdauerverbrauch wirken.\r\n<COL ffdc78>Je Stufe steigt die Chance dafür.</COL>"
+    },
+    {
+      "key": "IDX_259",
+      "read_index": "132",
+      "tag_source": "source_jp",
+      "source_jp": "フォースゲージ／リベンジゲージ／魔力ゲージ\r\nを消費するスキルを使用した際に\r\n一定確率で消費を無効にする\r\n<COL ffdc78>LV毎に無効になる確率がより増加</COL>",
+      "source_en": "When using skills that consume power,\r\nhas a max 10% chance to not consume\r\nForce / Revenge / Magick gauges.\r\n<COL ffdc78>LV UP: Further increases chance up to \r\n10%.</COL>",
+      "text": "Beim Einsatz einer Fertigkeit bleibt\r\ngelegentlich die Kraft-, Rache- oder\r\nMagieanzeige erhalten.\r\n<COL ffdc78>Je Stufe steigt die Chance dafür.</COL>"
+    },
+    {
+      "key": "IDX_260",
+      "read_index": "133",
+      "tag_source": "source_en",
+      "source_jp": "疲労攻力が上昇する\r\n<COL ffdc78>LV毎に疲労攻力がより増加</COL>",
+      "source_en": "Increases Exhaust Attack.\r\n<COL ffdc78>LV UP: Further increases Exhaust\r\nAttack.</COL>",
+      "text": "Erhöht die Erschöpfungskraft.\r\n<COL ffdc78>Je Stufe steigt sie weiter.</COL>"
+    },
+    {
+      "key": "IDX_261",
+      "read_index": "134",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Slash damage for Fighters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Kämpfer“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_262",
+      "read_index": "135",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Impact damage for Fighters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Kämpfer“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_264",
+      "read_index": "136",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases non-elemental magick damage\r\nfor Fighters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht als „Kämpfer“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_265",
+      "read_index": "137",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Fire damage for Fighters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Kämpfer“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_266",
+      "read_index": "138",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Ice damage for Fighters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Kämpfer“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_267",
+      "read_index": "139",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Lightning damage for Fighters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Kämpfer“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_268",
+      "read_index": "140",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Holy damage for Fighters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Kämpfer“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_269",
+      "read_index": "141",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Dark damage for Fighters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Kämpfer“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_270",
+      "read_index": "142",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Slash damage for Seekers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Kundschafter“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_271",
+      "read_index": "143",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Impact damage for Seekers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Kundschafter“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_273",
+      "read_index": "144",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases non-elemental magick damage\r\nfor Seekers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht als „Kundschafter“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_274",
+      "read_index": "145",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Fire damage for Seekers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Kundschafter“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_275",
+      "read_index": "146",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Ice damage for Seekers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Kundschafter“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_276",
+      "read_index": "147",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Lightning damage for Seekers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Kundschafter“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_277",
+      "read_index": "148",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Holy damage for Seekers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.) ",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Kundschafter“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_278",
+      "read_index": "149",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Dark damage for Seekers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Kundschafter“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_280",
+      "read_index": "150",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Impact damage for Hunters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Jäger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_281",
+      "read_index": "151",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの射属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Pierce damage for Hunters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Stichschaden der Klasse\r\n„Jäger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_282",
+      "read_index": "152",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases non-elemental magick damage\r\nfor Hunters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht als „Jäger“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_283",
+      "read_index": "153",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Fire damage for Hunters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Jäger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_284",
+      "read_index": "154",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Ice damage for Hunters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Jäger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_285",
+      "read_index": "155",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Lightning damage for Hunters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Jäger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_286",
+      "read_index": "156",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Holy damage for Hunters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Jäger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_287",
+      "read_index": "157",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Dark damage for Hunters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Jäger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_291",
+      "read_index": "158",
+      "tag_source": "source_en",
+      "source_jp": "プリーストの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases non-elemental magick damage\r\nfor Priests.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.) ",
+      "text": "Erhöht als „Priester“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_292",
+      "read_index": "159",
+      "tag_source": "source_en",
+      "source_jp": "プリーストの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Fire damage for Priests.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.) ",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Priester“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_293",
+      "read_index": "160",
+      "tag_source": "source_en",
+      "source_jp": "プリーストの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Ice damage for Priests.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.) ",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Priester“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_294",
+      "read_index": "161",
+      "tag_source": "source_en",
+      "source_jp": "プリーストの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Lightning damage for Priests.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Priester“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_295",
+      "read_index": "162",
+      "tag_source": "source_en",
+      "source_jp": "プリーストの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Holy damage for Priests.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Priester“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_296",
+      "read_index": "163",
+      "tag_source": "source_en",
+      "source_jp": "プリーストの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Dark damage for Priests.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.) ",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Priester“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_298",
+      "read_index": "164",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Impact damage for Shield\r\nSages.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Schildweiser“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_300",
+      "read_index": "165",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases non-elemental magick damage\r\nfor Shield Sages.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht als „Schildweiser“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_301",
+      "read_index": "166",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Fire damage for Shield Sages.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Schildweiser“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_302",
+      "read_index": "167",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Ice damage for Shield Sages.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Schildweiser“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_303",
+      "read_index": "168",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Lightning damage for Shield\r\nSages.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Schildweiser“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_304",
+      "read_index": "169",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Holy damage for Shield Sages.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Schildweiser“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_305",
+      "read_index": "170",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Dark damage for Shield Sages.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Schildweiser“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_306",
+      "read_index": "171",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Slash damage for Sorcerers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_307",
+      "read_index": "172",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Impact damage for Sorcerers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_308",
+      "read_index": "173",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの射属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Pierce damage for Sorcerers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Stichschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_309",
+      "read_index": "174",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases non-elemental magick damage\r\nfor Sorcerers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht als „Erzmagier“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_310",
+      "read_index": "175",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Fire damage for Sorcerers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_311",
+      "read_index": "176",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Ice damage for Sorcerers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_312",
+      "read_index": "177",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Lightning damage for\r\nSorcerers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_313",
+      "read_index": "178",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Holy damage for Sorcerers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_314",
+      "read_index": "179",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Dark damage for Sorcerers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_315",
+      "read_index": "180",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Slash damage for Warriors.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Krieger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_316",
+      "read_index": "181",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Impact damage for Warriors.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Krieger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_318",
+      "read_index": "182",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases non-elemental magick damage\r\nfor Warriors.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Ineffective when enchantment changes.)",
+      "text": "Erhöht als „Krieger“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_319",
+      "read_index": "183",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Fire damage for Warriors.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Krieger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_320",
+      "read_index": "184",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Ice damage for Warriors.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Krieger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_321",
+      "read_index": "185",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Lightning damage for Warriors.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Krieger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_322",
+      "read_index": "186",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Holy damage for Warriors.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Krieger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_323",
+      "read_index": "187",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Dark damage for Warriors.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Krieger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_325",
+      "read_index": "188",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Impact damage for Element\r\nArchers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Elementarschütze“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_326",
+      "read_index": "189",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの射属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Pierce damage for Element\r\nArchers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Stichschaden der Klasse\r\n„Elementarschütze“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_327",
+      "read_index": "190",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases non-elemental magick damage\r\nfor Element Archers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht als „Elementarschütze“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_328",
+      "read_index": "191",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Fire damage for Element\r\nArchers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Elementarschütze“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_329",
+      "read_index": "192",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Ice damage for Element\r\nArchers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Elementarschütze“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_330",
+      "read_index": "193",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Lightning damage for Element\r\nArchers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Elementarschütze“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_331",
+      "read_index": "194",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Holy damage for Element\r\nArchers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Elementarschütze“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_332",
+      "read_index": "195",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Dark damage for Element\r\nArchers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Elementarschütze“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_334",
+      "read_index": "196",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Impact damage for Alchemists.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Alchemist“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_336",
+      "read_index": "197",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases non-elemental magick damage\r\nfor Alchemists.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht als „Alchemist“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_337",
+      "read_index": "198",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Fire damage for Alchemists.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Alchemist“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_338",
+      "read_index": "199",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Ice damage for Alchemists.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Alchemist“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_339",
+      "read_index": "200",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Lightning damage for Alchemists.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Alchemist“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_340",
+      "read_index": "201",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Holy damage for Alchemists.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Alchemist“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_341",
+      "read_index": "202",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Dark damage for Alchemists.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Alchemist“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_342",
+      "read_index": "203",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Slash damage for Spirit\r\nLancers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Geisterlancier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_343",
+      "read_index": "204",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Impact damage for Spirit\r\nLancers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Geisterlancier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_345",
+      "read_index": "205",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases non-elemental magick damage\r\nfor Spirit Lancers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht als „Geisterlancier“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_346",
+      "read_index": "206",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Fire damage for Spirit\r\nLancers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Geisterlancier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_347",
+      "read_index": "207",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Ice damage for Spirit\r\nLancers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Geisterlancier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_348",
+      "read_index": "208",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Lightning damage for Spirit\r\nLancers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Geisterlancier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_349",
+      "read_index": "209",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Holy damage for Spirit\r\nLancers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Geisterlancier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_350",
+      "read_index": "210",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Dark damage for Spirit\r\nLancers.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Geisterlancier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_351",
+      "read_index": "211",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Slash damage for High Scepters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_352",
+      "read_index": "212",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Impact damage for High Scepters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_353",
+      "read_index": "213",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの射属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Increases Pierce damage for High Scepters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.",
+      "text": "Erhöht den Stichschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "IDX_354",
+      "read_index": "214",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases non-elemental magick damage\r\nfor High Scepters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht als „Zauberklinge“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_355",
+      "read_index": "215",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Fire damage for High Scepters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_356",
+      "read_index": "216",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Ice damage for High Scepters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_357",
+      "read_index": "217",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Lightning damage for High Scepters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_358",
+      "read_index": "218",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Holy damage for High Scepters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "IDX_359",
+      "read_index": "219",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n魔法属性と一致する場合、効果を発揮する\r\n (エンチャント変化時は無効)",
+      "source_en": "Increases Dark damage for High Scepters.\r\n*Effective when attacks and magicks\r\ndeal damage matching this attribute.\r\n(Does not apply to enchantments.)",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    }
+  ]
+}

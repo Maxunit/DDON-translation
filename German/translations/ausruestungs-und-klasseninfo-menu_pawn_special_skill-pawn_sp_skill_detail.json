@@ -1,0 +1,78 @@
+{
+  "gmd_path": "ui\\00_message\\common\\pawn_sp_skill_detail.gmd",
+  "arc_path": "\\ui\\menu_pawn_special_skill.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "一定時間自身の物理攻撃力と魔法攻撃力が増加する\r\n<COL ffdc78> 特技ランクが高いほど効果時間が増加 </COL>",
+      "source_en": "Temporarily increases physical attack\r\npower and Magick Attack power.\r\n<COL ffdc78> Skill rank increases effect\r\nduration. </COL>",
+      "text": "Erhöht vorübergehend den physischen und\r\nmagischen Angriff des Vasallen.\r\n<COL ffdc78>Je höher der Rang, desto länger die Wirkung.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "一定時間自身の吹き飛ばし力と疲労攻力とチャンス攻力が増加する\r\n<COL ffdc78> 特技ランクが高いほど効果時間が増加 </COL>",
+      "source_en": "Temporarily increases Knockdown Power,\r\nExhaust Power, and Chance Attack.\r\n<COL ffdc78>Skill rank increases effect duration.</COL>",
+      "text": "Erhöht vorübergehend Wucht,\r\nErschöpfungskraft und Chancenkraft des\r\nVasallen.\r\n<COL ffdc78>Je höher der Rang, desto länger die Wirkung.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "瞬時にパーティーメンバーの体力とスタミナが回復する\r\n<COL ffdc78> 特技ランクが高いほど回復量が増加 </COL>",
+      "source_en": "Instantly recovers party members health\r\nand stamina\r\n<COL ffdc78> Skill rank increases amount\r\nrecovered. </COL>",
+      "text": "Stellt sofort LP und Ausdauer der\r\nGruppenmitglieder wieder her.\r\n<COL ffdc78>Je höher der Rang, desto stärker die Erholung.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "一定時間パーティーメンバーの物理防御力と魔法防御力と状態異常耐性が増加する\r\n<COL ffdc78> 特技ランクが高いほど効果時間が増加 </COL>",
+      "source_en": "Temporarily increases party members\r\nPhysical Defense, Magick Defense, and\r\ndebilitation resistance.\r\n<COL ffdc78> Skill rank increases effect\r\nduration. </COL>",
+      "text": "Erhöht vorübergehend die physische und\r\nmagische Verteidigung der Gruppe und ihren\r\nSchutz vor Statuseffekten.\r\n<COL ffdc78>Je höher der Rang, desto länger die Wirkung.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "一定時間自身のスキルでより敵を状態異常にかけやすくなる\r\n<COL ffdc78> 特技ランクが高いほど効果時間が増加 </COL>",
+      "source_en": "Temporarily increases debilitation\r\nrate from skills.\r\n<COL ffdc78> Skill rank increases effect\r\nduration. </COL>",
+      "text": "Mit seinen Fertigkeiten löst der Vasall\r\nvorübergehend leichter schädliche\r\nStatuseffekte bei Gegnern aus.\r\n<COL ffdc78>Je höher der Rang, desto länger die Wirkung.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "瞬時に自身の周囲の敵の注目を集める\r\n<COL ffdc78> 特技ランクが高いほど注目度が増加 </COL>",
+      "source_en": "Instantly attract the attention of\r\nsurrounding enemies.\r\n<COL ffdc78>Skill rank increases amount of enemy\r\nattention</COL>",
+      "text": "Lenkt sofort die Aufmerksamkeit naher Gegner\r\nauf den Vasallen.\r\n<COL ffdc78>Je höher der Rang, desto stärker die\r\nProvokation.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "一定時間自身の物理防御力と魔法防御力と状態異常耐性を大幅に増加させ、\r\n敵の攻撃を回避しなくなる\r\n<COL ffdc78> 特技ランクが高いほど効果時間が増加 </COL>",
+      "source_en": "Temporarily greatly increases physical\r\ndefense, magick defense, and debilitation\r\nresistance, can no longer evade enemy\r\nattacks.\r\n<COL ffdc78> Skill rank increases effect\r\nduration. </COL>",
+      "text": "Erhöht vorübergehend die physische und\r\nmagische Verteidigung des Vasallen und\r\nseinen Schutz vor Statuseffekten erheblich. In\r\ndieser Zeit weicht er Angriffen nicht aus.\r\n<COL ffdc78>Je höher der Rang, desto länger die Wirkung.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "一定時間自身の詠唱と溜めに必要な時間が短くなる\r\n<COL ffdc78> 特技ランクが高いほど効果時間が増加 </COL>",
+      "source_en": "Temporarily decreases time needed to\r\nchant or charge attacks.\r\n<COL ffdc78>Skill rank increases effect duration.</COL>",
+      "text": "Verkürzt vorübergehend die Zeit, die der\r\nVasall zum Zaubern und Aufladen braucht.\r\n<COL ffdc78>Je höher der Rang, desto länger die Wirkung.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "覚者が行動不能状態となった時に、一定確率で覚者を復活させる\r\n<COL ffdc78> 特技ランクが高いほど確率が増加 </COL>",
+      "source_en": "Chance to revive Arisen when they\r\nbecome incapacitated.\r\n<COL ffdc78> Skill rank increases chance. </COL>",
+      "text": "Geht der Erweckte zu Boden, besteht die\r\nChance, dass ihn der Vasall wiederbelebt.\r\n<COL ffdc78>Je höher der Rang, desto größer die Chance.</COL>"
+    }
+  ]
+}

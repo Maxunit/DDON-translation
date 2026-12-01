@@ -32,7 +32,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME PAWN>の冒険回数が0になりました\r\nパーティーから外れます",
       "source_en": "The remaining adventures of \r\n<NAME PAWN> is now 0.\r\nThey will leave the party.",
-      "text": "\r\n<NAME PAWN> hat keine Abenteuer mehr übrig.\r\nDer Vasall verlässt die Gruppe."
+      "text": "<NAME PAWN> hat keine Abenteuer mehr übrig und verlässt die Gruppe."
     },
     {
       "key": "syslog_pawn_crafter_dec",
@@ -48,7 +48,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME PAWN>のクラフト回数が0になりました",
       "source_en": "The remaining crafts of \r\n<NAME PAWN> is now 0.",
-      "text": "\r\n<NAME PAWN> hat keine Herstellungsaufträge mehr übrig."
+      "text": "<NAME PAWN> hat keine Herstellungsaufträge mehr übrig."
     },
     {
       "key": "syslog_pawn_expedition_expiration_hotspot_ite",
@@ -64,7 +64,7 @@
       "tag_source": "source_en",
       "source_jp": "そろそろホットスポットが見つかりそうです",
       "source_en": "A hotspot is likely to be found soon.",
-      "text": "Bald könnte ein Hotspot entdeckt werden."
+      "text": "Bald dürfte eine Fundstelle entdeckt werden."
     },
     {
       "key": "syslog_pawn_expedition_sp_delivery",
@@ -128,7 +128,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME PAWN>の救出に成功しました。奥に進みポーンを解放しましょう",
       "source_en": "<NAME PAWN> \r\nwas successfully rescued.\r\nProceed to the end to finish the mission.",
-      "text": "<NAME PAWN>\r\nwurde gerettet.\r\nGeh bis zum Ende weiter, um die Mission abzuschließen."
+      "text": "Rettung von <NAME PAWN> erfolgreich. Geh weiter und befreie den Vasallen."
     },
     {
       "key": "syslog_pawnrestore_failure",
@@ -152,7 +152,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME PAWN>を救出せよ",
       "source_en": "<NAME PAWN> rescue started.",
-      "text": "Rettung begonnen: <NAME PAWN>."
+      "text": "Rette <NAME PAWN>!"
     },
     {
       "key": "syslog_pawnrestore_success",
@@ -360,7 +360,7 @@
       "tag_source": "source_en",
       "source_jp": "報酬ボックスのアイテム枠が残り少なくなっています\r\n報酬件数に関わらず古い報酬を失う可能性があります",
       "source_en": "The item slots of the reward box are running low.\r\nThere is a possibility of losing old rewards.",
-      "text": "In der Belohnungsbox sind kaum noch Gegenstandsplätze frei.\r\nÄltere Belohnungen könnten verloren gehen."
+      "text": "Belohnungsbox: Wenige Gegenstandsplätze frei. Alte Belohnungen könnten unabhängig von ihrer Anzahl verloren gehen."
     },
     {
       "key": "syslog_reward_box_limit_over",

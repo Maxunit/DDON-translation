@@ -1,0 +1,118 @@
+{
+  "gmd_path": "ui\\00_message\\quest\\q10300101.gmd",
+  "arc_path": "\\quest\\q10300101.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "受注前依頼文",
+      "source_en": "Pre-order request",
+      "text": "Auftragstext vor der Annahme"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "受注時会話",
+      "source_en": "Order acceptance conversation",
+      "text": "Dialog bei der Annahme"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "納品完了前会話パターンA",
+      "source_en": "Conversation Pattern A before delivery completion",
+      "text": "Dialog vor der Abgabe (Variante A)"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "納品完了時会話パターンA",
+      "source_en": "Conversation pattern A upon completion of delivery",
+      "text": "Dialog bei der Abgabe (Variante A)"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "納品後会話パターンA",
+      "source_en": "Post-delivery conversation pattern A",
+      "text": "Dialog nach der Abgabe (Variante A)"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "クリア時会話",
+      "source_en": "Clear time conversation",
+      "text": "Dialog beim Questabschluss"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "納品完了前会話パターンB",
+      "source_en": "Conversation Pattern B before delivery completion",
+      "text": "Dialog vor der Abgabe (Variante B)"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "納品完了時会話パターンB",
+      "source_en": "Conversation pattern B upon completion of delivery",
+      "text": "Dialog bei der Abgabe (Variante B)"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "納品後会話パターンB",
+      "source_en": "Post-delivery conversation pattern B",
+      "text": "Dialog nach der Abgabe (Variante B)"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "納品アイテム選択会話",
+      "source_en": "Item Delivery Select conversation",
+      "text": "Dialog zur Auswahl des Gegenstands"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "納品アイテムAを納品したい",
+      "source_en": "I want to deliver delivery item A.",
+      "text": "Gegenstand A abgeben"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "納品アイテムBを納品したい",
+      "source_en": "I want to deliver delivery item B.",
+      "text": "Gegenstand B abgeben"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "納品アイテムAルート選択時会話",
+      "source_en": "Conversation when route A is selected for the delivered item",
+      "text": "Dialog nach Auswahl von Gegenstand A"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "納品アイテムBルート選択時会話",
+      "source_en": "Delivery Item B Root Select Time Conversation",
+      "text": "Dialog nach Auswahl von Gegenstand B"
+    }
+  ]
+}

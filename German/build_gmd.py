@@ -64,6 +64,11 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def json_digest(path):
+    """Hash JSON with Git's LF line endings on all platforms."""
+    return digest(path.read_bytes().replace(b'\r\n', b'\n'))
+
+
 def render(base, groups, minimum=131125):
     targets = {}
     for group in groups:
@@ -169,7 +174,7 @@ def apply_supplement(root, base, output):
     return output + separator + addition, {
         'added_records': len(rows),
         'supplemental_path': path.relative_to(root).as_posix(),
-        'supplemental_sha256': digest(path.read_bytes()),
+        'supplemental_sha256': json_digest(path),
     }
 
 
@@ -184,7 +189,7 @@ def build(root):
     manifest = dict(schema_version=1, description='Complete English base with German translation overlays',
                     source_path='gmd.csv', source_sha256=digest(base), raw_url=RAW_URL,
                     bytes=len(output), sha256=digest(output), **stats, **extra,
-                    translation_files={p.relative_to(root).as_posix(): digest(p.read_bytes()) for p in paths})
+                    translation_files={p.relative_to(root).as_posix(): json_digest(p) for p in paths})
     return {'German/gmd.csv': output,
             'German/gmd-manifest.json': (json.dumps(manifest, ensure_ascii=False, indent=2) + '\n').encode('utf-8')}
 

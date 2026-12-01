@@ -1,0 +1,630 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n2600.gmd",
+  "arc_path": "\\npc\\n2600.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "ようこそ、異国の覚者様\r\nモルフォールにご用でしょうか？",
+      "source_en": "Welcome, esteemed Arisen.\r\nAre you in need of assistance in Morfaul?",
+      "text": "Willkommen, Erweckter aus der Ferne. Was\r\nführt dich nach Morfaul?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "かつて村を支えてくれていた大地が\r\n突然我々に牙をむくというのは――\r\n頭ではわかっていても、悲しさを覚えるものです",
+      "source_en": "The fact that the land, which once supported our\r\nvillage, suddenly shows its fangs towards us...\r\nEven though we understand it in our heads, it\r\nbrings forth a sense of sadness.",
+      "text": "Dieses Land hat unser Dorf einst ernährt, und\r\nplötzlich wendet es sich gegen uns. So sehr\r\nich es auch zu begreifen versuche, es macht\r\nmich traurig."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "この村はまたも危機にさらされています\r\n――異国の覚者様\r\n再三で申し訳なく思う気持ちはあります\r\nしかし、お力を貸していただけないでしょうか",
+      "source_en": "This village is once again facing a crisis.\r\n――Lord of a foreign land, I apologize for the\r\nrepeated inconvenience...\r\nWould you lend us your power?",
+      "text": "Unser Dorf ist erneut in Gefahr, Erweckter.\r\nVerzeih, dass ich dich wieder darum bitten\r\nmuss. Könntest du uns helfen?"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "ご協力いただける時に\r\nまた私にお声をかけていただければ\r\n詳細を知る者にお取り次ぎいたします",
+      "source_en": "When you are able to assist, please also reach\r\nout to me and I will relay the details to someone\r\nwho can provide more information.",
+      "text": "Wenn du uns helfen möchtest, sprich mich\r\nnoch einmal an. Ich bringe dich zu jemandem,\r\nder dir alles erklären kann."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "おや、ここモルフォールの族長はガラダですよ\r\n私は彼の信を得て、この地域を\r\n切り盛りしているだけです",
+      "source_en": "Oh, here in Morfaul, the chieftain is Gearóid.\r\nI just manage this area with his trust.",
+      "text": "Ach, Gearóid ist der Stammesführer von\r\nMorfaul. Er vertraut mir, darum kümmere ich\r\nmich in seinem Namen um diese Gegend."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "モルフォールは代々精霊竜の\r\n守りをしてきた一族の村です",
+      "source_en": "Morfaul is the village of a clan that has been\r\nprotecting the Spirit Dragons for generations.",
+      "text": "In Morfaul lebt der Stamm, der seit vielen\r\nGenerationen über den Geisterdrachen wacht."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "精霊竜の守番となったものは、ここから東に行った\r\n《始まりの洞》にて過ごすことになります\r\n村に残った者は彼らを全力で支えるのが務めです",
+      "source_en": "Those who become guardians of the Spirit Dragon\r\nwill spend their time in the Hollow of\r\nBeginnings, located to the east from here.\r\nThose who stay in the village have the duty to\r\nsupport them with all their might.",
+      "text": "Die Wächter des Geisterdrachen leben östlich\r\nvon hier in der Höhle des Ursprungs. Wir im\r\nDorf tun alles, um sie zu unterstützen."
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "侵食がはびこるこのような状況ですから\r\n族長ガラダの補佐として\r\nモードレッドが就いています",
+      "source_en": "Given the prevalence of corruption in this\r\nsituation, Mordred has taken on the role of\r\nassisting Chief Gearóid.",
+      "text": "Weil der Befall sich so weit ausbreitet, steht\r\nMordred unserem Stammesführer Gearóid zur\r\nSeite."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "彼も最初は精霊竜の守番として\r\n竜のお傍にて務めるはずだったのですよ",
+      "source_en": "He was also supposed to serve as the guardian of\r\nthe Spirit Dragon at first, by its side.",
+      "text": "Ursprünglich sollte auch er den\r\nGeisterdrachen bewachen und seinen Dienst\r\nan dessen Seite tun."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "はじめまして、私はアルトフェイル\r\nこのモロー樹林一帯を任されたエリアマスターです",
+      "source_en": "Nice to meet you, I am Arthfael, the Area Master\r\nentrusted with this entire Morrow Forest.",
+      "text": "Ich freue mich, dich kennenzulernen. Ich bin\r\nArthfael, Gebietsmeister des Morrow-Walds."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "モロー樹林はその呼び名の通り\r\nフィンダム大陸の中でも深き森を\r\n数多く有しています",
+      "source_en": "The Morrow Forest, as its name suggests, is one\r\nof the deep forests found in the\r\ncontinent of Phindym.",
+      "text": "Der Morrow-Wald macht seinem Namen alle\r\nEhre. Hier liegen einige der tiefsten Wälder\r\nPhindyms."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "森の恩恵を受け、これまでは恵まれた\r\n環境であったと言えるでしょう\r\nそう、\"侵食\"が始まる前までは――",
+      "source_en": "Thanks to the blessings of the forest, it can be\r\nsaid that we have been fortunate to exist in a\r\nfavorable environment.\r\nYes, until the \"corruption\" began to spread...",
+      "text": "Der Wald hat es gut mit uns gemeint. Wir\r\nhatten alles, was wir brauchten. Das war,\r\nbevor der Befall begann …"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "現在は村の総力を挙げて\r\n侵食の被害を食い止めるため尽力しています\r\nここで我々が屈することは、フィンダムが\r\n屈することに等しいと考えています――",
+      "source_en": "Currently, we are making every effort with the\r\ncombined strength of the village to halt the\r\nspread of Corruption.\r\nWe believe that surrendering at this point would\r\nbe tantamount to Phindym's surrender.",
+      "text": "Das ganze Dorf tut sein Möglichstes, um den\r\nBefall einzudämmen. Wenn wir hier aufgeben,\r\nwäre das für uns, als gäbe ganz Phindym auf."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "聞けば、覚者様たちは\r\nセシリーを助けてくださっているとか――\r\n彼女はこの村の出身なのですよ\r\n同胞として感謝いたします",
+      "source_en": "I've heard that you, as Arisen, are helping Lady\r\nCecily— She is from this village, you know.\r\nWe are grateful for your assistance\r\nas fellow villagers.",
+      "text": "Ich habe gehört, dass ihr Cecily helft. Sie\r\nstammt aus Morfaul. Sie gehört zu uns, und\r\nich danke euch dafür."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "このモルフォールに滞在されている間\r\n何かわからないことがあれば\r\n気がねなく私にお聞きください",
+      "source_en": "During your stay in Morfaul, if there is anything\r\nyou don't understand, please feel free to ask me.",
+      "text": "Wenn du während deines Aufenthalts in\r\nMorfaul Fragen hast, kannst du jederzeit zu\r\nmir kommen."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "そうそう、こちらをお持ちください\r\nモルフォールの平穏に貢献してくださった方に\r\nお渡ししているのです",
+      "source_en": "That's right. Please take this with you.\r\nWe give it to those who have contributed to\r\nthe peace of Morfaul.",
+      "text": "Ach ja, nimm das bitte mit. Wir geben es\r\ndenen, die geholfen haben, den Frieden in\r\nMorfaul zu bewahren."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "立ち寄ってくださってありがとうございます\r\nよろしければこちらをお持ちください\r\n日々の感謝の気持ちです",
+      "source_en": "Thank you for stopping by.\r\nIf you don't mind, please take this.\r\nIt's a daily expression of gratitude.",
+      "text": "Danke für deinen Besuch. Wenn du möchtest,\r\nnimm das hier mit. Es ist ein kleines Zeichen\r\nunseres Dankes."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "異なる竜に仕える身だというのに\r\nこのモルフォールのために日々尽力してくださり\r\nここを代表して感謝いたします\r\nどうぞ、これをお役立てください",
+      "source_en": "Even though I am serving a different dragon, I am\r\ngrateful for your daily efforts for Morfaul.\r\nPlease accept this, and may it be of use to you.",
+      "text": "Du dienst einem anderen Drachen und setzt\r\ndich doch immer wieder für Morfaul ein. Im\r\nNamen des Dorfes danke ich dir. Nimm das\r\nbitte mit."
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "白き竜の覚者様\r\n実は折り入ってお願いがございます――",
+      "source_en": "Arisen of the White Dragon, I have a\r\nfavor to ask, if I may...",
+      "text": "Erweckter des Weißen Drachen, ich möchte\r\ndich um einen Gefallen bitten …"
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "《<SPOT 907>》の付近、森の南側に\r\n侵食が拡がっていないかを\r\n調査していただけないでしょうか",
+      "source_en": "Could you please investigate if there is no\r\nspreading of corruption or infected near the\r\nvicinity of [<SPOT 907>], on the south side of the forest?",
+      "text": "Könntest du südlich des Waldes bei\r\n„<SPOT 907>“ nachsehen, ob\r\nder Befall sich ausgebreitet hat?"
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "もしも侵食が拡がっている形跡が認められれば\r\nそれらを排除してくださると幸いです",
+      "source_en": "If there are any signs of the corruption\r\nspreading, I would be grateful if you\r\ncould eliminate them.",
+      "text": "Wenn du dort neue Befallsherde entdeckst,\r\nwäre ich dir dankbar, wenn du sie beseitigen\r\nkönntest."
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "元より《<SPOT 907>》は侵食魔が潜むため\r\n一時立ち入りを禁じていたのですが\r\nどうやら出入り口を塞げばよいというものでも\r\nなさそうなのです",
+      "source_en": "Because the area around <SPOT 907> is infested with the\r\nCorruption, entry was temporarily prohibited.\r\nHowever, it seems that simply blocking the\r\nentrance is not a viable solution.",
+      "text": "Wir hatten „<SPOT 907>“\r\nvorübergehend gesperrt, weil dort befallene\r\nMonster lauern. Aber offenbar reicht es nicht,\r\nden Eingang zu versiegeln."
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "この侵食という災いに対し\r\n有効な対策を立てられていないというのは\r\n実に不甲斐ないことです",
+      "source_en": "It is truly disgraceful that we have not been\r\nable to come up with effective measures against\r\nthis calamity of corruption.",
+      "text": "Es ist beschämend, dass wir noch kein\r\nwirksames Mittel gegen dieses Unheil\r\ngefunden haben."
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "侵食について――\r\n事態は悪くなる一方ですね",
+      "source_en": "About the corruption— The situation is only\r\ngetting worse, isn't it?",
+      "text": "Der Befall … Es wird immer schlimmer."
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "先日も、森へ入った者より\r\n侵食魔が群れているところを見たと\r\n報告が入ってきました――",
+      "source_en": "We have received a report from someone who\r\nrecently entered the forest, saying that they saw\r\na swarm of Infected creatures.",
+      "text": "Erst neulich berichtete jemand, er habe im\r\nWald ein ganzes Rudel befallener Monster\r\ngesehen …"
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "森へ入ってその恵みを得ることが\r\nできなくなってしまえば\r\n我々の生活は苦しいものとなるでしょう",
+      "source_en": "If we are unable to enter the forest and obtain\r\nits blessings, our lives will\r\nsurely become difficult.",
+      "text": "Wenn wir nicht mehr in den Wald können, um\r\ndort zu sammeln und zu jagen, geraten wir\r\nbald in Not."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "――森に入った者からの報告を\r\nお聞きになりたいのですか？\r\nええ、いつでもお話しいたしますよ\r\n私に再び声をおかけください",
+      "source_en": "- you want to hear the reports from those\r\nwho entered the forest?\r\nYes, I'll be ready to talk whenever.\r\nPlease call on me again.",
+      "text": "Möchtest du hören, was unser Kundschafter\r\nim Wald gesehen hat? Ich erzähle es dir gern.\r\nSprich mich einfach noch einmal an."
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "やはり、侵食に対して\"封鎖する\"という手段は\r\n気休め程度にしかならないようですね――",
+      "source_en": "Indeed, \"blocking\" locations as a means to\r\ncounter corruption seems to be nothing more\r\nthan a mere illusion.",
+      "text": "Unsere Sperren beruhigen offenbar nur das\r\nGewissen. Gegen den Befall richten sie wenig\r\naus …"
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "封鎖した《<SPOT 906>》から\r\n魔物が這い出てきているようなのです\r\nどこかに抜け道でもあるのでしょう",
+      "source_en": "It seems that enemies are crawling out\r\nfrom the blocked spot, <SPOT 906>.\r\nThere must be some kind way out somewhere.",
+      "text": "Aus „<SPOT 906>“ kriechen offenbar\r\nMonster, obwohl wir den Eingang gesperrt\r\nhaben. Es muss irgendwo einen anderen\r\nAusgang geben."
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "このまま封鎖し続けても後はありません\r\n《<SPOT 906>》も調査の対象とできるよう\r\n封鎖を解除いたしました",
+      "source_en": "There is no future if we continue to keep\r\nit blocked like this.\r\nIn order to include [<SPOT 906>] in the investigation, we\r\nhave released the blockade.",
+      "text": "Die Sperre allein hilft nicht weiter. Ich habe\r\n„<SPOT 906>“ für die Untersuchung\r\nfreigegeben."
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "覚者様も、もしよろしければ\r\n一度現状を確認していただけないでしょうか",
+      "source_en": "Ser Arisen, if you wouldn't mind, could you\r\nplease take a moment to review\r\nthe current situation?",
+      "text": "Erweckter, könntest du dir die Lage dort\r\neinmal selbst ansehen?"
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "侵食についての調査進捗ですか？\r\n――芳しいとはいえませんね",
+      "source_en": "Is this regarding the progress of the\r\ninvestigation on corruption?\r\n- It's not going well, I'm afraid.",
+      "text": "Wie es mit der Untersuchung des Befalls\r\nvorangeht? Leider nicht gut."
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "やはり、侵食に対しては封鎖して時が過ぎるのを\r\n待つという手は愚策となるようです",
+      "source_en": "Indeed, it seems that blocking and waiting for\r\ntime to pass is a foolish strategy when it\r\ncomes to corruption.",
+      "text": "Es war wohl töricht, befallene Gebiete\r\nabzuriegeln und auf Besserung zu hoffen."
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "大地が侵食されている以上\r\n侵食のひどいところを封鎖しても\r\nいずれ侵食は他のところに拡がってしまいます",
+      "source_en": "As long as the earth is being corrupted even if\r\nwe block the heavily infected areas the\r\ncorruption will eventually spread to other places.",
+      "text": "Solange das Land selbst befallen ist, breitet\r\nsich der Befall von dort weiter aus, selbst\r\nwenn wir die schlimmsten Stellen absperren."
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "ここは《モルフォール北門》をも開放し\r\n侵食への対策法を探ってゆこうと考えています",
+      "source_en": "Here; we also plan to open the \"Morfaul Northern\r\nGate\" and explore ways to counter the Infected.",
+      "text": "Ich will das Nordtor von Morfaul öffnen lassen.\r\nVielleicht finden wir dort ein Mittel gegen den\r\nBefall."
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "白き竜の覚者様\r\n異なる大陸の方にこのようなお願いをするのは\r\n心苦しいのですが――どうか、この難局への\r\nお力添えをいただけないでしょうか",
+      "source_en": "Arisen of the White Dragon,\r\nIt pains my heart to make such a request to\r\nsomeone from a different continent, but could you\r\nplease lend us your aid in this dire situation?\r\nWe humbly ask for your assistance in overcoming\r\nthis adversity.",
+      "text": "Erweckter des Weißen Drachen, ich bitte\r\nungern jemanden aus einem anderen Land um\r\nHilfe. Aber könntest du uns in dieser Not\r\nbeistehen?"
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "覚者様――\r\n人間も侵食される、という話を\r\nお聞きになったことはあるでしょうか",
+      "source_en": "Oh, honorable Arisen, have you ever heard the\r\ntale of humans being corrupted?",
+      "text": "Erweckter … Hast du davon gehört, dass auch\r\nMenschen vom Befall erfasst werden können?"
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "侵食された人々によって\r\nこのモルフォールが危機に晒されているのです",
+      "source_en": "Morfaul is being exposed to danger by the\r\ninfected people who have been corrupted.",
+      "text": "Befallene Menschen bringen Morfaul in\r\nGefahr."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "あまり大きな声では申し上げられません\r\n詳しくは、もう一度私に話しかけてください",
+      "source_en": "I have to speak quietly about this.\r\nPlease talk to me again for more details.",
+      "text": "Ich möchte das nicht öffentlich besprechen.\r\nSprich mich noch einmal an, dann erzähle ich\r\ndir mehr."
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "この未曾有の危機はフィンダム全体に\r\n降りかかっているとはいえ――\r\n大変なことというのは重なるものですね",
+      "source_en": "Yes, even though this unprecedented crisis is\r\nweighing down on all of Phindym... it seems that\r\ndifficult times tend to pile up, don't they?",
+      "text": "Ganz Phindym wird von einer beispiellosen\r\nKrise heimgesucht. Trotzdem kommt bei uns\r\ngerade ein Unglück zum anderen."
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "村全体の落ち着かない空気を察したのか\r\n《<SPOT 942>》に\r\n狂侵ゴアサイクロプスが現れたのです",
+      "source_en": "Perhaps sensing the unsettled atmosphere of the\r\nentire village, a Severely Infected\r\nGorecyclops appeared at <SPOT 942>.",
+      "text": "Als hätte er die Unruhe im Dorf gespürt, ist bei\r\n„<SPOT 942>“ ein schwer\r\nbefallener Gorezyklop aufgetaucht."
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "狂侵ゴアサイクロプスは、侵食の犠牲となった\r\nゴアサイクロプスの成れの果て――\r\n肉体が朽ちる前にさらに侵食が進んでしまった\r\n非常に凶悪な魔物です",
+      "source_en": "The Severely Infected Gorecyclops is the tragic\r\nresult of the corruption, the ultimate fate of a\r\nGore Cyclops.\r\nThe corruption has progressed even further before\r\nits body decayed, making it an extremely vicious\r\ncreature.",
+      "text": "Der Befall hat den Gorezyklopen weiter\r\nverzehrt, noch ehe sein Körper zerfiel. Das hat\r\nihn zu einem besonders gefährlichen Monster\r\ngemacht."
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "装備に不安がある状態で遭遇した際には\r\n逃げることも必要となりましょう\r\n常に冷静なご判断を――",
+      "source_en": "When faced with a situation where there is\r\nuncertainty about your equipment, it is also\r\nnecessary to consider retreating.\r\nAlways make calm judgments—",
+      "text": "Wenn du ihm begegnest und deiner\r\nAusrüstung nicht traust, zieh dich lieber\r\nzurück. Bewahr in jedem Fall einen kühlen\r\nKopf."
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "フィンダム中でも特に侵食の進んだ\r\nこのモロー樹林に、絶えず足を運んでくださり\r\n感謝の気持ちしかありません",
+      "source_en": "Among the lands of Phindym, the Morrow Forest has\r\nbeen particularly ravaged by the Infected.\r\nI have nothing but gratitude for those who\r\nconstantly venture into this\r\nheavily corrupted forest.",
+      "text": "Der Morrow-Wald ist eines der am stärksten\r\nbefallenen Gebiete Phindyms. Dass du\r\ntrotzdem immer wieder zu uns kommst,\r\nbedeutet uns sehr viel."
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "日々のお礼として、この辺りで\r\n役にたちそうな情報をお教えいたしましょう",
+      "source_en": "As a daily expression of gratitude, allow me to\r\nprovide you with some useful\r\ninformation in this area.",
+      "text": "Als Dank für deine Hilfe verrate ich dir etwas,\r\ndas dir in dieser Gegend nützen könnte."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "ここモロー樹林では\r\n《ヘンルーダ》というハーブが採れるのです\r\n小さな花を付ける、一見地味なハーブですので\r\n草花を採取される際には少し注意してご覧ください",
+      "source_en": "In Morrow Forest here, you can find a herb called\r\n\"Wijnruit\".\r\nIt's a seemingly plain herb that bears small\r\nflowers.\r\nWhen collecting herbs, please be wary and handle\r\nwith caution.",
+      "text": "Im Morrow-Wald wächst Weinraute. Das Kraut\r\nist unscheinbar und trägt kleine Blüten. Sieh\r\ngenau hin, wenn du Pflanzen sammelst."
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "《ヘンルーダ》は爽やかな香りで\r\n虫を寄せ付けないという効果を持っています\r\n魔物相手にその効果は無いでしょうが――\r\nきっと覚者様のお役に立つことと思いますよ",
+      "source_en": "\"Wijnruit\" has a refreshing fragrance\r\nthat repels insects.\r\nIts effects may not work against monsters, but\r\nI'm sure it will be helpful to you, Arisen.",
+      "text": "Der frische Duft der Weinraute hält Insekten\r\nfern. Bei Monstern hilft das wohl kaum.\r\nTrotzdem wirst du sicher Verwendung dafür\r\nfinden."
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "覚者様のお力添えがあるおかげで\r\nモルフォールも何とか持ちこたえられています",
+      "source_en": "Thanks to the assistance of esteemed Arisen like\r\nyourself, Morfaul has managed to hold on somehow.",
+      "text": "Dank deiner Hilfe hält Morfaul noch immer\r\nstand."
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "この村を、村人の日々を守ってくださって\r\nありがとうございます――",
+      "source_en": "Thank you for protecting this village and its\r\nvillagers day by day.",
+      "text": "Ich danke dir, dass du unser Dorf und das\r\nLeben seiner Bewohner beschützt …"
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "覚者様により良い支援品をお届けできるよう\r\n村の者で力を合わせて手配しております\r\nこれからも、どうぞよろしくお願いいたします",
+      "source_en": "To provide better support goods for esteemed\r\nArisen, the villagers are joining forces\r\nto make arrangements.\r\nWe humbly ask for your continued support.\r\nThank you very much.",
+      "text": "Die Dorfbewohner helfen alle mit, damit wir dir\r\nbessere Versorgungsgüter bereitstellen\r\nkönnen. Wir zählen auch weiterhin auf dich."
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "覚者様がこの辺りの魔物討伐を進めて\r\nくださったおかげで、奥地へ続く道を埋めていた\r\nがれきを撤去することが叶いました",
+      "source_en": "Thanks to the efforts of the esteemed Arisen in\r\ndefeating the nearby enemies, we were able to\r\nremove the debris that was blocking the path\r\nto the deeper regions.",
+      "text": "Weil du so viele Monster hier besiegt hast,\r\nkonnten wir den Schutt vom Weg räumen, der\r\ntiefer in den Wald führt."
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "今回の整備によって\r\n《<SPOT 909>》へ足を踏み入れることが\r\nできるようになっています、が――",
+      "source_en": "Thanks to this maintenance, you will now be able\r\nto set foot into [<SPOT 909>], but...",
+      "text": "Jetzt kannst du\r\n„<SPOT 909>“ betreten.\r\nDoch sei gewarnt …"
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "かの地はこのモルフォール一帯においても\r\n特に侵食の進んだ森のひとつ",
+      "source_en": "That area is one of the forests in this entire\r\nMorfaul region that has been particularly\r\nravaged by corruption.",
+      "text": "Dieser Wald gehört zu den am stärksten\r\nbefallenen Orten rund um Morfaul."
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "調査に行かれるときには\r\nくれぐれも装備を揃え、細心の注意を――",
+      "source_en": "When going on a survey, please make sure to\r\nprepare your equipment properly and\r\npay close attention--",
+      "text": "Wenn du dorthin gehst, rüste dich gut aus und\r\nsei besonders vorsichtig."
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "侵食の勢いはますます増すばかり――\r\n先日は、村周辺の巡回に出た若者が\r\n妙なものを見たと報告がありました",
+      "source_en": "The momentum of corruption only continues to\r\ngrow-- Recently, a young adventurer who was\r\npatrolling the village noticed something\r\nstrange and reported it.",
+      "text": "Der Befall breitet sich immer schneller aus.\r\nNeulich sah ein junger Mann bei seinem\r\nRundgang um das Dorf etwas Seltsames."
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "なんでも爆発のようなものと、侵食胞子が\r\n大量に巻き上がるのを見た――というのです",
+      "source_en": "I heard that they witnessed something like a\r\nmassive explosion, and an abundance of corroding\r\nspores swirling around.",
+      "text": "Er sprach von etwas wie einer Explosion.\r\nDabei seien große Mengen Sporen\r\naufgewirbelt worden."
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "すぐにでも調査に向かいたいところなのですが\r\n新手の侵食魔が出現しており\r\n危険度の高さから人が近寄ることを\r\n制限せざるをえません",
+      "source_en": "I would love to head to the investigation\r\nimmediately, but there is a new type of\r\ncorruption-infected monster appearing, and due to\r\nits high level of danger, we have no choice but\r\nto restrict people from approaching.",
+      "text": "Wir würden sofort nachsehen. Doch dort sind\r\nneue befallene Monster aufgetaucht. Es ist zu\r\ngefährlich, unsere Leute dorthin zu lassen."
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "覚者様、どうか危険度の高い\r\n新手の侵食魔を排除していただけないでしょうか",
+      "source_en": "Ser Arisen, could you please eliminate the highly\r\ndangerous new infected enemies?",
+      "text": "Erweckter, könntest du diese neuen,\r\nbesonders gefährlichen Monster für uns\r\nbesiegen?"
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "我が村には戦える人員が少なく\r\n覚者様のお力添えなくては\r\n調査に向かうことができないのです――",
+      "source_en": "In our village, we have a shortage of\r\ncapable personnel to fight.\r\nWe cannot proceed with the investigation without\r\nthe assistance of the Arisen's power.",
+      "text": "Hier im Dorf können nur wenige kämpfen.\r\nOhne deine Hilfe können wir niemanden zur\r\nUntersuchung schicken."
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "討伐に向かっていただけるのならば\r\n再度私にお声をかけてください\r\n今回の件を取りまとめている者に\r\n取り次がせていただきます",
+      "source_en": "If you are willing to head out for the\r\nsubjugation, please reach out to me again.\r\nI will relay your voice to the person in charge\r\nof handling this matter.",
+      "text": "Wenn du auf Jagd gehen willst, sprich mich\r\nbitte noch einmal an. Dann stelle ich dir die\r\nPerson vor, die alles organisiert."
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "覚者様、この度\r\n崖崩れのあった《<SPOT 944>》付近を\r\n復旧することに成功いたしました",
+      "source_en": "Dear Arisen, we have successfully restored the\r\narea near <SPOT 944>, where the had cliff collapsed.",
+      "text": "Erweckter, wir haben den Weg bei\r\n„<SPOT 944>“ nach dem\r\nFelssturz wieder freigeräumt."
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "《<SPOT 910>》に入れるようになったので\r\n早速、調査のために\r\n何人か人を向かわせたのですが――",
+      "source_en": "We've gained access to <SPOT 910> now, and we immediately\r\nsent a few people there for investigation, but—",
+      "text": "„<SPOT 910>“ ist wieder\r\nzugänglich. Ich habe gleich ein paar Leute\r\nlosgeschickt, um dort nachzusehen. Allerdings\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "なにやら、大地に大穴が――\r\nクレーターというのでしょうか\r\nそういったものができているとの\r\n報告があったのです",
+      "source_en": "It seems there's a massive hole in the ground— a\r\ncrater, you might call it.\r\nWe received reports that such a thing has formed.",
+      "text": "Sie berichten von einem riesigen Loch im\r\nBoden. Einem Krater, wenn man es so nennen\r\nkann."
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "一体何が起こっているのか\r\n見当もつきませんが――",
+      "source_en": "I have no idea what's going on, but...",
+      "text": "Ich habe keine Ahnung, was dort vor sich geht\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "覚者様も、よろしければ\r\n一度調査に向かってくださるよう\r\nお願いいたします",
+      "source_en": "If you are willing, Arisen, we would appreciate\r\nit if you could head there for an investigation\r\nwhen you have the time.",
+      "text": "Wenn du kannst, geh bitte auch dorthin und\r\nsieh es dir an."
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "ああ、白き竜の覚者様――\r\n今一度、お力をお貸しいただけないでしょうか",
+      "source_en": "Ah, esteemed Arisen of the white dragon.\r\nCould you lend me your power once\r\nagain, if you please?",
+      "text": "Ah, Erweckter des Weißen Drachen. Kann ich\r\nnoch einmal auf deine Hilfe zählen?"
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "先日見つかった謎のクレーター\r\nその正体が判明したのです",
+      "source_en": "The mysterious crater that was\r\ndiscovered the other day...\r\nIts true identity has been revealed.",
+      "text": "Wir haben herausgefunden, was es mit dem\r\nrätselhaften Krater auf sich hat."
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "この願いを聞いていただけるのであれば\r\n再び私に話しかけてください\r\n――どうか、お願いいたします",
+      "source_en": "If you are willing to grant this request,\r\nplease speak to me again.\r\n— Please, we beseech you.",
+      "text": "Wenn du uns helfen kannst, sprich mich bitte\r\nnoch einmal an. Ich bitte dich darum."
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "今日もこのモルフォールに足を運んでくださり\r\nありがとうございます",
+      "source_en": "Thank you for visiting Morfaul once again today.",
+      "text": "Danke, dass du heute wieder nach Morfaul\r\ngekommen bist."
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "白き竜の覚者様\r\nあなたのお力でモルフォールは\r\n侵食の拡大を食い止めることができました",
+      "source_en": "Lord of the White Dragon, With your power, we\r\nwere able to halt the spread of\r\ncorruption by Morfaul.",
+      "text": "Erweckter des Weißen Drachen, mit deiner\r\nHilfe konnten wir verhindern, dass sich der\r\nBefall in Morfaul weiter ausbreitet."
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "これからも、フィンダムにいらした際には\r\nぜひモルフォールにお立ち寄りください",
+      "source_en": "When you come to Phindym in the future, please\r\nmake sure to stop by Morfaul.",
+      "text": "Wenn du wieder in Phindym bist, schau bitte\r\nauch in Morfaul vorbei."
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "より良い支援品もご用意して\r\nいつでもお待ちしております",
+      "source_en": "We also have better support\r\ngoods prepared for you.\r\nWe are always ready to assist you.",
+      "text": "Wir halten bessere Versorgungsgüter für dich\r\nbereit. Du bist uns jederzeit willkommen."
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "自分の故郷にあなたが足を運んでくだされば\r\nきっとセシリーも喜ぶことでしょう",
+      "source_en": "If you would come visit my hometown, Cecily\r\nwould surely rejoice.",
+      "text": "Cecily würde sich bestimmt freuen, wenn du\r\nihr Heimatdorf wieder besuchst."
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "《原始の雫》の効能に懐疑的な者もいます\r\nしかし、今、他に何を信じれば良いというのでしょう",
+      "source_en": "There are also those who are skeptical of the\r\neffects of [Primeval Drops].\r\nHowever, what else should we believe in now?",
+      "text": "Manche zweifeln daran, dass die\r\nUrquelltropfen helfen. Aber worauf sollten wir\r\njetzt sonst noch hoffen?"
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアの覚者たちよ\r\nどうか、我々とともに歩んでください",
+      "source_en": "Arisen of Lestania, please, walk with us.",
+      "text": "Erweckte von Lestania, bitte geht diesen Weg\r\ngemeinsam mit uns."
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "フィンダムに生きる我々は\"さだめ\"に忠実でした\r\n大いなる流れに逆らって、一時、生きのびても\r\nなんになるというのか――",
+      "source_en": "We, who live in Phindym, remained faithful to\r\n\"destiny\" Even if it meant going against the\r\ngreat current and surviving temporarily,\r\nwhat would we become――",
+      "text": "Wir in Phindym haben uns immer dem\r\nSchicksal gefügt. Was brächte es schon, sich\r\nseinem Lauf zu widersetzen und etwas länger\r\nzu leben …?"
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "こんな考え方の犠牲者が大勢いたのは事実\r\n周囲の諦めが殺してしまった者も多い――\r\nそれは認めねばなりません",
+      "source_en": "It is a fact that there were many victims of\r\nsuch a way of thinking.\r\nMany were killed by the resignation of those\r\naround them - That must be acknowledged.",
+      "text": "Doch viele wurden Opfer dieser Haltung. Die\r\nMenschen um sie herum hatten sie\r\naufgegeben, und das kostete sie ihr Leben.\r\nDas müssen wir eingestehen."
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "ロイグの乱心――黒い騎士の暗躍――\r\n両方ともフィンダムに生きる我々の\r\n気風が招いた凶事ということでしょうか",
+      "source_en": "Loeg's Madness - The Dark Machinations\r\nof the Black Knight.\r\nBoth of these unfortunate events have been\r\nbrought upon us, who live in Phindym, by our own\r\nway of life, wouldn't you say?",
+      "text": "Loeg verlor den Verstand, der Schwarze Ritter\r\nzog im Verborgenen die Fäden … Hat unsere\r\nHaltung in Phindym all das begünstigt?"
+    }
+  ]
+}

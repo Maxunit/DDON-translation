@@ -1,0 +1,118 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n1402.gmd",
+  "arc_path": "\\npc\\n1402.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "リンウッドによく来たな\r\n用があれば言ってくれ",
+      "source_en": "Nice to see you in Lynwood.\r\nLet me know if you need anything.",
+      "text": "Willkommen in Lynwood. Sag Bescheid, wenn\r\ndu was brauchst."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "おお、泊っていくか、だったら\r\n<VAL PRICE_INN>だが、どうする？",
+      "source_en": "Oh, do you plan to stay? If you are going to\r\n<VAL PRICE_INN>, what will you do?",
+      "text": "Willst du übernachten? Das kostet <VAL PRICE_INN>.\r\nWie sieht’s aus?"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "うむ、《弱化の治療》だな\r\nだったら<VAL PRICE_WEAK>だが、どうする？",
+      "source_en": "Mm, [Weakness Treatment]. Then it's <VAL PRICE_WEAK>.\r\nWhat do you say?",
+      "text": "Du willst die Schwäche behandeln lassen? Das\r\nkostet <VAL PRICE_WEAK>. Was meinst du?"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "だが見た所、あんたは《弱化》ではないようだ\r\n泊ってゆっくり休むといい",
+      "source_en": "From the looks of it, you're not [Weakened].\r\nStay the night and get some rest.",
+      "text": "Du siehst mir gar nicht geschwächt aus. Bleib\r\ndoch über Nacht und ruh dich aus."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "おお、休んでいくか？\r\nもちろんあんたからお代を取ったりはしないよ\r\n村にとっての大事な問題解決役だからな",
+      "source_en": "Oh, you want to take a break?\r\nOf course I won't take any money from you.\r\nYou're an important problem\r\nsolver for the village.",
+      "text": "Willst du dich ausruhen? Bei dir lass ich die\r\nRechnung natürlich stecken. Du hilfst uns ja\r\nimmer, wenn das Dorf in Schwierigkeiten ist."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "村の問題はパトリシアに任せている\r\n良ければ彼女の力になってくれないか",
+      "source_en": "Patricia is in charge of the village's problems.\r\nYou can help her if you'd like.",
+      "text": "Um die Probleme im Dorf kümmert sich\r\nPatricia. Hilfst du ihr ein bisschen, wenn du\r\nZeit hast?"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "ミスリウ森林は歩いたか？\r\n西にはポーン達の聖堂《ポーン郷》\r\nそれに多くの自然洞窟や、旧時代の遺跡もある\r\n探索場所には事欠かないぞ",
+      "source_en": "Have you walked through the Mysree Forest?\r\nTo the west is the Cathedral of the Pawns, \"Pawn\r\nTownship\" and there are many natural caves and\r\nruins from the olden times There is no shortage\r\nof places to explore!",
+      "text": "Warst du schon im Mysree-Wald? Im Westen\r\nliegt die Vasallenkathedrale. Dazu kommen\r\nviele Höhlen und alte Ruinen. Zu entdecken\r\ngibt’s genug."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "ゆっくり滞在していってくれ、覚者よ\r\nもし手すきなら、《クエストボード》にも\r\n目を通して貰えるとありがたい",
+      "source_en": "Take your time and stay with\r\nus, my learned friend.\r\nIf you are free, I would also appreciate it if\r\nyou could look over the [Quest Board] at",
+      "text": "Bleib ruhig eine Weile hier, Erweckter. Wenn\r\ndu Zeit hast, wirf bitte auch einen Blick aufs\r\nQuestboard."
+    }
+  ]
+}

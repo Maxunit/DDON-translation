@@ -1,0 +1,134 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n1901.gmd",
+  "arc_path": "\\npc\\n1901.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "なんだ、用があるなら手短にな",
+      "source_en": "If you have any business, please make it brief.",
+      "text": "Was gibt’s? Wenn du was willst, mach’s\r\nkurz."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "休んでいくか？　ま、体調管理も任務のうちだ\r\n<VAL PRICE_INN>は利用代として徴収するがな",
+      "source_en": "Are you going to take a break? Well, managing\r\nyour health is part of your duties. <VAL PRICE_INN> will\r\nbe collected as a fee.",
+      "text": "Willst du rasten? Auf die Gesundheit zu achten\r\ngehört zum Dienst. Kostet dich allerdings\r\n<VAL PRICE_INN>."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "休むなら、そこのベッドを自由に使え\r\nお前は期待の新人だ\r\n体は大事にしてもらわんとな",
+      "source_en": "If you want to rest, feel free\r\nto use that bed there.\r\nYou're the new guy we're counting on.\r\nYou've got to take care of yourself.",
+      "text": "Wenn du rasten willst, nimm das Bett dort. Du\r\nbist neu, und wir setzen auf dich. Also pass\r\nauf dich auf."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "ああ、《弱化の治療》だな？\r\n悪いが<VAL PRICE_WEAK>、徴収するぞ",
+      "source_en": "Ah, is it [Weakness Treatment]?\r\nI'm sorry, but it's <VAL PRICE_WEAK>.\r\nI have to collect it.",
+      "text": "Ah, du willst die Schwäche behandeln lassen.\r\nDafür muss ich <VAL PRICE_WEAK> verlangen."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "うん？　お前は《弱化》に掛ってはいないぞ\r\nしっかりしろよ",
+      "source_en": "Huh? You aren't weakened, are you?\r\nPull yourself together.",
+      "text": "Hm? Du bist gar nicht geschwächt. Reiß dich\r\nzusammen."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "覚者にも、ポーンの民と契約を\r\n結べる者と結べない者がいる",
+      "source_en": "Even among the Arisen, there are those who can\r\nform contracts with Pawns, and those who cannot.",
+      "text": "Manche Erweckte können einen Pakt mit\r\neinem Vasallen schließen, andere können es\r\nnicht."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "俺は後者だったが――\r\nいったい何が違うというんだ、くそ！",
+      "source_en": "I was the latter, but— What exactly is the\r\ndifference, damn it!",
+      "text": "Bei mir ging’s nicht … Was machen die\r\nanderen anders, verdammt?"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "剣の技を学びたければ\r\nヴァネッサ副隊長に認めてもらう他ない\r\nせいぜい修練することだ",
+      "source_en": "If you want to learn sword techniques, there is\r\nno choice but to gain recognition from Captain\r\nVanessa, the vice captain.\r\nAll you can do is train diligently.",
+      "text": "Wenn du Schwerttechniken lernen willst,\r\nmusst du Vanessa, unsere stellvertretende\r\nKommandantin, von deinem Können\r\nüberzeugen. Also üb fleißig."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "「この砦を持たせることが、俺達の任務」\r\nそんな事を言うやつがいるが\r\nお前もそのクチか？",
+      "source_en": "There are those who say, 'Our mission is to hold\r\nthis fortress.' Are you also one of them?",
+      "text": "Manche sagen, unser Auftrag sei es, die\r\nFestung zu halten. Denkst du auch so?"
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "守ってるだけで勝てはしないだろうに",
+      "source_en": "Just protecting won't lead to victory, will it?",
+      "text": "Wenn wir uns immer nur verteidigen, können\r\nwir doch nie gewinnen."
+    }
+  ]
+}

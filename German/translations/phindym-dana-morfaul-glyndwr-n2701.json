@@ -1,0 +1,174 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n2701.gmd",
+  "arc_path": "\\npc\\n2701.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "ああ――異国の覚者ね\r\n何の用かしら",
+      "source_en": "Oh, you're an Arisen from a foreign land.\r\nWhat do you need?",
+      "text": "Ah … Der Erweckte aus der Ferne. Was gibt's?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "ここまで来るのに疲れたって？\r\n一眠りすれば楽になるんじゃない\r\nここに泊まるなら<VAL PRICE_INN>だけど\r\n泊まっていくの？",
+      "source_en": "You're tired from coming all this way?\r\nMaybe you'll feel better after a nap.\r\nIf you're staying here, it's <VAL PRICE_INN>.\r\nAre you going to stay?",
+      "text": "Die Reise war anstrengend? Schlaf dich aus.\r\nEine Nacht kostet <VAL PRICE_INN>. Bleibst du hier?"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "疲れてるんなら\r\nホラ、寝床好きに使っていいから――\r\nで、休んでいくの？",
+      "source_en": "If you're tired, well, you can use my bed if you\r\nwant―― So, are you going to rest?",
+      "text": "Wenn du müde bist, such dir ein freies Bett.\r\nNa, willst du dich ausruhen?"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "――《弱化の治療》なら\r\n<VAL PRICE_WEAK>よ\r\nまぁ、どうするかは自分次第ね\r\n治療していく？",
+      "source_en": "If it's [Weakness Treatment,] it's <VAL PRICE_WEAK>.\r\nWell, it's up to you what to do.\r\nShall we proceed with the treatment?",
+      "text": "Schwäche behandeln kostet <VAL PRICE_WEAK>. Du\r\nmusst selbst wissen, ob du das brauchst. Soll\r\nich dich behandeln?"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "なんだ、弱化してないじゃない\r\n眠いんなら泊まっていきなさいよ\r\n腹が減ってるならシェナの料理を\r\n食べていくといい",
+      "source_en": "What, you haven't [Weakened,] have you?\r\nIf you're tired, why don't you stay the night?\r\nAnd if you're hungry, it's best to\r\neat Shena's cuisine.",
+      "text": "Du bist doch gar nicht geschwächt. Wenn du\r\nmüde bist, bleib über Nacht. Und wenn du\r\nHunger hast, iss was bei Shena."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "あたしはココを切り盛りしてるだけよ\r\nエリアの情報はキアランに聞くのね",
+      "source_en": "I'm just managing this place.\r\nIf you want information about\r\nthe area, ask Ciarán.",
+      "text": "Ich kümmere mich nur um die Herberge. Wenn\r\ndu etwas über die Gegend wissen willst, frag\r\nCiarán."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "キアランはやたら考えこむクセがあるわ\r\n聞きたいことがあるなら要点を絞って聞くことね\r\nじゃないと、話が長くなるから",
+      "source_en": "Ciarán has a habit of overthinking.\r\nIf you have something you want to\r\nask, make it concise.\r\nOtherwise, the conversation will drag on.",
+      "text": "Ciarán grübelt gern. Wenn du ihn was fragen\r\nwillst, komm gleich zur Sache. Sonst dauert\r\ndas Gespräch eine Ewigkeit."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "ん？\r\nキアランはあたしのダンナよ",
+      "source_en": "Huh?\r\nCiarán is my husband.",
+      "text": "Hm? Ciarán ist mein Mann."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "考え込むのが好きで、素早く物事を決めないから\r\n拠点の中のことはあたしが回した方が\r\n効率がいいの",
+      "source_en": "Because I enjoy pondering and don't make quick\r\ndecisions, it's more efficient for me to handle\r\nmatters within the base.",
+      "text": "Er grübelt lieber, als rasch eine Entscheidung\r\nzu treffen. Hier im Dorf läuft's besser, wenn\r\nich mich ums Alltägliche kümmere."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "少し休んでいく？\r\n疲れた顔のままではここから出せないわね",
+      "source_en": "Are you going to take a little rest?\r\nYou can't go out from here with such a tired face.",
+      "text": "Willst du dich etwas ausruhen? So müde, wie\r\ndu aussiehst, kann ich dich nicht gehen\r\nlassen."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "キアランはやたら考え込むでしょう\r\nだから、今は立ち止まって考えるのをやめて\r\n村の皆がいつも通り暮らせるようにってことにだけ\r\n集中するように言ったのよ",
+      "source_en": "Ciarán tends to ponder a lot, doesn't he?\r\nThat's why I told him to stop and not\r\nthink too much for now.\r\nJust concentrate on ensuring that everyone in the\r\nvillage can live as usual.",
+      "text": "Ciarán grübelt zu viel. Ich hab ihm gesagt, er\r\nsoll sich jetzt darauf konzentrieren, dass die\r\nLeute ihren Alltag wieder aufnehmen können."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "それぞれが怯えて\r\n妙なことをし始めないようにね",
+      "source_en": "So that each person does not start doing\r\nstrange things out of fear.",
+      "text": "Damit keiner aus Angst auf dumme Gedanken\r\nkommt."
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "怖くないといえば嘘になる\r\nでも、眠っているとはいえ精霊竜セシリーがいて\r\nこうして異国の人たちも来てくれてる",
+      "source_en": "To say that it's not scary would be a lie.\r\nBut even though she's asleep, Spirit\r\nDragon Cecily is here.\r\nAnd we also have people from foreign lands\r\nlike this who have come.",
+      "text": "Natürlich hab ich Angst. Doch unser\r\nGeisterdrache Cecily ist da, auch wenn sie\r\nnoch schläft. Und ihr seid aus der Ferne zu\r\nuns gekommen."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "それに、あたしにはキアランがいる\r\nキアランにはあたしが付いてる\r\n――きっと、それほど悪くないわ",
+      "source_en": "And, I have Ciarán, and Ciarán has me.\r\nSurely, it's not that bad.",
+      "text": "Außerdem hab ich Ciarán, und er hat mich. So\r\nschlimm steht's um uns wohl nicht."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "ダナが戦士を出してくれたって聞いてるわ\r\nきっとあたしたち、\"前の騒動\"の時よりかは\r\n結束できているのよね",
+      "source_en": "I heard Dana has sent out warriors. I'm sure\r\nwe're more united than during the\r\n\"previous incident.\"",
+      "text": "Dana hat Krieger geschickt, hab ich gehört.\r\nWir halten wohl besser zusammen als damals\r\nbei dem Aufruhr."
+    }
+  ]
+}

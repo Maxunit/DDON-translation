@@ -1,0 +1,2366 @@
+{
+  "gmd_path": "ui\\00_message\\achievement\\achievement_info.gmd",
+  "arc_path": "\\ui\\uGUIAchievement.arc",
+  "entries": [
+    {
+      "key": "ACHIEVEMENT_INFO_1845",
+      "read_index": "913",
+      "tag_source": "source_en",
+      "source_jp": "ウサギを10体狩猟",
+      "source_en": "Hunt 10 [Rabbits]",
+      "text": "Jage 10 Kaninchen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1846",
+      "read_index": "914",
+      "tag_source": "source_en",
+      "source_jp": "ウサギを20体狩猟",
+      "source_en": "Hunt 20 [Rabbits]",
+      "text": "Jage 20 Kaninchen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1847",
+      "read_index": "915",
+      "tag_source": "source_en",
+      "source_jp": "ウサギを50体狩猟",
+      "source_en": "Hunt 50 [Rabbits]",
+      "text": "Jage 50 Kaninchen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1848",
+      "read_index": "916",
+      "tag_source": "source_en",
+      "source_jp": "ウサギを100体狩猟",
+      "source_en": "Hunt 100 [Rabbits]",
+      "text": "Jage 100 Kaninchen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1922",
+      "read_index": "917",
+      "tag_source": "source_en",
+      "source_jp": "牛を10体狩猟",
+      "source_en": "Hunt 10 [Oxen]",
+      "text": "Jage 10 Rinder."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1923",
+      "read_index": "918",
+      "tag_source": "source_en",
+      "source_jp": "牛を20体狩猟",
+      "source_en": "Hunt 20 [Oxen]",
+      "text": "Jage 20 Rinder."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1924",
+      "read_index": "919",
+      "tag_source": "source_en",
+      "source_jp": "牛を50体狩猟",
+      "source_en": "Hunt 50 [Oxen]",
+      "text": "Jage 50 Rinder."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1925",
+      "read_index": "920",
+      "tag_source": "source_en",
+      "source_jp": "牛を100体狩猟",
+      "source_en": "Hunt 100 [Oxen]",
+      "text": "Jage 100 Rinder."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1926",
+      "read_index": "921",
+      "tag_source": "source_en",
+      "source_jp": "《シカ》系動物を10体狩猟",
+      "source_en": "Hunt 10 [Deer] animals",
+      "text": "Jage 10 Tiere vom Typ „Hirsch“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1927",
+      "read_index": "922",
+      "tag_source": "source_en",
+      "source_jp": "《シカ》系動物を20体狩猟",
+      "source_en": "Hunt 20 [Deer] animals",
+      "text": "Jage 20 Tiere vom Typ „Hirsch“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1928",
+      "read_index": "923",
+      "tag_source": "source_en",
+      "source_jp": "《シカ》系動物を50体狩猟",
+      "source_en": "Hunt 50 [Deer] animals",
+      "text": "Jage 50 Tiere vom Typ „Hirsch“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1929",
+      "read_index": "924",
+      "tag_source": "source_en",
+      "source_jp": "《シカ》系動物を100体狩猟",
+      "source_en": "Hunt 100 [Deer] animals",
+      "text": "Jage 100 Tiere vom Typ „Hirsch“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1930",
+      "read_index": "925",
+      "tag_source": "source_en",
+      "source_jp": "《ブタ》系動物を10体狩猟",
+      "source_en": "Hunt 10 [Pig] animals",
+      "text": "Jage 10 Tiere vom Typ „Schwein“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1931",
+      "read_index": "926",
+      "tag_source": "source_en",
+      "source_jp": "《ブタ》系動物を20体狩猟",
+      "source_en": "Hunt 20 [Pig] animals",
+      "text": "Jage 20 Tiere vom Typ „Schwein“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1932",
+      "read_index": "927",
+      "tag_source": "source_en",
+      "source_jp": "《ブタ》系動物を50体狩猟",
+      "source_en": "Hunt 50 [Pig] animals",
+      "text": "Jage 50 Tiere vom Typ „Schwein“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1933",
+      "read_index": "928",
+      "tag_source": "source_en",
+      "source_jp": "《ブタ》系動物を100体狩猟",
+      "source_en": "Hunt 100 [Pig] animals",
+      "text": "Jage 100 Tiere vom Typ „Schwein“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1934",
+      "read_index": "929",
+      "tag_source": "source_en",
+      "source_jp": "カブトグモを10体狩猟",
+      "source_en": "Hunt 10 [Spiders]",
+      "text": "Jage 10 Panzerspinnen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1935",
+      "read_index": "930",
+      "tag_source": "source_en",
+      "source_jp": "カブトグモを20体狩猟",
+      "source_en": "Hunt 20 [Spiders]",
+      "text": "Jage 20 Panzerspinnen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1936",
+      "read_index": "931",
+      "tag_source": "source_en",
+      "source_jp": "カブトグモを50体狩猟",
+      "source_en": "Hunt 50 [Spiders]",
+      "text": "Jage 50 Panzerspinnen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1937",
+      "read_index": "932",
+      "tag_source": "source_en",
+      "source_jp": "カブトグモを100体狩猟",
+      "source_en": "Hunt 100 [Spiders]",
+      "text": "Jage 100 Panzerspinnen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1938",
+      "read_index": "933",
+      "tag_source": "source_en",
+      "source_jp": "オオネズミを10体狩猟",
+      "source_en": "Hunt 10 [Giant Rats]",
+      "text": "Jage 10 Riesenratten."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1939",
+      "read_index": "934",
+      "tag_source": "source_en",
+      "source_jp": "オオネズミを20体狩猟",
+      "source_en": "Hunt 20 [Giant Rats]",
+      "text": "Jage 20 Riesenratten."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1940",
+      "read_index": "935",
+      "tag_source": "source_en",
+      "source_jp": "オオネズミを50体狩猟",
+      "source_en": "Hunt 50 [Giant Rats]",
+      "text": "Jage 50 Riesenratten."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1941",
+      "read_index": "936",
+      "tag_source": "source_en",
+      "source_jp": "オオネズミを100体狩猟",
+      "source_en": "Hunt 100 Giant Rats",
+      "text": "Jage 100 Riesenratten."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2285",
+      "read_index": "1196",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「レスタニアの命運」クリア",
+      "source_en": "Clear quest [The Fate of Lestania]",
+      "text": "Schließe die Quest\r\n„Lestanias Schicksal“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2286",
+      "read_index": "1197",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「託されし者」クリア",
+      "source_en": "Clear quest [The Entrusted One]",
+      "text": "Schließe die Quest\r\n„Die anvertraute Bürde“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2287",
+      "read_index": "1198",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「心の闇」クリア",
+      "source_en": "Clear quest [The Darkness of the Heart]",
+      "text": "Schließe die Quest\r\n„Die Finsternis im Herzen“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2288",
+      "read_index": "1199",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「新しい世代」クリア",
+      "source_en": "Clear quest [The New Generation]",
+      "text": "Schließe die Quest\r\n„Eine neue Generation“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2289",
+      "read_index": "1200",
+      "tag_source": "source_en",
+      "source_jp": "グランドミッション、ウォーミッションを累計10回攻略",
+      "source_en": "Clear 10 Grand Missions/War Missions",
+      "text": "Schließe insgesamt 10 Groß- oder\r\nKriegsmissionen ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2290",
+      "read_index": "1201",
+      "tag_source": "source_en",
+      "source_jp": "グランドミッション、ウォーミッションを累計50回攻略",
+      "source_en": "Clear 50 Grand Missions/War Missions",
+      "text": "Schließe insgesamt 50 Groß- oder\r\nKriegsmissionen ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2291",
+      "read_index": "1202",
+      "tag_source": "source_en",
+      "source_jp": "グランドミッション、ウォーミッションを累計100回攻略",
+      "source_en": "Clear 100 Grand Missions/War Missions",
+      "text": "Schließe insgesamt 100 Groß- oder\r\nKriegsmissionen ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2292",
+      "read_index": "1203",
+      "tag_source": "source_en",
+      "source_jp": "エクストリームミッションを10回攻略",
+      "source_en": "Clear 10 Extreme Missions",
+      "text": "Schließe 10 Extremmissionen ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2293",
+      "read_index": "1204",
+      "tag_source": "source_en",
+      "source_jp": "エクストリームミッションを50回攻略",
+      "source_en": "Clear 50 Extreme Missions",
+      "text": "Schließe 50 Extremmissionen ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2294",
+      "read_index": "1205",
+      "tag_source": "source_en",
+      "source_jp": "エクストリームミッションを100回攻略",
+      "source_en": "Clear 100 Extreme Missions",
+      "text": "Schließe 100 Extremmissionen ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2295",
+      "read_index": "1206",
+      "tag_source": "source_en",
+      "source_jp": "ファイターのジョブレベルが\r\n80に到達",
+      "source_en": "Lv. 80 Fighter",
+      "text": "Erreiche Stufe 80 als Kämpfer."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2296",
+      "read_index": "1207",
+      "tag_source": "source_en",
+      "source_jp": "ハンターのジョブレベルが\r\n80に到達",
+      "source_en": "Lv. 80 Hunter",
+      "text": "Erreiche Stufe 80 als Jäger."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2297",
+      "read_index": "1208",
+      "tag_source": "source_en",
+      "source_jp": "プリーストのジョブレベルが\r\n80に到達",
+      "source_en": "Lv. 80 Priest",
+      "text": "Erreiche Stufe 80 als Priester."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2298",
+      "read_index": "1209",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージのジョブレベルが\r\n80に到達",
+      "source_en": "Lv. 80 Shield Sage",
+      "text": "Erreiche Stufe 80 als Schildweiser."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2299",
+      "read_index": "1210",
+      "tag_source": "source_en",
+      "source_jp": "シーカーのジョブレベルが\r\n80に到達",
+      "source_en": "Lv. 80 Seeker",
+      "text": "Erreiche Stufe 80 als Kundschafter."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2300",
+      "read_index": "1211",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーのジョブレベルが\r\n80に到達",
+      "source_en": "Lv. 80 Sorcerer",
+      "text": "Erreiche Stufe 80 als Erzmagier."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2301",
+      "read_index": "1212",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーのジョブレベルが\r\n80に到達",
+      "source_en": "Lv. 80 Element Archer",
+      "text": "Erreiche Stufe 80 als Elementarschütze."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2302",
+      "read_index": "1213",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーのジョブレベルが\r\n80に到達",
+      "source_en": "Lv. 80 Warrior",
+      "text": "Erreiche Stufe 80 als Krieger."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2303",
+      "read_index": "1214",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストのジョブレベルが\r\n80に到達",
+      "source_en": "Lv. 80 Alchemist",
+      "text": "Erreiche Stufe 80 als Alchemist."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2304",
+      "read_index": "1215",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーのジョブレベルが\r\n10に到達",
+      "source_en": "Lv. 10 Spirit Lancer",
+      "text": "Erreiche Stufe 10 als Geisterlancier."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2305",
+      "read_index": "1216",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーのジョブレベルが\r\n40に到達",
+      "source_en": "Lv. 40 Spirit Lancer",
+      "text": "Erreiche Stufe 40 als Geisterlancier."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2306",
+      "read_index": "1217",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーのジョブレベルが\r\n60に到達",
+      "source_en": "Lv. 60 Spirit Lancer",
+      "text": "Erreiche Stufe 60 als Geisterlancier."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2307",
+      "read_index": "1218",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーのジョブレベルが\r\n80に到達",
+      "source_en": "Lv. 80 Spirit Lancer",
+      "text": "Erreiche Stufe 80 als Geisterlancier."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2308",
+      "read_index": "1219",
+      "tag_source": "source_en",
+      "source_jp": "鑑定交換で10個鑑定",
+      "source_en": "Have 10 appraisals through Appraisal Exchange",
+      "text": "Lass bei „Begutachtung und Tausch“\r\n10 Gegenstände begutachten."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2309",
+      "read_index": "1220",
+      "tag_source": "source_en",
+      "source_jp": "鑑定交換で50個鑑定",
+      "source_en": "Have 50 appraisals through Appraisal Exchange",
+      "text": "Lass bei „Begutachtung und Tausch“\r\n50 Gegenstände begutachten."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2310",
+      "read_index": "1221",
+      "tag_source": "source_en",
+      "source_jp": "鑑定交換で100個鑑定",
+      "source_en": "Have 100 appraisals through Appraisal Exchange",
+      "text": "Lass bei „Begutachtung und Tausch“\r\n100 Gegenstände begutachten."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2311",
+      "read_index": "1222",
+      "tag_source": "source_en",
+      "source_jp": "自室を入手した",
+      "source_en": "Obtain My Room",
+      "text": "Erhalte dein eigenes Zimmer."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2312",
+      "read_index": "1223",
+      "tag_source": "source_en",
+      "source_jp": "家具を作成した",
+      "source_en": "Create a piece of furniture",
+      "text": "Stelle ein Möbelstück her."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2313",
+      "read_index": "1224",
+      "tag_source": "source_en",
+      "source_jp": "パートナーポーンの好感度を上げた",
+      "source_en": "Raise the affection of the Partner Pawn",
+      "text": "Vertiefe die Bindung zu deinem\r\nPartnervasallen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2314",
+      "read_index": "1225",
+      "tag_source": "source_en",
+      "source_jp": "パートナーポーンの好感度をさらに上げた",
+      "source_en": "Further raise the affection of the Partner Pawn",
+      "text": "Vertiefe die Bindung zu deinem\r\nPartnervasallen weiter."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2315",
+      "read_index": "1226",
+      "tag_source": "source_en",
+      "source_jp": "パートナーポーンの好感度をもっと上げた",
+      "source_en": "Even further raise the affection of the Partner\r\nPawn",
+      "text": "Vertiefe die Bindung zu deinem\r\nPartnervasallen erneut."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2316",
+      "read_index": "1227",
+      "tag_source": "source_en",
+      "source_jp": "《侵食ホブゴブリン》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Infected Hobgoblin] enemies",
+      "text": "Besiege 50 Gegner vom Typ\r\n„Befallener Hobgoblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2318",
+      "read_index": "1228",
+      "tag_source": "source_en",
+      "source_jp": "侵食ダイアウルフを50体討伐",
+      "source_en": "Kill 50 [Infected Direwolves]",
+      "text": "Besiege 50 Befallene Terrorwölfe."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2319",
+      "read_index": "1229",
+      "tag_source": "source_en",
+      "source_jp": "ボルトグリムワーグを50体討伐",
+      "source_en": "Kill 50 [Bolt Grimwargs]",
+      "text": "Besiege 50 Blitzgrimwarge."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2320",
+      "read_index": "1230",
+      "tag_source": "source_en",
+      "source_jp": "《スカーレット》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Scarlet] enemies",
+      "text": "Besiege 50 Gegner vom Typ\r\n„Scharlachbande“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2321",
+      "read_index": "1231",
+      "tag_source": "source_en",
+      "source_jp": "《エリミネーター》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Eliminator] enemies",
+      "text": "Besiege 50 Gegner vom Typ\r\n„Vernichter“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2322",
+      "read_index": "1232",
+      "tag_source": "source_en",
+      "source_jp": "ガーゴイルを50体討伐",
+      "source_en": "Kill 50 [Gargoyles]",
+      "text": "Besiege 50 Gargoyles."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2323",
+      "read_index": "1233",
+      "tag_source": "source_en",
+      "source_jp": "ストリクスを50体討伐",
+      "source_en": "Kill 50 [Strixes]",
+      "text": "Besiege 50 Strixe."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2324",
+      "read_index": "1234",
+      "tag_source": "source_en",
+      "source_jp": "侵食スノーハーピーを50体討伐",
+      "source_en": "Kill 50 [Infected Snow Harpies]",
+      "text": "Besiege 50 Befallene Schneeharpyien."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2325",
+      "read_index": "1235",
+      "tag_source": "source_en",
+      "source_jp": "《ゴアサイクロプス》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Gorecyclops] enemies",
+      "text": "Besiege 50 Gegner vom Typ\r\n„Gorezyklop“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2326",
+      "read_index": "1236",
+      "tag_source": "source_en",
+      "source_jp": "侵食グリフィンを50体討伐",
+      "source_en": "Kill 50 [Infected Griffins]",
+      "text": "Besiege 50 Befallene Greife."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2327",
+      "read_index": "1237",
+      "tag_source": "source_en",
+      "source_jp": "マンイーターを50体討伐",
+      "source_en": "Kill 50 [Maneaters]",
+      "text": "Besiege 50 Menschenfresser."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2328",
+      "read_index": "1238",
+      "tag_source": "source_en",
+      "source_jp": "ゴーストを50体討伐",
+      "source_en": "Kill 50 [Ghosts]",
+      "text": "Besiege 50 Geister."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2329",
+      "read_index": "1239",
+      "tag_source": "source_en",
+      "source_jp": "フロスト・マキナを50体討伐",
+      "source_en": "Kill 50 [Frost Machina]",
+      "text": "Besiege 50 Frost-Machinas."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2330",
+      "read_index": "1240",
+      "tag_source": "source_en",
+      "source_jp": "《スカージ》系エネミーを1体討伐",
+      "source_en": "Kill 1 [Scourge] enemy",
+      "text": "Besiege einen Gegner vom Typ\r\n„Geißel“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2331",
+      "read_index": "1241",
+      "tag_source": "source_en",
+      "source_jp": "《スカージ》系エネミーを10体討伐",
+      "source_en": "Kill 10 [Scourge] enemies",
+      "text": "Besiege 10 Gegner vom Typ\r\n„Geißel“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2332",
+      "read_index": "1242",
+      "tag_source": "source_en",
+      "source_jp": "[スカージ] 系エネミーを100体討伐",
+      "source_en": "Kill 100 [Scourge] enemies",
+      "text": "Besiege 100 Gegner vom Typ\r\n„Geißel“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2333",
+      "read_index": "1243",
+      "tag_source": "source_en",
+      "source_jp": "カースドラゴンを1体討伐",
+      "source_en": "Kill a [Cursed Dragon]",
+      "text": "Besiege den Verfluchten Drachen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2334",
+      "read_index": "1244",
+      "tag_source": "source_en",
+      "source_jp": "カースドラゴンを10体討伐",
+      "source_en": "Kill 10 [Cursed Dragons]",
+      "text": "Besiege den Verfluchten Drachen 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2335",
+      "read_index": "1245",
+      "tag_source": "source_en",
+      "source_jp": "カースドラゴンを100体討伐",
+      "source_en": "Kill 100 [Cursed Dragons]",
+      "text": "Besiege den Verfluchten Drachen 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2336",
+      "read_index": "1246",
+      "tag_source": "source_en",
+      "source_jp": "《スケルトンブルート》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Skeleton Brute] enemies",
+      "text": "Besiege 50 Gegner vom Typ\r\n„Skelettschläger“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2337",
+      "read_index": "1247",
+      "tag_source": "source_en",
+      "source_jp": "《侵食オーク》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Infected Orc] enemies",
+      "text": "Besiege 50 Gegner vom Typ\r\n„Befallener Ork“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2338",
+      "read_index": "1248",
+      "tag_source": "source_en",
+      "source_jp": "《マンティコア》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Manticore] enemies",
+      "text": "Besiege 50 Gegner vom Typ\r\n„Mantikor“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2339",
+      "read_index": "1249",
+      "tag_source": "source_en",
+      "source_jp": "メドゥーサを50体討伐",
+      "source_en": "Kill 50 [Medusae]",
+      "text": "Besiege 50 Medusen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2341",
+      "read_index": "1250",
+      "tag_source": "source_en",
+      "source_jp": "淀みし大竜力を1体討伐",
+      "source_en": "Kill a [Phantasmic Great Dragon]",
+      "text": "Besiege die Angestaute Drachenkraft."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2342",
+      "read_index": "1251",
+      "tag_source": "source_en",
+      "source_jp": "淀みし大竜力を10体討伐",
+      "source_en": "Kill 10 [Phantasmic Great Dragons]",
+      "text": "Besiege die Angestaute Drachenkraft 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2343",
+      "read_index": "1252",
+      "tag_source": "source_en",
+      "source_jp": "淀みし大竜力を100体討伐",
+      "source_en": "Kill 100 [Phantasmic Great Dragons]",
+      "text": "Besiege die Angestaute Drachenkraft 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2344",
+      "read_index": "1253",
+      "tag_source": "source_en",
+      "source_jp": "アルタード・ズールを1体討伐",
+      "source_en": "Kill [Altered Zuhl]",
+      "text": "Besiege den Verwandelten Zuhl."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2345",
+      "read_index": "1254",
+      "tag_source": "source_en",
+      "source_jp": "アルタード・ズールを10体討伐",
+      "source_en": "Kill 10 [Altered Zuhls]",
+      "text": "Besiege den Verwandelten Zuhl 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2346",
+      "read_index": "1255",
+      "tag_source": "source_en",
+      "source_jp": "アルタード・ズールを100体討伐",
+      "source_en": "Kill 100 [Altered Zuhls]",
+      "text": "Besiege den Verwandelten Zuhl 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2347",
+      "read_index": "1256",
+      "tag_source": "source_en",
+      "source_jp": "《ピクシー》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Pixie] enemies",
+      "text": "Besiege 50 Gegner vom Typ\r\n„Pixie“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2348",
+      "read_index": "1257",
+      "tag_source": "source_en",
+      "source_jp": "《ワーグ》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Warg] enemies",
+      "text": "Besiege 50 Gegner vom Typ\r\n„Warg“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2349",
+      "read_index": "1258",
+      "tag_source": "source_en",
+      "source_jp": "《スチュパリデス》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Stymphalídes] enemies",
+      "text": "Besiege 50 Gegner vom Typ\r\n„Stymphalide“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2350",
+      "read_index": "1259",
+      "tag_source": "source_en",
+      "source_jp": "《フィンド》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Phindymian] enemies",
+      "text": "Besiege 50 Gegner vom Typ\r\n„Phindym-Kämpfer“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2351",
+      "read_index": "1260",
+      "tag_source": "source_en",
+      "source_jp": "モスを50体討伐",
+      "source_en": "Kill 50 [Moths]",
+      "text": "Besiege 50 Motten."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2352",
+      "read_index": "1261",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラを50体討伐",
+      "source_en": "Kill 50 [Mandragoras]",
+      "text": "Besiege 50 Mandragoras."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2353",
+      "read_index": "1262",
+      "tag_source": "source_en",
+      "source_jp": "《グリゴリ》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Grigori] enemies",
+      "text": "Besiege 50 Gegner vom Typ\r\n„Grigori“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2354",
+      "read_index": "1263",
+      "tag_source": "source_en",
+      "source_jp": "フットバイターを50体討伐",
+      "source_en": "Kill 50 [Foot-Biters]",
+      "text": "Besiege 50 Fußbeißer."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2355",
+      "read_index": "1264",
+      "tag_source": "source_en",
+      "source_jp": "ゴアキメラを50体討伐",
+      "source_en": "Kill 50 [Gorechimeras]",
+      "text": "Besiege 50 Blutchimären."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2358",
+      "read_index": "1265",
+      "tag_source": "source_en",
+      "source_jp": "《スパイン》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Spine] enemies",
+      "text": "Besiege 50 Gegner vom Typ\r\n„Stachelrücken“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2359",
+      "read_index": "1266",
+      "tag_source": "source_en",
+      "source_jp": "ホワイトグリフィンを50体討伐",
+      "source_en": "Kill 50 [White Griffins]",
+      "text": "Besiege 50 Weiße Greife."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2360",
+      "read_index": "1267",
+      "tag_source": "source_en",
+      "source_jp": "ビフレストを50体討伐",
+      "source_en": "Kill 50 [Bifrests]",
+      "text": "Besiege 50 Bifrests."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2362",
+      "read_index": "1268",
+      "tag_source": "source_en",
+      "source_jp": "《タラスク》系エネミーを1体討伐",
+      "source_en": "Kill 1 [Tarasque] enemy",
+      "text": "Besiege einen Gegner vom Typ\r\n„Tarasque“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2363",
+      "read_index": "1269",
+      "tag_source": "source_en",
+      "source_jp": "《タラスク》系エネミーを10体討伐",
+      "source_en": "Kill 10 [Tarasque] enemies",
+      "text": "Besiege 10 Gegner vom Typ\r\n„Tarasque“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2364",
+      "read_index": "1270",
+      "tag_source": "source_en",
+      "source_jp": "《タラスク》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Tarasque] enemies",
+      "text": "Besiege 100 Gegner vom Typ\r\n„Tarasque“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2368",
+      "read_index": "1271",
+      "tag_source": "source_en",
+      "source_jp": "グリーンガーディアンを50体討伐",
+      "source_en": "Kill 50 [Green Guardians]",
+      "text": "Besiege 50 Grüne Wächter."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2369",
+      "read_index": "1272",
+      "tag_source": "source_en",
+      "source_jp": "セイレーンを50体討伐",
+      "source_en": "Kill 50 [Sirens]",
+      "text": "Besiege 50 Sirenen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2370",
+      "read_index": "1273",
+      "tag_source": "source_en",
+      "source_jp": "狂侵グリフィンを50体討伐",
+      "source_en": "Kill 50 [Severely Infected Griffins]",
+      "text": "Besiege 50 Schwer befallene Greife."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2371",
+      "read_index": "1274",
+      "tag_source": "source_en",
+      "source_jp": "狂侵デーモンを50体討伐",
+      "source_en": "Kill 50 [Severely Infected Monsters]",
+      "text": "Besiege 50 Schwer befallene Dämonen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2372",
+      "read_index": "1275",
+      "tag_source": "source_en",
+      "source_jp": "フィンダーエントを50体討伐",
+      "source_en": "Kill 50 [Phindymian Ents]",
+      "text": "Besiege 50 Phindym-Ents."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2373",
+      "read_index": "1276",
+      "tag_source": "source_en",
+      "source_jp": "黒騎士を1体討伐",
+      "source_en": "Kill a [Black Knight]",
+      "text": "Besiege den Schwarzen Ritter."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2374",
+      "read_index": "1277",
+      "tag_source": "source_en",
+      "source_jp": "黒騎士を10体討伐",
+      "source_en": "Kill 10 [Black Knights]",
+      "text": "Besiege den Schwarzen Ritter 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2375",
+      "read_index": "1278",
+      "tag_source": "source_en",
+      "source_jp": "黒騎士を100体討伐",
+      "source_en": "Kill 100 [Black Knights]",
+      "text": "Besiege den Schwarzen Ritter 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2376",
+      "read_index": "1279",
+      "tag_source": "source_en",
+      "source_jp": "精霊竜ウィルミアを1体討伐",
+      "source_en": "Kill [Spirit Dragon Willmia]",
+      "text": "Besiege den Geisterdrachen Willmia."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2377",
+      "read_index": "1280",
+      "tag_source": "source_en",
+      "source_jp": "精霊竜ウィルミアを10体討伐",
+      "source_en": "Kill 10 [Spirit Dragon Willmias]",
+      "text": "Besiege den Geisterdrachen Willmia 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2378",
+      "read_index": "1281",
+      "tag_source": "source_en",
+      "source_jp": "精霊竜ウィルミアを100体討伐",
+      "source_en": "Kill 100 [Spirit Dragon Willmias]",
+      "text": "Besiege den Geisterdrachen Willmia 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2379",
+      "read_index": "1282",
+      "tag_source": "source_en",
+      "source_jp": "ポーン隊使用回数5回",
+      "source_en": "Use Pawn Corps 5 times",
+      "text": "Starte insgesamt 5 Vasallenexpeditionen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2380",
+      "read_index": "1283",
+      "tag_source": "source_en",
+      "source_jp": "ポーン隊の派遣回数50回",
+      "source_en": "Use Pawn Corps 50 times",
+      "text": "Starte insgesamt 50 Vasallenexpeditionen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2381",
+      "read_index": "1284",
+      "tag_source": "source_en",
+      "source_jp": "ポーン隊の派遣回数150回",
+      "source_en": "Use Pawn Corps 150 times",
+      "text": "Starte insgesamt 150 Vasallenexpeditionen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2384",
+      "read_index": "1285",
+      "tag_source": "source_en",
+      "source_jp": "ニワトリを100体狩猟",
+      "source_en": "Hunt 100 [Chickens]",
+      "text": "Jage 100 Hühner."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2385",
+      "read_index": "1286",
+      "tag_source": "source_en",
+      "source_jp": "ヤギを100体狩猟",
+      "source_en": "Hunt 100 [Goats]",
+      "text": "Jage 100 Ziegen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2386",
+      "read_index": "1287",
+      "tag_source": "source_en",
+      "source_jp": "カエルを100体狩猟",
+      "source_en": "Hunt 100 [Frogs]",
+      "text": "Jage 100 Frösche."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2387",
+      "read_index": "1288",
+      "tag_source": "source_en",
+      "source_jp": "ワイルド・ボアを100体狩猟",
+      "source_en": "Hunt 100 [Wild Boars]",
+      "text": "Jage 100 Wildsäue."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2520",
+      "read_index": "1289",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「勇敢なる足跡」クリア",
+      "source_en": "Clear quest [Gallant Footsteps]",
+      "text": "Schließe die Quest\r\n„Auf den Spuren der Tapferen“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2521",
+      "read_index": "1290",
+      "tag_source": "source_en",
+      "source_jp": "ワールドクエスト（公開）を3000回クリア",
+      "source_en": "Complete 3000 World Quests",
+      "text": "Schließe 3000 veröffentlichte\r\nWeltquests ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2522",
+      "read_index": "1291",
+      "tag_source": "source_en",
+      "source_jp": "グランドミッション、ウォーミッションを累計200回攻略",
+      "source_en": "Clear 200 Grand Missions/War Missions",
+      "text": "Schließe insgesamt 200 Groß- oder\r\nKriegsmissionen ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2523",
+      "read_index": "1292",
+      "tag_source": "source_en",
+      "source_jp": "エクストリームミッションを200回攻略",
+      "source_en": "Clear 200 Extreme Missions",
+      "text": "Schließe 200 Extremmissionen ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2524",
+      "read_index": "1293",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーまでの10種のジョブレベルが60に到達",
+      "source_en": "Reach job level 60 with 10 vocations up to Spirit\r\nLancer",
+      "text": "Erreiche Stufe 60 mit allen zehn Klassen\r\nbis einschließlich Geisterlancier."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2525",
+      "read_index": "1294",
+      "tag_source": "source_en",
+      "source_jp": "宝箱を1000個開く",
+      "source_en": "Open 1000 chests",
+      "text": "Öffne 1000 Schatztruhen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2526",
+      "read_index": "1295",
+      "tag_source": "source_en",
+      "source_jp": "茂み・草むらから1000回採取",
+      "source_en": "Collect 1000 bushes or thickets",
+      "text": "Sammle 1000-mal in Büschen\r\noder im hohen Gras."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2527",
+      "read_index": "1296",
+      "tag_source": "source_en",
+      "source_jp": "鉱脈を1000回採掘",
+      "source_en": "Mine 1000 veins",
+      "text": "Baue 1000-mal Erz an Vorkommen ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2528",
+      "read_index": "1297",
+      "tag_source": "source_en",
+      "source_jp": "倒木を1000回伐採",
+      "source_en": "Log 1000 fallen trees",
+      "text": "Sammle 1000-mal Holz\r\nvon umgestürzten Bäumen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2529",
+      "read_index": "1298",
+      "tag_source": "source_en",
+      "source_jp": "クラフトにより装備のカラーを200回変更",
+      "source_en": "Change the color on 200 pieces of equipment",
+      "text": "Färbe insgesamt 200-mal Ausrüstung."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2530",
+      "read_index": "1299",
+      "tag_source": "source_en",
+      "source_jp": "クラフトにより装備のカラーを500回変更",
+      "source_en": "Change the color on 500 pieces of equipment",
+      "text": "Färbe insgesamt 500-mal Ausrüstung."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2531",
+      "read_index": "1300",
+      "tag_source": "source_en",
+      "source_jp": "パートナーポーンの好感度をより上げた",
+      "source_en": "Raise more the affection of the Partner Pawn",
+      "text": "Baue eine enge Bindung zu deinem\r\nPartnervasallen auf."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2532",
+      "read_index": "1301",
+      "tag_source": "source_en",
+      "source_jp": "パートナーポーンの好感度をぐっと上げた",
+      "source_en": "Further raise more the affection of the Partner\r\nPawn",
+      "text": "Baue eine sehr enge Bindung zu deinem\r\nPartnervasallen auf."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2533",
+      "read_index": "1302",
+      "tag_source": "source_en",
+      "source_jp": "パートナーポーンの好感度をなおいっそう上げた",
+      "source_en": "Even further raise more the affection of the\r\nPartner Pawn",
+      "text": "Baue eine außergewöhnlich enge Bindung\r\nzu deinem Partnervasallen auf."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2534",
+      "read_index": "1303",
+      "tag_source": "source_en",
+      "source_jp": "敵を総計100000体討伐",
+      "source_en": "Kill 100000 total enemies",
+      "text": "Besiege insgesamt 100000 Gegner."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2535",
+      "read_index": "1304",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラを100体討伐",
+      "source_en": "Kill 100 [Mandragoras]",
+      "text": "Besiege 100 Mandragoras."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2536",
+      "read_index": "1305",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラを1000体討伐",
+      "source_en": "Kill 1000 [Mandragoras]",
+      "text": "Besiege 1000 Mandragoras."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2537",
+      "read_index": "1306",
+      "tag_source": "source_en",
+      "source_jp": "エラン水林で<ITEM 16522>を15個発見",
+      "source_en": "Find 15 <ITEM 16522> in Elan Water Grove",
+      "text": "Finde 15-mal <ITEM 16522>\r\nim Elan-Auenwald."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2538",
+      "read_index": "1307",
+      "tag_source": "source_en",
+      "source_jp": "エラン水林で<ITEM 16522>を30個発見",
+      "source_en": "Find 30 <ITEM 16522> in Elan Water Grove",
+      "text": "Finde 30-mal <ITEM 16522>\r\nim Elan-Auenwald."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2539",
+      "read_index": "1308",
+      "tag_source": "source_en",
+      "source_jp": "ファーラナ平原で<ITEM 16522>を15個発見",
+      "source_en": "Find 15 <ITEM 16522> in Farana Plains",
+      "text": "Finde 15-mal <ITEM 16522>\r\nin der Farana-Ebene."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2540",
+      "read_index": "1309",
+      "tag_source": "source_en",
+      "source_jp": "ファーラナ平原で<ITEM 16522>を30個発見",
+      "source_en": "Find 30 <ITEM 16522> in Farana Plains",
+      "text": "Finde 30-mal <ITEM 16522>\r\nin der Farana-Ebene."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2541",
+      "read_index": "1310",
+      "tag_source": "source_en",
+      "source_jp": "モロー樹林で<ITEM 16522>を15個発見",
+      "source_en": "Find 15 <ITEM 16522> in Morrow Forest",
+      "text": "Finde 15-mal <ITEM 16522>\r\nim Morrow-Wald."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2542",
+      "read_index": "1311",
+      "tag_source": "source_en",
+      "source_jp": "モロー樹林で<ITEM 16522>を30個発見",
+      "source_en": "Find 30 <ITEM 16522> in Morrow Forest",
+      "text": "Finde 30-mal <ITEM 16522>\r\nim Morrow-Wald."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2543",
+      "read_index": "1312",
+      "tag_source": "source_en",
+      "source_jp": "キンガル峡谷で<ITEM 16522>を15個発見",
+      "source_en": "Find 15 <ITEM 16522> in Kingal Canyon",
+      "text": "Finde 15-mal <ITEM 16522>\r\nin der Kingal-Schlucht."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2544",
+      "read_index": "1313",
+      "tag_source": "source_en",
+      "source_jp": "キンガル峡谷で<ITEM 16522>を30個発見",
+      "source_en": "Find 30 <ITEM 16522> in Kingal Canyon",
+      "text": "Finde 30-mal <ITEM 16522>\r\nin der Kingal-Schlucht."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2545",
+      "read_index": "1314",
+      "tag_source": "source_en",
+      "source_jp": "小さくきらめく何かを累計30個発見",
+      "source_en": "Found a total of 30 something small sparkling",
+      "text": "Finde insgesamt 30 glitzernde Objekte."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2546",
+      "read_index": "1315",
+      "tag_source": "source_en",
+      "source_jp": "小さくきらめく何かを累計60個発見",
+      "source_en": "Found a total of 60 something small sparkling",
+      "text": "Finde insgesamt 60 glitzernde Objekte."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2547",
+      "read_index": "1316",
+      "tag_source": "source_en",
+      "source_jp": "小さくきらめく何かを累計90個発見",
+      "source_en": "Found a total of 90 something small sparkling",
+      "text": "Finde insgesamt 90 glitzernde Objekte."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2548",
+      "read_index": "1317",
+      "tag_source": "source_en",
+      "source_jp": "小さくきらめく何かを累計120個発見",
+      "source_en": "Found a total of 120 something small sparkling",
+      "text": "Finde insgesamt 120 glitzernde Objekte."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2848",
+      "read_index": "1617",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「王子ネド」クリア",
+      "source_en": "Clear quest [Prince Nedo]",
+      "text": "Schließe die Quest\r\n„Prinz Nedo“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2850",
+      "read_index": "1619",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「王都の決戦」クリア",
+      "source_en": "Clear quest [The Final Battle of the Royal\r\nCapital]",
+      "text": "Schließe die Quest\r\n„Entscheidungsschlacht\r\nin der Königsstadt“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2851",
+      "read_index": "1620",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「竜を継ぐ者」クリア",
+      "source_en": "Clear quest [Those Who Follow the Dragon]",
+      "text": "Schließe die Quest\r\n„Der Erbe des Drachen“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2852",
+      "read_index": "1621",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「魔軍戦車カトブレパス」クリア",
+      "source_en": "Clear quest [Demon Army Tank Catoblepas]",
+      "text": "Schließe die Quest\r\n„Catoblepas, Kampfwagen\r\nder Dämonenarmee“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2853",
+      "read_index": "1622",
+      "tag_source": "source_en",
+      "source_jp": "「英霊眠りし道 ラスニテ山麓」のすべての力を授かる",
+      "source_en": "Gain all the powers of the [Heroic Spirit\r\nSleeping Path: Rathnite Foothills]",
+      "text": "Erlange alle Kräfte auf dem\r\n„Pfad der Heldengeister –\r\nRathnite-Vorgebirge“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2854",
+      "read_index": "1623",
+      "tag_source": "source_en",
+      "source_jp": "サブストーリー「王家を救いし料理番」のすべての使命をクリア",
+      "source_en": "Clear all missions for substory [Save the Royal\r\nFamily Cook]",
+      "text": "Erfülle alle Aufgaben der Nebengeschichte\r\n„Die Köchin des Königshauses“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2855",
+      "read_index": "1624",
+      "tag_source": "source_en",
+      "source_jp": "ウォーミッション「ダクレイム砦奪還戦」で獣の将を討伐",
+      "source_en": "Defeat the Beast Master in the War Mission\r\n[Dacreim Fortress Recapture Battle]",
+      "text": "Besiege den Bestiengeneral in der\r\nKriegsmission „Rückeroberung\r\nder Festung Dacreim“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2856",
+      "read_index": "1625",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「王家再興の褒章１」クリア",
+      "source_en": "Clear quest [Restored Medal of the Royal Family １]",
+      "text": "Schließe die Quest\r\n„Ehrung für den Wiederaufbau\r\ndes Königshauses I“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2857",
+      "read_index": "1626",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「古代の闇の中へ」クリア",
+      "source_en": "Clear quest [Into the Ancient Darkness]",
+      "text": "Schließe die Quest\r\n„In die uralte Finsternis“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2858",
+      "read_index": "1627",
+      "tag_source": "source_en",
+      "source_jp": "「英霊眠りし道 フェルヤナ荒原」のすべての力を授かる",
+      "source_en": "Gain all the powers of the [Heroic Spirit\r\nSleeping Path: Rathnite Foothills]",
+      "text": "Erlange alle Kräfte auf dem\r\n„Pfad der Heldengeister – Feryana-Wildnis“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2859",
+      "read_index": "1628",
+      "tag_source": "source_en",
+      "source_jp": "サブストーリー「奪還を指揮せし異才者」のすべての使命をクリア",
+      "source_en": "Clear all missions for substory [Rescue the\r\nGenius Commander]",
+      "text": "Erfülle alle Aufgaben der Nebengeschichte\r\n„Ein ungewöhnlicher Stratege“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2860",
+      "read_index": "1629",
+      "tag_source": "source_en",
+      "source_jp": "ウォーミッション「ジフール砦攻略戦」で骸の将を討伐",
+      "source_en": "Receive all the power of [Heroic Spirit Sleeping\r\nPath: Feryana Wilderness]",
+      "text": "Besiege den Totengeneral in der\r\nKriegsmission „Angriff auf die Festung Jifule“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2861",
+      "read_index": "1630",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「王家再興の褒章２」クリア",
+      "source_en": "Clear quest [Restored Medal of the Royal Family ２]",
+      "text": "Schließe die Quest\r\n„Ehrung für den Wiederaufbau\r\ndes Königshauses II“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2862",
+      "read_index": "1631",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「力に呑まれし王者」クリア",
+      "source_en": "Clear quest [The Ruler Overwhelmed by Power]",
+      "text": "Schließe die Quest\r\n„Der Herrscher,\r\nden die Macht verschlang“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2863",
+      "read_index": "1632",
+      "tag_source": "source_en",
+      "source_jp": "「英霊眠りし道 メガドシスの記憶」のすべての力を授かる",
+      "source_en": "Gain all the powers of the [Heroic Spirit\r\nSleeping Path: Memory of Megadosys]",
+      "text": "Erlange alle Kräfte auf dem\r\n„Pfad der Heldengeister –\r\nErinnerung von Megadosys“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2864",
+      "read_index": "1633",
+      "tag_source": "source_en",
+      "source_jp": "サブストーリー「暗部を暴きし暗躍者」のすべての使命をクリア",
+      "source_en": "Clear all missions for substory \r\n[Unmasker of Dark Deeds]",
+      "text": "Erfülle alle Aufgaben der Nebengeschichte\r\n„Die dunklen Taten des Hauses Kurt“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2865",
+      "read_index": "1634",
+      "tag_source": "source_en",
+      "source_jp": "ウォーミッション「霧の森の死闘」で闇の将を討伐",
+      "source_en": "Defeat the Shadow Master in the War Mission [The\r\nDeathly Battle of the Forest of Mist]",
+      "text": "Besiege den Schattengeneral in der\r\nKriegsmission „Todeskampf im Nebelwald“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2866",
+      "read_index": "1635",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「王家再興の褒章３」クリア",
+      "source_en": "Clear quest [Restored Medal of the Royal Family ３]",
+      "text": "Schließe die Quest\r\n„Ehrung für den Wiederaufbau\r\ndes Königshauses III“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2867",
+      "read_index": "1636",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「彼方より堕ち呼ばれし魔道」クリア",
+      "source_en": "Clear quest [Magick Called to the Deepest Depths]",
+      "text": "Schließe die Quest\r\n„Magie aus finsterer Ferne“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2868",
+      "read_index": "1637",
+      "tag_source": "source_en",
+      "source_jp": "「英霊眠りし道 ウルテカの記憶」のすべての力を授かる",
+      "source_en": "Gain all the powers of the [Heroic Spirit\r\nSleeping Path: Memories of Urteca]",
+      "text": "Erlange alle Kräfte auf dem\r\n„Pfad der Heldengeister –\r\nErinnerung von Urteca“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2870",
+      "read_index": "1638",
+      "tag_source": "source_en",
+      "source_jp": "ウォーミッション「蘇りし絶望の炎」で悪しき竜を討伐",
+      "source_en": "Defeat The Evil Dragon in War Mission\r\n[Resurrection of the Flame of Despair]",
+      "text": "Besiege den Bösen Drachen in der\r\nKriegsmission „Die Flamme der\r\nVerzweiflung kehrt zurück“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2871",
+      "read_index": "1639",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「王家再興の褒章４」クリア",
+      "source_en": "Clear quest [Restored Medal of the Royal Family ４]",
+      "text": "Schließe die Quest\r\n„Ehrung für den Wiederaufbau\r\ndes Königshauses IV“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2872",
+      "read_index": "1640",
+      "tag_source": "source_en",
+      "source_jp": "ファイターのジョブレベルが\r\n100に到達",
+      "source_en": "Lv. 100 Fighter",
+      "text": "Erreiche Stufe 100 als Kämpfer."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2873",
+      "read_index": "1641",
+      "tag_source": "source_en",
+      "source_jp": "ハンターのジョブレベルが\r\n100に到達",
+      "source_en": "Lv. 100 Hunter",
+      "text": "Erreiche Stufe 100 als Jäger."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2874",
+      "read_index": "1642",
+      "tag_source": "source_en",
+      "source_jp": "プリーストのジョブレベルが\r\n100に到達",
+      "source_en": "Lv. 100 Priest",
+      "text": "Erreiche Stufe 100 als Priester."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2875",
+      "read_index": "1643",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージのジョブレベルが\r\n100に到達",
+      "source_en": "Lv. 100 Shield Sage",
+      "text": "Erreiche Stufe 100 als Schildweiser."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2876",
+      "read_index": "1644",
+      "tag_source": "source_en",
+      "source_jp": "シーカーのジョブレベルが\r\n100に到達",
+      "source_en": "Lv. 100 Seeker",
+      "text": "Erreiche Stufe 100 als Kundschafter."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2877",
+      "read_index": "1645",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーのジョブレベルが\r\n100に到達",
+      "source_en": "Lv. 100 Sorcerer",
+      "text": "Erreiche Stufe 100 als Erzmagier."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2878",
+      "read_index": "1646",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーのジョブレベルが\r\n100に到達",
+      "source_en": "Lv. 100 Element Archer",
+      "text": "Erreiche Stufe 100 als Elementarschütze."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2879",
+      "read_index": "1647",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーのジョブレベルが\r\n100に到達",
+      "source_en": "Lv. 100 Warrior",
+      "text": "Erreiche Stufe 100 als Krieger."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2880",
+      "read_index": "1648",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストのジョブレベルが\r\n100に到達",
+      "source_en": "Lv. 100 Alchemist",
+      "text": "Erreiche Stufe 100 als Alchemist."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2881",
+      "read_index": "1649",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーのジョブレベルが\r\n100に到達",
+      "source_en": "Lv. 100 Spirit Lancer",
+      "text": "Erreiche Stufe 100 als Geisterlancier."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2882",
+      "read_index": "1650",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターのジョブレベルが\r\n10に到達",
+      "source_en": "Lv. 10 High Scepter",
+      "text": "Erreiche Stufe 10 als Zauberklinge."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2883",
+      "read_index": "1651",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターのジョブレベルが\r\n40に到達",
+      "source_en": "Lv. 40 High Scepter",
+      "text": "Erreiche Stufe 40 als Zauberklinge."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2884",
+      "read_index": "1652",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターのジョブレベルが\r\n60に到達",
+      "source_en": "Lv. 60 High Scepter",
+      "text": "Erreiche Stufe 60 als Zauberklinge."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2885",
+      "read_index": "1653",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターのジョブレベルが\r\n80に到達",
+      "source_en": "Lv. 80 High Scepter",
+      "text": "Erreiche Stufe 80 als Zauberklinge."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2886",
+      "read_index": "1654",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターのジョブレベルが\r\n100に到達",
+      "source_en": "Lv. 100 High Scepter",
+      "text": "Erreiche Stufe 100 als Zauberklinge."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2887",
+      "read_index": "1655",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターまでの11種のジョブレベルが80に到達",
+      "source_en": "Reach job level 80 with 11 vocations up to High\r\nScepter",
+      "text": "Erreiche Stufe 80 mit allen elf Klassen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2888",
+      "read_index": "1656",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「ガーデン・エクステンド」クリア",
+      "source_en": "Clear quest [Extend Garden]",
+      "text": "Schließe die Quest\r\n„Eine Terrasse fürs eigene Zimmer“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2889",
+      "read_index": "1657",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「奇妙な魔物探索」クリア",
+      "source_en": "Clear quest [Strange Creature Investigation]",
+      "text": "Schließe die Quest\r\n„Auf der Suche nach\r\neinem seltsamen Wesen“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2890",
+      "read_index": "1658",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラ生態図鑑で5種類発見",
+      "source_en": "Discover 5 subspecies in Mandragora Observation\r\nJournal",
+      "text": "Entdecke 5 Arten\r\nfür das Mandragora-Lexikon."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2891",
+      "read_index": "1659",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラ生態図鑑で50種類発見",
+      "source_en": "Discover 50 subspecies in Mandragora Observation\r\nJournal",
+      "text": "Entdecke 50 Arten\r\nfür das Mandragora-Lexikon."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2892",
+      "read_index": "1660",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラ生態図鑑で100種類発見",
+      "source_en": "Discover 100 subspecies in Mandragora Observation\r\nJournal",
+      "text": "Entdecke 100 Arten\r\nfür das Mandragora-Lexikon."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2893",
+      "read_index": "1661",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラ生態図鑑で150種類発見",
+      "source_en": "Discover 150 subspecies in Mandragora Observation\r\nJournal",
+      "text": "Entdecke 150 Arten\r\nfür das Mandragora-Lexikon."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2894",
+      "read_index": "1662",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラ生態図鑑で200種類発見",
+      "source_en": "Discover 200 subspecies in Mandragora Observation\r\nJournal",
+      "text": "Entdecke 200 Arten\r\nfür das Mandragora-Lexikon."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2895",
+      "read_index": "1663",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラ生態図鑑で230種類発見",
+      "source_en": "Discover 230 subspecies in Mandragora Observation\r\nJournal",
+      "text": "Entdecke 230 Arten\r\nfür das Mandragora-Lexikon."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2896",
+      "read_index": "1664",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラ生態図鑑で270種類発見",
+      "source_en": "Discover 270 subspecies in Mandragora Observation\r\nJournal",
+      "text": "Entdecke 270 Arten\r\nfür das Mandragora-Lexikon."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2897",
+      "read_index": "1665",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラ生態図鑑で312種類発見",
+      "source_en": "Discover 312 subspecies in Mandragora Observation\r\nJournal",
+      "text": "Entdecke 312 Arten\r\nfür das Mandragora-Lexikon."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2898",
+      "read_index": "1666",
+      "tag_source": "source_en",
+      "source_jp": "いずれかのエンブレムストーンのレベルが5に到達",
+      "source_en": "Reach level 5 with any Emblem Stone",
+      "text": "Bringe ein Klassenemblem auf Stufe 5."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2899",
+      "read_index": "1667",
+      "tag_source": "source_en",
+      "source_jp": "いずれかのエンブレムストーンのレベルが15に到達",
+      "source_en": "Reach level 15 with any Emblem Stone",
+      "text": "Bringe ein Klassenemblem auf Stufe 15."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2900",
+      "read_index": "1668",
+      "tag_source": "source_en",
+      "source_jp": "いずれかのエンブレムストーンのレベルが20に到達",
+      "source_en": "Reach level 20 with any Emblem Stone",
+      "text": "Bringe ein Klassenemblem auf Stufe 20."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2901",
+      "read_index": "1669",
+      "tag_source": "source_en",
+      "source_jp": "いずれかのエンブレムストーンのレベルが25に到達",
+      "source_en": "Reach level 25 with any Emblem Stone",
+      "text": "Bringe ein Klassenemblem auf Stufe 25."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2902",
+      "read_index": "1670",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「不思議な呼び鈴」クリア",
+      "source_en": "Clear quest [Mysterious Summoning Bell]",
+      "text": "Schließe die Quest\r\n„Die geheimnisvolle Glocke“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2903",
+      "read_index": "1671",
+      "tag_source": "source_en",
+      "source_jp": "ポーン戦術育成を累計1回おこなった",
+      "source_en": "Complete a total of 1 Pawn Tactics Training",
+      "text": "Nutze erstmals das\r\nTaktiktraining für Vasallen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2904",
+      "read_index": "1672",
+      "tag_source": "source_en",
+      "source_jp": "ポーン戦術育成を累計10回おこなった",
+      "source_en": "Complete a total of 10 Pawn Tactics Training",
+      "text": "Nutze das Taktiktraining für Vasallen\r\ninsgesamt 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2905",
+      "read_index": "1673",
+      "tag_source": "source_en",
+      "source_jp": "ポーン戦術育成を累計30回おこなった",
+      "source_en": "Complete a total of 30 Pawn Tactics Training",
+      "text": "Nutze das Taktiktraining für Vasallen\r\ninsgesamt 30-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2906",
+      "read_index": "1674",
+      "tag_source": "source_en",
+      "source_jp": "ポーン戦術育成を累計50回おこなった",
+      "source_en": "Complete a total of 50 Pawn Tactics Training",
+      "text": "Nutze das Taktiktraining für Vasallen\r\ninsgesamt 50-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2907",
+      "read_index": "1675",
+      "tag_source": "source_en",
+      "source_jp": "ポーン戦術育成を累計100回おこなった",
+      "source_en": "Complete a total of 100 Pawn Tactics Training",
+      "text": "Nutze das Taktiktraining für Vasallen\r\ninsgesamt 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2908",
+      "read_index": "1676",
+      "tag_source": "source_en",
+      "source_jp": "獣の将を1体討伐",
+      "source_en": "Kill a [Beast Master]",
+      "text": "Besiege den Bestiengeneral."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2909",
+      "read_index": "1677",
+      "tag_source": "source_en",
+      "source_jp": "獣の将を10体討伐",
+      "source_en": "Kill 10 [Beast Masters]",
+      "text": "Besiege den Bestiengeneral 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2910",
+      "read_index": "1678",
+      "tag_source": "source_en",
+      "source_jp": "獣の将を100体討伐",
+      "source_en": "Kill 100 [Beast Masters]",
+      "text": "Besiege den Bestiengeneral 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2911",
+      "read_index": "1679",
+      "tag_source": "source_en",
+      "source_jp": "カトブレパスを1体討伐",
+      "source_en": "Kill a [Catoblepas]",
+      "text": "Besiege Katoblepas."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2912",
+      "read_index": "1680",
+      "tag_source": "source_en",
+      "source_jp": "カトブレパスを10体討伐",
+      "source_en": "Kill 10 [Catoblepas]",
+      "text": "Besiege Katoblepas 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2913",
+      "read_index": "1681",
+      "tag_source": "source_en",
+      "source_jp": "カトブレパスを100体討伐",
+      "source_en": "Kill 100 [Catoblepas]",
+      "text": "Besiege Katoblepas 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2914",
+      "read_index": "1682",
+      "tag_source": "source_en",
+      "source_jp": "骸の将を1体討伐",
+      "source_en": "Kill a [Necro Master]",
+      "text": "Besiege den Totengeneral."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2915",
+      "read_index": "1683",
+      "tag_source": "source_en",
+      "source_jp": "骸の将を10体討伐",
+      "source_en": "Kill 10 [Necro Masters]",
+      "text": "Besiege den Totengeneral 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2916",
+      "read_index": "1684",
+      "tag_source": "source_en",
+      "source_jp": "骸の将を100体討伐",
+      "source_en": "Kill 100 [Necro Masters]",
+      "text": "Besiege den Totengeneral 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2917",
+      "read_index": "1685",
+      "tag_source": "source_en",
+      "source_jp": "イービルアイを1体討伐",
+      "source_en": "Kill an [Evil Eye]",
+      "text": "Besiege das Böse Auge."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2918",
+      "read_index": "1686",
+      "tag_source": "source_en",
+      "source_jp": "イービルアイを10体討伐",
+      "source_en": "Kill 10 [Evil Eyes]",
+      "text": "Besiege das Böse Auge 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2919",
+      "read_index": "1687",
+      "tag_source": "source_en",
+      "source_jp": "イービルアイを100体討伐",
+      "source_en": "Kill 100 [Evil Eyes]",
+      "text": "Besiege das Böse Auge 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2920",
+      "read_index": "1688",
+      "tag_source": "source_en",
+      "source_jp": "闇の将を1体討伐",
+      "source_en": "Kill a [Shadow Master]",
+      "text": "Besiege den Schattengeneral."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2921",
+      "read_index": "1689",
+      "tag_source": "source_en",
+      "source_jp": "闇の将を10体討伐",
+      "source_en": "Kill 10 [Shadow Masters]",
+      "text": "Besiege den Schattengeneral 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2922",
+      "read_index": "1690",
+      "tag_source": "source_en",
+      "source_jp": "闇の将を100体討伐",
+      "source_en": "Kill 100 [Shadow Masters]",
+      "text": "Besiege den Schattengeneral 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2923",
+      "read_index": "1691",
+      "tag_source": "source_en",
+      "source_jp": "戦の将を1体討伐",
+      "source_en": "Kill a [War Master]",
+      "text": "Besiege den Kriegsgeneral."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2924",
+      "read_index": "1692",
+      "tag_source": "source_en",
+      "source_jp": "戦の将を10体討伐",
+      "source_en": "Kill 10 [War Masters]",
+      "text": "Besiege den Kriegsgeneral 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2925",
+      "read_index": "1693",
+      "tag_source": "source_en",
+      "source_jp": "戦の将を100体討伐",
+      "source_en": "Kill 100 [War Masters]",
+      "text": "Besiege den Kriegsgeneral 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2926",
+      "read_index": "1694",
+      "tag_source": "source_en",
+      "source_jp": "イフリートを1体討伐",
+      "source_en": "Kill an [Ifrit]",
+      "text": "Besiege Ifrit."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2927",
+      "read_index": "1695",
+      "tag_source": "source_en",
+      "source_jp": "イフリートを10体討伐",
+      "source_en": "Kill 10 [Ifrits]",
+      "text": "Besiege Ifrit 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2928",
+      "read_index": "1696",
+      "tag_source": "source_en",
+      "source_jp": "イフリートを100体討伐",
+      "source_en": "Kill 100 [Ifrits]",
+      "text": "Besiege Ifrit 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2929",
+      "read_index": "1697",
+      "tag_source": "source_en",
+      "source_jp": "悪しき竜を1体討伐",
+      "source_en": "Kill an [Evil Dragon]",
+      "text": "Besiege den Bösen Drachen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2930",
+      "read_index": "1698",
+      "tag_source": "source_en",
+      "source_jp": "悪しき竜を10体討伐",
+      "source_en": "Kill 10 [Evil Dragons]",
+      "text": "Besiege den Bösen Drachen 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2931",
+      "read_index": "1699",
+      "tag_source": "source_en",
+      "source_jp": "悪しき竜を100体討伐",
+      "source_en": "Kill 100 [Evil Dragons]",
+      "text": "Besiege den Bösen Drachen 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2932",
+      "read_index": "1700",
+      "tag_source": "source_en",
+      "source_jp": "ウシュムガルを1体討伐",
+      "source_en": "Kill an [Ushumgal]",
+      "text": "Besiege Ushumgal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2933",
+      "read_index": "1701",
+      "tag_source": "source_en",
+      "source_jp": "ウシュムガルを10体討伐",
+      "source_en": "Kill 10 [Ushumgals]",
+      "text": "Besiege Ushumgal 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2934",
+      "read_index": "1702",
+      "tag_source": "source_en",
+      "source_jp": "ウシュムガルを100体討伐",
+      "source_en": "Kill 100 [Ushumgals]",
+      "text": "Besiege Ushumgal 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2935",
+      "read_index": "1703",
+      "tag_source": "source_en",
+      "source_jp": "ラスニテ山麓で<ITEM 18738>を30個発見",
+      "source_en": "Find 30 <ITEM 18738> in Rathnite Foothills",
+      "text": "Finde 30-mal <ITEM 18738>\r\nim Rathnite-Vorgebirge."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2936",
+      "read_index": "1704",
+      "tag_source": "source_en",
+      "source_jp": "フェルヤナ荒原で<ITEM 19652>を30個発見",
+      "source_en": "Find 30 <ITEM 19652> in Feryana Wilderness",
+      "text": "Finde 30-mal <ITEM 19652>\r\nin der Feryana-Wildnis."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2937",
+      "read_index": "1705",
+      "tag_source": "source_en",
+      "source_jp": "メガドシス高地で<ITEM 21252>を30個発見",
+      "source_en": "Find 30 <ITEM 21252> in Megadosys Plateau",
+      "text": "Finde 30-mal <ITEM 21252>\r\nim Megadosys-Hochland."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2938",
+      "read_index": "1706",
+      "tag_source": "source_en",
+      "source_jp": "ウルテカ山岳で<ITEM 21292>を30個発見",
+      "source_en": "Find 30 <ITEM 21292> in Urteca Mountains",
+      "text": "Finde 30-mal <ITEM 21292>\r\nim Urteca-Gebirge."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2939",
+      "read_index": "1707",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮を1周踏破",
+      "source_en": "Traverse Bitterblack Maze 1 time",
+      "text": "Durchquere das Finstergram-Labyrinth einmal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2940",
+      "read_index": "1708",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮を3周踏破",
+      "source_en": "Traverse Bitterblack Maze 3 times",
+      "text": "Durchquere das Finstergram-Labyrinth\r\n3-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2941",
+      "read_index": "1709",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮を10周踏破",
+      "source_en": "Traverse Bitterblack Maze 10 times",
+      "text": "Durchquere das Finstergram-Labyrinth\r\n10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2942",
+      "read_index": "1710",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮を30周踏破",
+      "source_en": "Traverse Bitterblack Maze 30 times",
+      "text": "Durchquere das Finstergram-Labyrinth\r\n30-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2943",
+      "read_index": "1711",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮を50周踏破",
+      "source_en": "Traverse Bitterblack Maze 50 times",
+      "text": "Durchquere das Finstergram-Labyrinth\r\n50-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2944",
+      "read_index": "1712",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮を100周踏破",
+      "source_en": "Traverse Bitterblack Maze 100 times",
+      "text": "Durchquere das Finstergram-Labyrinth\r\n100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2945",
+      "read_index": "1713",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮を200周踏破",
+      "source_en": "Traverse Bitterblack Maze 200 times",
+      "text": "Durchquere das Finstergram-Labyrinth\r\n200-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2946",
+      "read_index": "1714",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮を300周踏破",
+      "source_en": "Traverse Bitterblack Maze 300 times",
+      "text": "Durchquere das Finstergram-Labyrinth\r\n300-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2947",
+      "read_index": "1715",
+      "tag_source": "source_en",
+      "source_jp": "デスを1体討伐",
+      "source_en": "Kill a [Death]",
+      "text": "Besiege Tod."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2948",
+      "read_index": "1716",
+      "tag_source": "source_en",
+      "source_jp": "デスを10体討伐",
+      "source_en": "Kill 10 [Deaths]",
+      "text": "Besiege Tod 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2949",
+      "read_index": "1717",
+      "tag_source": "source_en",
+      "source_jp": "デスを100体討伐",
+      "source_en": "Kill 100 [Deaths]",
+      "text": "Besiege Tod 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2950",
+      "read_index": "1718",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「理の崩壊」クリア",
+      "source_en": "Clear quest [Breakdown of Order]",
+      "text": "Schließe die Quest\r\n„Der Zerfall der Ordnung“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2951",
+      "read_index": "1719",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「紡ぎし望み」クリア",
+      "source_en": "Clear quest [Spun Together Hope]",
+      "text": "Schließe die Quest\r\n„Hoffnung, die uns verbindet“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2952",
+      "read_index": "1720",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「白竜の覚者」クリア",
+      "source_en": "Clear quest [The White Dragons' Arisen]",
+      "text": "Schließe die Quest\r\n„Die Erweckten des Weißen Drachen“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2953",
+      "read_index": "1721",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「すべての行く末」クリア",
+      "source_en": "Clear quest [The Fate of All]",
+      "text": "Schließe die Quest\r\n„Das Schicksal aller“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2954",
+      "read_index": "1722",
+      "tag_source": "source_en",
+      "source_jp": "ワイルドハントを初めてクリア",
+      "source_en": "Clear Wild Hunt for the first time",
+      "text": "Schließe deine erste Monsterjagd ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2955",
+      "read_index": "1723",
+      "tag_source": "source_en",
+      "source_jp": "ワイルドハントを30回クリア",
+      "source_en": "Clear Wild Hunt 30 times",
+      "text": "Schließe 30 Monsterjagden ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2956",
+      "read_index": "1724",
+      "tag_source": "source_en",
+      "source_jp": "ワイルドハントを100回クリア",
+      "source_en": "Clear Wild Hunt 100 times",
+      "text": "Schließe 100 Monsterjagden ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2957",
+      "read_index": "1725",
+      "tag_source": "source_en",
+      "source_jp": "ワイルドハントを300回クリア",
+      "source_en": "Clear Wild Hunt 300 times",
+      "text": "Schließe 300 Monsterjagden ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2958",
+      "read_index": "1726",
+      "tag_source": "source_en",
+      "source_jp": "ウォーミッション「アッカーシェラン追懐戦記」で黒騎士を50体討伐",
+      "source_en": "Kill 50 Black Knights in War Mission [Acre Selund\r\nWar Chronicles]",
+      "text": "Besiege den Schwarzen Ritter 50-mal in der\r\nKriegsmission „Kriegschronik\r\nvon Acre Selund“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2959",
+      "read_index": "1727",
+      "tag_source": "source_en",
+      "source_jp": "「黒呪の迷宮 深淵」の最奥の敵を初めて討伐",
+      "source_en": "Defeat the final enemy in BBM: Abyss",
+      "text": "Besiege erstmals den letzten Gegner in\r\n„Finstergram-Labyrinth: Abgrund“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2960",
+      "read_index": "1728",
+      "tag_source": "source_en",
+      "source_jp": "「黒呪の迷宮 深淵」の最奥の敵を3回討伐",
+      "source_en": "Defeat the final enemy in BBM: Abyss 3 times",
+      "text": "Besiege den letzten Gegner in\r\n„Finstergram-Labyrinth: Abgrund“\r\n3-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2961",
+      "read_index": "1729",
+      "tag_source": "source_en",
+      "source_jp": "「黒呪の迷宮 深淵」の最奥の敵を10回討伐",
+      "source_en": "Defeat the final enemy in BBM: Abyss 10 times",
+      "text": "Besiege den letzten Gegner in\r\n„Finstergram-Labyrinth: Abgrund“\r\n10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2962",
+      "read_index": "1730",
+      "tag_source": "source_en",
+      "source_jp": "「黒呪の迷宮 深淵」の最奥の敵を30回討伐",
+      "source_en": "Defeat the final enemy in BBM: Abyss 30 times",
+      "text": "Besiege den letzten Gegner in\r\n„Finstergram-Labyrinth: Abgrund“\r\n30-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2963",
+      "read_index": "1731",
+      "tag_source": "source_en",
+      "source_jp": "「黒呪の迷宮 深淵」の最奥の敵を50回討伐",
+      "source_en": "Defeat the final enemy in BBM: Abyss 50 times",
+      "text": "Besiege den letzten Gegner in\r\n„Finstergram-Labyrinth: Abgrund“\r\n50-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2964",
+      "read_index": "1732",
+      "tag_source": "source_en",
+      "source_jp": "「黒呪の迷宮 深淵」の最奥の敵を100回討伐",
+      "source_en": "Defeat the final enemy in BBM: Abyss 100 times",
+      "text": "Besiege den letzten Gegner in\r\n„Finstergram-Labyrinth: Abgrund“\r\n100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2965",
+      "read_index": "1733",
+      "tag_source": "source_en",
+      "source_jp": "「黒呪の迷宮 深淵」の最奥の敵を200回討伐",
+      "source_en": "Defeat the final enemy in BBM: Abyss 200 times",
+      "text": "Besiege den letzten Gegner in\r\n„Finstergram-Labyrinth: Abgrund“\r\n200-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2966",
+      "read_index": "1734",
+      "tag_source": "source_en",
+      "source_jp": "「黒呪の迷宮 深淵」の最奥の敵を300回討伐",
+      "source_en": "Defeat the final enemy in BBM: Abyss 300 times",
+      "text": "Besiege den letzten Gegner in\r\n„Finstergram-Labyrinth: Abgrund“\r\n300-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2967",
+      "read_index": "1735",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：抗う大地」を10回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: The\r\nResisting Land] 10 times",
+      "text": "Schließe 10-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDas Land leistet Widerstand“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2968",
+      "read_index": "1736",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：抗う大地」を50回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: The\r\nResisting Land] 50 times",
+      "text": "Schließe 50-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDas Land leistet Widerstand“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2969",
+      "read_index": "1737",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：抗う大地」を100回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: The\r\nResisting Land] 100 times",
+      "text": "Schließe 100-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDas Land leistet Widerstand“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2970",
+      "read_index": "1738",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：抗う大地」を200回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: The\r\nResisting Land] 200 times",
+      "text": "Schließe 200-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDas Land leistet Widerstand“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2971",
+      "read_index": "1739",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】黒界の門番」を10回攻略",
+      "source_en": "Clear EM [[Hard] Gatekeeper of the Dark\r\nWorld] 10 times",
+      "text": "Schließe 10-mal die Extremmission\r\n„[Schwer] Torwächter der finsteren Welt“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2972",
+      "read_index": "1740",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】黒界の門番」を50回攻略",
+      "source_en": "Clear EM [[Hard] Gatekeeper of the Dark\r\nWorld] 50 times",
+      "text": "Schließe 50-mal die Extremmission\r\n„[Schwer] Torwächter der finsteren Welt“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2973",
+      "read_index": "1741",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】黒界の門番」を100回攻略",
+      "source_en": "Clear EM [[Hard] Gatekeeper of the Dark\r\nWorld] 100 times",
+      "text": "Schließe 100-mal die Extremmission\r\n„[Schwer] Torwächter der finsteren Welt“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2974",
+      "read_index": "1742",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】黒界の門番」を200回攻略",
+      "source_en": "Clear EM [[Hard] Gatekeeper of the Dark\r\nWorld] 200 times",
+      "text": "Schließe 200-mal die Extremmission\r\n„[Schwer] Torwächter der finsteren Welt“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2975",
+      "read_index": "1743",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：奪われた王宮」を10回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: Captured\r\nPalace] 10 times",
+      "text": "Schließe 10-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDer besetzte Palast“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2976",
+      "read_index": "1744",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：奪われた王宮」を50回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: Captured\r\nPalace] 50 times",
+      "text": "Schließe 50-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDer besetzte Palast“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2977",
+      "read_index": "1745",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：奪われた王宮」を100回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: Captured\r\nPalace] 100 times",
+      "text": "Schließe 100-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDer besetzte Palast“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2978",
+      "read_index": "1746",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：奪われた王宮」を200回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: Captured\r\nPalace] 200 times",
+      "text": "Schließe 200-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDer besetzte Palast“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2979",
+      "read_index": "1747",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】狂宴に舞う蒼影」を10回攻略",
+      "source_en": "Clear EM [[Hard] Blue Shadow Dancing in\r\nRevelry] 10 times",
+      "text": "Schließe 10-mal die Extremmission\r\n„[Schwer] Blauer Schatten\r\nim wilden Tanz“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2980",
+      "read_index": "1748",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】狂宴に舞う蒼影」を50回攻略",
+      "source_en": "Clear EM [[Hard] Blue Shadow Dancing in\r\nRevelry] 50 times",
+      "text": "Schließe 50-mal die Extremmission\r\n„[Schwer] Blauer Schatten\r\nim wilden Tanz“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2981",
+      "read_index": "1749",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】狂宴に舞う蒼影」を100回攻略",
+      "source_en": "Clear EM [[Hard] Blue Shadow Dancing in\r\nRevelry] 100 times",
+      "text": "Schließe 100-mal die Extremmission\r\n„[Schwer] Blauer Schatten\r\nim wilden Tanz“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2982",
+      "read_index": "1750",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】狂宴に舞う蒼影」を200回攻略",
+      "source_en": "Clear EM [[Hard] Blue Shadow Dancing in\r\nRevelry] 200 times",
+      "text": "Schließe 200-mal die Extremmission\r\n„[Schwer] Blauer Schatten\r\nim wilden Tanz“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2983",
+      "read_index": "1751",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：主無き古城」を10回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: \r\nCastle with No Lord] 10 times",
+      "text": "Schließe 10-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDie herrenlose Burg“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2984",
+      "read_index": "1752",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：主無き古城」を50回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: \r\nCastle with No Lord] 50 times",
+      "text": "Schließe 50-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDie herrenlose Burg“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2985",
+      "read_index": "1753",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：主無き古城」を100回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: \r\nCastle with No Lord] 100 times",
+      "text": "Schließe 100-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDie herrenlose Burg“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2986",
+      "read_index": "1754",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：主無き古城」を200回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: \r\nCastle with No Lord] 200 times",
+      "text": "Schließe 200-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDie herrenlose Burg“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2987",
+      "read_index": "1755",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】黒き闇の覚者」を10回攻略",
+      "source_en": "Clear EM [[Hard] Arisen of the Deep\r\nDarkness] 10 times",
+      "text": "Schließe 10-mal die Extremmission\r\n„[Schwer] Erweckter der tiefen Finsternis“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2988",
+      "read_index": "1756",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】黒き闇の覚者」を50回攻略",
+      "source_en": "Clear EM [[Hard] Arisen of the Deep\r\nDarkness] 50 times",
+      "text": "Schließe 50-mal die Extremmission\r\n„[Schwer] Erweckter der tiefen Finsternis“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2989",
+      "read_index": "1757",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】黒き闇の覚者」を100回攻略",
+      "source_en": "Clear EM [[Hard] Arisen of the Deep\r\nDarkness] 100 times",
+      "text": "Schließe 100-mal die Extremmission\r\n„[Schwer] Erweckter der tiefen Finsternis“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2990",
+      "read_index": "1758",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】黒き闇の覚者」を200回攻略",
+      "source_en": "Clear EM [[Hard] Arisen of the Deep\r\nDarkness] 200 times",
+      "text": "Schließe 200-mal die Extremmission\r\n„[Schwer] Erweckter der tiefen Finsternis“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2991",
+      "read_index": "1759",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：捧げられし廃都」を10回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: The\r\nSacrificed Capital] 10 times",
+      "text": "Schließe 10-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDie geopferte Hauptstadt“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2992",
+      "read_index": "1760",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：捧げられし廃都」を50回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: The\r\nSacrificed Capital] 50 times",
+      "text": "Schließe 50-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDie geopferte Hauptstadt“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2993",
+      "read_index": "1761",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：捧げられし廃都」を100回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: The\r\nSacrificed Capital] 100 times",
+      "text": "Schließe 100-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDie geopferte Hauptstadt“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2994",
+      "read_index": "1762",
+      "tag_source": "source_en",
+      "source_jp": "EXM「大竜晶破壊戦：捧げられし廃都」を200回攻略",
+      "source_en": "Clear EM [The Great Dragon Crystal War: The\r\nSacrificed Capital] 200 times",
+      "text": "Schließe 200-mal die Extremmission\r\n„Schlacht um den Großen Drachenkristall –\r\nDie geopferte Hauptstadt“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2995",
+      "read_index": "1763",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】理を破壊する力」を10回攻略",
+      "source_en": "Clear EM [[Hard] That Which Destroys Order] 10 times",
+      "text": "Schließe 10-mal die Extremmission\r\n„[Schwer] Die Macht,\r\ndie die Ordnung zerstört“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2996",
+      "read_index": "1764",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】理を破壊する力」を50回攻略",
+      "source_en": "Clear EM [[Hard] That Which Destroys Order] 50 times",
+      "text": "Schließe 50-mal die Extremmission\r\n„[Schwer] Die Macht,\r\ndie die Ordnung zerstört“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2997",
+      "read_index": "1765",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】理を破壊する力」を100回攻略",
+      "source_en": "Clear EM [[Hard] That Which Destroys Order] 100 times",
+      "text": "Schließe 100-mal die Extremmission\r\n„[Schwer] Die Macht,\r\ndie die Ordnung zerstört“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_2998",
+      "read_index": "1766",
+      "tag_source": "source_en",
+      "source_jp": "EXM「【高難度】理を破壊する力」を200回攻略",
+      "source_en": "Clear EM [[Hard] That Which Destroys Order] 200 times",
+      "text": "Schließe 200-mal die Extremmission\r\n„[Schwer] Die Macht,\r\ndie die Ordnung zerstört“ ab."
+    }
+  ]
+}

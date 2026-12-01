@@ -104,7 +104,7 @@
       "tag_source": "source_en",
       "source_jp": "エントリー可能時間が<VAL>分を切りました",
       "source_en": "You only have <VAL> minutes remaining to ready.",
-      "text": "Du hast noch <VAL> Minuten, um dich bereit zu melden."
+      "text": "Für die Anmeldung bleiben weniger als\r\n<VAL> Minuten."
     },
     {
       "key": "ana_entryb_alarm_reset",
@@ -120,7 +120,7 @@
       "tag_source": "source_en",
       "source_jp": "コンテンツエントリー中のため選べません",
       "source_en": "You cannot select content while already in an\r\nentryboard.",
-      "text": "Während einer laufenden Anmeldung kannst du\r\nkeine andere Mission auswählen."
+      "text": "Während einer laufenden Anmeldung ist\r\ndiese Option nicht verfügbar."
     },
     {
       "key": "ana_entryb_clan_member_disable",
@@ -200,7 +200,7 @@
       "tag_source": "source_en",
       "source_jp": "エントリーボードから抜けました",
       "source_en": "You have been removed from the entryboard.",
-      "text": "Deine Anmeldung am Anmeldebrett wurde entfernt."
+      "text": "Du hast das Anmeldebrett verlassen."
     },
     {
       "key": "ana_entryb_leave_tg",
@@ -208,7 +208,7 @@
       "tag_source": "source_en",
       "source_jp": "エントリーボードから<NAME TARGET>が離脱しました",
       "source_en": "<NAME TARGET> \r\nhas left the entryboard.",
-      "text": "<NAME TARGET>\r\nhat die Anmeldung am Anmeldebrett zurückgezogen."
+      "text": "<NAME TARGET>\r\nhat das Anmeldebrett verlassen."
     },
     {
       "key": "ana_entryb_only_disable",
@@ -224,7 +224,7 @@
       "tag_source": "source_en",
       "source_jp": "特定コンテンツ用パーティーのため選べません",
       "source_en": "You cannot select content while already in a\r\nparty.",
-      "text": "Du bist bereits in einer Gruppe\r\nund kannst diese Mission daher nicht auswählen."
+      "text": "In einer Gruppe für bestimmte Aktivitäten\r\nist diese Option nicht verfügbar."
     },
     {
       "key": "ana_entryb_ready_alert",
@@ -240,7 +240,7 @@
       "tag_source": "source_en",
       "source_jp": "エントリーメンバーがそろいました。一定時間内に準備完了してください",
       "source_en": "The entryboard has been filled. Please select\r\nready within a period of time.",
-      "text": "Alle Plätze am Anmeldebrett sind belegt.\r\nMelde dich rechtzeitig bereit."
+      "text": "Alle angemeldeten Mitglieder sind da.\r\nMelde dich rechtzeitig bereit."
     },
     {
       "key": "ana_entryb_ready_timeup",
@@ -328,7 +328,7 @@
       "tag_source": "source_en",
       "source_jp": "パーティーリーダーが決定するまで、使用できません",
       "source_en": "Cannot select until the party leader decides.",
-      "text": "Warte auf die Entscheidung der Gruppenleitung."
+      "text": "Bis zur Entscheidung der Gruppenleitung\r\nnicht verfügbar."
     },
     {
       "key": "ana_epitaph_009",
@@ -336,7 +336,7 @@
       "tag_source": "source_en",
       "source_jp": "リーダーが選択したダンジョンに突入しますか？",
       "source_en": "Enter the selected dungeon?",
-      "text": "Den gewählten Dungeon betreten?"
+      "text": "Den von der Gruppenleitung gewählten\r\nDungeon betreten?"
     },
     {
       "key": "ana_epitaph_010",
@@ -352,7 +352,7 @@
       "tag_source": "source_en",
       "source_jp": "パーティーメンバーが開拓済みのため\r\n一時的に《魂》を捧げずに開拓できます\r\n(その場合、開拓状況は保存されません)",
       "source_en": "A party member has already reclaimed so\r\nyou can temporarily reclaim without offering\r\nsouls.\r\n(If you do your reclamation status won't be\r\nsaved.)",
-      "text": "Ein Gruppenmitglied hat das Gebiet bereits zurückerobert.\r\nDu kannst es vorübergehend ohne\r\nSeelenopfer zurückerobern.\r\nDein Fortschritt wird dabei\r\nnicht gespeichert."
+      "text": "Ein Gruppenmitglied hat das Gebiet bereits erschlossen.\r\nDu kannst es vorübergehend ohne\r\nSeelenopfer erschließen.\r\nDein Fortschritt wird dabei nicht gespeichert."
     },
     {
       "key": "ana_epitaph_012",
@@ -360,7 +360,7 @@
       "tag_source": "source_en",
       "source_jp": "通常開拓",
       "source_en": "Normal Reclamation",
-      "text": "Reguläre Rückeroberung"
+      "text": "Regulär erschließen"
     },
     {
       "key": "ana_epitaph_013",
@@ -368,7 +368,7 @@
       "tag_source": "source_en",
       "source_jp": "一時開拓",
       "source_en": "Temporary Reclamation",
-      "text": "Vorübergehende Rückeroberung"
+      "text": "Vorübergehend erschließen"
     },
     {
       "key": "ana_epitaph_014",
@@ -432,7 +432,7 @@
       "tag_source": "source_en",
       "source_jp": "不思議な力が辺りに散らばった",
       "source_en": "Mysterious force is scattered nearby.",
-      "text": "In der Nähe ist eine rätselhafte Kraft zu spüren."
+      "text": "Eine rätselhafte Kraft hat sich\r\nin der Umgebung verteilt."
     },
     {
       "key": "ana_epitaph_024",
@@ -440,7 +440,7 @@
       "tag_source": "source_en",
       "source_jp": "開拓する場所を選んでください",
       "source_en": "Please select the location to explore.",
-      "text": "Wähle das Gebiet, das du erkunden möchtest."
+      "text": "Wähle das Gebiet, das du erschließen möchtest."
     },
     {
       "key": "ana_epitaph_025",
@@ -448,7 +448,7 @@
       "tag_source": "source_en",
       "source_jp": "開拓可能な場所がありません",
       "source_en": "There is nowhere to explore.",
-      "text": "Es sind keine Gebiete zur Erkundung verfügbar."
+      "text": "Es sind keine Gebiete zum Erschließen verfügbar."
     },
     {
       "key": "ana_epitaph_026",

@@ -1,0 +1,102 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n2601.gmd",
+  "arc_path": "\\npc\\n2601.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "何かご用かな？",
+      "source_en": "Hello, do you need anything?",
+      "text": "Kann ich dir helfen?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "戦技というものは奥が深い\r\n常に学ばせていただく身だよ",
+      "source_en": "The art of warfare is profound.\r\nI am always a student, constantly learning.",
+      "text": "Kampftechniken sind eine Kunst für sich. Man\r\nlernt immer dazu."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "宿泊だったら<VAL PRICE_INN>だよ\r\nハーブで編んだ特製の寝床を\r\n用意してあるけど、どうかな？",
+      "source_en": "If it's lodging, it'll be <VAL PRICE_INN>.\r\nI have prepared a specially woven bed made of\r\nherbs, how about it?",
+      "text": "Eine Nacht kostet <VAL PRICE_INN>. Ich habe ein\r\nbesonderes Bett aus geflochtenen Kräutern\r\nvorbereitet. Möchtest du bleiben?"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "ハーブの香りを楽しめる寝床を用意してある\r\n疲れていたら泊まっていくといいよ",
+      "source_en": "We have prepared a sleeping area where you can\r\nenjoy the scent of herbs.\r\nIf you're tired, feel free to stay overnight.",
+      "text": "Ich habe ein Bett für dich vorbereitet, das\r\nnach Kräutern duftet. Wenn du müde bist,\r\nbleib gern über Nacht."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "ふむ――この《弱化の治療》には\r\n<VAL PRICE_WEAK>かかりそうだ\r\nいいかな？",
+      "source_en": "Hmm... for this [Weakness Treatment], it seems\r\nlike it will cost <VAL PRICE_WEAK>. Is that alright?",
+      "text": "Hm … Die Behandlung deiner Schwäche kostet\r\nwohl <VAL PRICE_WEAK>. Ist dir das recht?"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "おや、弱化していないようだね\r\n元気で何よりだ",
+      "source_en": "Oh, it seems you haven't [Weakened,] huh?\r\nBeing healthy is the most\r\nimportant thing after all.",
+      "text": "Oh, du scheinst gar nicht geschwächt zu sein.\r\nGut, dass du bei Kräften bist."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "gmd_path": "ui\\00_message\\pawn\\clan\\ppm001.gmd",
+  "arc_path": "\\clankyoten.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、ポーン遠征隊をご所望ですか？\r\nクランショップから《ポーン遠征隊》を購入すると\r\nスポットを探索できるようになりますよ",
+      "source_en": "Dear Arisen, would you like to purchase\r\na Pawn Expedition? Purchase a Pawn Expedition\r\nfrom the Clan Shop, and you will be able\r\nto explore target spots!",
+      "text": "Erweckter, möchtet Ihr einen Trupp auf\r\nErkundung schicken? Schaltet dafür die\r\nVasallenexpeditionen im Clan-Shop frei."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "申し訳ありません、覚者さま――\r\nクラフト中のポーンは、ポーン遠征隊の探索に\r\n参加することができません",
+      "source_en": "Our apologies, Arisen...\r\nCrafting pawns are not allowed\r\nto participate in pawn expeditions!",
+      "text": "Verzeiht, Erweckter. Vasallen, die gerade in\r\nder Werkstatt arbeiten, können an keiner\r\nExpedition teilnehmen."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま！　本日はどちらへ探索に参りましょうか",
+      "source_en": "Master, where shall explore today?",
+      "text": "Erweckter! Wohin brechen wir heute auf?"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、申し訳ありません――\r\n本日はスポット探索に派遣済みのため、\r\n探索に参加することができません",
+      "source_en": "Apologies, Master.\r\nI have already been dispatched to explore\r\nthat location today, so I will not be able\r\nto participate in the exploration.",
+      "text": "Verzeiht, Erweckter. Ich war heute schon auf\r\nErkundung und kann nicht noch einmal\r\nmitkommen."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま！　それでは探索へ行って参ります",
+      "source_en": "Master! I will go now to explore.",
+      "text": "Erweckter! Dann breche ich zur Erkundung\r\nauf."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま――手持ちに<VAL>個の空きが無いため、\r\n遠征成果を渡すことができないようです",
+      "source_en": "Master, you don't have <VAL> free space on hand,\r\nso it seems I can't hand over my expedition results.",
+      "text": "Erweckter, Ihr braucht <VAL> freie Plätze in der\r\nTasche, damit ich Euch die Funde geben kann."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "《<VAL SPOT>》へ向かいました\r\nそして、<VAL EMNAME>\r\n<VAL>体等の討伐をいたしました\r\nこれでしばらくは、あの地域も静かになる事でしょう",
+      "source_en": "We went to <VAL SPOT>\r\nand took out the <VAL EMNAME>\r\n<VAL> have been taken care of.\r\nI'm sure the area will be quiet for a while now.",
+      "text": "In „<VAL SPOT>“\r\nhaben wir diese Gegner besiegt:\r\n<VAL EMNAME> ×<VAL>.\r\nDort dürfte nun eine Weile Ruhe einkehren."
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "《<VAL SPOT>》へ探索に向かい\r\n遭遇した危険な魔物――\r\n<VAL EMNAME><VAL>体等の\r\n討伐に成功いたしました、覚者さま",
+      "source_en": "We went to <VAL SPOT> to search for dangerous\r\nmonsters. We encountered <VAL EMNAME> and\r\nsucceeded in defeating <VAL> of them, Master.",
+      "text": "In „<VAL SPOT>“\r\nhaben wir gefährliche Gegner besiegt:\r\n<VAL EMNAME> ×<VAL>."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "《<VAL SPOT>》へ探索に向かい\r\nご命令通り<VAL EMNAME>\r\n<VAL>体等の討伐を完遂いたしました\r\nご期待に添う結果だと良いのですが――",
+      "source_en": "We went to <VAL SPOT> to search\r\nfor <VAL EMNAME>, and as you ordered,\r\nwe succeeded in subjugating <VAL>.\r\nI hope the results meet your expectations...",
+      "text": "In „<VAL SPOT>“\r\nhaben wir wie befohlen Gegner besiegt:\r\n<VAL EMNAME> ×<VAL>.\r\nIch hoffe, Ihr seid zufrieden."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま！\r\n《<VAL SPOT>》へ探索に行き\r\n発見した宝を持ち帰りました！",
+      "source_en": "Dear Arisen! I went to [<VAL SPOT>]\r\nto explore and brought back the treasure I found!",
+      "text": "Erweckter, ich war in\r\n„<VAL SPOT>“.\r\nIch habe den Schatz mitgebracht, den ich dort\r\ngefunden habe!"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま！　ご命令通り\r\n《<VAL SPOT>》の探索へ行き\r\nさらに宝を発見しましたので、持ち帰りました！",
+      "source_en": "Arisen, ser!\r\nAs you ordered, I went to [<VAL SPOT>] \r\nto search and found more treasures,\r\nwhich I brought back! Here!",
+      "text": "Wie befohlen war ich in\r\n„<VAL SPOT>“.\r\nUnd seht, ich habe einen Schatz gefunden\r\nund Euch mitgebracht!"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、《<VAL SPOT>》の\r\n探索で宝を発見しました\r\n危ない所でしたが、なんとか\r\n持ち帰る事に成功いたしました！",
+      "source_en": "Master Arisen, we found the treasure\r\nin our search at [<VAL SPOT>].\r\nIt was a close call, but we managed to bring it back!",
+      "text": "In „<VAL SPOT>“\r\nhaben wir einen Schatz gefunden.\r\nEs war gefährlich, Erweckter,\r\ndoch ich konnte ihn heil zurückbringen!"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、さらにご報告がございます――\r\nどうやら《<VAL SPOT>》に\r\n異変が起きているようです\r\nクランメンバーの皆さんで、探索を行いましょう！",
+      "source_en": "Dear Master, I have a further report—\r\nThere appears to be an anomaly in [<VAL SPOT>].\r\nLet's search for it with all the clan members!",
+      "text": "Erweckter, noch eine Meldung.\r\nIn „<VAL SPOT>“\r\nstimmt etwas nicht.\r\nSehen wir mit dem ganzen Clan nach!"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま！\r\n報酬の取り忘れには、ご注意くださいませ",
+      "source_en": "Dearest Arisen!\r\nPlease don't forget to collect your rewards!",
+      "text": "Erweckter! Denkt bitte daran, Eure Belohnung\r\nabzuholen."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "はい、覚者さま\r\nご用件がありましたら、何なりとお申し付けください",
+      "source_en": "Yes, Master.\r\nI am at your service.",
+      "text": "Ja, Erweckter. Wenn Ihr etwas braucht, gebt\r\nmir Bescheid."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、本日もお気をつけて行ってらっしゃいませ",
+      "source_en": "Take care of yourself today, Master.",
+      "text": "Gebt auch heute gut auf Euch acht, Erweckter."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "はい、覚者さま\r\nクラン拠点の留守番は、\r\n我々ポーンにお任せください！",
+      "source_en": "Yes, Arisen.\r\nLeave it to us pawns\r\nto look after the clan base!",
+      "text": "Gewiss, Erweckter. Wir Vasallen passen auf\r\nden Clan-Stützpunkt auf!"
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "なんて広い拠点なのでしょう！\r\n予想もしない手段やルートで入ることができる――\r\nそんな隠し部屋などがあるかもしれませんよ！",
+      "source_en": "What a spacious base!\r\nYou can enter by unexpected means and routes...\r\nThere may be such hidden rooms and more!",
+      "text": "Was für ein weitläufiger Stützpunkt! Wer weiß,\r\ndurch welche Spalten oder über welche Balken\r\nman in verborgene Räume gelangt."
+    }
+  ]
+}

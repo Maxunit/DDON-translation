@@ -1,0 +1,694 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\ability_name.gmd",
+  "arc_path": "\\ui\\gui_cmn.arc",
+  "entries": [
+    {
+      "key": "ABILITY_NAME_126",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "倒陣",
+      "source_en": "Break Formation",
+      "text": "Wuchtfalle"
+    },
+    {
+      "key": "ABILITY_NAME_181",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "初突",
+      "source_en": "First Strike",
+      "text": "Wuchtiger Auftakt"
+    },
+    {
+      "key": "ABILITY_NAME_205",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "舞活",
+      "source_en": "Lively Romp",
+      "text": "Erholsame Fuge"
+    },
+    {
+      "key": "ABILITY_NAME_180",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "斬刻",
+      "source_en": "Mangle",
+      "text": "Meisterlicher Hieb"
+    },
+    {
+      "key": "ABILITY_NAME_101",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "延縄",
+      "source_en": "Longline",
+      "text": "Langes Seil"
+    },
+    {
+      "key": "ABILITY_NAME_129",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "続詠",
+      "source_en": "Continued Chant",
+      "text": "Ungebrochener Zauber"
+    },
+    {
+      "key": "ABILITY_NAME_167",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "炎襲",
+      "source_en": "Fire Affinity",
+      "text": "Brandwirkung"
+    },
+    {
+      "key": "ABILITY_NAME_130",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "攻炎",
+      "source_en": "Fire Attack",
+      "text": "Feuerschaden"
+    },
+    {
+      "key": "ABILITY_NAME_168",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "氷襲",
+      "source_en": "Ice Affinity",
+      "text": "Frostwirkung"
+    },
+    {
+      "key": "ABILITY_NAME_203",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "延囮",
+      "source_en": "Prolonged Lure",
+      "text": "Langlebiger Köder"
+    },
+    {
+      "key": "ABILITY_NAME_235",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "薬効",
+      "source_en": "Efficacy",
+      "text": "Arzneikunde"
+    },
+    {
+      "key": "ABILITY_NAME_131",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "攻氷",
+      "source_en": "Ice Attack",
+      "text": "Eisschaden"
+    },
+    {
+      "key": "ABILITY_NAME_160",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "勢命",
+      "source_en": "Life Energizer",
+      "text": "Zähe Lebenskraft"
+    },
+    {
+      "key": "ABILITY_NAME_132",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "攻雷",
+      "source_en": "Lightning Attack",
+      "text": "Blitzschaden"
+    },
+    {
+      "key": "ABILITY_NAME_102",
+      "read_index": "87",
+      "tag_source": "source_en",
+      "source_jp": "縄倒",
+      "source_en": "Rope Reversal",
+      "text": "Seilwucht"
+    },
+    {
+      "key": "ABILITY_NAME_146",
+      "read_index": "88",
+      "tag_source": "source_en",
+      "source_jp": "魔狙",
+      "source_en": "Fiend Proficiency",
+      "text": "Dämonenjagd"
+    },
+    {
+      "key": "ABILITY_NAME_169",
+      "read_index": "89",
+      "tag_source": "source_en",
+      "source_jp": "雷襲",
+      "source_en": "Lightning Affinity",
+      "text": "Blitzwirkung"
+    },
+    {
+      "key": "ABILITY_NAME_178",
+      "read_index": "90",
+      "tag_source": "source_en",
+      "source_jp": "熟怨",
+      "source_en": "Malice",
+      "text": "Tiefer Groll"
+    },
+    {
+      "key": "ABILITY_NAME_204",
+      "read_index": "91",
+      "tag_source": "source_en",
+      "source_jp": "速錬",
+      "source_en": "Well-Practiced",
+      "text": "Schnelles Elixier"
+    },
+    {
+      "key": "ABILITY_NAME_413",
+      "read_index": "93",
+      "tag_source": "source_en",
+      "source_jp": "臨堅",
+      "source_en": "Critical",
+      "text": "Schutz beim Schub"
+    },
+    {
+      "key": "ABILITY_NAME_125",
+      "read_index": "99",
+      "tag_source": "source_en",
+      "source_jp": "巨狙",
+      "source_en": "Giant Proficiency",
+      "text": "Riesenjagd"
+    },
+    {
+      "key": "ABILITY_NAME_173",
+      "read_index": "101",
+      "tag_source": "source_en",
+      "source_jp": "霊狙",
+      "source_en": "Spirit Proficiency",
+      "text": "Geisterjagd"
+    },
+    {
+      "key": "ABILITY_NAME_120",
+      "read_index": "111",
+      "tag_source": "source_en",
+      "source_jp": "力跳",
+      "source_en": "Jump Proficiency",
+      "text": "Stabiler Sprung"
+    },
+    {
+      "key": "ABILITY_NAME_200",
+      "read_index": "114",
+      "tag_source": "source_en",
+      "source_jp": "獣狙",
+      "source_en": "Beast Proficiency",
+      "text": "Bestienjagd"
+    },
+    {
+      "key": "ABILITY_NAME_416",
+      "read_index": "117",
+      "tag_source": "source_en",
+      "source_jp": "触攻",
+      "source_en": "Attack Touch",
+      "text": "Stärkende Berührung"
+    },
+    {
+      "key": "ABILITY_NAME_165",
+      "read_index": "125",
+      "tag_source": "source_en",
+      "source_jp": "快癒",
+      "source_en": "Quick Healing",
+      "text": "Heilvermögen"
+    },
+    {
+      "key": "ABILITY_NAME_409",
+      "read_index": "129",
+      "tag_source": "source_en",
+      "source_jp": "避活",
+      "source_en": "Avoidance",
+      "text": "Erholsames Ausweichen"
+    },
+    {
+      "key": "ABILITY_NAME_117",
+      "read_index": "135",
+      "tag_source": "source_en",
+      "source_jp": "空撃",
+      "source_en": "Sky Hammer",
+      "text": "Lufthieb"
+    },
+    {
+      "key": "ABILITY_NAME_127",
+      "read_index": "136",
+      "tag_source": "source_en",
+      "source_jp": "精唱",
+      "source_en": "Spirit Chant",
+      "text": "Erholsames Wirken"
+    },
+    {
+      "key": "ABILITY_NAME_414",
+      "read_index": "141",
+      "tag_source": "source_en",
+      "source_jp": "避霊",
+      "source_en": "Evasive Spirit",
+      "text": "Geist durch Ausweichen"
+    },
+    {
+      "key": "ABILITY_NAME_104",
+      "read_index": "147",
+      "tag_source": "source_en",
+      "source_jp": "高跳",
+      "source_en": "High Jump",
+      "text": "Hoher Doppelsprung"
+    },
+    {
+      "key": "ABILITY_NAME_128",
+      "read_index": "148",
+      "tag_source": "source_en",
+      "source_jp": "麗詠",
+      "source_en": "Graceful Chant",
+      "text": "Sicheres Wirken"
+    },
+    {
+      "key": "ABILITY_NAME_410",
+      "read_index": "153",
+      "tag_source": "source_en",
+      "source_jp": "長癒",
+      "source_en": "Extended Healing",
+      "text": "Dauerheilung"
+    },
+    {
+      "key": "ABILITY_NAME_134",
+      "read_index": "160",
+      "tag_source": "source_en",
+      "source_jp": "攻闇",
+      "source_en": "Dark Attack",
+      "text": "Dunkelschaden"
+    },
+    {
+      "key": "ABILITY_NAME_156",
+      "read_index": "161",
+      "tag_source": "source_en",
+      "source_jp": "延療",
+      "source_en": "Heal Extension",
+      "text": "Anhaltende Heilung"
+    },
+    {
+      "key": "ABILITY_NAME_176",
+      "read_index": "162",
+      "tag_source": "source_en",
+      "source_jp": "超恨",
+      "source_en": "Aggression",
+      "text": "Rachsucht"
+    },
+    {
+      "key": "ABILITY_NAME_202",
+      "read_index": "163",
+      "tag_source": "source_en",
+      "source_jp": "侵錬",
+      "source_en": "Alchemical Invasion",
+      "text": "Wirksames Elixier"
+    },
+    {
+      "key": "ABILITY_NAME_170",
+      "read_index": "173",
+      "tag_source": "source_en",
+      "source_jp": "聖襲",
+      "source_en": "Holy Affinity",
+      "text": "Lichtzehrung"
+    },
+    {
+      "key": "ABILITY_NAME_182",
+      "read_index": "174",
+      "tag_source": "source_en",
+      "source_jp": "重当",
+      "source_en": "Weighted",
+      "text": "Betäubungsschlag"
+    },
+    {
+      "key": "ABILITY_NAME_171",
+      "read_index": "185",
+      "tag_source": "source_en",
+      "source_jp": "闇襲",
+      "source_en": "Dark Affinity",
+      "text": "Dunkelnebel"
+    },
+    {
+      "key": "ABILITY_NAME_183",
+      "read_index": "186",
+      "tag_source": "source_en",
+      "source_jp": "烈当",
+      "source_en": "Violence",
+      "text": "Betäubungswucht"
+    },
+    {
+      "key": "ABILITY_NAME_151",
+      "read_index": "197",
+      "tag_source": "source_en",
+      "source_jp": "一勢",
+      "source_en": "United Energy",
+      "text": "Gebündelte Magie"
+    },
+    {
+      "key": "ABILITY_NAME_187",
+      "read_index": "198",
+      "tag_source": "source_en",
+      "source_jp": "勇攻",
+      "source_en": "Brave Attack",
+      "text": "Mutiger Angriff"
+    },
+    {
+      "key": "ABILITY_NAME_103",
+      "read_index": "207",
+      "tag_source": "source_en",
+      "source_jp": "避旋",
+      "source_en": "Spin Avoid",
+      "text": "Flinke Drehung"
+    },
+    {
+      "key": "ABILITY_NAME_133",
+      "read_index": "208",
+      "tag_source": "source_en",
+      "source_jp": "攻聖",
+      "source_en": "Holy Attack",
+      "text": "Heiligschaden"
+    },
+    {
+      "key": "ABILITY_NAME_153",
+      "read_index": "209",
+      "tag_source": "source_en",
+      "source_jp": "迅矢",
+      "source_en": "Quick Arrow",
+      "text": "Schnelle Magiepfeile"
+    },
+    {
+      "key": "ABILITY_NAME_186",
+      "read_index": "210",
+      "tag_source": "source_en",
+      "source_jp": "重攻",
+      "source_en": "Heavy Attack",
+      "text": "Chancenangriff"
+    },
+    {
+      "key": "ABILITY_NAME_113",
+      "read_index": "219",
+      "tag_source": "source_en",
+      "source_jp": "跳避",
+      "source_en": "Flying Evasion",
+      "text": "Weiter Ausweichsprung"
+    },
+    {
+      "key": "ABILITY_NAME_136",
+      "read_index": "220",
+      "tag_source": "source_en",
+      "source_jp": "魔増",
+      "source_en": "Magick Boost",
+      "text": "Ungetrübte Magie"
+    },
+    {
+      "key": "ABILITY_NAME_220",
+      "read_index": "223",
+      "tag_source": "source_en",
+      "source_jp": "英気",
+      "source_en": "Heroic Spirit",
+      "text": "Ausdauerreserve"
+    },
+    {
+      "key": "ABILITY_NAME_110",
+      "read_index": "231",
+      "tag_source": "source_en",
+      "source_jp": "耐握",
+      "source_en": "Enduring Grip",
+      "text": "Geschützter Griff"
+    },
+    {
+      "key": "ABILITY_NAME_140",
+      "read_index": "232",
+      "tag_source": "source_en",
+      "source_jp": "魔抗",
+      "source_en": "Persistent Cast",
+      "text": "Standhaftes Wirken"
+    },
+    {
+      "key": "ABILITY_NAME_157",
+      "read_index": "233",
+      "tag_source": "source_en",
+      "source_jp": "自療",
+      "source_en": "Heal Thyself",
+      "text": "Selbstheilung"
+    },
+    {
+      "key": "ABILITY_NAME_201",
+      "read_index": "235",
+      "tag_source": "source_en",
+      "source_jp": "挑錬",
+      "source_en": "Challenger",
+      "text": "Verstärkte Alchemie"
+    },
+    {
+      "key": "ABILITY_NAME_213",
+      "read_index": "247",
+      "tag_source": "source_en",
+      "source_jp": "盛精",
+      "source_en": "Vigorous Vitality",
+      "text": "Zweiter Atem"
+    },
+    {
+      "key": "ABILITY_NAME_118",
+      "read_index": "255",
+      "tag_source": "source_en",
+      "source_jp": "烈墜",
+      "source_en": "Destructive Fall",
+      "text": "Wuchtiger Sturzangriff"
+    },
+    {
+      "key": "ABILITY_NAME_141",
+      "read_index": "256",
+      "tag_source": "source_en",
+      "source_jp": "魔精",
+      "source_en": "Magick Energy",
+      "text": "Zauberatem"
+    },
+    {
+      "key": "ABILITY_NAME_152",
+      "read_index": "257",
+      "tag_source": "source_en",
+      "source_jp": "拡助",
+      "source_en": "Lengthy Assistance",
+      "text": "Verlängertes Zielen"
+    },
+    {
+      "key": "ABILITY_NAME_190",
+      "read_index": "258",
+      "tag_source": "source_en",
+      "source_jp": "高堪",
+      "source_en": "Unyielding Posture",
+      "text": "Fester Stand"
+    },
+    {
+      "key": "ABILITY_NAME_407",
+      "read_index": "261",
+      "tag_source": "source_en",
+      "source_jp": "延臨",
+      "source_en": "Extension",
+      "text": "Anhaltender Schub"
+    },
+    {
+      "key": "ABILITY_NAME_107",
+      "read_index": "266",
+      "tag_source": "source_en",
+      "source_jp": "握烈",
+      "source_en": "Furious Grip",
+      "text": "Heftiger Griff"
+    },
+    {
+      "key": "ABILITY_NAME_135",
+      "read_index": "267",
+      "tag_source": "source_en",
+      "source_jp": "魔双",
+      "source_en": "Twin Magick",
+      "text": "Hohe Magiekraft"
+    },
+    {
+      "key": "ABILITY_NAME_162",
+      "read_index": "268",
+      "tag_source": "source_en",
+      "source_jp": "自回",
+      "source_en": "Self Feedback",
+      "text": "Lebensraub"
+    },
+    {
+      "key": "ABILITY_NAME_215",
+      "read_index": "270",
+      "tag_source": "source_en",
+      "source_jp": "快動",
+      "source_en": "Relaxedness",
+      "text": "Mühelose Technik"
+    },
+    {
+      "key": "ABILITY_NAME_108",
+      "read_index": "278",
+      "tag_source": "source_en",
+      "source_jp": "与震",
+      "source_en": "Quakemaker",
+      "text": "Kräftiges Rütteln"
+    },
+    {
+      "key": "ABILITY_NAME_139",
+      "read_index": "279",
+      "tag_source": "source_en",
+      "source_jp": "胆唱",
+      "source_en": "Courageous Cast",
+      "text": "Geschütztes Wirken"
+    },
+    {
+      "key": "ABILITY_NAME_194",
+      "read_index": "281",
+      "tag_source": "source_en",
+      "source_jp": "渾身",
+      "source_en": "Full Bodied",
+      "text": "Mit aller Kraft"
+    },
+    {
+      "key": "ABILITY_NAME_221",
+      "read_index": "282",
+      "tag_source": "source_en",
+      "source_jp": "快錬",
+      "source_en": "Polished Poise",
+      "text": "Erholsames Elixier"
+    },
+    {
+      "key": "ABILITY_NAME_421",
+      "read_index": "284",
+      "tag_source": "source_en",
+      "source_jp": "属附",
+      "source_en": "Attribution",
+      "text": "Wirksame Verzauberung"
+    },
+    {
+      "key": "ABILITY_NAME_225",
+      "read_index": "294",
+      "tag_source": "source_en",
+      "source_jp": "竜狙",
+      "source_en": "Dragonkin Proficiency",
+      "text": "Drachenjagd"
+    },
+    {
+      "key": "ABILITY_NAME_428",
+      "read_index": "296",
+      "tag_source": "source_en",
+      "source_jp": "侵狙",
+      "source_en": "Infected Proficiency",
+      "text": "Verderbtenjagd"
+    },
+    {
+      "key": "ABILITY_NAME_348",
+      "read_index": "327",
+      "tag_source": "source_en",
+      "source_jp": "乱斬 砕",
+      "source_en": "Scarlet Slashes(C)",
+      "text": "Klingenwirbel (C)"
+    },
+    {
+      "key": "ABILITY_NAME_396",
+      "read_index": "331",
+      "tag_source": "source_en",
+      "source_jp": "錬爆 倒",
+      "source_en": "Elixir(S)",
+      "text": "Elixier (W)"
+    },
+    {
+      "key": "ABILITY_NAME_432",
+      "read_index": "332",
+      "tag_source": "source_en",
+      "source_jp": "槍墜 倒",
+      "source_en": "Crushing Spear(S)",
+      "text": "Sturzstoß (W)"
+    },
+    {
+      "key": "ABILITY_NAME_382",
+      "read_index": "342",
+      "tag_source": "source_en",
+      "source_jp": "快閃",
+      "source_en": "Brandish",
+      "text": "Erholsames Timing"
+    },
+    {
+      "key": "ABILITY_NAME_394",
+      "read_index": "343",
+      "tag_source": "source_en",
+      "source_jp": "硬視",
+      "source_en": "Enduring Vision",
+      "text": "Schutz unter Beschuss"
+    },
+    {
+      "key": "ABILITY_NAME_349",
+      "read_index": "363",
+      "tag_source": "source_en",
+      "source_jp": "深攻",
+      "source_en": "Deep Aggression",
+      "text": "Hohe Chancenkraft"
+    },
+    {
+      "key": "ABILITY_NAME_361",
+      "read_index": "364",
+      "tag_source": "source_en",
+      "source_jp": "倒力",
+      "source_en": "Collapsing Strength",
+      "text": "Umwurfwucht"
+    },
+    {
+      "key": "ABILITY_NAME_397",
+      "read_index": "367",
+      "tag_source": "source_en",
+      "source_jp": "頑強",
+      "source_en": "Stubborn",
+      "text": "Standfestigkeit"
+    },
+    {
+      "key": "ABILITY_NAME_374",
+      "read_index": "377",
+      "tag_source": "source_en",
+      "source_jp": "闘矢 瞬",
+      "source_en": "Seeker Arrows(B)",
+      "text": "Angriffspfeil (T)"
+    },
+    {
+      "key": "ABILITY_NAME_375",
+      "read_index": "389",
+      "tag_source": "source_en",
+      "source_jp": "助矢 瞬",
+      "source_en": "Aid Arrow(B)",
+      "text": "Hilfspfeil (T)"
+    },
+    {
+      "key": "ABILITY_NAME_390",
+      "read_index": "402",
+      "tag_source": "source_en",
+      "source_jp": "魔斬 砕",
+      "source_en": "Savage Lash(C)",
+      "text": "Berserkerhieb (C)"
+    },
+    {
+      "key": "ABILITY_NAME_352",
+      "read_index": "411",
+      "tag_source": "source_en",
+      "source_jp": "剛攻",
+      "source_en": "Stiffness",
+      "text": "Große Stärke"
+    },
+    {
+      "key": "ABILITY_NAME_419",
+      "read_index": "416",
+      "tag_source": "source_en",
+      "source_jp": "強附",
+      "source_en": "Great Enchantment",
+      "text": "Starke Verzauberung"
+    },
+    {
+      "key": "ABILITY_NAME_379",
+      "read_index": "437",
+      "tag_source": "source_en",
+      "source_jp": "通眼",
+      "source_en": "Counter Eye",
+      "text": "Bleibende Enthüllung"
+    },
+    {
+      "key": "ABILITY_NAME_440",
+      "read_index": "440",
+      "tag_source": "source_en",
+      "source_jp": "霊蓄",
+      "source_en": "Spirit Hoard",
+      "text": "Geistaufbau"
+    }
+  ]
+}

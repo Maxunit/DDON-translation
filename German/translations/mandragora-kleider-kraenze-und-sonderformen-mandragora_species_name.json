@@ -1,0 +1,878 @@
+{
+  "gmd_path": "ui\\00_message\\mandragora\\mandragora_species_name.gmd",
+  "arc_path": "\\ui\\uGUIEncyclopedia.arc",
+  "entries": [
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_601",
+      "read_index": "212",
+      "tag_source": "source_en",
+      "source_jp": "【アイス】マンドラゴラ・幼生体",
+      "source_en": "(Ice) Mandragora - Larva",
+      "text": "(Eis) Mandragora – Jungform"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_602",
+      "read_index": "213",
+      "tag_source": "source_en",
+      "source_jp": "【アイス】マンドラゴラ・成体",
+      "source_en": "(Ice) Mandragora - Adult",
+      "text": "(Eis) Mandragora – Ausgewachsen"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_603",
+      "read_index": "214",
+      "tag_source": "source_en",
+      "source_jp": "【アイス】マンドラフラワー",
+      "source_en": "(Ice) Mandra Flower",
+      "text": "(Eis) Mandrablüte"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_604",
+      "read_index": "215",
+      "tag_source": "source_en",
+      "source_jp": "【アイス】マンドラフラワー・ブルー",
+      "source_en": "(Ice) Mandra Flower - Blue",
+      "text": "(Eis) Mandrablüte – Blau"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_605",
+      "read_index": "216",
+      "tag_source": "source_en",
+      "source_jp": "【アイス】マンドラブーケ・ブルー",
+      "source_en": "(Ice) Mandra Boquet - Blue",
+      "text": "(Eis) Mandrastrauß – Blau"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_606",
+      "read_index": "217",
+      "tag_source": "source_en",
+      "source_jp": "【アイス】マンドラツリー・枯れ木",
+      "source_en": "(Ice) Mandra Tree - Withered Tree",
+      "text": "(Eis) Mandrabaum – Kahl"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_607",
+      "read_index": "218",
+      "tag_source": "source_en",
+      "source_jp": "【アイス】マンドラツリー・三分咲き",
+      "source_en": "(Ice) Mandra Tree - One-third Bloom",
+      "text": "(Eis) Mandrabaum – Erste Blüten"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_608",
+      "read_index": "219",
+      "tag_source": "source_en",
+      "source_jp": "【アイス】マンドラツリー・満開",
+      "source_en": "(Ice) Mandra Tree - Full Bloom",
+      "text": "(Eis) Mandrabaum – Vollblüte"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_609",
+      "read_index": "220",
+      "tag_source": "source_en",
+      "source_jp": "【アイス】マッシュルーム・ブルー",
+      "source_en": "(Ice) Mushroom - Blue",
+      "text": "(Eis) Pilz – Blau"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_610",
+      "read_index": "221",
+      "tag_source": "source_en",
+      "source_jp": "【アイス】マッシュルームズ・ブルー",
+      "source_en": "(Ice) Mushrooms - Blue",
+      "text": "(Eis) Pilzbüschel – Blau"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_611",
+      "read_index": "222",
+      "tag_source": "source_en",
+      "source_jp": "【アイス】マンドレインジア",
+      "source_en": "(Ice) Mandrangea",
+      "text": "(Eis) Mandrahortensie"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_612",
+      "read_index": "223",
+      "tag_source": "source_en",
+      "source_jp": "【アイス】マンドラローズ",
+      "source_en": "(Ice) Mandra Rose",
+      "text": "(Eis) Mandrarose"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_613",
+      "read_index": "224",
+      "tag_source": "source_en",
+      "source_jp": "【アイス】マンドラフレシア",
+      "source_en": "(Ice) Mandra Freesia",
+      "text": "(Eis) Mandrarafflesie"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_621",
+      "read_index": "225",
+      "tag_source": "source_en",
+      "source_jp": "【ベリー】マンドラゴラ・幼生体",
+      "source_en": "(Berry) Mandragora - Larva",
+      "text": "(Beere) Mandragora – Jungform"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_622",
+      "read_index": "226",
+      "tag_source": "source_en",
+      "source_jp": "【ベリー】マンドラゴラ・成体",
+      "source_en": "(Berry) Mandragora - Adult",
+      "text": "(Beere) Mandragora – Ausgewachsen"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_623",
+      "read_index": "227",
+      "tag_source": "source_en",
+      "source_jp": "【ベリー】マンドラフラワー",
+      "source_en": "(Berry) Mandra Flower",
+      "text": "(Beere) Mandrablüte"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_624",
+      "read_index": "228",
+      "tag_source": "source_en",
+      "source_jp": "【ベリー】マンドラフラワー・レッド",
+      "source_en": "(Berry) Mandra Flower - Red",
+      "text": "(Beere) Mandrablüte – Rot"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_625",
+      "read_index": "229",
+      "tag_source": "source_en",
+      "source_jp": "【ベリー】マンドラブーケ・レッド",
+      "source_en": "(Berry) Mandra Boquet - Red",
+      "text": "(Beere) Mandrastrauß – Rot"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_626",
+      "read_index": "230",
+      "tag_source": "source_en",
+      "source_jp": "【ベリー】マンドラツリー・枯れ木",
+      "source_en": "(Berry) Mandra Tree - Withered Tree",
+      "text": "(Beere) Mandrabaum – Kahl"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_627",
+      "read_index": "231",
+      "tag_source": "source_en",
+      "source_jp": "【ベリー】マンドラツリー・三分咲き",
+      "source_en": "(Berry) Mandra Tree - One-third Bloom",
+      "text": "(Beere) Mandrabaum – Erste Blüten"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_628",
+      "read_index": "232",
+      "tag_source": "source_en",
+      "source_jp": "【ベリー】マンドラツリー・満開",
+      "source_en": "(Berry) Mandra Tree - Full Bloom",
+      "text": "(Beere) Mandrabaum – Vollblüte"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_629",
+      "read_index": "233",
+      "tag_source": "source_en",
+      "source_jp": "【ベリー】マッシュルーム・レッド",
+      "source_en": "(Berry) Mushroom - Red",
+      "text": "(Beere) Pilz – Rot"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_630",
+      "read_index": "234",
+      "tag_source": "source_en",
+      "source_jp": "【ベリー】マッシュルームズ・レッド",
+      "source_en": "(Berry) Mushrooms - Red",
+      "text": "(Beere) Pilzbüschel – Rot"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_631",
+      "read_index": "235",
+      "tag_source": "source_en",
+      "source_jp": "【ベリー】マンドレインジア",
+      "source_en": "(Berry) Mandrangea",
+      "text": "(Beere) Mandrahortensie"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_632",
+      "read_index": "236",
+      "tag_source": "source_en",
+      "source_jp": "【ベリー】マンドラローズ",
+      "source_en": "(Berry) Mandra Rose",
+      "text": "(Beere) Mandrarose"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_633",
+      "read_index": "237",
+      "tag_source": "source_en",
+      "source_jp": "【ベリー】マンドラフレシア",
+      "source_en": "(Berry) Mandra Freesia",
+      "text": "(Beere) Mandrarafflesie"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_641",
+      "read_index": "238",
+      "tag_source": "source_en",
+      "source_jp": "【ハニー】マンドラゴラ・幼生体",
+      "source_en": "(Honey) Mandragora - Larva",
+      "text": "(Honig) Mandragora – Jungform"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_642",
+      "read_index": "239",
+      "tag_source": "source_en",
+      "source_jp": "【ハニー】マンドラゴラ・成体",
+      "source_en": "(Honey) Mandragora - Adult",
+      "text": "(Honig) Mandragora – Ausgewachsen"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_643",
+      "read_index": "240",
+      "tag_source": "source_en",
+      "source_jp": "【ハニー】マンドラフラワー",
+      "source_en": "(Honey) Mandra Flower",
+      "text": "(Honig) Mandrablüte"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_644",
+      "read_index": "241",
+      "tag_source": "source_en",
+      "source_jp": "【ハニー】マンドラフラワー・イエロー",
+      "source_en": "(Honey) Mandra Flower - Yellow",
+      "text": "(Honig) Mandrablüte – Gelb"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_645",
+      "read_index": "242",
+      "tag_source": "source_en",
+      "source_jp": "【ハニー】マンドラブーケ・イエロー",
+      "source_en": "(Honey) Mandra Boquet - Yellow",
+      "text": "(Honig) Mandrastrauß – Gelb"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_646",
+      "read_index": "243",
+      "tag_source": "source_en",
+      "source_jp": "【ハニー】マンドラツリー・枯れ木",
+      "source_en": "(Honey) Mandra Tree - Withered Tree",
+      "text": "(Honig) Mandrabaum – Kahl"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_647",
+      "read_index": "244",
+      "tag_source": "source_en",
+      "source_jp": "【ハニー】マンドラツリー・三分咲き",
+      "source_en": "(Honey) Mandra Tree - One-third Bloom",
+      "text": "(Honig) Mandrabaum – Erste Blüten"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_648",
+      "read_index": "245",
+      "tag_source": "source_en",
+      "source_jp": "【ハニー】マンドラツリー・満開",
+      "source_en": "(Honey) Mandra Tree - Full Bloom",
+      "text": "(Honig) Mandrabaum – Vollblüte"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_649",
+      "read_index": "246",
+      "tag_source": "source_en",
+      "source_jp": "【ハニー】マッシュルーム・イエロー",
+      "source_en": "(Honey) Mushroom - Yellow",
+      "text": "(Honig) Pilz – Gelb"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_650",
+      "read_index": "247",
+      "tag_source": "source_en",
+      "source_jp": "【ハニー】マッシュルームズ・イエロー",
+      "source_en": "(Honey) Mushrooms - Yellow",
+      "text": "(Honig) Pilzbüschel – Gelb"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_651",
+      "read_index": "248",
+      "tag_source": "source_en",
+      "source_jp": "【ハニー】マンドレインジア",
+      "source_en": "(Honey) Mandrangea",
+      "text": "(Honig) Mandrahortensie"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_652",
+      "read_index": "249",
+      "tag_source": "source_en",
+      "source_jp": "【ハニー】マンドラローズ",
+      "source_en": "(Honey) Mandra Rose",
+      "text": "(Honig) Mandrarose"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_653",
+      "read_index": "250",
+      "tag_source": "source_en",
+      "source_jp": "【ハニー】マンドラフレシア",
+      "source_en": "(Honey) Mandra Freesia",
+      "text": "(Honig) Mandrarafflesie"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_661",
+      "read_index": "251",
+      "tag_source": "source_en",
+      "source_jp": "【ミント】マンドラゴラ・幼生体",
+      "source_en": "(Mint) Mandragora - Larva",
+      "text": "(Minze) Mandragora – Jungform"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_662",
+      "read_index": "252",
+      "tag_source": "source_en",
+      "source_jp": "【ミント】マンドラゴラ・成体",
+      "source_en": "(Mint) Mandragora - Adult",
+      "text": "(Minze) Mandragora – Ausgewachsen"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_663",
+      "read_index": "253",
+      "tag_source": "source_en",
+      "source_jp": "【ミント】マンドラゴラ・観葉体",
+      "source_en": "(Mint) Mandragora - Houseplant",
+      "text": "(Minze) Mandragora – Blattwuchs"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_664",
+      "read_index": "254",
+      "tag_source": "source_en",
+      "source_jp": "【ミント】マンドラココナッツ・若木",
+      "source_en": "(Mint) Mandra Coconut - Young Tree",
+      "text": "(Minze) Mandrakokos – Jungbaum"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_665",
+      "read_index": "255",
+      "tag_source": "source_en",
+      "source_jp": "【ミント】マンドラココナッツ・成木",
+      "source_en": "(Mint) Mandra Coconut - Mature Tree",
+      "text": "(Minze) Mandrakokos – Baum"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_666",
+      "read_index": "256",
+      "tag_source": "source_en",
+      "source_jp": "【ミント】マンドラココナッツ・果実",
+      "source_en": "(Mint) Mandra Coconut - Fruit",
+      "text": "(Minze) Mandrakokos – Frucht"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_701",
+      "read_index": "257",
+      "tag_source": "source_en",
+      "source_jp": "【ブルー】マンドラゴラ・成体",
+      "source_en": "(Blue) Mandragora - Adult",
+      "text": "(Blau) Mandragora – Ausgewachsen"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_702",
+      "read_index": "258",
+      "tag_source": "source_en",
+      "source_jp": "【レッド】マンドラゴラ・成体",
+      "source_en": "(Red) Mandragora - Adult",
+      "text": "(Rot) Mandragora – Ausgewachsen"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_703",
+      "read_index": "259",
+      "tag_source": "source_en",
+      "source_jp": "【イエロー】マンドラゴラ・成体",
+      "source_en": "(Yellow) Mandragora - Adult",
+      "text": "(Gelb) Mandragora – Ausgewachsen"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_704",
+      "read_index": "260",
+      "tag_source": "source_en",
+      "source_jp": "【ホワイト】マンドラゴラ・成体",
+      "source_en": "(White) Mandragora - Adult",
+      "text": "(Weiß) Mandragora – Ausgewachsen"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_705",
+      "read_index": "261",
+      "tag_source": "source_en",
+      "source_jp": "【ブラック】マンドラゴラ・成体",
+      "source_en": "(Black) Mandragora - Adult",
+      "text": "(Schwarz) Mandragora – Ausgewachsen"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_706",
+      "read_index": "262",
+      "tag_source": "source_en",
+      "source_jp": "【ブルー】マンドラフラワーブルーム",
+      "source_en": "(Blue) Mandra Flower Bloom",
+      "text": "(Blau) Mandrablüte mit Kranz"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_707",
+      "read_index": "263",
+      "tag_source": "source_en",
+      "source_jp": "【レッド】マンドラフラワーブルーム",
+      "source_en": "(Red) Mandra Flower Bloom",
+      "text": "(Rot) Mandrablüte mit Kranz"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_708",
+      "read_index": "264",
+      "tag_source": "source_en",
+      "source_jp": "【イエロー】マンドラフラワーブルーム",
+      "source_en": "(Yellow) Mandra Flower Bloom",
+      "text": "(Gelb) Mandrablüte mit Kranz"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_709",
+      "read_index": "265",
+      "tag_source": "source_en",
+      "source_jp": "【ホワイト】マンドラフラワーブルーム",
+      "source_en": "(White) Mandra Flower Bloom",
+      "text": "(Weiß) Mandrablüte mit Kranz"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_710",
+      "read_index": "266",
+      "tag_source": "source_en",
+      "source_jp": "【ブラック】マンドラフラワーブルーム",
+      "source_en": "(Black) Mandra Flower Bloom",
+      "text": "(Schwarz) Mandrablüte mit Kranz"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_711",
+      "read_index": "267",
+      "tag_source": "source_en",
+      "source_jp": "【ブルー】マンドラブロッサム",
+      "source_en": "(Blue) Mandra Blossom",
+      "text": "(Blau) Mandrastrauß mit Kranz"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_712",
+      "read_index": "268",
+      "tag_source": "source_en",
+      "source_jp": "【レッド】マンドラブロッサム",
+      "source_en": "(Red) Mandra Blossom",
+      "text": "(Rot) Mandrastrauß mit Kranz"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_713",
+      "read_index": "269",
+      "tag_source": "source_en",
+      "source_jp": "【イエロー】マンドラブロッサム",
+      "source_en": "(Yellow) Mandra Blossom",
+      "text": "(Gelb) Mandrastrauß mit Kranz"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_714",
+      "read_index": "270",
+      "tag_source": "source_en",
+      "source_jp": "【ホワイト】マンドラブロッサム",
+      "source_en": "(White) Mandra Blossom",
+      "text": "(Weiß) Mandrastrauß mit Kranz"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_715",
+      "read_index": "271",
+      "tag_source": "source_en",
+      "source_jp": "【ブラック】マンドラブロッサム",
+      "source_en": "(Black) Mandra Blossom",
+      "text": "(Schwarz) Mandrastrauß mit Kranz"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_716",
+      "read_index": "272",
+      "tag_source": "source_en",
+      "source_jp": "【ブルー】マンドラローズ",
+      "source_en": "(Blue) Mandra Rose",
+      "text": "(Blau) Mandrarose"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_717",
+      "read_index": "273",
+      "tag_source": "source_en",
+      "source_jp": "【レッド】マンドラローズ",
+      "source_en": "(Red) Mandra Rose",
+      "text": "(Rot) Mandrarose"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_718",
+      "read_index": "274",
+      "tag_source": "source_en",
+      "source_jp": "【イエロー】マンドラローズ",
+      "source_en": "(Yellow) Mandra Rose",
+      "text": "(Gelb) Mandrarose"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_719",
+      "read_index": "275",
+      "tag_source": "source_en",
+      "source_jp": "【ホワイト】マンドラローズ",
+      "source_en": "(White) Mandra Rose",
+      "text": "(Weiß) Mandrarose"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_720",
+      "read_index": "276",
+      "tag_source": "source_en",
+      "source_jp": "【ブラック】マンドラローズ",
+      "source_en": "(Black) Mandra Rose",
+      "text": "(Schwarz) Mandrarose"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_751",
+      "read_index": "277",
+      "tag_source": "source_en",
+      "source_jp": "【青】マンドラローズ",
+      "source_en": "(Blue) Mandra Rose",
+      "text": "(Blaues Tuch) Mandrarose"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_752",
+      "read_index": "278",
+      "tag_source": "source_en",
+      "source_jp": "【青】マンドラフレシア",
+      "source_en": "(Blue) Mandra Freesia",
+      "text": "(Blaues Tuch) Mandrarafflesie"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_755",
+      "read_index": "279",
+      "tag_source": "source_en",
+      "source_jp": "【赤】マンドラローズ",
+      "source_en": "(Red) Mandra Rose",
+      "text": "(Rotes Tuch) Mandrarose"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_756",
+      "read_index": "280",
+      "tag_source": "source_en",
+      "source_jp": "【赤】マンドラフレシア",
+      "source_en": "(Red) Mandra Freesia",
+      "text": "(Rotes Tuch) Mandrarafflesie"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_761",
+      "read_index": "281",
+      "tag_source": "source_en",
+      "source_jp": "【黄】マンドラローズ",
+      "source_en": "(Yellow) Mandra Rose",
+      "text": "(Gelbes Tuch) Mandrarose"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_762",
+      "read_index": "282",
+      "tag_source": "source_en",
+      "source_jp": "【黄】マンドラフレシア",
+      "source_en": "(Yellow) Mandra Freesia",
+      "text": "(Gelbes Tuch) Mandrarafflesie"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_765",
+      "read_index": "283",
+      "tag_source": "source_en",
+      "source_jp": "【白】マンドラローズ",
+      "source_en": "(White) Mandra Rose",
+      "text": "(Weißes Tuch) Mandrarose"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_766",
+      "read_index": "284",
+      "tag_source": "source_en",
+      "source_jp": "【白】マンドラフレシア",
+      "source_en": "(White) Mandra Freesia",
+      "text": "(Weißes Tuch) Mandrarafflesie"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_771",
+      "read_index": "285",
+      "tag_source": "source_en",
+      "source_jp": "【黒】マンドラローズ",
+      "source_en": "(Black) Mandra Rose",
+      "text": "(Schwarzes Tuch) Mandrarose"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_772",
+      "read_index": "286",
+      "tag_source": "source_en",
+      "source_jp": "【黒】マンドラフレシア",
+      "source_en": "(Black) Mandra Freesia",
+      "text": "(Schwarzes Tuch) Mandrarafflesie"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_801",
+      "read_index": "287",
+      "tag_source": "source_en",
+      "source_jp": "【青銅】マンドラプスフラワーブルー",
+      "source_en": "(Bronze) Mandrups Flower Blue",
+      "text": "(Bronze) Mandrapus-Blüte – Blau"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_802",
+      "read_index": "288",
+      "tag_source": "source_en",
+      "source_jp": "【赤銅】マンドラプスフラワーレッド",
+      "source_en": "(Gold Copper) Mandrups Flower Red",
+      "text": "(Rotkupfer) Mandrapus-Blüte – Rot"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_803",
+      "read_index": "289",
+      "tag_source": "source_en",
+      "source_jp": "【真鍮】マンドラプスフラワーイエロー",
+      "source_en": "(Brass) Mandrups Flower Yellow",
+      "text": "(Messing) Mandrapus-Blüte – Gelb"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_804",
+      "read_index": "290",
+      "tag_source": "source_en",
+      "source_jp": "【白銀】マンドラプスフラワーホワイト",
+      "source_en": "(White Silver) Mandrups Flower White",
+      "text": "(Weißsilber) Mandrapus-Blüte – Weiß"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_805",
+      "read_index": "291",
+      "tag_source": "source_en",
+      "source_jp": "【黒曜】マンドラプスフラワーブラック",
+      "source_en": "(Obsidian) Mandrups Flower Black",
+      "text": "(Obsidian) Mandrapus-Blüte – Schwarz"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_806",
+      "read_index": "292",
+      "tag_source": "source_en",
+      "source_jp": "【青銅】マンドラプスブーケ",
+      "source_en": "(Bronze) Mandrups Boquet",
+      "text": "(Bronze) Mandrapus-Strauß"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_807",
+      "read_index": "293",
+      "tag_source": "source_en",
+      "source_jp": "【赤銅】マンドラプスブーケ",
+      "source_en": "(Gold Copper) Mandrups Boquet",
+      "text": "(Rotkupfer) Mandrapus-Strauß"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_808",
+      "read_index": "294",
+      "tag_source": "source_en",
+      "source_jp": "【真鍮】マンドラプスブーケ",
+      "source_en": "(Brass) Mandrups Boquet",
+      "text": "(Messing) Mandrapus-Strauß"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_809",
+      "read_index": "295",
+      "tag_source": "source_en",
+      "source_jp": "【白銀】マンドラプスブーケ",
+      "source_en": "(White Silver) Mandrups Boquet",
+      "text": "(Weißsilber) Mandrapus-Strauß"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_810",
+      "read_index": "296",
+      "tag_source": "source_en",
+      "source_jp": "【黒曜】マンドラプスブーケ",
+      "source_en": "(Obsidian) Mandrups Boquet",
+      "text": "(Obsidian) Mandrapus-Strauß"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_851",
+      "read_index": "297",
+      "tag_source": "source_en",
+      "source_jp": "【青土】マンドラフラワー・ブルー",
+      "source_en": "(Blue Soil) Mandra Flower - Blue",
+      "text": "(Blauer Ton) Mandrablüte – Blau"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_852",
+      "read_index": "298",
+      "tag_source": "source_en",
+      "source_jp": "【赤土】マンドラフラワー・レッド",
+      "source_en": "(Red Soil) Mandra Flower - Red",
+      "text": "(Roter Ton) Mandrablüte – Rot"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_853",
+      "read_index": "299",
+      "tag_source": "source_en",
+      "source_jp": "【黄土】マンドラフラワー・イエロー",
+      "source_en": "(Yellow Soil) Mandra Flower - Yellow",
+      "text": "(Gelber Ton) Mandrablüte – Gelb"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_854",
+      "read_index": "300",
+      "tag_source": "source_en",
+      "source_jp": "【白土】マンドラフラワー・ホワイト",
+      "source_en": "(White Soil) Mandra Flower - White",
+      "text": "(Weißer Ton) Mandrablüte – Weiß"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_855",
+      "read_index": "301",
+      "tag_source": "source_en",
+      "source_jp": "【黒土】マンドラフラワー・ブラック",
+      "source_en": "(Black Soil) Mandra Flower - Black",
+      "text": "(Schwarzer Ton) Mandrablüte – Schwarz"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_856",
+      "read_index": "302",
+      "tag_source": "source_en",
+      "source_jp": "【青土】マンドラブーケ・ブルー",
+      "source_en": "(Blue Soil) Mandra Boquet - Blue",
+      "text": "(Blauer Ton) Mandrastrauß – Blau"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_857",
+      "read_index": "303",
+      "tag_source": "source_en",
+      "source_jp": "【赤土】マンドラブーケ・レッド",
+      "source_en": "(Red Soil) Mandra Boquet - Red",
+      "text": "(Roter Ton) Mandrastrauß – Rot"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_858",
+      "read_index": "304",
+      "tag_source": "source_en",
+      "source_jp": "【黄土】マンドラブーケ・イエロー",
+      "source_en": "(Yellow Soil) Mandra Boquet - Yellow",
+      "text": "(Gelber Ton) Mandrastrauß – Gelb"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_859",
+      "read_index": "305",
+      "tag_source": "source_en",
+      "source_jp": "【白土】マンドラブーケ・ホワイト",
+      "source_en": "(White Soil) Mandra Boquet - White",
+      "text": "(Weißer Ton) Mandrastrauß – Weiß"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_860",
+      "read_index": "306",
+      "tag_source": "source_en",
+      "source_jp": "【黒土】マンドラブーケ・ブラック",
+      "source_en": "(Black Soil) Mandra Boquet - Black",
+      "text": "(Schwarzer Ton) Mandrastrauß – Schwarz"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_861",
+      "read_index": "307",
+      "tag_source": "source_en",
+      "source_jp": "【青土】マンドラローズ・ブルー",
+      "source_en": "(Blue Soil) Mandra Rose - Blue",
+      "text": "(Blauer Ton) Mandrarose – Blau"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_862",
+      "read_index": "308",
+      "tag_source": "source_en",
+      "source_jp": "【赤土】マンドラローズ・レッド",
+      "source_en": "(Red Soil) Mandra Rose - Red",
+      "text": "(Roter Ton) Mandrarose – Rot"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_863",
+      "read_index": "309",
+      "tag_source": "source_en",
+      "source_jp": "【黄土】マンドラローズ・イエロー",
+      "source_en": "(Yellow Soil) Mandra Rose - Yellow",
+      "text": "(Gelber Ton) Mandrarose – Gelb"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_864",
+      "read_index": "310",
+      "tag_source": "source_en",
+      "source_jp": "【白土】マンドラローズ・ホワイト",
+      "source_en": "(White Soil) Mandra Rose - White",
+      "text": "(Weißer Ton) Mandrarose – Weiß"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_865",
+      "read_index": "311",
+      "tag_source": "source_en",
+      "source_jp": "【黒土】マンドラローズ・ブラック",
+      "source_en": "(Black Soil) Mandra Rose - Black",
+      "text": "(Schwarzer Ton) Mandrarose – Schwarz"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_990",
+      "read_index": "312",
+      "tag_source": "source_en",
+      "source_jp": "マンドラパンプキン",
+      "source_en": "Mandra Pumpkin",
+      "text": "Mandrakürbis"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_991",
+      "read_index": "313",
+      "tag_source": "source_en",
+      "source_jp": "マンドラバンパイア",
+      "source_en": "Mandra Vampire",
+      "text": "Mandravampir"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_992",
+      "read_index": "314",
+      "tag_source": "source_en",
+      "source_jp": "マンドラトナカイ",
+      "source_en": "Mandra Reindeer",
+      "text": "Mandrarentier"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_993",
+      "read_index": "315",
+      "tag_source": "source_en",
+      "source_jp": "マンドラサンタクロース",
+      "source_en": "Mandra Santa Claus",
+      "text": "Mandra-Weihnachtsmann"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_994",
+      "read_index": "316",
+      "tag_source": "source_en",
+      "source_jp": "おばけマンドラゴラ",
+      "source_en": "Ghost Mandragora",
+      "text": "Gespenster-Mandragora"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_995",
+      "read_index": "317",
+      "tag_source": "source_en",
+      "source_jp": "ルミナスマンドラ･ランプ",
+      "source_en": "Luminous Mandra Lamp",
+      "text": "Leuchtmandra-Lampe"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_996",
+      "read_index": "318",
+      "tag_source": "source_en",
+      "source_jp": "おうさまマンドラゴラ",
+      "source_en": "King Mandragora",
+      "text": "Mandragora-König"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_997",
+      "read_index": "319",
+      "tag_source": "source_en",
+      "source_jp": "サマーマンドラゴラ",
+      "source_en": "Summer Mandragora",
+      "text": "Sommer-Mandragora"
+    },
+    {
+      "key": "MANDRAGORA_SPECIES_NAME_998",
+      "read_index": "320",
+      "tag_source": "source_en",
+      "source_jp": "おまつりマンドラゴラ",
+      "source_en": "Festival Mandragora",
+      "text": "Fest-Mandragora"
+    }
+  ]
+}

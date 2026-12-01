@@ -1,0 +1,182 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\custom_skill_info_02.gmd",
+  "arc_path": "\\skill\\custom_skill_data_02.arc",
+  "entries": [
+    {
+      "key": "CUSTOM_SKILL_INFO_02_20",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "敵を追従する猛ダッシュの斬りつけ攻撃を放つ\r\n初撃が当たると連続で斬り返しを放つ\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で移動距離が延長／\r\n斬り返し回数増加（１→３）</COL>",
+      "source_en": "Dashes past the target with blades extended, delivering\r\nslashes that can be followed with further attacks on contact.\r\n<COL ffdc78>LV ↑: Increases damage.\r\nLV.6: Increases moving distance.\r\nIncreases number of further attacks (1→3).</COL>",
+      "text": "Stürme mit gezückten Klingen dem Ziel nach.\r\nTrifft der erste Hieb, folgen weitere Schnitte.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Längerer Ansturm.\r\nMehr Folgehiebe (1 auf 3).</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_21",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "一歩踏み込み、敵を上空へ斬り上げる\r\nボタンの追加入力で追撃する\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で攻撃ヒット数増加</COL>",
+      "source_en": "Steps in with a blade strike that sends\r\nthe target aloft. Additional button presses\r\nthrow and detonate a store of powder.\r\n<COL ffdc78>LV ↑: Increases damage.\r\nLV.6: Increases number of hits.</COL>",
+      "text": "Tritt vor und schleudere den Gegner\r\nmit einem Hieb in die Luft.\r\nDrücke erneut für einen Folgeangriff.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Mehr Treffer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_24",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "瞬時に身を引き、すぐさま前方に蹴りを放つ\r\n敵の攻撃を回避しつつ繰り出せば威力が上昇する\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６でモーション変化／攻撃ヒット数増加</COL>",
+      "source_en": "Pulls back momentarily afore unleashing a\r\nfrontal kick. Using it as an evasive\r\nmaneuver increases its power.\r\n<COL ffdc78>LV ↑: Increases damage.\r\nLV.6: Motion changes. Increases number of hits.</COL>",
+      "text": "Weiche blitzschnell zurück und tritt nach vorn.\r\nDer Tritt wird stärker, wenn du dabei\r\neinem gegnerischen Angriff ausweichst.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Neue Bewegung und mehr Treffer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_22",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "シーカーロープを投げて敵を捉え、\r\n手前に引き寄せる\r\n<COL ffdc78>LV UP毎に引き寄せる力の上昇\r\nLV.６で攻撃範囲拡張/捕捉敵数増加（１→３）</COL>",
+      "source_en": "Casts out your seeker rope to snare lightweight foes,\r\npulling them to the ground to incapacitate them.\r\n<COL ffdc78>LV ↑: Increases the force of the pull.\r\nLV.6: Increase range of the effect.\r\nIncreases total enemies affected (1→3).</COL>",
+      "text": "Fange Gegner mit dem Kundschafterseil ein\r\nund zieh sie zu dir heran.\r\n<COL ffdc78>Je Stufe stärkerer Zug.\r\nStufe 6: Größerer Wirkungsbereich.\r\nErfasst mehr Gegner (1 auf 3).</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_29",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "空中からシーカーロープを放って地面にひっかけ、\r\n地上へ急降下攻撃を繰り出す。空中でも発動可能\r\n高所から行うことで威力が上昇し気絶させやすくなる\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で周囲の敵をのけぞらせることが可能</COL>",
+      "source_en": "Hook the ground with your seeker rope, performing\r\na dive attack towards the ground. A high altitude\r\nwill increase the power. Can be activated in the air.\r\n<COL ffdc78>LV ↑: Increases damage.\r\nLV.6: Inflicts stagger on surrounding enemies.</COL>",
+      "text": "Hake das Seil im Boden ein und stürze dich\r\nzum Angriff hinab. Auch in der Luft einsetzbar.\r\nAus größerer Höhe steigt der Schaden,\r\nund Gegner werden leichter betäubt.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Lässt Gegner im Umkreis taumeln.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_23",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "前方に飛び蹴りを繰り出し、敵を踏み台にして\r\n上空へ跳び上がる\r\n空中でも発動可能\r\n<COL ffdc78>LV UP毎にジャンプ力上昇\r\nLV.６で敵のガード状態を崩すことが可能</COL>",
+      "source_en": "Leaps forward in a flying kick, then uses the\r\ntarget as a foothold to jump still higher.\r\nCan be activated in the air.\r\n<COL ffdc78>LV ↑: Increases force of the jump.\r\nLV.6: Breaks enemy guard.</COL>",
+      "text": "Spring mit einem Tritt vorwärts und stoße\r\ndich am Gegner weiter nach oben ab.\r\nAuch in der Luft einsetzbar.\r\n<COL ffdc78>Je Stufe höhere Sprünge.\r\nStufe 6: Durchbricht die Deckung.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_25",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "自身を通常の構え姿勢に戻し、様々な動作の\r\nスキを消すことができる（連続では行えない）\r\n空中でも発動可能\r\n<COL ffdc78>LV UP毎に再発禁止時間が短縮\r\nLV.６で拘束中を除きいつでも発動可能</COL>",
+      "source_en": "Returns the user to a neutral stance, eliminating\r\nopenings caused by other actions. Cannot be performed\r\ncontinously. Can be activated in the air.\r\n<COL ffdc78>LV ↑: Reduces the restriction time between uses.\r\nLV.6: Can be used anytime, except when restrained.</COL>",
+      "text": "Nimm sofort wieder die Grundstellung ein.\r\nBricht die Erholungsphase vieler Aktionen ab.\r\nAuch in der Luft einsetzbar. Nicht in Folge.\r\n<COL ffdc78>Je Stufe kürzere Wartezeit.\r\nStufe 6: Jederzeit einsetzbar, solange du\r\ndich frei bewegen kannst.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_26",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "地面に火薬を設置し、\r\n遠方から導火線に着火して爆発させる\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇／仕込み時間短縮\r\nLV.６で攻撃ヒット数増加／爆風に風圧追加</COL>",
+      "source_en": "Places an explosive on the ground to\r\nbe detonated from afar.\r\n<COL ffdc78>LV ↑: Increases damage. Decreases charge time.\r\nLV.6: Increases number of hits.\r\nAdds wind pressure to the blast.</COL>",
+      "text": "Lege Schießpulver auf den Boden und\r\nzünde die Lunte aus der Entfernung.\r\n<COL ffdc78>Je Stufe mehr Schaden und kürzere Legezeit.\r\nStufe 6: Mehr Treffer. Die Explosion\r\nerzeugt zusätzlich Winddruck.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_30",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "ダガーを高速回転させ、敵を巻き込み斬りつける\r\n<PADM>左スティック<KEYM>移動キー</KEYM>で任意方向に移動できる\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で移動距離が延長／攻撃ヒット数増加</COL>",
+      "source_en": "Rotate your daggers at high speed, slashing nearby\r\nenemies. Use the <PADM>left stick<KEYM>move key</KEYM> to move while rotating.\r\n<COL ffdc78>LV ↑: Increases damage.\r\nLV.6: Increases movement distance.\r\nIncreases number of hits.</COL>",
+      "text": "Wirble mit den Dolchen und triff Gegner\r\nim Umkreis. Steuere dabei mit\r\n<PADM>dem linken Stick<KEYM>den Bewegungstasten</KEYM>.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Größere Reichweite und mehr Treffer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_31",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "シーカーロープを放って敵を捕らえ、反動を利用して\r\n気絶を誘うスライディング攻撃を繰り出す\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で移動距離が延長</COL>",
+      "source_en": "Grapple the enemy with your seeker rope, staggering\r\nthem and sliding through with a sharp attack.\r\n<COL ffdc78>LV ↑: Increases damage.\r\nLV.6: Increases movement distance.</COL>",
+      "text": "Fange den Gegner mit dem Kundschafterseil.\r\nNutze den Zug für einen Rutschangriff,\r\nder Gegner betäuben kann.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Du rutschst weiter.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_27",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "自身の体に炎をまとい触れた敵にダメージを与える\r\nさらに武器の攻撃属性を炎にする\r\nただし、発動中は自身の体力が徐々に減少する\r\n<COL ffdc78>LV UP毎に炎属性威力の上昇／体力減少速度軽減\r\nLV.６で最大持続時間が延長</COL>",
+      "source_en": "Sets your body ablaze, inflicting damage to enemies\r\nyou touch and adds Fire attribute to your attacks.\r\nHowever, your health will gradually drain during use.\r\n<COL ffdc78>LV ↑: Increases damage. Decreases health drain.\r\nLV.6: Increases duration of the effect.</COL>",
+      "text": "Hülle dich in Flammen. Berührte Gegner\r\nnehmen Schaden. Deine Waffe nimmt\r\ndas Feuerelement an. Du verlierst dabei LP.\r\n<COL ffdc78>Je Stufe mehr Feuerschaden und langsamerer\r\nLP-Verlust.\r\nStufe 6: Längere maximale Wirkungsdauer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_28",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "敵の攻撃を受け流し、瞬時に背後に回り込んで\r\n致命の一撃を与える\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で攻撃ヒット数増加／受付時間延長／\r\n攻撃アクション中であればいつでも発動可能</COL>",
+      "source_en": "If used to correctly parry an enemy's attack,\r\ninstantly climb behind them, and deliver a lethal blow in response.\r\n<COL ffdc78>LV ↑: Increases number of hits in the counter.\r\nLV.6: Extends counter window duration and can be activated anytime\r\nduring attacks.</COL>",
+      "text": "Wehre einen Angriff ab, spring blitzschnell\r\nhinter den Gegner und versetze ihm\r\neinen tödlichen Hieb.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Mehr Treffer und längeres Zeitfenster.\r\nWährend eigener Angriffe jederzeit einsetzbar.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_129",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "自身の周囲に火薬を撒き、\r\nダガーで弾いて爆発を起こす\r\n空中でも発動可能\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で攻撃ヒット数増加</COL>",
+      "source_en": "Sprinkle gunpowder all around and strike the daggers together,\r\ncausing an explosion.\r\nCan be activated even while in the air.\r\n<COL ffdc78>LV ↑: Increases damage of the skill.\r\nLV.6: Increases the number of hits.</COL>",
+      "text": "Verstreue Schießpulver um dich herum und\r\nbringe es mit den Dolchen zur Explosion.\r\nAuch in der Luft einsetzbar.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Mehr Treffer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_130",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "シーカーロープを放って敵を捕らえ、反動を利用して\r\n激しく斬りこみながら距離を詰める\r\nボタン追加入力で追撃を繰り出す。空中でも発動可能\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で攻撃ヒット数増加</COL>",
+      "source_en": "Launch the Seeker Rope to snare your foe, then close\r\nthe gap with a fierce slash, using recoil to strike.\r\nPress buttons to unleash follow-ups in succession.\r\nCan also be triggered while mid-air in battle.\r\n\r\n<COL ffdc78>Power rises with each LV ↑. Extra hits added at LV.6</COL>",
+      "text": "Fange den Gegner mit dem Seil und zieh dich\r\nmit einem heftigen Hieb zu ihm heran.\r\nDrücke erneut für einen Folgeangriff.\r\nAuch in der Luft einsetzbar.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Mehr Treffer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_160",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nダメージ量が増加\r\n気絶攻力が増加",
+      "source_en": "EX Additional Effects:\r\nIncrease damage. \r\nIncrease Stun Power.",
+      "text": "Zusätzliche EX-Effekte\r\nSchaden und Betäubungskraft steigen."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_161",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n空中で使用可能になる\r\nチャンス攻力が増加\r\n疲労攻力が増加",
+      "source_en": "EX Additional Effects:\r\nPossible to activate in the air. \r\nIncrease Chance Attack.\r\nIncrease exhaust power.",
+      "text": "Zusätzliche EX-Effekte\r\nAuch in der Luft einsetzbar.\r\nChancenkraft und Erschöpfungskraft steigen."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_158",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nダメージ量が増加\r\n<COL ff7878>獣／有翼／侵食系の敵に与えるダメージ量が増加</COL>",
+      "source_en": "EX Additional Effects:\r\nIncrease damage.\r\n<COL ff7878>Further increase damage to Beast/Winged/Infected enemies.</COL>",
+      "text": "Zusätzliche EX-Effekte\r\nDer Schaden steigt.\r\n<COL ff7878>Mehr Schaden gegen Bestien, geflügelte\r\nund befallene Gegner.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_159",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n空中使用回数が増加（１→２）\r\n吹き飛ばし力がやや増加",
+      "source_en": "EX Additional Effects:\r\nIncrease the number of possible executions in air (1→2).",
+      "text": "Zusätzliche EX-Effekte\r\nIn der Luft zweimal statt einmal einsetzbar.\r\nDie Wucht steigt leicht."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_213",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n空中発動時１度だけモーションが変化しダメージが追加\r\n攻撃スキルを敵に接触させる／着地／しがみつきにより\r\nカスタムスキルＥＸ追加効果を空中で再度発動可能",
+      "source_en": "EX Additional Effects:\r\nChange motion only once when activate in the air and add damage.\r\nThis EX effect can be activated again in the air if you attack/climb/land.",
+      "text": "Zusätzliche EX-Effekte\r\nDer erste Einsatz in der Luft ändert\r\ndie Bewegung und verursacht Zusatzschaden.\r\nLandest du, klammerst du dich fest oder\r\ntriffst du mit einer Angriffsfertigkeit, ist\r\nder EX-Effekt in der Luft wieder verfügbar."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_214",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n発動時と跳び上がり時に敵の攻撃をすり抜ける\r\n空中発動時に短剣による攻撃が追加",
+      "source_en": "EX Additional Effects:\r\nAdd invulnerability time when activated and jumping.\r\nAdd dagger attack when in the air.",
+      "text": "Zusätzliche EX-Effekte\r\nBeim Auslösen und Abspringen gehen\r\ngegnerische Angriffe durch dich hindurch.\r\nIn der Luft kommt ein Dolchangriff hinzu."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_215",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nモーションが変化し、短剣による攻撃回数が増加\r\n爆発の攻撃ヒット数が増加",
+      "source_en": "EX Additional Effects:\r\nChange motion, increase number of dagger attacks.\r\nIncrease number of explosion hits.",
+      "text": "Zusätzliche EX-Effekte\r\nNeue Bewegung mit mehr Dolchangriffen.\r\nAuch die Explosion trifft öfter."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_02_216",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n斬り上げと爆発の攻撃範囲が拡張\r\n爆発に炎防低下の状態異常が付与され\r\n延焼の状態異常蓄積値も増加",
+      "source_en": "EX Additional Effects:\r\nIncrease range of dagger slash and explosion.\r\nAdd Fire Resist Down accumulation to explosion hits.\r\nIncrease Burn accumulation.",
+      "text": "Zusätzliche EX-Effekte\r\nHieb und Explosion decken mehr Fläche ab.\r\nDie Explosion senkt die Feuerresistenz\r\nund baut Feuerbrand schneller auf."
+    }
+  ]
+}

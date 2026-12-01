@@ -1,0 +1,966 @@
+{
+  "gmd_path": "ui\\00_message\\quest\\q10310602.gmd",
+  "arc_path": "\\quest\\q10310602.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "お、隊長！\r\nいいところに来たね",
+      "source_en": "",
+      "text": "Ah, Hauptmann! Du kommst gerade recht."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "実は今、《第二防衛区画》を攻略する作戦を\r\n立てていたところなんだけど\r\nちょっと困ったことがあってね",
+      "source_en": "",
+      "text": "Ich plane gerade, wie wir den Zweiten\r\nVerteidigungsbezirk einnehmen.\r\nDabei bin ich auf ein Problem gestoßen."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "それを解決できるかもしれない\r\n\"あるもの\"を探してるんだ",
+      "source_en": "",
+      "text": "Ich suche etwas, das uns vielleicht\r\nweiterhelfen kann."
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "僕はここを離れられないし\r\n隊長、手伝ってもらえないかな？",
+      "source_en": "",
+      "text": "Ich kann hier nicht weg.\r\nHilfst du mir, Hauptmann?"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "そうか、ありがとう！\r\n隊長なら、絶対断らないと思ってたよ！",
+      "source_en": "",
+      "text": "Danke! Ich wusste, dass ich auf dich\r\nzählen kann!"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "なぁに、ちょっとした\"宝探し\"みたいなものでね\r\nゆるい気持ちで取り組んでもらうといい",
+      "source_en": "",
+      "text": "Das ist so was wie eine kleine\r\nSchatzsuche. Lass dir ruhig Zeit."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "詳しくは後で説明するよ！",
+      "source_en": "",
+      "text": "Den Rest erklär ich dir gleich!"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "まずは、奪還作戦の現在の状況から説明しておこう",
+      "source_en": "",
+      "text": "Zuerst bring ich dich auf den neuesten\r\nStand, was die Rückeroberung betrifft."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "《第一の門》を奪還したまでは良かったんだが\r\nその門を開けての第二防衛区画攻略は\r\n少々難しくてね",
+      "source_en": "",
+      "text": "Das Erste Tor gehört uns wieder.\r\nÜber dieses Tor in den Zweiten\r\nVerteidigungsbezirk zu kommen,\r\nwird allerdings schwierig."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "当然、こちらから開けることは出来ないし\r\n《集会場》に置いてあった\"攻城槌\"を使って\r\n無理やりこじ開けることも考えたが――",
+      "source_en": "",
+      "text": "Von hier aus geht es nicht auf.\r\nIn der Versammlungshalle steht zwar\r\nein Rammbock, aber …"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "こちらに十分な戦力がない以上\r\n正面からの突破は逆に危険だ",
+      "source_en": "",
+      "text": "Für einen Frontalangriff\r\nhaben wir zu wenige Leute.\r\nDamit würden wir uns nur gefährden."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "まだ多数の残党が予想されるし\r\nやはりここはまずこっそり潜入して\r\n敵の状況を把握しておきたい",
+      "source_en": "",
+      "text": "Da dürften noch viele Feinde sein.\r\nIch will erst unbemerkt hinein\r\nund ihre Truppen auskundschaften."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "《第二防衛区画》へは、いつも通り古井戸を利用して\r\n潜入したいんだけど――",
+      "source_en": "",
+      "text": "Ich dachte, wir schleichen wie immer\r\ndurch einen alten Brunnen\r\nin den Zweiten Verteidigungsbezirk …"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "今、手元にあるのは\r\n《第一防衛区画の古井戸の地図》だけでね\r\nそれ以外の区画の情報がないんだ",
+      "source_en": "",
+      "text": "Ich hab hier nur die Brunnenkarte\r\nfür den Ersten Verteidigungsbezirk.\r\nÜber die anderen weiß ich nichts."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "すまないが隊長、これから攻略する\r\n《第二防衛区画の古井戸の地図》を\r\n探してもらえないかな？",
+      "source_en": "",
+      "text": "Deshalb brauch ich die Karte\r\nder alten Brunnen im Zweiten\r\nVerteidigungsbezirk. Suchst du sie mir,\r\nHauptmann?"
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "城内のどこかにはあるはずなんだけど\r\n敵に占拠されて荒らされたせいで\r\n見つからなかったんだ",
+      "source_en": "",
+      "text": "Die Karte muss irgendwo in der Burg\r\nsein. Aber nach der Besatzung und\r\nall den Plünderungen find ich sie nicht."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "何か知ってそうなのは――サムエルかな\r\n彼は兵士としてはかなりの古株だからね\r\nボクなんかよりずっと大先輩さ",
+      "source_en": "",
+      "text": "Samuel weiß vielleicht was.\r\nEr ist schon viel länger Soldat als ich.\r\nEin alter Hase, wenn man so will."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "少々気難しい性格なんだけど――\r\nボクとまともに会話できている隊長なら\r\nたぶん大丈夫さ！",
+      "source_en": "",
+      "text": "Er ist ein bisschen eigen. Aber du\r\nkommst ja sogar mit mir klar.\r\nDas kriegst du hin!"
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "何か知ってそうなのは――サムエルかな\r\n彼は兵士としてはかなりの古株だからね\r\nボクなんかよりずっと大先輩さ",
+      "source_en": "",
+      "text": "Samuel weiß vielleicht was.\r\nEr ist schon viel länger Soldat als ich.\r\nEin alter Hase, wenn man so will."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "少々気難しい性格なんだけど――\r\nボクとまともに会話できている隊長なら\r\nたぶん大丈夫さ！",
+      "source_en": "",
+      "text": "Er ist ein bisschen eigen. Aber du\r\nkommst ja sogar mit mir klar.\r\nDas kriegst du hin!"
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "む――覚者殿\r\n――何か用か？",
+      "source_en": "",
+      "text": "Hm, der Erweckte. Was führt Euch her?"
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "《古井戸の地図》を探しているとな？",
+      "source_en": "",
+      "text": "Ihr sucht die Karte der alten Brunnen?"
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "心当たりは、ないな",
+      "source_en": "",
+      "text": "Da fällt mir nichts ein."
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "ソネル様が見つけられなかったなら\r\nわしにも分からん",
+      "source_en": "",
+      "text": "Wenn Herr Sonel sie nicht gefunden hat,\r\nweiß ich auch nicht weiter."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "む――他に知ってそうな人物は\r\nいないか、だと？",
+      "source_en": "",
+      "text": "Ob mir sonst jemand einfällt,\r\nder etwas wissen könnte?"
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "わしより古くこの城にいる者は\r\nそうはおらん",
+      "source_en": "",
+      "text": "Es sind wenige schon so lange\r\nhier auf der Burg wie ich."
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "ただ――",
+      "source_en": "",
+      "text": "Obwohl …"
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "最近、若い盗賊の娘が\r\n城内をウロウロしておる",
+      "source_en": "",
+      "text": "Seit Kurzem treibt sich eine junge\r\nDiebin in der Burg herum."
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "害はなさそうだが\r\nあちこち物色してる姿をよく見かける",
+      "source_en": "",
+      "text": "Sie scheint harmlos. Aber ich seh sie\r\noft hier und da herumstöbern."
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "どこかでその《古井戸の地図》を\r\n見かけてないとも限らん",
+      "source_en": "",
+      "text": "Vielleicht ist ihr dabei die Karte\r\nder alten Brunnen aufgefallen."
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "まぁ、あくまで可能性の話に過ぎないが",
+      "source_en": "",
+      "text": "Es ist nur eine Vermutung."
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "最近、若い盗賊の娘が\r\n城内をウロウロしておる",
+      "source_en": "",
+      "text": "Seit Kurzem treibt sich eine junge\r\nDiebin in der Burg herum."
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "害はなさそうだが\r\nあちこち物色してる姿をよく見かける",
+      "source_en": "",
+      "text": "Sie scheint harmlos. Aber ich seh sie\r\noft hier und da herumstöbern."
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "どこかでその《古井戸の地図》を\r\n見かけてないとも限らん",
+      "source_en": "",
+      "text": "Vielleicht ist ihr dabei die Karte\r\nder alten Brunnen aufgefallen."
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "まぁ、あくまで可能性の話に過ぎないが",
+      "source_en": "",
+      "text": "Es ist nur eine Vermutung."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "あ、隊長！\r\nサムエルは何か知ってそうだったかい？",
+      "source_en": "",
+      "text": "Ah, Hauptmann! Konnte Samuel\r\ndir etwas sagen?"
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "――う～ん、そうか困ったなぁ\r\nさすがに\"一か八かの古井戸大冒険\"を\r\nするわけにもいかないしな",
+      "source_en": "",
+      "text": "Hm. Das ist schlecht. Wir können\r\nja schlecht auf gut Glück in einen\r\nalten Brunnen springen."
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "迷ったら絶対出てこられないし――\r\n地下牢暮らしはまだ良いとしても",
+      "source_en": "",
+      "text": "Wenn wir uns verirren, kommen wir\r\nnie wieder raus. Im Kerker zu wohnen\r\nist ja noch in Ordnung, aber …"
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "\"部屋\"ですらない\r\n古井戸に永住するつもりはないからね！",
+      "source_en": "",
+      "text": "… auf Dauer ist mir so ein Brunnen\r\ndoch zu eng. Nicht mal ein Zimmer\r\nhat man da!"
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "――隊長\r\n残念なお知らせがある\r\nどうやら奪還作戦もここまでのようだ！",
+      "source_en": "",
+      "text": "Hauptmann, ich hab schlechte\r\nNachrichten. Das war's wohl\r\nmit unserer Rückeroberung!"
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "心当たりがある",
+      "source_en": "I have an idea",
+      "text": "Ich hab eine Spur"
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "作戦を終わりにする",
+      "source_en": "",
+      "text": "Den Einsatz beenden"
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "え、本当？！\r\nそういう大事なことは\r\n作戦参謀がみんなの前で\r\n匙を投げる前に言ってほしいな！",
+      "source_en": "",
+      "text": "Was, wirklich? Sag so was doch, bevor\r\nich als Stabsoffizier vor aller Augen\r\ndas Handtuch werfe!"
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "ほんと、隊長も人が悪いなぁ！",
+      "source_en": "",
+      "text": "Fies von dir, Hauptmann!"
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "で、で！\r\nその\"心当たり\"というのは？",
+      "source_en": "",
+      "text": "Also? Was hast du für eine Spur?"
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "――ふむふむ、なるほど\r\nこの城にいる盗賊の娘、か",
+      "source_en": "",
+      "text": "Ah, verstehe. Die junge Diebin,\r\ndie sich hier herumtreibt."
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "そう言えば、確かにここ最近見かけるね\r\n兵士たちとも仲良く話してるようだから\r\n特に気にしてはいなかったけど",
+      "source_en": "",
+      "text": "Ich hab sie in letzter Zeit auch gesehen.\r\nSie kommt gut mit den Soldaten aus.\r\nDarum hab ich mir nichts dabei gedacht."
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "確かに、何かを探すには\r\nうってつけの人物かもしれない",
+      "source_en": "",
+      "text": "Wer könnte besser etwas finden\r\nals jemand, der vom Stehlen lebt?"
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "すまないけど、その娘に事情を話して\r\n知ってることがないか聞いて来てもらえるかな？！",
+      "source_en": "",
+      "text": "Könntest du zu ihr gehen, ihr\r\ndie Lage erklären und fragen,\r\nob sie etwas weiß?"
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "そうだよね、やっぱり――",
+      "source_en": "",
+      "text": "Ja, das dachte ich mir …"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "隊長、今までありがとう\r\nネド王子から託されたこの重大な任務を\r\n完遂できなかったとあれば――",
+      "source_en": "",
+      "text": "Danke für alles, Hauptmann. Wenn ich\r\nschon den wichtigen Auftrag von\r\nPrinz Nedo nicht erfüllen kann …"
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "このソネル、再び光の届かない冷たい石の部屋で\r\n狂人を演じる生活に戻ることにするよ",
+      "source_en": "",
+      "text": "… dann kehr ich in den kalten,\r\nfinsteren Kerker zurück und\r\ngeb wieder den Verrückten."
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "そしてやがてはみんなから忘れ去られ――\r\nたまに通りかかる盗賊だけが\r\n好奇心でボクをからかいにやって来る",
+      "source_en": "",
+      "text": "Irgendwann haben mich alle vergessen.\r\nNur ab und zu kommt ein Dieb vorbei\r\nund macht sich über mich lustig."
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "それがこれから待つ、ボクの新たな人生さ――",
+      "source_en": "",
+      "text": "Das ist also mein neues Leben …"
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "隊長、こんなボクに\r\n最後に何か言葉をかけておくれよ",
+      "source_en": "",
+      "text": "Hauptmann, hast du noch ein letztes\r\nWort für mich?"
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "――え？　その盗賊が最後の希望になるかも？\r\nサムエルがそう言ってた――と",
+      "source_en": "",
+      "text": "Was, eine Diebin könnte meine letzte\r\nHoffnung sein? Sagt Samuel?"
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "事情はさっぱり呑み込めないが\r\nボクの人生を救えるのは盗賊だけだ！",
+      "source_en": "",
+      "text": "Ich versteh zwar kein Wort.\r\nAber nur eine Diebin kann\r\nmein Leben jetzt noch retten!"
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "隊長、頼んだよ！",
+      "source_en": "",
+      "text": "Ich zähl auf dich, Hauptmann!"
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "ボクの人生を救ってくれるなら\r\n盗賊でも貴族でも蛮族でも――\r\n何ゾクでも大歓迎さ！",
+      "source_en": "",
+      "text": "Wer mein Leben rettet, ist willkommen!\r\nDiebe, Adlige, Barbaren.\r\nGanz egal, Hauptsache, jemand hilft!"
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "さ、早く頼んだよ、隊長！",
+      "source_en": "",
+      "text": "Los, beeil dich, Hauptmann!"
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "ん？　なんだ覚者さんか\r\nあたしになんか用？",
+      "source_en": "",
+      "text": "Ach, du bist's, Erweckter.\r\nWas gibt's?"
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "え？　《古井戸の地図》を探してる？\r\nふーん、なんで？",
+      "source_en": "",
+      "text": "Du suchst die Karte der alten Brunnen?\r\nWozu?"
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "重要な作戦に必要？\r\nなんだか分からないけど、それがあれば\r\n戦が終わるんだったら協力してあげてもいいよ",
+      "source_en": "",
+      "text": "Wichtig für einen Einsatz?\r\nVersteh ich zwar nicht. Aber wenn\r\ndas den Krieg beendet, helf ich dir."
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "なんてったって戦が終われば\r\nまた楽しく盗みに入れる生活に戻れるからね！",
+      "source_en": "",
+      "text": "Wenn der Krieg vorbei ist, kann ich\r\nendlich wieder Einbrüche machen!\r\nDas wird ein Spaß!"
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "う～ん、\"古い地図\"ねぇ――\r\nまぁ、ようするにくたびれた紙切れよね",
+      "source_en": "",
+      "text": "Eine alte Karte … Also ein\r\nabgegriffener Zettel, richtig?"
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "どうせなら宝石みたいなものを盗みに入りたいから\r\nあたしはあんまり気に留めないんだけどさ",
+      "source_en": "",
+      "text": "Ich brech lieber für Edelsteine ein.\r\nSo Papierkram fällt mir kaum auf."
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "でもまぁ、あたし\r\n嫌いじゃないよ？　ロマンとかそういうの\r\n宝の地図とかさ、ちょっとわくわくするし",
+      "source_en": "",
+      "text": "Obwohl ich solche Geschichten mag.\r\nSchatzkarten zum Beispiel.\r\nDa kribbelt's mir schon in den Fingern."
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "お目当ての地図かどうかはわからないけど\r\n《大聖堂》をフラフラ探索してるときに\r\nいくつかそれらしいもの見た気もするかなぁ",
+      "source_en": "",
+      "text": "Keine Ahnung, ob deine Karte dabei war.\r\nAber beim Stöbern in der Kathedrale\r\nhab ich wohl ein paar Karten gesehen."
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "あ、まだ何も盗んでないからね！\r\n今は、この城にいるのがなんか楽しくてさ\r\n興味本位で見物してるだけなの",
+      "source_en": "",
+      "text": "Ich hab noch nichts geklaut, klar?\r\nIn der Burg gefällt's mir gerade.\r\nIch schau mich aus Neugier um."
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "とりあえず、《大聖堂》の中\r\n探してみたら？",
+      "source_en": "",
+      "text": "Such doch erst mal\r\nin der Kathedrale."
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "お目当ての地図かどうかはわからないけど\r\n《大聖堂》をフラフラ探索してるときに\r\nいくつかそれらしいもの見た気もするかなぁ",
+      "source_en": "",
+      "text": "Keine Ahnung, ob deine Karte dabei war.\r\nAber beim Stöbern in der Kathedrale\r\nhab ich wohl ein paar Karten gesehen."
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "あ、まだ何も盗んでないからね！\r\n今は、この城にいるのがなんか楽しくてさ\r\n興味本位で見物してるだけなの",
+      "source_en": "",
+      "text": "Ich hab noch nichts geklaut, klar?\r\nIn der Burg gefällt's mir gerade.\r\nIch schau mich aus Neugier um."
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "とりあえず、《大聖堂》の中\r\n探してみたら？",
+      "source_en": "",
+      "text": "Such doch erst mal\r\nin der Kathedrale."
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "お！　隊長！\r\nその顔から察するに、何か収穫が――",
+      "source_en": "",
+      "text": "Ah, Hauptmann! So wie du aussiehst,\r\nhast du etwas gefunden …"
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "ちょっと見せてもらえるかな？\r\n――ふむふむ",
+      "source_en": "",
+      "text": "Darf ich mal sehen?\r\nHm, verstehe …"
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "間違いない！　これだよ！\r\n《第二防衛区画の古井戸の地図》！",
+      "source_en": "",
+      "text": "Kein Zweifel, das ist sie!\r\nDie Karte der alten Brunnen\r\nim Zweiten Verteidigungsbezirk!"
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "なるほど、つまりここからこうなって\r\nこっちと見せかけて実はそっちだったりするわけか\r\nそうなるとここへ出るには――",
+      "source_en": "",
+      "text": "Ah, man geht also hier entlang.\r\nUnd was wie der Weg hierher aussieht,\r\nführt in Wahrheit dort raus! Wenn man\r\nalso hierher will, dann …"
+    },
+    {
+      "key": "",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "うんうん、これさえあれば\r\n思った通りの場所に出られそうだ！",
+      "source_en": "",
+      "text": "Ja, mit der Karte dürften wir genau\r\nda rauskommen, wo wir wollen!"
+    },
+    {
+      "key": "",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "まぁ、この地図も井戸も古いからね\r\n実際は今もこの通り繋がっているかは\r\n定かではないけど――",
+      "source_en": "",
+      "text": "Karte und Brunnen sind natürlich alt.\r\nOb alle Gänge noch verbunden sind\r\nwie eingezeichnet, weiß ich nicht."
+    },
+    {
+      "key": "",
+      "read_index": "82",
+      "tag_source": "source_en",
+      "source_jp": "迷路のような構造が幸いして\r\nいくつか迂回できそうなルートもあるし\r\nなんとかなるんじゃないかな！",
+      "source_en": "",
+      "text": "Aber in dem Gewirr gibt es offenbar\r\nein paar Umwege.\r\nWir finden schon einen Weg!"
+    },
+    {
+      "key": "",
+      "read_index": "83",
+      "tag_source": "source_en",
+      "source_jp": "や、さすがは隊長だ！\r\nまたしてもボクの人生最大のピンチを\r\n救ってしまった――",
+      "source_en": "",
+      "text": "Typisch Hauptmann! Da hast du mich\r\nschon wieder vor der größten Krise\r\nmeines Lebens gerettet …"
+    },
+    {
+      "key": "",
+      "read_index": "84",
+      "tag_source": "source_en",
+      "source_jp": "この紙切れ一枚のおかげで\r\n首の皮一枚繋がったよ！",
+      "source_en": "",
+      "text": "Dieses eine Blatt Papier\r\nhat mir den Hals gerettet!"
+    },
+    {
+      "key": "",
+      "read_index": "85",
+      "tag_source": "source_en",
+      "source_jp": "よし！　さっそくこの《古井戸の地図》を元に\r\n《第二防衛区画》の攻略作戦を練るとしよう",
+      "source_en": "",
+      "text": "Gut! Mit der Karte kann ich\r\ndie Einnahme des Zweiten\r\nVerteidigungsbezirks planen."
+    },
+    {
+      "key": "",
+      "read_index": "86",
+      "tag_source": "source_en",
+      "source_jp": "ありがとう隊長！\r\n作戦が決まるまで、ゆっくり休んでいてくれ\r\n地下牢なんか涼しくて静かだし、休むのに\r\nうってつけさ！",
+      "source_en": "",
+      "text": "Danke, Hauptmann! Ruh dich aus,\r\nbis der Plan steht. Im Kerker ist es\r\nschön kühl und still. Zum Ausruhen\r\ngibt's kaum einen besseren Ort!"
+    },
+    {
+      "key": "",
+      "read_index": "87",
+      "tag_source": "source_en",
+      "source_jp": "こ、これは――",
+      "source_en": "",
+      "text": "D-das ist ja …"
+    },
+    {
+      "key": "",
+      "read_index": "88",
+      "tag_source": "source_en",
+      "source_jp": "牛肉1400ｇ、玉ねぎ8個\r\nニンジン5本にじゃがいも10個\r\n味付けに赤ワインと塩コショウ少々\r\n生クリームはお好みで――",
+      "source_en": "",
+      "text": "1.400 g Rindfleisch, 8 Zwiebeln,\r\n5 Möhren und 10 Kartoffeln.\r\nZum Würzen Rotwein, Salz und Pfeffer.\r\nNach Belieben etwas Sahne dazu …"
+    },
+    {
+      "key": "",
+      "read_index": "89",
+      "tag_source": "source_en",
+      "source_jp": "約10人分のシチューのレシピじゃないか！",
+      "source_en": "",
+      "text": "Das ist ein Eintopf für gut zehn Leute!"
+    },
+    {
+      "key": "",
+      "read_index": "90",
+      "tag_source": "source_en",
+      "source_jp": "こう見えてボクはシチューには目がなくてね！\r\n特に、この城の食堂のシチューは絶品さ！",
+      "source_en": "",
+      "text": "Ich liebe Eintopf, hättest du's gedacht?\r\nBesonders der Eintopf hier\r\nim Speisesaal ist ein Gedicht!"
+    },
+    {
+      "key": "",
+      "read_index": "91",
+      "tag_source": "source_en",
+      "source_jp": "しかし――\r\n入っている具材が食堂のと少し違うな\r\nボクがこの城に来る前のレシピだろうか",
+      "source_en": "",
+      "text": "Aber da sind ein paar andere Zutaten\r\ndrin als hier in der Burg.\r\nVielleicht ist das Rezept älter\r\nals meine Zeit hier."
+    },
+    {
+      "key": "",
+      "read_index": "92",
+      "tag_source": "source_en",
+      "source_jp": "その前とか、さらにその前の前とか――\r\nもしかしたら古代のシチューのレシピすら\r\n残っている可能性があるぞ！",
+      "source_en": "",
+      "text": "Vielleicht gibt's noch ältere Rezepte.\r\nOder sogar welche für Eintöpfe\r\naus einer längst vergangenen Zeit!"
+    },
+    {
+      "key": "",
+      "read_index": "93",
+      "tag_source": "source_en",
+      "source_jp": "隊長！　実にイイものを見つけてくれた！\r\n他にもっとないか、探してきてくれたまえ！",
+      "source_en": "",
+      "text": "Hauptmann, das ist ein toller Fund!\r\nSuch doch mal, ob es noch mehr gibt!"
+    },
+    {
+      "key": "",
+      "read_index": "94",
+      "tag_source": "source_en",
+      "source_jp": "え？　《古井戸の地図》はって？\r\n意外だね！\r\n隊長が、古井戸に目がないなんて知らなかったよ！",
+      "source_en": "",
+      "text": "Was, die Karte der alten Brunnen?\r\nÜberraschend! Seit wann bist du\r\nso versessen auf alte Brunnen?"
+    },
+    {
+      "key": "",
+      "read_index": "95",
+      "tag_source": "source_en",
+      "source_jp": "ボクはすでに運命的なものと出会ってしまったからね\r\n隊長の\"ソレ\"が見つかるよう、祈っておくよ！",
+      "source_en": "",
+      "text": "Ich hab schon gefunden, was für mich\r\nbestimmt war. Ich drück dir die Daumen,\r\ndass du auch fündig wirst!"
+    },
+    {
+      "key": "",
+      "read_index": "96",
+      "tag_source": "source_en",
+      "source_jp": "これは――",
+      "source_en": "",
+      "text": "Das ist …"
+    },
+    {
+      "key": "",
+      "read_index": "97",
+      "tag_source": "source_en",
+      "source_jp": "『さすらい料理日記（ラスニテ山麓編）』",
+      "source_en": "",
+      "text": "„Tagebuch eines reisenden Kochs:\r\nRathnite-Vorgebirge“"
+    },
+    {
+      "key": "",
+      "read_index": "98",
+      "tag_source": "source_en",
+      "source_jp": "『私は、一人のしがない料理人――\r\n　この大陸で旅をしながら\r\n　\"料理の道\"を極めるべく\r\n　各地を転々としている』",
+      "source_en": "",
+      "text": "„Ich bin ein einfacher Koch. Ich ziehe\r\ndurch diesen Kontinent, um überall\r\netwas dazuzulernen und die Kunst\r\ndes Kochens zu meistern.“"
+    },
+    {
+      "key": "",
+      "read_index": "99",
+      "tag_source": "source_en",
+      "source_jp": "『ある時、ラスニテ山麓で\r\n　イノシシの群れに襲われた――\r\n　その時私を助けてくれたのは、意外な人物だった』",
+      "source_en": "",
+      "text": "„Eines Tages wurde ich im\r\nRathnite-Vorgebirge von einer Rotte\r\nWildschweine angegriffen. Hilfe kam\r\nvon unerwarteter Seite.“"
+    },
+    {
+      "key": "",
+      "read_index": "100",
+      "tag_source": "source_en",
+      "source_jp": "『彼は盗賊としては少しふくよかな体系だったが\r\n　疾風の如く駆け回り、イノシシの群れを軽くいなし\r\n　瞬く間に追い払ってしまった』",
+      "source_en": "",
+      "text": "„Er war für einen Dieb recht\r\nbeleibt, aber er rannte wie der Wind.\r\nEr wich den Wildschweinen mühelos aus\r\nund jagte sie im Nu davon.“"
+    },
+    {
+      "key": "",
+      "read_index": "101",
+      "tag_source": "source_en",
+      "source_jp": "『色んな意味で意外な救世主だったが\r\n　彼が逃げ遅れたイノシシを一匹捕まえて来たので\r\n　お礼に腕を振るわせてくれないかと提案をした』",
+      "source_en": "",
+      "text": "„Ein überraschender Retter. Er fing\r\neines der Wildschweine, das zurückblieb.\r\nAls Dank bot ich an, ihm zu zeigen,\r\nwas ich am Herd kann.“"
+    },
+    {
+      "key": "",
+      "read_index": "102",
+      "tag_source": "source_en",
+      "source_jp": "『彼は快く私の申し出を受けてくれたばかりか\r\n　日も暮れていたため、彼らのアジトで\r\n　一泊宿を取らせてもらうこととなった』",
+      "source_en": "",
+      "text": "„Er nahm mein Angebot gern an.\r\nEs wurde schon dunkel, und so durfte\r\nich die Nacht in seinem Versteck\r\nverbringen.“"
+    },
+    {
+      "key": "",
+      "read_index": "103",
+      "tag_source": "source_en",
+      "source_jp": "『\"盗賊のアジト\"と聞き、やや不安もあったが――\r\n　彼らは気の良い連中で、私の思っていた\r\n　盗賊のイメージとは少し違っていた』",
+      "source_en": "",
+      "text": "„Bei ‚Diebesversteck‘ war mir\r\nnicht ganz wohl. Doch die Bande war\r\nfreundlich, anders, als ich mir Diebe\r\nvorgestellt hatte.“"
+    },
+    {
+      "key": "",
+      "read_index": "104",
+      "tag_source": "source_en",
+      "source_jp": "『この辺りには食材となるものはそれなりにあったが\r\n　肝心の料理人と呼べる人間がおらず\r\n　私はすっかり彼らに気に入られてしまった』",
+      "source_en": "",
+      "text": "„In der Gegend gab es genug Zutaten,\r\naber niemanden, den man Koch nennen\r\nkonnte. Die Bande schloss mich sofort\r\nins Herz.“"
+    },
+    {
+      "key": "",
+      "read_index": "105",
+      "tag_source": "source_en",
+      "source_jp": "『気が付けば、三か月近い月日が経っており\r\n　私はすっかり\"盗賊の料理番\"となっていた\r\n　いつの間にか、弓の扱いも覚えるほどに』",
+      "source_en": "",
+      "text": "„Ehe ich mich versah, waren fast\r\ndrei Monate vergangen. Ich war ihr\r\nKoch geworden und hatte nebenbei\r\nsogar Bogenschießen gelernt.“"
+    },
+    {
+      "key": "",
+      "read_index": "106",
+      "tag_source": "source_en",
+      "source_jp": "『ある日、食材を探しに森を探索していたところ\r\n　突然空から巨大な何かが降って来た』",
+      "source_en": "",
+      "text": "„Eines Tages suchte ich im Wald\r\nnach Zutaten. Da fiel plötzlich\r\netwas Gewaltiges vom Himmel.“"
+    },
+    {
+      "key": "",
+      "read_index": "107",
+      "tag_source": "source_en",
+      "source_jp": "『それは、見たこともない白い毛並みの\r\n　巨大なイノシシだった――』",
+      "source_en": "",
+      "text": "„Es war ein gewaltiges Wildschwein\r\nmit einem weißen Fell, wie ich es\r\nnoch nie gesehen hatte.“"
+    },
+    {
+      "key": "",
+      "read_index": "108",
+      "tag_source": "source_en",
+      "source_jp": "『魔物から逃げようとして崖から滑り落ちたのか――\r\n　理由は定かではないが、ちょうどその日は\r\n　獲物も見つからず帰ろうとしていたところだ』",
+      "source_en": "",
+      "text": "„Vielleicht war es auf der Flucht vor\r\neinem Monster vom Felsen gestürzt.\r\nIch weiß es nicht. Ich war gerade\r\nheimwärts unterwegs, ohne Beute.“"
+    },
+    {
+      "key": "",
+      "read_index": "109",
+      "tag_source": "source_en",
+      "source_jp": "『さすがに担いで帰るわけにもいかず\r\n　一番おいしそうな部分だけを\r\n　ありがたく持ち帰ることにした』",
+      "source_en": "",
+      "text": "„Das ganze Tier tragen konnte ich nicht.\r\nAlso nahm ich dankbar das Stück mit,\r\ndas am besten aussah.“"
+    },
+    {
+      "key": "",
+      "read_index": "110",
+      "tag_source": "source_en",
+      "source_jp": "『その日の晩、私はその肉を使って鍋料理を作った\r\n　それは、料理人の私も驚くほどの食感で――』",
+      "source_en": "",
+      "text": "„Am Abend kochte ich aus dem Fleisch\r\neinen Eintopf. Selbst mich als Koch\r\nüberraschte der erste Bissen.“"
+    },
+    {
+      "key": "",
+      "read_index": "111",
+      "tag_source": "source_en",
+      "source_jp": "『\"フワフワなのに、ワイルドな噛みごたえ\"\r\n　まさにそんな感じだった』",
+      "source_en": "",
+      "text": "„Zart wie Butter, aber mit kräftigem Biss.\r\nAnders kann ich es kaum beschreiben.“"
+    },
+    {
+      "key": "",
+      "read_index": "112",
+      "tag_source": "source_en",
+      "source_jp": "『彼らの驚くような顔がなんだか面白かったし\r\n　二度と手に入るものでもないと思ったので\r\n　食材の正体は秘密にしておいた』",
+      "source_en": "",
+      "text": "„Die verblüfften Gesichter waren\r\nein Anblick. Da ich so ein Fleisch wohl\r\nnie wieder bekommen würde, verriet ich\r\nihnen nicht, woher es stammte.“"
+    },
+    {
+      "key": "",
+      "read_index": "113",
+      "tag_source": "source_en",
+      "source_jp": "『そんな彼らとの暮らしは実に心地良かったが\r\n　私は\"料理の道\"を極めるべく旅を始めたのだ――\r\n　いつまでもここにいるわけにはいかない』",
+      "source_en": "",
+      "text": "„Bei ihnen gefiel es mir sehr.\r\nDoch ich war aufgebrochen, um die\r\nKochkunst zu meistern, und konnte\r\nnicht für immer hier bleiben.“"
+    },
+    {
+      "key": "",
+      "read_index": "114",
+      "tag_source": "source_en",
+      "source_jp": "『翌日――彼らと別れを告げ、再び旅立った\r\n　今こうして私が旅を続けられているのも\r\n　あの時イノシシの群れから救ってくれた\r\n　彼のおかげだ』",
+      "source_en": "",
+      "text": "„Am nächsten Tag verabschiedete ich mich\r\nund zog weiter. Dass ich heute noch\r\nreisen kann, verdanke ich dem Mann,\r\nder mich vor den Wildschweinen rettete.“"
+    },
+    {
+      "key": "",
+      "read_index": "115",
+      "tag_source": "source_en",
+      "source_jp": "『盗賊故に本当の名は聞けなかったが\r\n　\"スニーカー\"と名乗った彼は\r\n　今も元気にしているだろうか』",
+      "source_en": "",
+      "text": "„Ein Dieb verrät seinen wahren Namen\r\nnatürlich nicht. Er nannte sich Sunika.\r\nHoffentlich geht es ihm noch gut.“"
+    },
+    {
+      "key": "",
+      "read_index": "116",
+      "tag_source": "source_en",
+      "source_jp": "『再びラスニテ山麓へ赴いた時は\r\n　白いイノシシを捕まえて\r\n　またあの鍋を振舞いたい』",
+      "source_en": "",
+      "text": "„Wenn ich wieder ins Rathnite-Vorgebirge\r\nkomme, will ich ein weißes Wildschwein\r\nfangen und noch einmal diesen Eintopf\r\nfür die Bande kochen.“"
+    },
+    {
+      "key": "",
+      "read_index": "117",
+      "tag_source": "source_en",
+      "source_jp": "――隊長\r\nものすごく長い、料理人の日記のようだが――",
+      "source_en": "",
+      "text": "Hauptmann … Das ist offenbar\r\nein sehr langes Tagebuch eines Kochs."
+    },
+    {
+      "key": "",
+      "read_index": "118",
+      "tag_source": "source_en",
+      "source_jp": "最後まで期待して読んだのに\r\n\"古井戸\"が出て来なかったじゃないか！\r\nボクのこの純粋な気持ち、どうしてくれるんだ！",
+      "source_en": "",
+      "text": "Ich hab bis zuletzt auf die alten Brunnen\r\ngewartet. Die kamen gar nicht vor!\r\nUnd was wird jetzt aus all meiner\r\nehrlichen Vorfreude?"
+    },
+    {
+      "key": "",
+      "read_index": "119",
+      "tag_source": "source_en",
+      "source_jp": "次こそは《古井戸の地図》――\r\n本気のやつを頼むよ！",
+      "source_en": "",
+      "text": "Beim nächsten Mal bitte die echte\r\nKarte der alten Brunnen, Hauptmann!"
+    }
+  ]
+}

@@ -1,0 +1,2142 @@
+{
+  "gmd_path": "ui\\00_message\\common\\stage_list.gmd",
+  "arc_path": "\\ui\\gui_cmn.arc",
+  "entries": [
+    {
+      "key": "STAGE_NAME_1",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "レスタニア",
+      "source_en": "Lestania",
+      "text": "Lestania"
+    },
+    {
+      "key": "STAGE_NAME_8",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_9",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_10",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_11",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_12",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_13",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_14",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_15",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "フラベルの店",
+      "source_en": "Flavell's Shop",
+      "text": "Flavells Laden"
+    },
+    {
+      "key": "STAGE_NAME_17",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_18",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_19",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "ペドロ雑貨店",
+      "source_en": "Pedro's General Store",
+      "text": "Pedros Gemischtwarenladen"
+    },
+    {
+      "key": "STAGE_NAME_20",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "ヤンクスの武器屋",
+      "source_en": "Yanks' Weapon Shop",
+      "text": "Yanks’ Waffenladen"
+    },
+    {
+      "key": "STAGE_NAME_21",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_24",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "リンウッド組合宿　白鹿亭",
+      "source_en": "White Deer Inn",
+      "text": "Gildenherberge zum Weißen Hirsch"
+    },
+    {
+      "key": "STAGE_NAME_27",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "食糧庫",
+      "source_en": "Supply Store",
+      "text": "Vorratskammer"
+    },
+    {
+      "key": "STAGE_NAME_35",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "地下倉庫",
+      "source_en": "Underground Stores",
+      "text": "Unterirdisches Lager"
+    },
+    {
+      "key": "STAGE_NAME_36",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "根の独房",
+      "source_en": "Cell",
+      "text": "Zelle im Wurzelwerk"
+    },
+    {
+      "key": "STAGE_NAME_37",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "遺跡の地下室",
+      "source_en": "Ruins Site Cellar",
+      "text": "Keller der Ruinen"
+    },
+    {
+      "key": "STAGE_NAME_41",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "遺跡の地下室",
+      "source_en": "Ruins Site Cellar",
+      "text": "Keller der Ruinen"
+    },
+    {
+      "key": "STAGE_NAME_42",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_43",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_44",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_45",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_46",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_47",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "灯台守の家",
+      "source_en": "Lighthouse Keeper's House",
+      "text": "Haus des Leuchtturmwärters"
+    },
+    {
+      "key": "STAGE_NAME_48",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "ジンゲン組合宿　風啼き亭",
+      "source_en": "Singing Winds Inn",
+      "text": "Gildenherberge zum Singenden Wind"
+    },
+    {
+      "key": "STAGE_NAME_50",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "ブランドン武具店",
+      "source_en": "Brandon's Armor Shop",
+      "text": "Brandons Rüstungsladen"
+    },
+    {
+      "key": "STAGE_NAME_52",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "キノザ組合宿　紅水晶亭",
+      "source_en": "Red Crystal Inn",
+      "text": "Gildenherberge zum Roten Kristall"
+    },
+    {
+      "key": "STAGE_NAME_54",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "ケイシーの雑貨店",
+      "source_en": "Casey's General Store",
+      "text": "Caseys Gemischtwarenladen"
+    },
+    {
+      "key": "STAGE_NAME_57",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "オズワルドの武具店",
+      "source_en": "Oswald's Armor Shop",
+      "text": "Oswalds Rüstungsladen"
+    },
+    {
+      "key": "STAGE_NAME_60",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "廃都の住居跡",
+      "source_en": "Old Capital Ruins",
+      "text": "Wohnruinen der alten Hauptstadt"
+    },
+    {
+      "key": "STAGE_NAME_61",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "ゾマ組合宿　金の杯亭",
+      "source_en": "Golden Tankard Inn",
+      "text": "Gildenherberge zum Goldenen Kelch"
+    },
+    {
+      "key": "STAGE_NAME_65",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "廃都の住居跡",
+      "source_en": "Old Capital Ruins",
+      "text": "Wohnruinen der alten Hauptstadt"
+    },
+    {
+      "key": "STAGE_NAME_70",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "エルテ・ディナン",
+      "source_en": "Erte Deenan",
+      "text": "Erte Deenan"
+    },
+    {
+      "key": "STAGE_NAME_86",
+      "read_index": "83",
+      "tag_source": "source_en",
+      "source_jp": "廃骨場",
+      "source_en": "Abandoned Boneyard",
+      "text": "Verlassener Knochenplatz"
+    },
+    {
+      "key": "STAGE_NAME_106",
+      "read_index": "103",
+      "tag_source": "source_en",
+      "source_jp": "レ・カルバス・パティーロ",
+      "source_en": "Le Karvas Patiro",
+      "text": "Le Karvas Patiro"
+    },
+    {
+      "key": "STAGE_NAME_107",
+      "read_index": "104",
+      "tag_source": "source_en",
+      "source_jp": "レ・カルバス・ロタナ",
+      "source_en": "Le Karvas Lotana",
+      "text": "Le Karvas Lotana"
+    },
+    {
+      "key": "STAGE_NAME_108",
+      "read_index": "105",
+      "tag_source": "source_en",
+      "source_jp": "レ・カルバス・サルトー",
+      "source_en": "Le Karvas Salto",
+      "text": "Le Karvas Salto"
+    },
+    {
+      "key": "STAGE_NAME_109",
+      "read_index": "106",
+      "tag_source": "source_en",
+      "source_jp": "レ・カルバス・アーマ",
+      "source_en": "Le Karvas Arma",
+      "text": "Le Karvas Arma"
+    },
+    {
+      "key": "STAGE_NAME_115",
+      "read_index": "112",
+      "tag_source": "source_en",
+      "source_jp": "ドリード排水路",
+      "source_en": "Dreed Drainage Channels",
+      "text": "Entwässerungskanäle von Dreed"
+    },
+    {
+      "key": "STAGE_NAME_116",
+      "read_index": "113",
+      "tag_source": "source_en",
+      "source_jp": "汚水溜め",
+      "source_en": "Cesspool",
+      "text": "Sickergrube"
+    },
+    {
+      "key": "STAGE_NAME_117",
+      "read_index": "114",
+      "tag_source": "source_en",
+      "source_jp": "地下通用口",
+      "source_en": "Underground Side Entrance",
+      "text": "Unterirdischer Seiteneingang"
+    },
+    {
+      "key": "STAGE_NAME_119",
+      "read_index": "116",
+      "tag_source": "source_en",
+      "source_jp": "北側排水路",
+      "source_en": "North Drainage Channel",
+      "text": "Nördlicher Abwasserkanal"
+    },
+    {
+      "key": "STAGE_NAME_121",
+      "read_index": "118",
+      "tag_source": "source_en",
+      "source_jp": "中二階",
+      "source_en": "Temple Side Chamber",
+      "text": "Zwischengeschoss"
+    },
+    {
+      "key": "STAGE_NAME_125",
+      "read_index": "122",
+      "tag_source": "source_en",
+      "source_jp": "城の古井戸",
+      "source_en": "Fort's Old Well",
+      "text": "Alter Burgbrunnen"
+    },
+    {
+      "key": "STAGE_NAME_127",
+      "read_index": "124",
+      "tag_source": "source_en",
+      "source_jp": "村の枯れ井戸",
+      "source_en": "Village's Abandoned Well",
+      "text": "Versiegter Dorfbrunnen"
+    },
+    {
+      "key": "STAGE_NAME_128",
+      "read_index": "125",
+      "tag_source": "source_en",
+      "source_jp": "旧鉱泉湧き口",
+      "source_en": "Old Spring",
+      "text": "Alte Mineralquelle"
+    },
+    {
+      "key": "STAGE_NAME_129",
+      "read_index": "126",
+      "tag_source": "source_en",
+      "source_jp": "生活用水汲み場",
+      "source_en": "Village Well",
+      "text": "Dorfbrunnen"
+    },
+    {
+      "key": "STAGE_NAME_169",
+      "read_index": "166",
+      "tag_source": "source_en",
+      "source_jp": "取水場跡",
+      "source_en": "Water Channel Ruins",
+      "text": "Ruinen der Wasserfassung"
+    },
+    {
+      "key": "STAGE_NAME_170",
+      "read_index": "167",
+      "tag_source": "source_en",
+      "source_jp": "水陰の淵辺",
+      "source_en": "Deep Water's Edge",
+      "text": "Ufer des Schattentümpels"
+    },
+    {
+      "key": "STAGE_NAME_171",
+      "read_index": "168",
+      "tag_source": "source_en",
+      "source_jp": "木陰の古井戸",
+      "source_en": "Bower Old Well",
+      "text": "Alter Brunnen im Baumschatten"
+    },
+    {
+      "key": "STAGE_NAME_172",
+      "read_index": "169",
+      "tag_source": "source_en",
+      "source_jp": "妖精の枯れ井戸",
+      "source_en": "Fairy's Withered Well",
+      "text": "Versiegter Feenbrunnen"
+    },
+    {
+      "key": "STAGE_NAME_174",
+      "read_index": "171",
+      "tag_source": "source_en",
+      "source_jp": "st0000 テストステージ",
+      "source_en": "st0000 Test stage 0",
+      "text": "st0000 Testgebiet"
+    },
+    {
+      "key": "STAGE_NAME_175",
+      "read_index": "172",
+      "tag_source": "source_en",
+      "source_jp": "st0001 裏読み検証ステージ",
+      "source_en": "st0001 Event backstage room 1",
+      "text": "st0001 Testgebiet für Vorladen"
+    },
+    {
+      "key": "STAGE_NAME_176",
+      "read_index": "173",
+      "tag_source": "source_en",
+      "source_jp": "st0002 ランダム検証ステージ",
+      "source_en": "st0002 Event backstage room 2",
+      "text": "st0002 Testgebiet für Zufallsfunktionen"
+    },
+    {
+      "key": "STAGE_NAME_177",
+      "read_index": "174",
+      "tag_source": "source_en",
+      "source_jp": "st0003 カスタム検証ステージ",
+      "source_en": "st0003 Event backstage room 3",
+      "text": "st0003 Testgebiet für Anpassungen"
+    },
+    {
+      "key": "STAGE_NAME_178",
+      "read_index": "175",
+      "tag_source": "source_en",
+      "source_jp": "st0004 旧パーツ編集ステージ",
+      "source_en": "st0004 Old Parts Edit Stage",
+      "text": "st0004 Altes Testgebiet zur Bauteilbearbeitung"
+    },
+    {
+      "key": "STAGE_NAME_179",
+      "read_index": "176",
+      "tag_source": "source_en",
+      "source_jp": "st0005 旧サウンド検証部屋",
+      "source_en": "st0005 Sound testing stage",
+      "text": "st0005 Alter Audiotestraum"
+    },
+    {
+      "key": "STAGE_NAME_180",
+      "read_index": "177",
+      "tag_source": "source_en",
+      "source_jp": "st0006 ワールドオフセット動作確認部屋",
+      "source_en": "st0006 World reset check room",
+      "text": "st0006 Testraum für Weltversatz"
+    },
+    {
+      "key": "STAGE_NAME_181",
+      "read_index": "178",
+      "tag_source": "source_en",
+      "source_jp": "st0007 効果マテリアル部屋",
+      "source_en": "st0007 Effect materials room",
+      "text": "st0007 Raum für Effektmaterialien"
+    },
+    {
+      "key": "STAGE_NAME_182",
+      "read_index": "179",
+      "tag_source": "source_en",
+      "source_jp": "st0008 ＡＩ検証部屋",
+      "source_en": "st0008 AI Testing Room",
+      "text": "st0008 KI-Testraum"
+    },
+    {
+      "key": "STAGE_NAME_183",
+      "read_index": "180",
+      "tag_source": "source_en",
+      "source_jp": "st0009 天候検証ステージ",
+      "source_en": "st0009 Weather testing stage",
+      "text": "st0009 Wettertestgebiet"
+    },
+    {
+      "key": "STAGE_NAME_184",
+      "read_index": "181",
+      "tag_source": "source_en",
+      "source_jp": "st0010 背景検証部屋",
+      "source_en": "st0010 Backdrop testing room",
+      "text": "st0010 Hintergrundtestraum"
+    },
+    {
+      "key": "STAGE_NAME_185",
+      "read_index": "182",
+      "tag_source": "source_en",
+      "source_jp": "st0011 パーツ編集ステージ（skyあり）",
+      "source_en": "st0011 Parts editing stage (with sky)",
+      "text": "st0011 Bauteilbearbeitung (mit Himmel)"
+    },
+    {
+      "key": "STAGE_NAME_186",
+      "read_index": "183",
+      "tag_source": "source_en",
+      "source_jp": "st0012 パーツ編集ステージ（skyなし）",
+      "source_en": "st0012 Parts Editing Stage (no sky)",
+      "text": "st0012 Bauteilbearbeitung (ohne Himmel)"
+    },
+    {
+      "key": "STAGE_NAME_187",
+      "read_index": "184",
+      "tag_source": "source_en",
+      "source_jp": "st0013 クライム検証部屋",
+      "source_en": "st0013 Climbing testing room",
+      "text": "st0013 Klettertestraum"
+    },
+    {
+      "key": "STAGE_NAME_188",
+      "read_index": "185",
+      "tag_source": "source_en",
+      "source_jp": "st0014 サウンド検証部屋2",
+      "source_en": "st0014 Sound Testing stage 2",
+      "text": "st0014 Audiotestraum 2"
+    },
+    {
+      "key": "STAGE_NAME_189",
+      "read_index": "186",
+      "tag_source": "source_en",
+      "source_jp": "st0015 モデル基準部屋（フィールド）",
+      "source_en": "st0015 Standard model room (field)",
+      "text": "st0015 Modellreferenzraum (Außengebiet)"
+    },
+    {
+      "key": "STAGE_NAME_190",
+      "read_index": "187",
+      "tag_source": "source_en",
+      "source_jp": "st0016 モデル基準部屋（ダンジョン）",
+      "source_en": "st0016 Standard model room (dungeon)",
+      "text": "st0016 Modellreferenzraum (Verlies)"
+    },
+    {
+      "key": "STAGE_NAME_191",
+      "read_index": "188",
+      "tag_source": "source_en",
+      "source_jp": "st0017 イベント検証部屋",
+      "source_en": "st0017 Event testing room",
+      "text": "st0017 Ereignistestraum"
+    },
+    {
+      "key": "STAGE_NAME_192",
+      "read_index": "189",
+      "tag_source": "source_en",
+      "source_jp": "st0018 ＯＭ検証部屋",
+      "source_en": "st0018 OM Testing Room",
+      "text": "st0018 OM-Testraum"
+    },
+    {
+      "key": "STAGE_NAME_193",
+      "read_index": "190",
+      "tag_source": "source_en",
+      "source_jp": "st0020 テスト部屋（松田）",
+      "source_en": "st0020 test room (Matsuda)",
+      "text": "st0020 Testraum (Matsuda)"
+    },
+    {
+      "key": "STAGE_NAME_194",
+      "read_index": "191",
+      "tag_source": "source_en",
+      "source_jp": "st0021 テスト部屋（Ｋ２吉田）",
+      "source_en": "st0021 test room (k2 yoshida)",
+      "text": "st0021 Testraum (K2 Yoshida)"
+    },
+    {
+      "key": "STAGE_NAME_195",
+      "read_index": "192",
+      "tag_source": "source_en",
+      "source_jp": "st0022 テスト部屋（Ｋ２近藤）",
+      "source_en": "st0022 test room (K2 Kondo)",
+      "text": "st0022 Testraum (K2 Kondo)"
+    },
+    {
+      "key": "STAGE_NAME_196",
+      "read_index": "193",
+      "tag_source": "source_en",
+      "source_jp": "st0023 テスト部屋（藤川）",
+      "source_en": "st0023 test room (Fujikawa)",
+      "text": "st0023 Testraum (Fujikawa)"
+    },
+    {
+      "key": "STAGE_NAME_197",
+      "read_index": "194",
+      "tag_source": "source_en",
+      "source_jp": "st0024 テスト部屋（西増）",
+      "source_en": "st0024 test room ( western addition)",
+      "text": "st0024 Testraum (西増)"
+    },
+    {
+      "key": "STAGE_NAME_198",
+      "read_index": "195",
+      "tag_source": "source_en",
+      "source_jp": "st0025 テスト部屋（北垣内）",
+      "source_en": "st0025 test room (kitagakiuchi)",
+      "text": "st0025 Testraum (Kitagakiuchi)"
+    },
+    {
+      "key": "STAGE_NAME_199",
+      "read_index": "196",
+      "tag_source": "source_en",
+      "source_jp": "st0026 テスト部屋（向井）",
+      "source_en": "st0026 test room (mukai)",
+      "text": "st0026 Testraum (Mukai)"
+    },
+    {
+      "key": "STAGE_NAME_200",
+      "read_index": "197",
+      "tag_source": "source_en",
+      "source_jp": "st0027 テスト部屋（大宅）",
+      "source_en": "st0027 test room (oya)",
+      "text": "st0027 Testraum (Oya)"
+    },
+    {
+      "key": "STAGE_NAME_201",
+      "read_index": "198",
+      "tag_source": "source_en",
+      "source_jp": "st0028 テスト部屋（浦郷）",
+      "source_en": "st0028 test room (urago)",
+      "text": "st0028 Testraum (Urago)"
+    },
+    {
+      "key": "STAGE_NAME_202",
+      "read_index": "199",
+      "tag_source": "source_en",
+      "source_jp": "st0029 テスト部屋（渡辺）",
+      "source_en": "st0029 test room (Watanabe)",
+      "text": "st0029 Testraum (Watanabe)"
+    },
+    {
+      "key": "STAGE_NAME_203",
+      "read_index": "200",
+      "tag_source": "source_en",
+      "source_jp": "st0030 テスト部屋（ジュンウェイ）",
+      "source_en": "st0030 test room ( Jungwei)",
+      "text": "st0030 Testraum (Jungwei)"
+    },
+    {
+      "key": "STAGE_NAME_204",
+      "read_index": "201",
+      "tag_source": "source_en",
+      "source_jp": "st0031 テスト部屋（川崎）",
+      "source_en": "st0031 test room (kawasaki)",
+      "text": "st0031 Testraum (Kawasaki)"
+    },
+    {
+      "key": "STAGE_NAME_205",
+      "read_index": "202",
+      "tag_source": "source_en",
+      "source_jp": "st0032 テスト部屋（坂本）",
+      "source_en": "st0032 test room (sakamoto)",
+      "text": "st0032 Testraum (Sakamoto)"
+    },
+    {
+      "key": "STAGE_NAME_206",
+      "read_index": "203",
+      "tag_source": "source_en",
+      "source_jp": "st0033 テスト部屋（山本(高)）",
+      "source_en": "st0033 test room (Yamamoto, T.)",
+      "text": "st0033 Testraum (Yamamoto, T.)"
+    },
+    {
+      "key": "STAGE_NAME_207",
+      "read_index": "204",
+      "tag_source": "source_en",
+      "source_jp": "st0034 テスト部屋（坂野）",
+      "source_en": "st0034 test room (bano)",
+      "text": "st0034 Testraum (坂野)"
+    },
+    {
+      "key": "STAGE_NAME_208",
+      "read_index": "205",
+      "tag_source": "source_en",
+      "source_jp": "st0035 テスト部屋（浜島）",
+      "source_en": "st0035 test room (hamashima)",
+      "text": "st0035 Testraum (Hamashima)"
+    },
+    {
+      "key": "STAGE_NAME_209",
+      "read_index": "206",
+      "tag_source": "source_en",
+      "source_jp": "st0036 テスト部屋（田村）",
+      "source_en": "st0036 test room (tamura)",
+      "text": "st0036 Testraum (Tamura)"
+    },
+    {
+      "key": "STAGE_NAME_210",
+      "read_index": "207",
+      "tag_source": "source_en",
+      "source_jp": "st0037 テスト部屋（伊藤(軍曹)）",
+      "source_en": "st0037 testing room (ito)",
+      "text": "st0037 Testraum (Ito, Feldwebel)"
+    },
+    {
+      "key": "STAGE_NAME_211",
+      "read_index": "208",
+      "tag_source": "source_en",
+      "source_jp": "st0038 テスト部屋（品川）",
+      "source_en": "st0038 test room (shinagawa)",
+      "text": "st0038 Testraum (Shinagawa)"
+    },
+    {
+      "key": "STAGE_NAME_212",
+      "read_index": "209",
+      "tag_source": "source_en",
+      "source_jp": "st0039 テスト部屋（今野）",
+      "source_en": "st0039 test room (Konno)",
+      "text": "st0039 Testraum (Konno)"
+    },
+    {
+      "key": "STAGE_NAME_213",
+      "read_index": "210",
+      "tag_source": "source_en",
+      "source_jp": "st0040 テスト部屋（クエスト班）",
+      "source_en": "st0040 testing room (quest group)",
+      "text": "st0040 Testraum (Questteam)"
+    },
+    {
+      "key": "STAGE_NAME_214",
+      "read_index": "211",
+      "tag_source": "source_en",
+      "source_jp": "st0041 テスト部屋（レイドボス）",
+      "source_en": "st0041 test room (raid boss)",
+      "text": "st0041 Testraum (Schlachtzugsboss)"
+    },
+    {
+      "key": "STAGE_NAME_215",
+      "read_index": "212",
+      "tag_source": "source_en",
+      "source_jp": "st0042 テスト部屋（樫本）",
+      "source_en": "st0042 testing room (orc)",
+      "text": "st0042 Testraum (樫本)"
+    },
+    {
+      "key": "STAGE_NAME_216",
+      "read_index": "213",
+      "tag_source": "source_en",
+      "source_jp": "st0043 テスト部屋（中谷）",
+      "source_en": "st0043 test room (nakaya)",
+      "text": "st0043 Testraum (Nakaya)"
+    },
+    {
+      "key": "STAGE_NAME_217",
+      "read_index": "214",
+      "tag_source": "source_en",
+      "source_jp": "st0044 テスト部屋（馬来）",
+      "source_en": "st0044 test room ( Murai)",
+      "text": "st0044 Testraum (馬来)"
+    },
+    {
+      "key": "STAGE_NAME_218",
+      "read_index": "215",
+      "tag_source": "source_en",
+      "source_jp": "st0045 テスト部屋（石橋）",
+      "source_en": "st0045 test room (stone bridge)",
+      "text": "st0045 Testraum (石橋)"
+    },
+    {
+      "key": "STAGE_NAME_219",
+      "read_index": "216",
+      "tag_source": "source_en",
+      "source_jp": "st0046 テスト部屋（上田）",
+      "source_en": "st0046 testing room (ueda)",
+      "text": "st0046 Testraum (Ueda)"
+    },
+    {
+      "key": "STAGE_NAME_220",
+      "read_index": "217",
+      "tag_source": "source_en",
+      "source_jp": "st0050 企画検証部屋 00",
+      "source_en": "st0050 planning and verification room 00",
+      "text": "st0050 Testraum für Spielkonzepte 00"
+    },
+    {
+      "key": "STAGE_NAME_221",
+      "read_index": "218",
+      "tag_source": "source_en",
+      "source_jp": "st0051 企画検証部屋 01",
+      "source_en": "st0051 planning and verification room 01",
+      "text": "st0051 Testraum für Spielkonzepte 01"
+    },
+    {
+      "key": "STAGE_NAME_222",
+      "read_index": "219",
+      "tag_source": "source_en",
+      "source_jp": "st0052 企画検証部屋 02",
+      "source_en": "st0052 planning and verification room 02",
+      "text": "st0052 Testraum für Spielkonzepte 02"
+    },
+    {
+      "key": "STAGE_NAME_223",
+      "read_index": "220",
+      "tag_source": "source_en",
+      "source_jp": "st0053 企画検証部屋 03",
+      "source_en": "st0053 planning and verification room 03",
+      "text": "st0053 Testraum für Spielkonzepte 03"
+    },
+    {
+      "key": "STAGE_NAME_224",
+      "read_index": "221",
+      "tag_source": "source_en",
+      "source_jp": "st0054 企画検証部屋 04",
+      "source_en": "st0054 planning and verification room 04",
+      "text": "st0054 Testraum für Spielkonzepte 04"
+    },
+    {
+      "key": "STAGE_NAME_225",
+      "read_index": "222",
+      "tag_source": "source_en",
+      "source_jp": "st0055 企画検証部屋 05",
+      "source_en": "st0055 planning and verification room 05",
+      "text": "st0055 Testraum für Spielkonzepte 05"
+    },
+    {
+      "key": "STAGE_NAME_226",
+      "read_index": "223",
+      "tag_source": "source_en",
+      "source_jp": "st0056 企画検証部屋 06",
+      "source_en": "st0056 planning and verification room 06",
+      "text": "st0056 Testraum für Spielkonzepte 06"
+    },
+    {
+      "key": "STAGE_NAME_227",
+      "read_index": "224",
+      "tag_source": "source_en",
+      "source_jp": "st0057 企画検証部屋 07",
+      "source_en": "st0057 planning and verification room 07",
+      "text": "st0057 Testraum für Spielkonzepte 07"
+    },
+    {
+      "key": "STAGE_NAME_228",
+      "read_index": "225",
+      "tag_source": "source_en",
+      "source_jp": "st0058 企画検証部屋 08",
+      "source_en": "st0058 planning and verification room 08",
+      "text": "st0058 Testraum für Spielkonzepte 08"
+    },
+    {
+      "key": "STAGE_NAME_229",
+      "read_index": "226",
+      "tag_source": "source_en",
+      "source_jp": "st0059 企画検証部屋 （ステージ班用）",
+      "source_en": "st0059 Planning and Verification Room (for Staging Team)",
+      "text": "st0059 Konzepttestraum (Gebietsteam)"
+    },
+    {
+      "key": "STAGE_NAME_231",
+      "read_index": "228",
+      "tag_source": "source_en",
+      "source_jp": "旧水汲み場",
+      "source_en": "Old Waterhole",
+      "text": "Alte Wasserstelle"
+    },
+    {
+      "key": "STAGE_NAME_232",
+      "read_index": "229",
+      "tag_source": "source_en",
+      "source_jp": "ムービー再生部屋 (st0150)",
+      "source_en": "Movie Playback Room (st0150)",
+      "text": "Vorführraum für Videos (st0150)"
+    },
+    {
+      "key": "STAGE_NAME_233",
+      "read_index": "230",
+      "tag_source": "source_en",
+      "source_jp": "キャラエディット部屋(st0160)",
+      "source_en": "Character Edit Room (st0160)",
+      "text": "Raum für Charaktererstellung (st0160)"
+    },
+    {
+      "key": "STAGE_NAME_234",
+      "read_index": "231",
+      "tag_source": "source_en",
+      "source_jp": "st0019 パーツダンジョン検証部屋",
+      "source_en": "st0019 Dungeon parts testing room",
+      "text": "st0019 Testraum für Verliesbauteile"
+    },
+    {
+      "key": "STAGE_NAME_235",
+      "read_index": "232",
+      "tag_source": "source_en",
+      "source_jp": "st0060 OM検証部屋（機能ありOM）",
+      "source_en": "st0060 OM verification room (functional OM)",
+      "text": "st0060 OM-Testraum (mit Funktionen)"
+    },
+    {
+      "key": "STAGE_NAME_236",
+      "read_index": "233",
+      "tag_source": "source_en",
+      "source_jp": "st0061 OM検証部屋（機能なしOM）",
+      "source_en": "st0061 OM verification room (OM without functions)",
+      "text": "st0061 OM-Testraum (ohne Funktionen)"
+    },
+    {
+      "key": "STAGE_NAME_241",
+      "read_index": "238",
+      "tag_source": "source_en",
+      "source_jp": "st0062 シェーダー回収部屋１",
+      "source_en": "st0062 shader collection room 1",
+      "text": "st0062 Shader-Sammelraum 1"
+    },
+    {
+      "key": "STAGE_NAME_242",
+      "read_index": "239",
+      "tag_source": "source_en",
+      "source_jp": "st0063 シェーダー回収部屋２",
+      "source_en": "st0063 shader collection room 2",
+      "text": "st0063 Shader-Sammelraum 2"
+    },
+    {
+      "key": "STAGE_NAME_243",
+      "read_index": "240",
+      "tag_source": "source_en",
+      "source_jp": "st0064 シェーダー回収部屋３",
+      "source_en": "st0064 shader collection room 3",
+      "text": "st0064 Shader-Sammelraum 3"
+    },
+    {
+      "key": "STAGE_NAME_244",
+      "read_index": "241",
+      "tag_source": "source_en",
+      "source_jp": "st0047 テスト部屋（成田）",
+      "source_en": "st0047 test room (Narita)",
+      "text": "st0047 Testraum (Narita)"
+    },
+    {
+      "key": "STAGE_NAME_290",
+      "read_index": "245",
+      "tag_source": "source_en",
+      "source_jp": "青静の遺跡",
+      "source_en": "Blue Stillness Ruins",
+      "text": "Ruinen der Blauen Stille"
+    },
+    {
+      "key": "STAGE_NAME_293",
+      "read_index": "246",
+      "tag_source": "source_en",
+      "source_jp": "冥き大地下墓地",
+      "source_en": "Dark Great Catacombs",
+      "text": "Große Dunkelkatakomben"
+    },
+    {
+      "key": "STAGE_NAME_303",
+      "read_index": "248",
+      "tag_source": "source_en",
+      "source_jp": "パブ用ステージ",
+      "source_en": "Pubs' Stage",
+      "text": "Gebiet für die Gaststätte"
+    },
+    {
+      "key": "STAGE_NAME_304",
+      "read_index": "249",
+      "tag_source": "source_en",
+      "source_jp": "エンディング用部屋",
+      "source_en": "Ending Office",
+      "text": "Raum für den Abspann"
+    },
+    {
+      "key": "STAGE_NAME_305",
+      "read_index": "250",
+      "tag_source": "source_en",
+      "source_jp": "st0070 ポーンダンジョン処理計測部屋",
+      "source_en": "st0070 pawn dungeon handling test room",
+      "text": "st0070 Leistungstest für Vasallenverliese"
+    },
+    {
+      "key": "STAGE_NAME_306",
+      "read_index": "251",
+      "tag_source": "source_en",
+      "source_jp": "st0071 アーク処理計測部屋",
+      "source_en": "st0071 Arc Processing Measurement Room",
+      "text": "st0071 Leistungstest für die Arche"
+    },
+    {
+      "key": "STAGE_NAME_307",
+      "read_index": "252",
+      "tag_source": "source_en",
+      "source_jp": "st0048 テスト部屋（矢萩）",
+      "source_en": "st0048 test room (yahagi)",
+      "text": "st0048 Testraum (Yahagi)"
+    },
+    {
+      "key": "STAGE_NAME_337",
+      "read_index": "269",
+      "tag_source": "source_en",
+      "source_jp": "魔赤島・山頂",
+      "source_en": "Bloodbane Isle Summit",
+      "text": "Gipfel der Blutfluchinsel"
+    },
+    {
+      "key": "STAGE_NAME_351",
+      "read_index": "278",
+      "tag_source": "source_en",
+      "source_jp": "st0080 40/50しがみつき段差",
+      "source_en": "st0080 40/50 clinging steps",
+      "text": "st0080 Festklammerstufen 40/50"
+    },
+    {
+      "key": "STAGE_NAME_352",
+      "read_index": "279",
+      "tag_source": "source_en",
+      "source_jp": "st0081 40/50クライム段差",
+      "source_en": "st0081 40/50 climbing steps",
+      "text": "st0081 Kletterstufen 40/50"
+    },
+    {
+      "key": "STAGE_NAME_353",
+      "read_index": "280",
+      "tag_source": "source_en",
+      "source_jp": "st0082 40/40しがみつき円柱",
+      "source_en": "st0082 40/40 clinging cylinders",
+      "text": "st0082 Festklammersäulen 40/40"
+    },
+    {
+      "key": "STAGE_NAME_354",
+      "read_index": "281",
+      "tag_source": "source_en",
+      "source_jp": "st0083 40/40クライム円柱",
+      "source_en": "st0083 40/40 Climbing cylinders",
+      "text": "st0083 Klettersäulen 40/40"
+    },
+    {
+      "key": "STAGE_NAME_355",
+      "read_index": "282",
+      "tag_source": "source_en",
+      "source_jp": "st0084 50/50しがみつき中央段差",
+      "source_en": "st0084 50/50 clinging central step",
+      "text": "st0084 Mittige Festklammerstufe 50/50"
+    },
+    {
+      "key": "STAGE_NAME_356",
+      "read_index": "283",
+      "tag_source": "source_en",
+      "source_jp": "st0085 60/30細長",
+      "source_en": "st0085 60/30 narrow length",
+      "text": "st0085 Schmale Fläche 60/30"
+    },
+    {
+      "key": "STAGE_NAME_357",
+      "read_index": "284",
+      "tag_source": "source_en",
+      "source_jp": "st0086 60/30細長段差",
+      "source_en": "st0086 60/30 long narrow step",
+      "text": "st0086 Schmale Stufe 60/30"
+    },
+    {
+      "key": "STAGE_NAME_358",
+      "read_index": "285",
+      "tag_source": "source_en",
+      "source_jp": "st0087 10～12谷間",
+      "source_en": "st0087 10-12 time valley",
+      "text": "st0087 Schlucht 10–12"
+    },
+    {
+      "key": "STAGE_NAME_359",
+      "read_index": "286",
+      "tag_source": "source_en",
+      "source_jp": "st0088 二重床・スロープ",
+      "source_en": "st0088 double floor and slope",
+      "text": "st0088 Doppelboden und Rampe"
+    },
+    {
+      "key": "STAGE_NAME_360",
+      "read_index": "287",
+      "tag_source": "source_en",
+      "source_jp": "st0089 細長柱",
+      "source_en": "st0089 slender columns",
+      "text": "st0089 Schmale Säulen"
+    },
+    {
+      "key": "STAGE_NAME_366",
+      "read_index": "293",
+      "tag_source": "source_en",
+      "source_jp": "ファーラナ遺跡",
+      "source_en": "Farana Ruins",
+      "text": "Ruinen von Farana"
+    },
+    {
+      "key": "STAGE_NAME_368",
+      "read_index": "295",
+      "tag_source": "source_en",
+      "source_jp": "ネビュラ小神殿",
+      "source_en": "Nebula Temple",
+      "text": "Kleiner Tempel von Nebula"
+    },
+    {
+      "key": "STAGE_NAME_369",
+      "read_index": "296",
+      "tag_source": "source_en",
+      "source_jp": "アンビュロス大遺跡",
+      "source_en": "Amburos Great Ruins",
+      "text": "Große Ruinen von Amburos"
+    },
+    {
+      "key": "STAGE_NAME_378",
+      "read_index": "304",
+      "tag_source": "source_en",
+      "source_jp": "サウザネル侵林",
+      "source_en": "Sauzanel Infected Woods",
+      "text": "Befallswald von Sauzanel"
+    },
+    {
+      "key": "STAGE_NAME_379",
+      "read_index": "305",
+      "tag_source": "source_en",
+      "source_jp": "聖雫の間",
+      "source_en": "Sacred Drops Chamber",
+      "text": "Halle der heiligen Tropfen"
+    },
+    {
+      "key": "STAGE_NAME_384",
+      "read_index": "310",
+      "tag_source": "source_en",
+      "source_jp": "始まりの洞　集いの間",
+      "source_en": "Hollow of Beginnings: Gathering Area",
+      "text": "Höhle des Ursprungs – Versammlungshalle"
+    },
+    {
+      "key": "STAGE_NAME_385",
+      "read_index": "311",
+      "tag_source": "source_en",
+      "source_jp": "ヴェイガサス回廊",
+      "source_en": "Vegasa Corridor",
+      "text": "Korridor von Vegasa"
+    },
+    {
+      "key": "STAGE_NAME_402",
+      "read_index": "320",
+      "tag_source": "source_en",
+      "source_jp": "緑夜の庵",
+      "source_en": "Green Nights Retreat",
+      "text": "Einsiedelei der Grünen Nacht"
+    },
+    {
+      "key": "STAGE_NAME_403",
+      "read_index": "321",
+      "tag_source": "source_en",
+      "source_jp": "ノーザナス侵林",
+      "source_en": "Northerners Infected Woods",
+      "text": "Befallswald von Norsanas"
+    },
+    {
+      "key": "STAGE_NAME_404",
+      "read_index": "322",
+      "tag_source": "source_en",
+      "source_jp": "ディプニエ大侵林",
+      "source_en": "Deepney Great Forest",
+      "text": "Großer Befallswald von Deepney"
+    },
+    {
+      "key": "STAGE_NAME_413",
+      "read_index": "329",
+      "tag_source": "source_en",
+      "source_jp": "ダナンデール洞窟",
+      "source_en": "Danandell Cave",
+      "text": "Höhle von Danandell"
+    },
+    {
+      "key": "STAGE_NAME_414",
+      "read_index": "330",
+      "tag_source": "source_en",
+      "source_jp": "モローへの小路",
+      "source_en": "Path to Morrow",
+      "text": "Pfad nach Morrow"
+    },
+    {
+      "key": "STAGE_NAME_415",
+      "read_index": "331",
+      "tag_source": "source_en",
+      "source_jp": "虹舞い洞窟",
+      "source_en": "Dancing Rainbow Cave",
+      "text": "Höhle des tanzenden Regenbogens"
+    },
+    {
+      "key": "STAGE_NAME_417",
+      "read_index": "333",
+      "tag_source": "source_en",
+      "source_jp": "侵鬼の洞穴",
+      "source_en": "Invading Demons' Cave",
+      "text": "Höhle der befallenen Orks"
+    },
+    {
+      "key": "STAGE_NAME_422",
+      "read_index": "337",
+      "tag_source": "source_en",
+      "source_jp": "ハディン地下古道",
+      "source_en": "Hadin Underground Old Road",
+      "text": "Alter unterirdischer Weg von Hadin"
+    },
+    {
+      "key": "STAGE_NAME_423",
+      "read_index": "338",
+      "tag_source": "source_en",
+      "source_jp": "古き地下水網",
+      "source_en": "Ancient Underground Channels",
+      "text": "Altes unterirdisches Kanalnetz"
+    },
+    {
+      "key": "STAGE_NAME_425",
+      "read_index": "340",
+      "tag_source": "source_en",
+      "source_jp": "藤棚の枯井戸",
+      "source_en": "Dead Blooms' Well",
+      "text": "Versiegter Brunnen am Glyzinienhain"
+    },
+    {
+      "key": "STAGE_NAME_426",
+      "read_index": "341",
+      "tag_source": "source_en",
+      "source_jp": "流水の小路",
+      "source_en": "Stream Alley",
+      "text": "Pfad am Bach"
+    },
+    {
+      "key": "STAGE_NAME_429",
+      "read_index": "344",
+      "tag_source": "source_en",
+      "source_jp": "グリンメル遺跡",
+      "source_en": "Grinmel Ruins",
+      "text": "Ruinen von Grinmel"
+    },
+    {
+      "key": "STAGE_NAME_434",
+      "read_index": "349",
+      "tag_source": "source_en",
+      "source_jp": "ダナ族長の家",
+      "source_en": "Dana Chief's Home",
+      "text": "Haus des Stammesoberhaupts von Dana"
+    },
+    {
+      "key": "STAGE_NAME_435",
+      "read_index": "350",
+      "tag_source": "source_en",
+      "source_jp": "モルフォール族長の家",
+      "source_en": "Morfaul Chief's Home",
+      "text": "Haus des Stammesoberhaupts von Morfaul"
+    },
+    {
+      "key": "STAGE_NAME_437",
+      "read_index": "351",
+      "tag_source": "source_en",
+      "source_jp": "st0066 OM検証部屋ver2.0（機能ありOM）",
+      "source_en": "st0066 OM verification room ver 2.0 (OM with functions)",
+      "text": "st0066 OM-Testraum V2.0 (mit Funktionen)"
+    },
+    {
+      "key": "STAGE_NAME_438",
+      "read_index": "352",
+      "tag_source": "source_en",
+      "source_jp": "st0067 OM検証部屋ver2.0（機能なしOM）",
+      "source_en": "st0067 OM verification room ver 2.0 (OM without functions)",
+      "text": "st0067 OM-Testraum V2.0 (ohne Funktionen)"
+    },
+    {
+      "key": "STAGE_NAME_439",
+      "read_index": "353",
+      "tag_source": "source_en",
+      "source_jp": "エラン採石洞",
+      "source_en": "Elan Quarry Cave",
+      "text": "Steinbruchhöhle von Elan"
+    },
+    {
+      "key": "STAGE_NAME_440",
+      "read_index": "354",
+      "tag_source": "source_en",
+      "source_jp": "タラーテ集水路",
+      "source_en": "Thalati Waterway",
+      "text": "Sammelkanal von Thalati"
+    },
+    {
+      "key": "STAGE_NAME_443",
+      "read_index": "356",
+      "tag_source": "source_en",
+      "source_jp": "水声の瞑堂",
+      "source_en": "Echotide Meditation Hall",
+      "text": "Meditationshalle des Wasserechos"
+    },
+    {
+      "key": "STAGE_NAME_444",
+      "read_index": "357",
+      "tag_source": "source_en",
+      "source_jp": "魔赤島・山頂",
+      "source_en": "Bloodbane Isle Summit",
+      "text": "Gipfel der Blutfluchinsel"
+    },
+    {
+      "key": "STAGE_NAME_446",
+      "read_index": "358",
+      "tag_source": "source_en",
+      "source_jp": "異人の洞窟",
+      "source_en": "The Foreigner's Cave",
+      "text": "Höhle des Fremden"
+    },
+    {
+      "key": "STAGE_NAME_448",
+      "read_index": "359",
+      "tag_source": "source_en",
+      "source_jp": "古代地下宮",
+      "source_en": "Ancient Underground Shrine",
+      "text": "Alter unterirdischer Palast"
+    },
+    {
+      "key": "STAGE_NAME_449",
+      "read_index": "360",
+      "tag_source": "source_en",
+      "source_jp": "異人の遺跡",
+      "source_en": "The Foreigner's Remains",
+      "text": "Ruinen des Fremden"
+    },
+    {
+      "key": "STAGE_NAME_450",
+      "read_index": "361",
+      "tag_source": "source_en",
+      "source_jp": "異人の塔",
+      "source_en": "The Foreigner's Tower",
+      "text": "Turm des Fremden"
+    },
+    {
+      "key": "STAGE_NAME_451",
+      "read_index": "362",
+      "tag_source": "source_en",
+      "source_jp": "旧船頭寄合所",
+      "source_en": "Old Ferryman's Haunt",
+      "text": "Ehemaliger Treffpunkt der Fährleute"
+    },
+    {
+      "key": "STAGE_NAME_454",
+      "read_index": "364",
+      "tag_source": "source_en",
+      "source_jp": "タラーテ集水路",
+      "source_en": "Thalati Waterway",
+      "text": "Sammelkanal von Thalati"
+    },
+    {
+      "key": "STAGE_NAME_458",
+      "read_index": "366",
+      "tag_source": "source_en",
+      "source_jp": "歪みの樹冠",
+      "source_en": "Warped Canopy",
+      "text": "Verzerrtes Blätterdach"
+    },
+    {
+      "key": "STAGE_NAME_460",
+      "read_index": "368",
+      "tag_source": "source_en",
+      "source_jp": "クラン拠点ボードクエスト用検証部屋",
+      "source_en": "Clan Hall Board Quest Verification Room",
+      "text": "Testraum für das Clan-Questboard"
+    },
+    {
+      "key": "STAGE_NAME_469",
+      "read_index": "377",
+      "tag_source": "source_en",
+      "source_jp": "異人の塔",
+      "source_en": "The Foreigner's Tower",
+      "text": "Turm des Fremden"
+    },
+    {
+      "key": "STAGE_NAME_471",
+      "read_index": "378",
+      "tag_source": "source_en",
+      "source_jp": "異人の地下墓所",
+      "source_en": "The Foreigner's Underground Tomb",
+      "text": "Grabkammer des Fremden"
+    },
+    {
+      "key": "STAGE_NAME_480",
+      "read_index": "384",
+      "tag_source": "source_en",
+      "source_jp": "ベルタ盗賊団のアジト",
+      "source_en": "Bertha's Bandit Group Hideout",
+      "text": "Versteck von Berthas Bande"
+    },
+    {
+      "key": "STAGE_NAME_493",
+      "read_index": "393",
+      "tag_source": "source_en",
+      "source_jp": "ラスニテ地下水路",
+      "source_en": "Rathnite Underground Waterway",
+      "text": "Unterirdischer Wasserweg von Rathnite"
+    },
+    {
+      "key": "STAGE_NAME_494",
+      "read_index": "394",
+      "tag_source": "source_en",
+      "source_jp": "水源へ続く地下道",
+      "source_en": "Reservoir Underground Tunnel",
+      "text": "Unterirdischer Gang zur Quelle"
+    },
+    {
+      "key": "STAGE_NAME_495",
+      "read_index": "395",
+      "tag_source": "source_en",
+      "source_jp": "冥府下りの洞穴",
+      "source_en": "Hell's Descent Cave",
+      "text": "Höhle des Höllenabstiegs"
+    },
+    {
+      "key": "STAGE_NAME_497",
+      "read_index": "397",
+      "tag_source": "source_en",
+      "source_jp": "ウルタ古水路",
+      "source_en": "Ulta Ancient Watercourse",
+      "text": "Alter Wasserlauf von Ulta"
+    },
+    {
+      "key": "STAGE_NAME_498",
+      "read_index": "398",
+      "tag_source": "source_en",
+      "source_jp": "ラスニテ納骨廟",
+      "source_en": "Rathnite Columbarium",
+      "text": "Beinhaus von Rathnite"
+    },
+    {
+      "key": "STAGE_NAME_499",
+      "read_index": "399",
+      "tag_source": "source_en",
+      "source_jp": "劫炎の祠堂",
+      "source_en": "Shrine of the Eternal Blaze",
+      "text": "Schrein der Ewigen Flamme"
+    },
+    {
+      "key": "STAGE_NAME_500",
+      "read_index": "400",
+      "tag_source": "source_en",
+      "source_jp": "轟咆洞",
+      "source_en": "Thundering Roar Cave",
+      "text": "Höhle des Donnerhalls"
+    },
+    {
+      "key": "STAGE_NAME_501",
+      "read_index": "401",
+      "tag_source": "source_en",
+      "source_jp": "安息無き地下水道",
+      "source_en": "Restless Water Channel",
+      "text": "Unterirdischer Kanal der Ruhelosen"
+    },
+    {
+      "key": "STAGE_NAME_504",
+      "read_index": "403",
+      "tag_source": "source_en",
+      "source_jp": "メガド上水網",
+      "source_en": "Megado Water Supply Network",
+      "text": "Wasserleitungsnetz von Megado"
+    },
+    {
+      "key": "STAGE_NAME_506",
+      "read_index": "404",
+      "tag_source": "source_en",
+      "source_jp": "戦練の社",
+      "source_en": "Shrine of Combat",
+      "text": "Schrein der Kampfkunst"
+    },
+    {
+      "key": "STAGE_NAME_507",
+      "read_index": "405",
+      "tag_source": "source_en",
+      "source_jp": "憩いの坑洞",
+      "source_en": "Cavern of Repose",
+      "text": "Höhle der Einkehr"
+    },
+    {
+      "key": "STAGE_NAME_509",
+      "read_index": "407",
+      "tag_source": "source_en",
+      "source_jp": "悼まれぬ者の葬室",
+      "source_en": "The Burial Chamber of the Unmourned",
+      "text": "Grabkammer der Unbetrauerten"
+    },
+    {
+      "key": "STAGE_NAME_511",
+      "read_index": "408",
+      "tag_source": "source_en",
+      "source_jp": "ピレモス旅人宿",
+      "source_en": "Piremoth Traveler's Inn",
+      "text": "Reiseherberge von Piremoth"
+    },
+    {
+      "key": "STAGE_NAME_513",
+      "read_index": "410",
+      "tag_source": "source_en",
+      "source_jp": "エルセン商会",
+      "source_en": "Trading Company",
+      "text": "Elsen-Handelshaus"
+    },
+    {
+      "key": "STAGE_NAME_514",
+      "read_index": "411",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_515",
+      "read_index": "412",
+      "tag_source": "source_en",
+      "source_jp": "民家",
+      "source_en": "House",
+      "text": "Wohnhaus"
+    },
+    {
+      "key": "STAGE_NAME_518",
+      "read_index": "415",
+      "tag_source": "source_en",
+      "source_jp": "メガド大聖堂",
+      "source_en": "Megado Cathedral",
+      "text": "Kathedrale von Megado"
+    },
+    {
+      "key": "STAGE_NAME_521",
+      "read_index": "418",
+      "tag_source": "source_en",
+      "source_jp": "OM検証部屋ver3.0（機能ありOM）",
+      "source_en": "OM verification room ver 3.0 (OM with functions)",
+      "text": "OM-Testraum V3.0 (mit Funktionen)"
+    },
+    {
+      "key": "STAGE_NAME_522",
+      "read_index": "419",
+      "tag_source": "source_en",
+      "source_jp": "OM検証部屋ver3.0（機能なしOM）",
+      "source_en": "OM verification room ver 3.0 (OM without functions)",
+      "text": "OM-Testraum V3.0 (ohne Funktionen)"
+    },
+    {
+      "key": "STAGE_NAME_523",
+      "read_index": "420",
+      "tag_source": "source_en",
+      "source_jp": "ボーナスダンジョン【XP】",
+      "source_en": "Bonus Dungeon (XP)",
+      "text": "Bonusverlies (XP)"
+    },
+    {
+      "key": "STAGE_NAME_524",
+      "read_index": "421",
+      "tag_source": "source_en",
+      "source_jp": "ボーナスダンジョン【リム】",
+      "source_en": "Bonus Dungeon (R)",
+      "text": "Bonusverlies (R)"
+    },
+    {
+      "key": "STAGE_NAME_525",
+      "read_index": "422",
+      "tag_source": "source_en",
+      "source_jp": "ボーナスダンジョン【BO】",
+      "source_en": "Bonus Dungeon (BO)",
+      "text": "Bonusverlies (BO)"
+    },
+    {
+      "key": "STAGE_NAME_526",
+      "read_index": "423",
+      "tag_source": "source_en",
+      "source_jp": "ボーナスダンジョン【ゴールド】",
+      "source_en": "Bonus Dungeon (G)",
+      "text": "Bonusverlies (Gold)"
+    },
+    {
+      "key": "STAGE_NAME_548",
+      "read_index": "424",
+      "tag_source": "source_en",
+      "source_jp": "[イベント]ED用黒のエフェクト部屋",
+      "source_en": "[Event] Black effect room",
+      "text": "[Ereignis] Raum für dunkle Abspanneffekte"
+    },
+    {
+      "key": "STAGE_NAME_569",
+      "read_index": "443",
+      "tag_source": "source_en",
+      "source_jp": "冥府下りの洞穴 深層部",
+      "source_en": "Hell's Descent Cave Inner Depths",
+      "text": "Höhle des Höllenabstiegs – Tiefe"
+    },
+    {
+      "key": "STAGE_NAME_570",
+      "read_index": "444",
+      "tag_source": "source_en",
+      "source_jp": "古テキア洞窟",
+      "source_en": "Old Tekia Grotto",
+      "text": "Alte Tekia-Grotte"
+    },
+    {
+      "key": "STAGE_NAME_578",
+      "read_index": "451",
+      "tag_source": "source_en",
+      "source_jp": "ボーナスダンジョンロビー",
+      "source_en": "Bonus Dungeon Lobby",
+      "text": "Vorhalle der Bonusverliese"
+    },
+    {
+      "key": "STAGE_NAME_579",
+      "read_index": "452",
+      "tag_source": "source_en",
+      "source_jp": "フェルヤナ荒原 城下",
+      "source_en": "Feryana Wilderness by Castle",
+      "text": "Feryana-Wildnis – Vor der Burg"
+    },
+    {
+      "key": "STAGE_NAME_580",
+      "read_index": "453",
+      "tag_source": "source_en",
+      "source_jp": "城塞都市メガド クラフトルーム",
+      "source_en": "Fortress City Megado: Workshop",
+      "text": "Festungsstadt Megado – Werkstatt"
+    },
+    {
+      "key": "STAGE_NAME_587",
+      "read_index": "460",
+      "tag_source": "source_en",
+      "source_jp": "魔界村地下墓地",
+      "source_en": "Ghosts 'n Goblins Catacombs",
+      "text": "Katakomben von Ghosts ’n Goblins"
+    },
+    {
+      "key": "STAGE_NAME_589",
+      "read_index": "462",
+      "tag_source": "source_en",
+      "source_jp": "メガドシス古道",
+      "source_en": "Megadosys Old Road",
+      "text": "Alter Weg von Megadosys"
+    },
+    {
+      "key": "STAGE_NAME_593",
+      "read_index": "466",
+      "tag_source": "source_en",
+      "source_jp": "古テキア洞窟",
+      "source_en": "Old Tekia Grotto",
+      "text": "Alte Tekia-Grotte"
+    },
+    {
+      "key": "STAGE_NAME_597",
+      "read_index": "470",
+      "tag_source": "source_en",
+      "source_jp": "静穏の隠れ洞",
+      "source_en": "Quiet Concealed Cave",
+      "text": "Stille Zufluchtshöhle"
+    },
+    {
+      "key": "STAGE_NAME_603",
+      "read_index": "476",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：凱旋者なき庭園",
+      "source_en": "Bitterblack Maze: Garden of Ignominy",
+      "text": "Finstergram-Labyrinth: Garten ohne Sieger"
+    },
+    {
+      "key": "STAGE_NAME_604",
+      "read_index": "477",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：羨月楼",
+      "source_en": "Bitterblack Maze: Duskmoon Tower",
+      "text": "Finstergram-Labyrinth: Dämmermondturm"
+    },
+    {
+      "key": "STAGE_NAME_605",
+      "read_index": "478",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：畏れの天蓋",
+      "source_en": "Bitterblack Maze: Rotunda of Dread",
+      "text": "Finstergram-Labyrinth: Rotunde des Grauens"
+    },
+    {
+      "key": "STAGE_NAME_606",
+      "read_index": "479",
+      "tag_source": "source_en",
+      "source_jp": "イベントビューアー部屋",
+      "source_en": "Event Viewer Room",
+      "text": "Raum für die Szenengalerie"
+    },
+    {
+      "key": "STAGE_NAME_607",
+      "read_index": "480",
+      "tag_source": "source_en",
+      "source_jp": "王家の隠れ部屋 メガドシス高地",
+      "source_en": "Royal's Hidden Chamber (Megadosys Plat.)",
+      "text": "Geheime Königskammer (Megadosys)"
+    },
+    {
+      "key": "STAGE_NAME_608",
+      "read_index": "481",
+      "tag_source": "source_en",
+      "source_jp": "王家の隠れ部屋 ウルテカ山岳",
+      "source_en": "Royal's Hidden Chamber (Urteca Mts.)",
+      "text": "Geheime Königskammer (Urteca)"
+    },
+    {
+      "key": "STAGE_NAME_610",
+      "read_index": "483",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府１",
+      "source_en": "Bitterblack Maze: Netherworld 1",
+      "text": "Finstergram-Labyrinth: Unterwelt 1"
+    },
+    {
+      "key": "STAGE_NAME_611",
+      "read_index": "484",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府１",
+      "source_en": "Bitterblack Maze: Netherworld 1",
+      "text": "Finstergram-Labyrinth: Unterwelt 1"
+    },
+    {
+      "key": "STAGE_NAME_612",
+      "read_index": "485",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府１",
+      "source_en": "Bitterblack Maze: Netherworld 1",
+      "text": "Finstergram-Labyrinth: Unterwelt 1"
+    },
+    {
+      "key": "STAGE_NAME_614",
+      "read_index": "487",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府２",
+      "source_en": "Bitterblack Maze: Netherworld 2",
+      "text": "Finstergram-Labyrinth: Unterwelt 2"
+    },
+    {
+      "key": "STAGE_NAME_615",
+      "read_index": "488",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府２",
+      "source_en": "Bitterblack Maze: Netherworld 2",
+      "text": "Finstergram-Labyrinth: Unterwelt 2"
+    },
+    {
+      "key": "STAGE_NAME_616",
+      "read_index": "489",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府２",
+      "source_en": "Bitterblack Maze: Netherworld 2",
+      "text": "Finstergram-Labyrinth: Unterwelt 2"
+    },
+    {
+      "key": "STAGE_NAME_617",
+      "read_index": "490",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府３",
+      "source_en": "Bitterblack Maze: Netherworld 3",
+      "text": "Finstergram-Labyrinth: Unterwelt 3"
+    },
+    {
+      "key": "STAGE_NAME_618",
+      "read_index": "491",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府３",
+      "source_en": "Bitterblack Maze: Netherworld 3",
+      "text": "Finstergram-Labyrinth: Unterwelt 3"
+    },
+    {
+      "key": "STAGE_NAME_619",
+      "read_index": "492",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府３",
+      "source_en": "Bitterblack Maze: Netherworld 3",
+      "text": "Finstergram-Labyrinth: Unterwelt 3"
+    },
+    {
+      "key": "STAGE_NAME_620",
+      "read_index": "493",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府３",
+      "source_en": "Bitterblack Maze: Netherworld 3",
+      "text": "Finstergram-Labyrinth: Unterwelt 3"
+    },
+    {
+      "key": "STAGE_NAME_621",
+      "read_index": "494",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府３",
+      "source_en": "Bitterblack Maze: Netherworld 3",
+      "text": "Finstergram-Labyrinth: Unterwelt 3"
+    },
+    {
+      "key": "STAGE_NAME_622",
+      "read_index": "495",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府３",
+      "source_en": "Bitterblack Maze: Netherworld 3",
+      "text": "Finstergram-Labyrinth: Unterwelt 3"
+    },
+    {
+      "key": "STAGE_NAME_623",
+      "read_index": "496",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：異界",
+      "source_en": "Bitterblack Maze: Rift",
+      "text": "Finstergram-Labyrinth: Rift"
+    },
+    {
+      "key": "STAGE_NAME_624",
+      "read_index": "497",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：異界",
+      "source_en": "Bitterblack Maze: Rift",
+      "text": "Finstergram-Labyrinth: Rift"
+    },
+    {
+      "key": "STAGE_NAME_642",
+      "read_index": "499",
+      "tag_source": "source_en",
+      "source_jp": "イベントダンジョン",
+      "source_en": "Event Dungeon",
+      "text": "Ereignisverlies"
+    },
+    {
+      "key": "STAGE_NAME_643",
+      "read_index": "500",
+      "tag_source": "source_en",
+      "source_jp": "イベントダンジョン",
+      "source_en": "Event Dungeon",
+      "text": "Ereignisverlies"
+    },
+    {
+      "key": "STAGE_NAME_644",
+      "read_index": "501",
+      "tag_source": "source_en",
+      "source_jp": "イベントダンジョン",
+      "source_en": "Event Dungeon",
+      "text": "Ereignisverlies"
+    },
+    {
+      "key": "STAGE_NAME_645",
+      "read_index": "502",
+      "tag_source": "source_en",
+      "source_jp": "王家の隠れ部屋 メガドシス高地",
+      "source_en": "Royal's Hidden Chamber (Megadosys Plat.)",
+      "text": "Geheime Königskammer (Megadosys)"
+    },
+    {
+      "key": "STAGE_NAME_646",
+      "read_index": "503",
+      "tag_source": "source_en",
+      "source_jp": "王家の隠れ部屋 ウルテカ山岳",
+      "source_en": "Royal's Hidden Chamber (Urteca Mts.)",
+      "text": "Geheime Königskammer (Urteca)"
+    },
+    {
+      "key": "STAGE_NAME_647",
+      "read_index": "504",
+      "tag_source": "source_en",
+      "source_jp": "王家の隠れ部屋 ウルテカ山岳",
+      "source_en": "Royal's Hidden Chamber (Urteca Mts.)",
+      "text": "Geheime Königskammer (Urteca)"
+    },
+    {
+      "key": "STAGE_NAME_648",
+      "read_index": "505",
+      "tag_source": "source_en",
+      "source_jp": "王家の隠れ部屋 ウルテカ山岳",
+      "source_en": "Royal's Hidden Chamber (Urteca Mts.)",
+      "text": "Geheime Königskammer (Urteca)"
+    },
+    {
+      "key": "STAGE_NAME_649",
+      "read_index": "506",
+      "tag_source": "source_en",
+      "source_jp": "3.4導入デモ専用部屋",
+      "source_en": "3.4 Demo Room",
+      "text": "Raum für das Intro zu Version 3.4"
+    },
+    {
+      "key": "STAGE_NAME_660",
+      "read_index": "517",
+      "tag_source": "source_en",
+      "source_jp": "ボーナスダンジョン【JP】",
+      "source_en": "Bonus Dungeon (JP)",
+      "text": "Bonusverlies (JP)"
+    },
+    {
+      "key": "STAGE_NAME_661",
+      "read_index": "518",
+      "tag_source": "source_en",
+      "source_jp": "ボーナスダンジョン【HO】",
+      "source_en": "Bonus Dungeon (HO)",
+      "text": "Bonusverlies (HO)"
+    },
+    {
+      "key": "STAGE_NAME_682",
+      "read_index": "520",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：瘴気の満ちる聖堂",
+      "source_en": "Bitterblack Maze: Noxious Cathedral",
+      "text": "Finstergram-Labyrinth: Miasmakathedrale"
+    },
+    {
+      "key": "STAGE_NAME_683",
+      "read_index": "521",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：裏切り者の処刑塔",
+      "source_en": "Bitterblack Maze: Traitors' Tower",
+      "text": "Finstergram-Labyrinth: Richtturm der Verräter"
+    },
+    {
+      "key": "STAGE_NAME_684",
+      "read_index": "522",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：異邦の落都",
+      "source_en": "Bitterblack Maze: Fallen City",
+      "text": "Finstergram-Labyrinth: Gefallene Stadt"
+    },
+    {
+      "key": "STAGE_NAME_685",
+      "read_index": "523",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：黒呪の祭壇",
+      "source_en": "Bitterblack Maze: Altar of the Black Curse",
+      "text": "Finstergram-Labyrinth: Fluchaltar"
+    },
+    {
+      "key": "STAGE_NAME_686",
+      "read_index": "524",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府１",
+      "source_en": "Bitterblack Maze: Netherworld 1",
+      "text": "Finstergram-Labyrinth: Unterwelt 1"
+    },
+    {
+      "key": "STAGE_NAME_687",
+      "read_index": "525",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府１",
+      "source_en": "Bitterblack Maze: Netherworld 1",
+      "text": "Finstergram-Labyrinth: Unterwelt 1"
+    },
+    {
+      "key": "STAGE_NAME_688",
+      "read_index": "526",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府１",
+      "source_en": "Bitterblack Maze: Netherworld 1",
+      "text": "Finstergram-Labyrinth: Unterwelt 1"
+    },
+    {
+      "key": "STAGE_NAME_689",
+      "read_index": "527",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府２",
+      "source_en": "Bitterblack Maze: Netherworld 2",
+      "text": "Finstergram-Labyrinth: Unterwelt 2"
+    },
+    {
+      "key": "STAGE_NAME_690",
+      "read_index": "528",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府２",
+      "source_en": "Bitterblack Maze: Netherworld 2",
+      "text": "Finstergram-Labyrinth: Unterwelt 2"
+    },
+    {
+      "key": "STAGE_NAME_691",
+      "read_index": "529",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府２",
+      "source_en": "Bitterblack Maze: Netherworld 2",
+      "text": "Finstergram-Labyrinth: Unterwelt 2"
+    },
+    {
+      "key": "STAGE_NAME_692",
+      "read_index": "530",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府３",
+      "source_en": "Bitterblack Maze: Netherworld 3",
+      "text": "Finstergram-Labyrinth: Unterwelt 3"
+    },
+    {
+      "key": "STAGE_NAME_693",
+      "read_index": "531",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府３",
+      "source_en": "Bitterblack Maze: Netherworld 3",
+      "text": "Finstergram-Labyrinth: Unterwelt 3"
+    },
+    {
+      "key": "STAGE_NAME_694",
+      "read_index": "532",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府３",
+      "source_en": "Bitterblack Maze: Netherworld 3",
+      "text": "Finstergram-Labyrinth: Unterwelt 3"
+    },
+    {
+      "key": "STAGE_NAME_695",
+      "read_index": "533",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府４",
+      "source_en": "Bitterblack Maze: Netherworld 4",
+      "text": "Finstergram-Labyrinth: Unterwelt 4"
+    },
+    {
+      "key": "STAGE_NAME_696",
+      "read_index": "534",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府４",
+      "source_en": "Bitterblack Maze: Netherworld 4",
+      "text": "Finstergram-Labyrinth: Unterwelt 4"
+    },
+    {
+      "key": "STAGE_NAME_697",
+      "read_index": "535",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府４",
+      "source_en": "Bitterblack Maze: Netherworld 4",
+      "text": "Finstergram-Labyrinth: Unterwelt 4"
+    },
+    {
+      "key": "STAGE_NAME_698",
+      "read_index": "536",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：異界",
+      "source_en": "Bitterblack Maze: Rift",
+      "text": "Finstergram-Labyrinth: Rift"
+    },
+    {
+      "key": "STAGE_NAME_699",
+      "read_index": "537",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：異界",
+      "source_en": "Bitterblack Maze: Rift",
+      "text": "Finstergram-Labyrinth: Rift"
+    },
+    {
+      "key": "STAGE_NAME_700",
+      "read_index": "538",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：異界",
+      "source_en": "Bitterblack Maze: Rift",
+      "text": "Finstergram-Labyrinth: Rift"
+    },
+    {
+      "key": "STAGE_NAME_706",
+      "read_index": "544",
+      "tag_source": "source_en",
+      "source_jp": "闇に覆われたシェドレアン大神殿",
+      "source_en": "Darkness Cloaked Shadolean Great Temple",
+      "text": "Großer Tempel von Shadolean im Dunkel"
+    },
+    {
+      "key": "STAGE_NAME_707",
+      "read_index": "545",
+      "tag_source": "source_en",
+      "source_jp": "闇に覆われたメガド王宮層",
+      "source_en": "Darkness Cloaked Mergoda Royal Palace Lvl.",
+      "text": "Palastebene von Megado im Dunkel"
+    },
+    {
+      "key": "STAGE_NAME_708",
+      "read_index": "546",
+      "tag_source": "source_en",
+      "source_jp": "闇に覆われたドリード城",
+      "source_en": "Darkness Cloaked Dreed Castle",
+      "text": "Burg Dreed im Dunkel"
+    },
+    {
+      "key": "STAGE_NAME_709",
+      "read_index": "547",
+      "tag_source": "source_en",
+      "source_jp": "闇に覆われたメルゴダ護政区",
+      "source_en": "Darkness Cloaked Mergoda Security District",
+      "text": "Wachtbezirk Mergoda im Dunkel"
+    },
+    {
+      "key": "STAGE_NAME_710",
+      "read_index": "548",
+      "tag_source": "source_en",
+      "source_jp": "闇に覆われたメガド回廊",
+      "source_en": "Darkness Cloaked Megado Corridor",
+      "text": "Palastpassage von Megado im Dunkel"
+    },
+    {
+      "key": "STAGE_NAME_715",
+      "read_index": "553",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府４",
+      "source_en": "Bitterblack Maze: Netherworld 4",
+      "text": "Finstergram-Labyrinth: Unterwelt 4"
+    },
+    {
+      "key": "STAGE_NAME_716",
+      "read_index": "554",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府４",
+      "source_en": "Bitterblack Maze: Netherworld 4",
+      "text": "Finstergram-Labyrinth: Unterwelt 4"
+    },
+    {
+      "key": "STAGE_NAME_717",
+      "read_index": "555",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮：冥府４",
+      "source_en": "Bitterblack Maze: Netherworld 4",
+      "text": "Finstergram-Labyrinth: Unterwelt 4"
+    },
+    {
+      "key": "STAGE_NAME_720",
+      "read_index": "558",
+      "tag_source": "source_en",
+      "source_jp": "メルゴダ王宮層",
+      "source_en": "Mergoda Royal Palace Level",
+      "text": "Palastebene von Mergoda"
+    },
+    {
+      "key": "STAGE_NAME_723",
+      "read_index": "560",
+      "tag_source": "source_en",
+      "source_jp": "ボーナスダンジョン【SP】",
+      "source_en": "Bonus Dungeon (SP)",
+      "text": "Bonusverlies (SP)"
+    }
+  ]
+}

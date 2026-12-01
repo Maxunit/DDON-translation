@@ -1,0 +1,534 @@
+{
+  "gmd_path": "ui\\00_message\\quest\\q10320500.gmd",
+  "arc_path": "\\quest\\q10320500.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_jp",
+      "source_jp": "今日も引き続き、<NPC 681>の元へ\r\n《潜入調査》を頼む",
+      "source_en": "",
+      "text": "Ermittle auch heute wieder verdeckt\r\nbei <NPC 681>."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_jp",
+      "source_jp": "<NPC 691>の尋問で出てきた\r\n侯爵家の家令だという《<NPC 586>》――\r\nその人物に接触し、尋問したいところだな",
+      "source_en": "",
+      "text": "Beim Verhör hat <NPC 691> den Verwalter\r\ndes Markgrafen erwähnt, <NPC 586>.\r\nDen sollten wir aufsuchen und verhören."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_jp",
+      "source_jp": "覚者、<COL ff2600>今日は俺もメガドに出る</COL>\r\nお前は<NPC 586>の動向を探ってくれ\r\nその後、合流し――ヤツが１人きりになったところを\r\n見計らい、拘束しよう",
+      "source_en": "",
+      "text": "Erweckter, <COL ff2600>heute gehe ich mit nach Megado</COL>.\r\nDu findest heraus, was <NPC 586> vorhat.\r\nWir treffen uns später und nehmen ihn\r\nfest, sobald er allein ist."
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "準備ができたら話しかけてくれ",
+      "source_en": "",
+      "text": "Sag Bescheid, sobald du bereit bist."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "さて、それじゃ――\r\n昼の《潜入調査》を開始するか？",
+      "source_en": "",
+      "text": "Also dann. Fangen wir mit den verdeckten\r\nErmittlungen an?"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_jp",
+      "source_jp": "現時点では、<NPC 586>が最も\r\nお前の暗殺未遂や、メガドの陥落に\r\n関わっている可能性が高い",
+      "source_en": "",
+      "text": "Am ehesten steckt <NPC 586> hinter dem\r\nAnschlag auf dich und dem Fall\r\nvon Megado."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "どんな人物だろうと、心を許すなよ",
+      "source_en": "",
+      "text": "Was für einen Eindruck er auch macht,\r\ntrau ihm nicht."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_jp",
+      "source_jp": "<COL ff2600>もし《潜入調査》の任務を中断したいときは\r\n覚者の力を使って、自力で帰ってきてくれ </COL>\r\n俺は導いてやることができないからな",
+      "source_en": "",
+      "text": "<COL ff2600>Willst du die Ermittlungen abbrechen,\r\nkehr mit deiner Kraft als Erweckter\r\nselbst zurück.</COL>\r\nIch kann dir den Rückweg nicht zeigen."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_jp",
+      "source_jp": "十分な準備をしておけ\r\n<NPC 586>がどんな人物かは分からないが\r\n戦闘になる可能性もある",
+      "source_en": "",
+      "text": "Bereite dich gut vor. Ich weiß nicht,\r\nwas für ein Mensch <NPC 586> ist.\r\nEs könnte zum Kampf kommen."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "これはこれは覚者殿、ごきげんよう\r\n本日もお越しいただき\r\n感謝いたします",
+      "source_en": "",
+      "text": "Seid gegrüßt, werter Erweckter!\r\nIch danke Euch, dass Ihr auch heute\r\nwieder vorbeischaut."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "もはや、メガドにとって覚者殿は\r\n無くてはならぬ存在\r\nそんな覚者殿に、ご相談がございます\r\nあまり大きな声では言えないのですが――",
+      "source_en": "",
+      "text": "Ihr seid für Megado inzwischen\r\nunentbehrlich. Ich muss etwas mit Euch\r\nbesprechen. Aber unter vier Augen …"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_jp",
+      "source_jp": "実はうちの家令の<NPC 586>の動きが\r\n最近、どうも怪しいようで――\r\n事ある毎にコソコソと何処かへ行くのです",
+      "source_en": "",
+      "text": "Mein Verwalter <NPC 586> benimmt sich\r\nin letzter Zeit merkwürdig. Bei jeder\r\nGelegenheit schleicht er sich davon."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "先日も大切な帳簿が消えまして\r\nそれもこれも、彼の仕業なのではないかと――\r\nしかも、これはオークが増えてきた頃と同時期です\r\n関係があるとは考えたくないのですが",
+      "source_en": "",
+      "text": "Neulich ist ein wichtiges Rechnungsbuch\r\nverschwunden. Vielleicht steckt er\r\ndahinter. Seitdem tauchen hier mehr Orks\r\nauf. Ich hoffe, das hängt nicht zusammen."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "万が一、侯爵家の使用人がオークと関係など――\r\n公になれば醜聞では済まぬ、国家の一大事です",
+      "source_en": "",
+      "text": "Wenn ein Bediensteter meines Hauses\r\nmit den Orks paktiert und das ans Licht\r\nkommt, wäre es mehr als ein Skandal.\r\nDas ganze Land wäre in Aufruhr."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_jp",
+      "source_jp": "どうか、<NPC 586>の行方と――\r\n彼が隠していることを突き止めて\r\nいただきたいのです",
+      "source_en": "",
+      "text": "Bitte findet heraus, wohin <NPC 586>\r\ngeht und was er vor uns verbirgt."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_jp",
+      "source_jp": "<NPC 586>は、先ほど屋敷を出て行きました\r\n私用があるとかで――\r\n居住区の下層へ向かったようです\r\n――覚者殿、急いで彼を追ってください",
+      "source_en": "",
+      "text": "<NPC 586> hat das Anwesen eben verlassen.\r\nEr wollte etwas Privates erledigen.\r\nEr scheint in den unteren Teil des\r\nWohnviertels gegangen zu sein.\r\nBeeilt Euch und folgt ihm, Erweckter."
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_jp",
+      "source_jp": "実はうちの家令の<NPC 586>の動きが\r\n最近、どうも怪しいようで――\r\n事ある毎にコソコソと何処かへ行くのです",
+      "source_en": "",
+      "text": "Mein Verwalter <NPC 586> benimmt sich\r\nin letzter Zeit merkwürdig. Bei jeder\r\nGelegenheit schleicht er sich davon."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "先日も大切な帳簿が消えまして\r\nそれもこれも、彼の仕業なのではないかと――\r\nしかも、これはオークが増えてきた頃と同時期でして\r\n関係があるとは考えたくないのですが",
+      "source_en": "",
+      "text": "Neulich ist ein wichtiges Rechnungsbuch\r\nverschwunden. Vielleicht steckt er\r\ndahinter. Seitdem tauchen hier mehr Orks\r\nauf. Ich hoffe, das hängt nicht zusammen."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_jp",
+      "source_jp": "どうか、<NPC 586>の行方と――\r\n彼が隠していることを突き止めて\r\nいただきたいのです",
+      "source_en": "",
+      "text": "Bitte findet heraus, wohin <NPC 586>\r\ngeht und was er vor uns verbirgt."
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "あの者は、先ほど屋敷を出て行きました\r\n私用があるとかで――\r\n居住区の下層へ向かったようです\r\n覚者殿、後を追うのならお急ぎくださいませ",
+      "source_en": "",
+      "text": "Er hat das Anwesen eben verlassen.\r\nEr wollte etwas Privates erledigen und\r\nist wohl in den unteren Teil des\r\nWohnviertels gegangen. Wenn Ihr\r\nihm folgen wollt, beeilt Euch bitte."
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "どうした覚者\r\n何かあったのか？",
+      "source_en": "",
+      "text": "Was ist los, Erweckter?\r\nIst was passiert?"
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_jp",
+      "source_jp": "――<NPC 681>がそう依頼したのか\r\nおかしい、タイミングが良すぎる",
+      "source_en": "",
+      "text": "<NPC 681> hat dich also darum gebeten?\r\nSeltsam. Das passt ein bisschen zu gut."
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_jp",
+      "source_jp": "まるで首謀者が<NPC 586>であるような言い方だが\r\n<NPC 691>が消えたことで奴も勘付き\r\nトカゲの尻尾切りに走ったか――？",
+      "source_en": "",
+      "text": "Er tut so, als würde <NPC 586> die Fäden\r\nziehen. Ist ihm aufgefallen, dass\r\n<NPC 691> verschwunden ist? Will er\r\nseinen Handlanger opfern?"
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_jp",
+      "source_jp": "それともまさか、本当に<NPC 681>は\r\n無関係だと言うのか――",
+      "source_en": "",
+      "text": "Oder hat <NPC 681> wirklich nichts\r\ndamit zu tun?"
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "――――\r\n――",
+      "source_en": "",
+      "text": "…\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_jp",
+      "source_jp": "――まぁいい、とにかく行ってみるぞ\r\n<NPC 586>を直接尋問すれば\r\n全てわかることだ――",
+      "source_en": "",
+      "text": "Egal. Gehen wir hin. Sobald wir\r\n<NPC 586> verhören, wissen wir mehr."
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "なっ、何をするんだ！！\r\nやめろぉおおおおおおおおおおお！",
+      "source_en": "",
+      "text": "W-Was soll das?!\r\nAufhören!"
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "や、奴らめ――",
+      "source_en": "",
+      "text": "Diese … diese Kerle …"
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "うら、ぎ――り――",
+      "source_en": "",
+      "text": "Ver… rat …"
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "この男がエニスか――\r\n――くそ！",
+      "source_en": "",
+      "text": "Das ist also Ennis. Verdammt!"
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "一体何が起こった？",
+      "source_en": "",
+      "text": "Was ist hier passiert?"
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_jp",
+      "source_jp": "<NPC 681>の話を信じるなら、<NPC 586>が\r\n抜け出したのはオークと密談するためと\r\n考えられるが――\r\nなぜオークは取引相手を襲ったんだ？",
+      "source_en": "",
+      "text": "Wenn <NPC 681> recht hat, ist <NPC 586>\r\nverschwunden, um heimlich mit den Orks\r\nzu reden. Aber warum fallen die Orks\r\nüber ihren Handelspartner her?"
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_jp",
+      "source_jp": "――ともかく、唯一の手がかりである\r\n<NPC 586>は死んだ\r\nあと少しでオークとの癒着の証拠を押さえられたが\r\n残念ながら目撃者はもう全て――",
+      "source_en": "",
+      "text": "<NPC 586> war unsere einzige Spur.\r\nEr ist tot. Wir hätten fast einen Beweis\r\nfür seine Absprachen mit den Orks\r\ngehabt. Jetzt gibt es keine Zeugen mehr …"
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "――――いや、待てよ",
+      "source_en": "",
+      "text": "Moment mal …"
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "全てじゃない――\r\n情報を持っているのは、なにも\r\n人間だけじゃない",
+      "source_en": "",
+      "text": "Nicht alle. Die Menschen sind\r\nnicht die Einzigen, die etwas wissen."
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "フフ、フフフフ――",
+      "source_en": "",
+      "text": "Hehe …"
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "――覚者、俺は集会所までなんとかして\r\nそのオークを運んでいく",
+      "source_en": "",
+      "text": "Ich bringe den Ork irgendwie\r\nzu unserem Treffpunkt, Erweckter."
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_jp",
+      "source_jp": "お前は、<NPC 681>に報告に行ってくれ\r\n<NPC 586>が死んだことだけ伝えるんだ――\r\n俺たちがオークを捕えたことは、伏せるんだぞ",
+      "source_en": "",
+      "text": "Du erstattest <NPC 681> Bericht.\r\nSag ihm nur, dass <NPC 586> tot ist.\r\nDass wir einen Ork gefangen haben,\r\nbehältst du für dich."
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "覚者、俺は集会所までなんとかして\r\nそのオークを運んでいく",
+      "source_en": "",
+      "text": "Ich bringe den Ork irgendwie\r\nzu unserem Treffpunkt, Erweckter."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_jp",
+      "source_jp": "お前は、<NPC 681>に報告に行け\r\n<NPC 586>が死んだことだけ伝えるんだ――\r\n俺たちがオークを捕えたことは、伏せるんだぞ",
+      "source_en": "",
+      "text": "Du erstattest <NPC 681> Bericht.\r\nSag ihm nur, dass <NPC 586> tot ist.\r\nDass wir einen Ork gefangen haben,\r\nbehältst du für dich."
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "手かがりは今、それしかないんだ\r\nオークと、あの距離で対話するなんて\r\nゾッとするが――\r\nやるだけ、やってみよう",
+      "source_en": "",
+      "text": "Das ist die einzige Spur, die wir haben.\r\nMir graut davor, einem Ork so nah\r\ngegenüberzusitzen. Aber versuchen\r\nwir's trotzdem."
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "――――\r\n――",
+      "source_en": "",
+      "text": "…\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "なんと――――",
+      "source_en": "",
+      "text": "Was sagt Ihr da …"
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_jp",
+      "source_jp": "<NPC 586>がそんなことに――\r\nなんということです――あぁ\r\n言葉もでません",
+      "source_en": "",
+      "text": "Was für ein Ende für <NPC 586> …\r\nIch weiß gar nicht, was ich sagen soll."
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_jp",
+      "source_jp": "<NPC 586>は――父の代、兄の代から\r\n仕えてくれていた家令なのです\r\nそんな男が、オークとの密談なんて\r\n――信じられません",
+      "source_en": "",
+      "text": "<NPC 586> hat schon meinem Vater und\r\nmeinem Bruder als Verwalter gedient.\r\nDass er sich heimlich mit den Orks\r\ngetroffen haben soll … Unfassbar."
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_jp",
+      "source_jp": "悪事を行う者には必ず報いがある――\r\nということでしょうか\r\n<NPC 586>よ――哀れな男です",
+      "source_en": "",
+      "text": "Vielleicht holt einen das Unrecht,\r\ndas man begeht, am Ende doch ein.\r\nArmer <NPC 586>."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "覚者殿――\r\nどうか、この件はご内密にお願いできますかな",
+      "source_en": "",
+      "text": "Werter Erweckter, dürfte ich Euch\r\nin dieser Sache um Stillschweigen bitten?"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "主として、しもべの不始末は\r\nいずれ必ず責任を取るつもりです\r\nしかし今のメガドには、揺るがぬ大黒柱が\r\n必要なのです――",
+      "source_en": "",
+      "text": "Als sein Herr werde ich für seine Taten\r\nVerantwortung übernehmen. Doch im\r\nAugenblick braucht Megado jemanden,\r\nauf den es bauen kann."
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "――あぁ、お帰りですかな\r\nお送りいたしましょう\r\nエニス、エニ――",
+      "source_en": "",
+      "text": "Ach, Ihr möchtet gehen? Ich lasse\r\nEuch zurückbringen. Ennis! En…"
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "――オホン\r\n失礼いたしました、私がお送りしましょう",
+      "source_en": "",
+      "text": "Ähem. Verzeiht.\r\nIch bringe Euch selbst zurück."
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "――――\r\n――フン",
+      "source_en": "",
+      "text": "…\r\nHm."
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_jp",
+      "source_jp": "これでまんまと、哀れな<NPC 586>に\r\n罪を押し付けた訳か\r\n覚者、まさか――\r\n<NPC 681>を信じてはないだろうな？",
+      "source_en": "",
+      "text": "So hat er dem armen <NPC 586> also\r\ndie Schuld in die Schuhe geschoben.\r\nHoffentlich glaubst du <NPC 681>\r\nkein Wort, Erweckter."
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_jp",
+      "source_jp": "――――覚者、<NPC 681>を信用するな\r\nアイツは毒蛇のような男だ",
+      "source_en": "",
+      "text": "Trau <NPC 681> nicht, Erweckter.\r\nDer Mann ist eine Giftschlange."
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_jp",
+      "source_jp": "<NPC 681>には兄がいた――\r\n先代のクルト家当主、エミル様だ",
+      "source_en": "",
+      "text": "<NPC 681> hatte einen Bruder. Emil war\r\nvor ihm das Oberhaupt der Familie Kurt."
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_jp",
+      "source_jp": "エミル様は弱者に優しく、人々に慕われていた\r\n救済に力を注ぐことは、一部の支配層からは\r\n不評だったようだが――\r\n<NPC 681>もそのうちの一人だ",
+      "source_en": "",
+      "text": "Emil half den Schwachen. Das Volk\r\nmochte ihn dafür, aber sein Einsatz\r\ngefiel einigen aus der Führungsschicht\r\nüberhaupt nicht. Auch <NPC 681> nicht."
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "そのエミル様は、10年前お亡くなりになった\r\n――原因不明の急死だ",
+      "source_en": "",
+      "text": "Emil starb vor zehn Jahren.\r\nGanz plötzlich. Niemand weiß, woran."
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_jp",
+      "source_jp": "跡を継いだ<NPC 681>は、エミル様の遺した\r\n功績や形見をほとんど葬り――\r\nメガドを奴の望むような王都に発展させたんだ",
+      "source_en": "",
+      "text": "<NPC 681> trat seine Nachfolge an. Er\r\nbeseitigte fast alles, was Emil aufgebaut\r\nund hinterlassen hatte. Dann machte\r\ner aus Megado die Stadt, die er wollte."
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_jp",
+      "source_jp": "<NPC 681>は自分の信じる道のためなら\r\nどんな物でも利用するし\r\nどんな障害であっても必ず排除する――\r\n――たとえ、唯一の肉親であってもな",
+      "source_en": "",
+      "text": "<NPC 681> nutzt alles, was ihn seinen\r\nZielen näherbringt. Und alles, was\r\nihm im Weg steht, räumt er aus dem Weg.\r\nAuch seinen eigenen Bruder."
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "覚者、惑わされるな\r\nお前だけが頼りなんだ――",
+      "source_en": "",
+      "text": "Lass dich nicht täuschen, Erweckter.\r\nDu bist der Einzige, auf den ich zähle."
+    }
+  ]
+}

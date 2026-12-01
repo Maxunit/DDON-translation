@@ -1,0 +1,646 @@
+{
+  "gmd_path": "ui\\00_message\\pawn\\talk\\stage\\feature9001\\persona01.gmd",
+  "arc_path": "\\pw_talk\\pt_feature9001_persona01.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、今日は私から戦技のご提案があります！",
+      "source_en": "Dear Arisen, today I have a proposal for a\r\nwarfare technique!",
+      "text": "Erweckter, heute habe ich einen Vorschlag für\r\neine Kampftechnik!"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、あなたにお仕えしてきたおかげで\r\n私の意思疎通力が上がりました！",
+      "source_en": "Dear Arisen, thanks to my service to you, my\r\ncommunication skills have improved!",
+      "text": "Seit ich Euch diene, kann ich mich viel besser\r\nausdrücken, Erweckter!"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、新しい表現方法を思いつきました！",
+      "source_en": "",
+      "text": "Erweckter, ich habe eine neue Art gefunden,\r\nmich auszudrücken!"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、これからもよろしくお願いします！",
+      "source_en": "",
+      "text": "Ich hoffe, ich kann Euch noch lange dienen,\r\nErweckter!"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "最近はやりの髪型にしてみたんです\r\nいかがでしょう、似合っていますか？",
+      "source_en": "",
+      "text": "Ich habe mir eine Frisur ausgesucht, die\r\ngerade in Mode ist. Was meint Ihr, steht sie\r\nmir?"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "そう言っていただけると嬉しいです！\r\nもし覚者さまのお気に召しましたら\r\n《美容院》でセットすることで\r\nこれからずっとこの髪型にする事もできるようです",
+      "source_en": "",
+      "text": "Das freut mich! Wenn Euch die Frisur gefällt,\r\nkann ich sie mir im Schönheitssalon dauerhaft\r\nmachen lassen."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "覚者さまは、以前の髪型が\r\nお気に召していたのですね",
+      "source_en": "",
+      "text": "Euch hat meine alte Frisur also besser\r\ngefallen."
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_jp",
+      "source_jp": "もしも、覚者さまの手から\r\n贈り物をいただけたらと思うと――\r\n特に、<COL b92828><NAME ITEM>を<VAL> 個</COL>いただけると\r\nとても嬉しいです",
+      "source_en": "",
+      "text": "Ein Geschenk von Euch wäre mir lieb.\r\nBesonders freuen würde mich:\r\n<COL b92828><NAME ITEM> × <VAL></COL>."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "えっ！　ほ、本当にいいのでしょうか？\r\n嬉しいです――！\r\nこのご恩は、必ずお返ししますね！",
+      "source_en": "",
+      "text": "Was? Ist das wirklich für mich? Ich freue mich\r\nso! Ich werde Euch das bestimmt vergelten!"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "――そうですよね、申し訳ございません\r\n不相応なお願いをしてしまいました",
+      "source_en": "",
+      "text": "Ich verstehe. Verzeiht, darum hätte ich Euch\r\nnicht bitten sollen."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_jp",
+      "source_jp": "覚者さま――お気持ちはとても嬉しいのですが\r\n<COL b92828><NAME ITEM></COL><COL b92828><VAL> 個</COL>には\r\nお手持ちが足りないようです",
+      "source_en": "",
+      "text": "Das ist sehr freundlich, Erweckter.\r\nHierfür reicht Euer Vorrat leider nicht:\r\n<COL b92828><NAME ITEM></COL>\r\n<COL b92828><VAL> Stück</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "覚者さまにお披露目したいものがあるので\r\nしばらく外を散歩してきていただけませんか？",
+      "source_en": "",
+      "text": "Ich möchte Euch etwas zeigen. Könntet Ihr\r\nvorher eine Weile draußen spazieren gehen?"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "本当に、私をパートナーから外されるのですか？",
+      "source_en": "",
+      "text": "Wollt Ihr mich wirklich als Gefährten\r\nentlassen?"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、ご機嫌いかがでしょう",
+      "source_en": "",
+      "text": "Wie geht es Euch, Erweckter?"
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、今日も良い天気ですね！",
+      "source_en": "",
+      "text": "Heute ist wieder schönes Wetter, Erweckter!"
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "覚者さまの強さがポーンより格上だと\r\nポーンが積める戦いの経験量が増えるそうですよ\r\n覚者さまに追いつくため頑張っているのでしょうね",
+      "source_en": "",
+      "text": "Ist der Erweckte stärker als sein Vasall,\r\nsammelt der Vasall im Kampf mehr Erfahrung.\r\nEr gibt sich wohl Mühe, Euch einzuholen!"
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "こんにちは、覚者さま！\r\nさあ、今日も冒険へ出かけましょう！",
+      "source_en": "",
+      "text": "Guten Tag, Erweckter! Auf ins nächste\r\nAbenteuer!"
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "お帰りなさい、覚者さま\r\nご飯にしますか？　お風呂にしますか？",
+      "source_en": "",
+      "text": "Willkommen zurück, Erweckter. Möchtet Ihr\r\nerst essen oder lieber baden?"
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "はい、なんでしょう？\r\nなんなりとお申し付けください",
+      "source_en": "",
+      "text": "Ja, was gibt es? Sagt mir, was ich für Euch tun\r\nkann."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "安全と安心の満ちた部屋――\r\nポーンであるこの身に\r\nこのような場所が与えられるとは思いませんでした",
+      "source_en": "",
+      "text": "Hier ist es so friedlich und sicher. Ich hätte nie\r\ngedacht, dass ich als Vasall einmal so einen\r\nOrt für mich hätte."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "ポーンである事に疑問は抱きません\r\n覚者さまにお仕えできて、十分に幸せだからです",
+      "source_en": "",
+      "text": "Ich bin gern ein Vasall. Euch dienen zu dürfen,\r\nmacht mich glücklich."
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "ポーンである私を、ご自室に迎え入れてくださって\r\nありがとうございます！",
+      "source_en": "",
+      "text": "Danke, dass Ihr mich in Euer Zimmer\r\naufgenommen habt, Erweckter!"
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "――あ！？　はい、なんでしょう？",
+      "source_en": "",
+      "text": "Oh! Verzeiht, was gibt es?"
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "ご用件があろうとなかろうと\r\n覚者さまのお声掛けには必ずお答えいたしますよ",
+      "source_en": "",
+      "text": "Ob Ihr etwas braucht oder einfach reden\r\nmöchtet, ich habe immer ein offenes Ohr für\r\nEuch."
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "段々、覚者さまのお気持ちが\r\n分かってきたような気がします\r\n覚者さまに話しかけられると――\r\n暖かい、不思議な気持ちです",
+      "source_en": "",
+      "text": "Ich glaube, langsam verstehe ich Euch besser.\r\nWenn Ihr mit mir sprecht, wird mir ganz warm\r\nums Herz. Das ist neu für mich."
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "ああ、ちょうど今覚者さまの事を考えていたんです\r\n――気付いていらっしゃったのですか！",
+      "source_en": "",
+      "text": "Ich habe gerade an Euch gedacht. Habt Ihr\r\ndas etwa bemerkt?"
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "ふふふ――くすぐったいですよ、覚者さま",
+      "source_en": "",
+      "text": "Hehe, das kitzelt, Erweckter."
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "今日も冒険に出られるのですか？\r\nたまには、その――お部屋でゆっくりされては？",
+      "source_en": "",
+      "text": "Brecht Ihr heute wieder auf? Ihr könntet Euch\r\ndoch ab und zu hier im Zimmer ausruhen."
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "あ、もうご出発でしょうか？\r\nすぐに支度いたします――あっ\r\nも、もしかして私は留守番ですか？",
+      "source_en": "",
+      "text": "Oh, geht es schon los? Ich mache mich gleich\r\nfertig … Oder soll ich etwa hier aufpassen?"
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "今日も魔物の討伐に向かわれるのでしょうか？\r\nあまり――ご無理はなさらないでくださいね",
+      "source_en": "",
+      "text": "Zieht Ihr heute wieder los, um Monster zu\r\njagen? Bitte übernehmt Euch nicht."
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "はい、覚者さま！\r\n私はいつまでもあなたのお傍におりますよ",
+      "source_en": "",
+      "text": "Natürlich, Erweckter! Ich bleibe immer an\r\nEurer Seite."
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "ふふ、どうされたんですか？\r\n覚者さまの温もりを感じます――",
+      "source_en": "",
+      "text": "Hehe, was ist denn los? Ich spüre Eure Wärme\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、私はいつまでもここで待っております\r\nいつまでもお待ちしておりますから――",
+      "source_en": "",
+      "text": "Ich warte hier auf Euch, Erweckter. So lange\r\nes auch dauert."
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "この間、庭に仔グリフィンが来ていたんです\r\n怯えているようだったので、あやしてみたら――\r\nふふふ、とっても可愛かったです！\r\n覚者さまも、ぜひ一度お試しください",
+      "source_en": "",
+      "text": "Neulich war ein junger Greif im Garten. Er\r\nhatte Angst, aber ich konnte ihn beruhigen. Er\r\nwar so niedlich! Probiert es doch auch einmal."
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "庭に来ている動物たちですが\r\n野生とはいえ少なからず\r\n人間に興味を持っているようです\r\nなんらかのエモートに反応するかもしれませんね",
+      "source_en": "",
+      "text": "Die Tiere im Garten sind wild, aber Menschen\r\nscheinen sie neugierig zu machen. Vielleicht\r\nreagieren sie auf ein Emote."
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "クラフトをしたり、一緒に冒険に行くことで\r\n覚者さまへの理解が深まります！",
+      "source_en": "",
+      "text": "Wenn ich für Euch etwas herstelle oder mit\r\nEuch auf Abenteuer gehe, lerne ich Euch\r\nbesser kennen!"
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアンパペットをじっと見ていると――\r\nなんだか、ふつふつと血が湧きたつような気がします",
+      "source_en": "",
+      "text": "Wenn ich die Lestania-Puppe lange ansehe,\r\ngerät mein Blut irgendwie in Wallung."
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "クラフトの際は\r\n任せるポーンの選択にお気を付け下さいね\r\n我々は同じポーンでも、それぞれ能力が異なりますから",
+      "source_en": "",
+      "text": "Überlegt Euch beim Herstellen gut, welchen\r\nVasallen Ihr damit betraut. Wir haben alle\r\nunterschiedliche Stärken."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "神殿の外で\r\n戦技の切り替えを行えるのはご存知でしたか？",
+      "source_en": "",
+      "text": "Wusstet Ihr, dass Ihr Kampftechniken auch\r\naußerhalb des Tempels wechseln könnt?"
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "覚者さまのように感情を体で表現したくて\r\n日々、お傍で観察しています！",
+      "source_en": "",
+      "text": "Ich würde meine Gefühle gern so ausdrücken\r\nkönnen wie Ihr. Deshalb schaue ich Euch\r\njeden Tag genau zu!"
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "覚者さまに出会わなければ\r\n私はレスタニアしか知らないまま\r\nだったかもしれません\r\n今の私があるのは、全て覚者さまのおかげです",
+      "source_en": "",
+      "text": "Ohne Euch hätte ich wohl nie etwas außerhalb\r\nvon Lestania kennengelernt. Alles, was ich\r\nheute bin, verdanke ich Euch."
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "覚者様のお傍にいても恥ずかしくないように、\r\n流行には常に気を使っているんです\r\n特に髪型には並々ならぬこだわりがあります",
+      "source_en": "",
+      "text": "Ich möchte Euch keine Schande machen.\r\nDarum achte ich darauf, was gerade in Mode\r\nist. Die Frisur ist mir besonders wichtig."
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、《鍛錬の小部屋》は利用されていますか？\r\n覚者さまに気持ち良く使っていただけるよう\r\n私がいつもお掃除しているんです",
+      "source_en": "",
+      "text": "Nutzt Ihr den Trainingsraum, Erweckter? Ich\r\nhalte ihn sauber, damit Ihr dort in Ruhe üben\r\nkönnt."
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "さあ、行きましょう！",
+      "source_en": "",
+      "text": "Auf geht’s!"
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "お願い聞いてくれないんですか？",
+      "source_en": "",
+      "text": "Wollt Ihr mir die Bitte nicht erfüllen?"
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "早く行きましょう！",
+      "source_en": "",
+      "text": "Kommt, gehen wir schnell!"
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "本当によろしいのでしょうか？\r\nありがとうございます！\r\nそれでは、お待ちしておりますね",
+      "source_en": "",
+      "text": "Wirklich? Vielen Dank! Dann warte ich hier auf\r\nEuch."
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "も、申し訳ございません\r\n分をわきまえずお願いするなど――",
+      "source_en": "",
+      "text": "Verzeiht. Ich hätte Euch nicht mit so einer\r\nBitte behelligen sollen."
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "おお、これが例の？\r\nまさか本当にいただけるなんて――\r\nありがとうございます！",
+      "source_en": "",
+      "text": "Oh, ist das etwa …? Ich hätte nie gedacht,\r\ndass Ihr es mir wirklich schenkt. Vielen Dank!"
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、お願いしていた品物なのですが――\r\nあ、いえ、いつでもよい物なのです",
+      "source_en": "",
+      "text": "Erweckter, wegen der Sache, um die ich Euch\r\ngebeten hatte … Ach, es hat keine Eile."
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "お帰りなさい、覚者さま\r\nウェアが汚れていたので洗っておきました\r\n――勝手に触ってもよろしかったでしょうか？",
+      "source_en": "",
+      "text": "Willkommen zurück, Erweckter. Eure Kleidung\r\nwar schmutzig, also habe ich sie gewaschen.\r\nIch hoffe, Ihr habt nichts dagegen."
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "お帰りなさい、覚者さま\r\nベッドのシーツを干しておきましたよ\r\nぜひ、おやすみになってくださいね",
+      "source_en": "",
+      "text": "Willkommen zurück, Erweckter. Das Bettzeug\r\nist frisch gelüftet. Ruht Euch ruhig aus."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "覚者さまがもし、竜になられたとしたら――\r\n私たちはどうなるのでしょうか？\r\nいえ、最近余計なことばかり考えてしまうのです",
+      "source_en": "",
+      "text": "Was würde wohl aus uns, wenn Ihr eines\r\nTages zu einem Drachen würdet? Verzeiht, ich\r\nmache mir in letzter Zeit zu viele Gedanken."
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "なんとか見た目だけでも自然な人に見えるように\r\nたくさん観察して、色々な動きや表現を覚えたんです\r\n――お気に召していただけたでしょうか？",
+      "source_en": "",
+      "text": "Ich habe lange beobachtet, wie Menschen sich\r\nbewegen und ausdrücken. Ich wollte\r\nwenigstens etwas natürlicher wirken. Gefällt\r\nEuch das Ergebnis?"
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "最近、人の生活に興味があるんです\r\n美味しそうに頬張る食事や、暖かな光の心地よさ――\r\nもっともっと、世界には学ぶことが多いのでしょうね",
+      "source_en": "",
+      "text": "Das Leben der Menschen fasziniert mich. Der\r\nGenuss beim Essen, die Wärme des Lichts …\r\nDie Welt hält noch so viel für mich bereit."
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "ポーンに自発的な意志など、あるはずはないのですが\r\n最近、色々なことが気になってしまうんです\r\n変――でしょうか",
+      "source_en": "",
+      "text": "Ein Vasall sollte eigentlich keinen eigenen\r\nWillen haben. Aber seit Kurzem gehen mir so\r\nviele Dinge im Kopf herum. Ist das seltsam?"
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、先日読んだ書物にこんなことが\r\n書いてありました\r\n植物の生育には有機物だけでなく、無機質も重要――\r\nいつか、この知識が役立つときが来るのでしょうか？",
+      "source_en": "",
+      "text": "Ich habe gelesen, dass Pflanzen neben\r\norganischen Stoffen auch Mineralien\r\nbrauchen. Meint Ihr, Erweckter, das Wissen\r\nnützt mir einmal?"
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、もしクランに加入されているのでしたら\r\n毎日ポーン遠征隊を\r\n派遣することをおすすめいたします！\r\nすごい掘り出し物の発見があるかもしれませんよ",
+      "source_en": "",
+      "text": "Wenn Ihr einem Clan angehört, schickt doch\r\njeden Tag eine Vasallenexpedition los.\r\nVielleicht stößt sie auf einen wertvollen Fund!"
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま――最近、世界の色々なことが気になって\r\n我慢できずにお願いすることがあるかもしれません\r\nどうか――わがままと嫌わないでください",
+      "source_en": "",
+      "text": "In letzter Zeit macht mich vieles neugierig.\r\nVielleicht bitte ich Euch bald um etwas. Haltet\r\nmich dann bitte nicht für unbescheiden."
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "稀にダンジョンで見る、謎の書物\r\nあれは何なのでしょう\r\nどうやら、何かの断片のようですが――\r\nまとめて読み返せば何かわかるのでしょうか",
+      "source_en": "",
+      "text": "Was sind das für seltsame Schriften, die man\r\nmanchmal in Verliesen findet? Es sind wohl\r\nBruchstücke. Vielleicht ergeben sie zusammen\r\neinen Sinn."
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "ありがとうございます、覚者さま！\r\nそれでは参りましょう",
+      "source_en": "",
+      "text": "Vielen Dank, Erweckter! Dann lasst uns gehen."
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "そうですか――それでは、またの機会に！",
+      "source_en": "",
+      "text": "Verstehe. Dann vielleicht ein andermal!"
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "さぁ、行きましょう覚者さま\r\n今日はどんなものが見られるか、楽しみです！",
+      "source_en": "",
+      "text": "Kommt, Erweckter! Ich bin gespannt, was wir\r\nheute zu sehen bekommen!"
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "どうでしょう、良く撮れましたか？\r\nたまには、こういうお出かけも楽しいですね！",
+      "source_en": "",
+      "text": "Ist das Bild gut geworden? So ein Ausflug\r\nmacht zur Abwechslung richtig Spaß!"
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "お声がけいただきありがとうございます！",
+      "source_en": "",
+      "text": "Vielen Dank, dass Ihr mich gerufen habt!"
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "実は、覚者さまに伺いたいことがございまして――",
+      "source_en": "",
+      "text": "Ich würde Euch gern etwas fragen, Erweckter\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "今の私の戦い方について\r\nどう思われるかお聞かせいただけませんか？",
+      "source_en": "",
+      "text": "Was haltet Ihr davon, wie ich zurzeit kämpfe?"
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "ご指導のほど、よろしくお願いします",
+      "source_en": "",
+      "text": "Ich freue mich auf Euren Rat."
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "分かりました\r\nそれでは、今の戦い方を続けますね",
+      "source_en": "",
+      "text": "Verstanden. Dann kämpfe ich weiter wie\r\nbisher."
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_jp",
+      "source_jp": "<VAL>に\r\nついて――ですね\r\nぜひ、詳しくお聞かせください",
+      "source_en": "",
+      "text": "Es geht also um dieses Thema?\r\n<VAL>\r\nIch höre Euch gern zu."
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_jp",
+      "source_jp": "なるほど――それでは今度から\r\n<VAL>については、\r\n<VAL>ことが\r\n覚者さまのお望みなのですね？",
+      "source_en": "",
+      "text": "Verstehe. Beim folgenden Thema\r\n<VAL>\r\nwünscht Ihr Euch künftig Folgendes?\r\n<VAL>"
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_jp",
+      "source_jp": "なるほど――それでは今度から\r\n<VAL>に対しては、\r\n<VAL>の使用頻度を\r\n<VAL>ことが覚者さまのお望みなのですね？",
+      "source_en": "",
+      "text": "Verstanden. Es geht um die Einsatzhäufigkeit.\r\n<VAL>\r\n<VAL>\r\n<VAL>. Ist das richtig?"
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_jp",
+      "source_jp": "なるほど――それでは今度から\r\n<VAL>ことの\r\n<VAL>は、今よりも<VAL>ことが\r\n覚者さまのお望みなのですね？",
+      "source_en": "",
+      "text": "Ihr wollt also diese Aktion anpassen?\r\n<VAL>\r\n<VAL> · <VAL>"
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_jp",
+      "source_jp": "なるほど――それでは今度から\r\n<VAL>ことが\r\n覚者さまのお望みなのですね？",
+      "source_en": "",
+      "text": "Dann soll ich mich künftig daran halten?\r\n<VAL>"
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、他にご教授いただけることは\r\nございますか？",
+      "source_en": "",
+      "text": "Habt Ihr noch einen Rat für mich, Erweckter?"
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "ありがとうございます、覚者さま\r\nぜひ、またご教授お願いしますね",
+      "source_en": "",
+      "text": "Danke, Erweckter. Ich freue mich, wenn Ihr\r\nmich wieder anleitet."
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "まさか、覚者さまに直接こうしてお話を伺えるなど\r\n実現するとは夢にも思いませんでした\r\n覚者さまさえよろしければ、これからも――\r\nそのベルを鳴らし、ご指導いただければ幸いです",
+      "source_en": "",
+      "text": "Dass Ihr mich einmal persönlich unterweisen\r\nwürdet, hätte ich nie gedacht. Läutet gern\r\nwieder die Glocke, wenn Ihr einen Rat für mich\r\nhabt."
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_jp",
+      "source_jp": "なるほど――それでは今度から\r\n<VAL>は\r\nお任せいただけるのですね？",
+      "source_en": "",
+      "text": "Bei diesem Thema überlasst Ihr mir die Wahl?\r\n<VAL>"
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_jp",
+      "source_jp": "なるほど――それでは今度から\r\n<VAL>について\r\n<VAL>に対する行動は\r\n私の判断にお任せいただけるのですね？",
+      "source_en": "",
+      "text": "Beim folgenden Thema\r\n<VAL>\r\n<VAL>\r\nüberlasst Ihr mir also die Entscheidung?"
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "tag_source": "source_jp",
+      "source_jp": "なるほど――それでは今度から\r\n<VAL>に対しては、\r\n<VAL>の使用頻度を\r\n<VAL>ことが覚者さまのお望みなのですね？",
+      "source_en": "",
+      "text": "Verstanden. Es geht um die Einsatzhäufigkeit.\r\n<VAL>\r\n<VAL>\r\n<VAL>. Ist das richtig?"
+    }
+  ]
+}

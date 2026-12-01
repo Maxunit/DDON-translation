@@ -1,0 +1,806 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n2700.gmd",
+  "arc_path": "\\npc\\n2700.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "キンガル峡谷を訪れし異国の覚者よ\r\nこのキアランが用件を聞こう",
+      "source_en": "Oh Arisen from a distant land who has\r\nvisited the Kingal Canyon.\r\nLet Ciarán hear your purpose.",
+      "text": "Erweckter aus fremdem Land, willkommen in\r\nder Kingal-Schlucht. Ich bin Ciarán. Was führt\r\nEuch her?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "神殿や遺跡に対し、畏怖の念を持つことは大切だ\r\nそうやって伝統が守られ\r\nまた、伝統によって我らが守られてきたのだ",
+      "source_en": "It is important to have a sense of awe towards\r\ntemples and ruins. It is through this respect\r\nthat traditions are preserved, and it is through\r\nthese traditions that we have been protected.",
+      "text": "Unseren Tempeln und Ruinen gebührt\r\nEhrfurcht. So haben wir unsere Bräuche\r\nbewahrt, und sie wiederum haben uns\r\nbewahrt."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "我らが変化を拒もうと\r\n我らを取り巻く環境は常に変わってゆくのでは――\r\n\"侵食\"という災厄に触れ\r\n一層そう思うことが多くなった",
+      "source_en": "As we try to resist change the environment\r\nsurrounding us is constantly shifting.\r\nI have come to think this even more after\r\nexperiencing the calamity known as \"Corruption.\"",
+      "text": "Auch wenn wir uns gegen den Wandel\r\nsträuben, verändert sich die Welt um uns\r\nherum. Seit der Befall über uns kam, denke ich\r\nimmer öfter daran."
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "若者の柔らかい感性が、環境の変化を\r\n敏感に感じ取っているというのであれば\r\n遅かれ早かれ、我らも\r\n意識を改めねばならないのかもしれないと――",
+      "source_en": "If the sensitive sensibilities of the younger\r\ngeneration can keenly perceive environmental\r\nchanges, then sooner or later, we may need to\r\nreconsider our own awareness as well.",
+      "text": "Wenn die jungen Leute den Wandel eher\r\nspüren als wir, müssen vielleicht auch wir\r\nfrüher oder später umdenken …"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "むむ、話が長くなってしまった\r\nこれだからいつもメーヴに呆れられる\r\nすまない",
+      "source_en": "Hmm, the conversation has become rather lengthy.\r\nThis is why Maeve always finds me exasperating.\r\nI apologize.",
+      "text": "Verzeiht. Ich rede schon wieder zu viel. Maeve\r\nverdreht dabei immer die Augen."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "村の若者には\r\n伝統を重んじるこの村の空気を\r\n嫌う者もいるようだ",
+      "source_en": "It seems that some of the village's young people\r\ndislike the atmosphere of this village,\r\nwhich values tradition.",
+      "text": "Manche unserer jungen Leute haben wenig\r\nübrig für die alten Bräuche, die unser Dorf so\r\nhochhält."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "族長として頭の痛い問題だ\r\n彼らも成長すればきっと\r\nわかってくれると信じたいが――",
+      "source_en": "As the clan chief, it's a\r\nheadache-inducing problem.\r\nI want to believe that they will\r\nunderstand, once they grow up.",
+      "text": "Als Stammesoberhaupt bereitet mir das\r\nKopfzerbrechen. Ich hoffe, sie verstehen es,\r\nwenn sie älter werden …"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "キンガルに来るのは初めてだったな\r\n少しこの地について話しておこう\r\n俺はエリアマスターのキアランという",
+      "source_en": "This was my first time coming to Kingal.\r\nLet me tell you a little bit about this place.\r\nI am Ciarán, one of the Area Masters.",
+      "text": "Ihr seid zum ersten Mal in Kingal, richtig?\r\nDann erzähle ich Euch ein wenig über die\r\nGegend. Ich bin Ciarán, der Gebietsmeister."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "キンガル峡谷は多くの遺跡や神殿を残す\r\nフィンダム文化の要所的地帯だ",
+      "source_en": "Kingal Canyon is a crucial region of the Phindym\r\nculture, with many ruins and temples remaining.",
+      "text": "Die Kingal-Schlucht ist reich an Tempeln und\r\nRuinen. Sie ist eine der wichtigsten Stätten\r\nder Kultur Phindyms."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "そのような地に住まう者として\r\n我々グリンデュアの民は古来よりの伝承や\r\n伝統の守り手としての側面を持っている",
+      "source_en": "As inhabitants of such a land, the people of\r\nGlyndwr have long been keepers of ancient\r\ntraditions and guardians of our heritage.",
+      "text": "Wer hier lebt, trägt auch Verantwortung. Seit\r\nalters her bewahren wir in Glyndwr die\r\nÜberlieferungen und Bräuche dieser Gegend."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "貴君もこの地に留まるのであれば――\r\nキンガルの伝統に敬意を払うべきだ\r\nそうすれば村人との衝突も無いだろう",
+      "source_en": "If you are going to stay in this land— You should\r\nrespect Kingal's traditions.\r\nThat way, there will be no\r\nconflict with the villagers.",
+      "text": "Wenn Ihr hier bleiben wollt, erweist den\r\nBräuchen von Kingal Euren Respekt. So\r\nwerdet Ihr mit den Dorfbewohnern gut\r\nauskommen."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "他の村は侵食魔との戦いに\r\nやっきになっているようだが\r\nグリンデュアは――また別の問題に直面している",
+      "source_en": "While other villages are becoming obsessed with\r\nthe battle against the Corruption, Glyndwr is\r\nfacing another problem.",
+      "text": "Die anderen Dörfer haben mit den befallenen\r\nMonstern alle Hände voll zu tun. Glyndwr steht\r\nvor einem anderen Problem."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "遺跡を守ってきたグリンデュアならではの\r\n問題というものがあるのだ――",
+      "source_en": "Glyndwr, who has protected the ruins, has its own\r\nunique issues to deal with.",
+      "text": "Unsere Vorfahren haben uns die Ruinen\r\nanvertraut. Daraus erwächst ein Problem, das\r\nnur Glyndwr betrifft …"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "――いや、異国から旅をしてきた者に\r\nこのようなこと話すべきではなかったかもしれん\r\n忘れてくれ",
+      "source_en": "No, perhaps I should not have spoken of such\r\nthings to one who has traveled\r\nfrom a distant land.\r\nPlease, forget about it.",
+      "text": "Verzeiht. Vielleicht hätte ich einen Reisenden\r\naus fremden Landen damit verschonen sollen.\r\nVergesst, was ich gesagt habe."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "大方、このグリンデュアには少しの間\r\n留まるだけのつもりなのだろう\r\n――この辺りは質の良い鉱石が採れる\r\nそれらを拾って帰ることだ",
+      "source_en": "Most likely, I intend to stay in\r\nGlyndwr for a little while.\r\nThis area has some high-quality ore to be mined,\r\nso I plan to gather them and take them back.",
+      "text": "Ihr bleibt wohl nur kurz in Glyndwr. Hier gibt\r\nes hochwertiges Erz. Nehmt doch etwas davon\r\nmit, wenn Ihr weiterzieht."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "キンガル峡谷は地形の複雑さもあって\r\nなかなか冒険がしづらいのではないか？\r\n少しだが、これを足しにするといい",
+      "source_en": "Kingal Canyon's complex terrain can make it\r\nchallenging for adventurers, don't you think?\r\nAdding a little something to it\r\ncould be beneficial.",
+      "text": "Die Kingal-Schlucht ist unwegsam. Das macht\r\nEuch das Reisen gewiss nicht leicht. Vielleicht\r\nhilft Euch diese Kleinigkeit."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "グリンデュアの大地――\r\nいや、我々のために尽力してくれて感謝している\r\nこれは日々の礼のつもりだ",
+      "source_en": "The land of Glyndwr, or rather, I'm grateful for\r\nyour efforts on our behalf.\r\nThis is meant to be a daily\r\nexpression of gratitude.",
+      "text": "Ich danke Euch für alles, was Ihr für Glyndwr\r\ntut. Für unser Land und für seine Menschen.\r\nNehmt dies als Zeichen unseres Dankes."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "これを受け取ってくれ\r\nお前のためにと、村の者たちから\r\n自然と集まったものだ\r\n旅に役立ててもらえれば我々も本望だ",
+      "source_en": "Please accept this.\r\nIt is gathered naturally from the\r\nvillagers, for your sake.\r\nWe would be grateful if you could make use\r\nof it on your journey.",
+      "text": "Nehmt dies. Das Dorf hat es für Euch\r\nzusammengetragen, ganz von selbst. Es wäre\r\nuns eine Freude, wenn es Euch auf Eurer\r\nReise dient."
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "異国の覚者か――\r\nエリアマスターとして忠告しておこう",
+      "source_en": "A Foreign Arisen, huh? As an Area Master, let me\r\ngive you some advice.",
+      "text": "Ihr seid der Erweckte aus fremdem Land. Als\r\nGebietsmeister muss ich Euch warnen."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "《<SPOT 945>》に新手の魔物が\r\n出現したらしい\r\n近くを通る時は警戒を怠らぬよう\r\n気を引き締めることだ",
+      "source_en": "It seems that a new type of\r\nenemy has appeared in [<SPOT 945>].\r\nWhen passing by nearby, be sure not to neglect\r\nyour vigilance and remain on high alert.",
+      "text": "Bei „<SPOT 945>“ sollen neue\r\nMonster aufgetaucht sein. Seid auf der Hut,\r\nwenn Ihr dort vorbeikommt."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "《<SPOT 945>》についてはもちろん問題だが\r\n最近はこのキンガル全域で\r\n魔族が活性化してきている節もある――",
+      "source_en": "Regarding [<SPOT 945>], of course, there are issues.\r\nHowever, there seems to be an invigoration of\r\nFiends throughout the entire region\r\nof Kingal, as of late.",
+      "text": "„<SPOT 945>“ ist nur ein Teil des\r\nProblems. In ganz Kingal scheinen die\r\nDämonen in letzter Zeit immer aktiver zu\r\nwerden …"
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "我々としても、どうにか遺跡に踏み込んで\r\n調査を行いたいところだが、封印が施されている\r\n場所もあって手を付けられないでいるのだ",
+      "source_en": "As for us, we would like to somehow enter the\r\nruins and conduct investigations, but there are\r\nplaces that have been sealed and\r\nwe cannot touch them.",
+      "text": "Wir würden die Ruinen gern selbst\r\nuntersuchen. Doch manche Orte sind\r\nversiegelt. Dort kommen wir vorerst nicht\r\nweiter."
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "村の内では若者たちの不満がくすぶり\r\n村の外では魔物が着々とその勢力を\r\n広めている――悩ましいことだ",
+      "source_en": "Within the village, the dissatisfaction of the\r\nyoung people smolders, while outside the village,\r\nthe enemy steadily expands its influence - a\r\ntroubling situation.",
+      "text": "Im Dorf wächst der Unmut der jungen Leute,\r\nund draußen gewinnen die Monster immer\r\nmehr Boden. Beides macht mir Sorgen."
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "異国の覚者よ\r\n貴君、この村の者に\r\n何かと話しかけているのか？",
+      "source_en": "Oh, wise one from a foreign land.\r\nAre you speaking to the people of this\r\nvillage about something?",
+      "text": "Erweckter aus fremdem Land, habt Ihr in\r\nletzter Zeit mit den Leuten im Dorf\r\ngesprochen?"
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "――いや、俺から何か言うことではないが\r\nオイングスが貴君に話したいことが\r\nあるそうだ",
+      "source_en": "Well, it's not for me to say, but it seems that\r\nOengus has something he wants to\r\ntalk to you about.",
+      "text": "Nun, es steht mir kaum zu, etwas dazu zu\r\nsagen. Aber Oengus möchte mit Euch\r\nsprechen."
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "話を聞いてやってもらえるのなら\r\nもう一度俺に話しかけてくれ\r\n取り次がせてもらおう",
+      "source_en": "If you can listen to my story, please talk to me\r\nagain, and I'll make sure to pass it on.",
+      "text": "Wenn Ihr ihn anhören möchtet, sprecht mich\r\nnoch einmal an. Ich stelle Euch einander vor."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "そういえば、異国の覚者よ――\r\n先日はオイングスの頼みを聞いてもらったそうだな",
+      "source_en": "By the way, esteemed Arisen from a foreign land,\r\nI heard that you recently helped\r\nOengus with a request.",
+      "text": "Ach, Erweckter aus fremdem Land. Ich habe\r\ngehört, Ihr habt Oengus neulich geholfen."
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "どうやらヤツも最初は秘密にしたかったようだが\r\nキンガルに異変が起きているかもしれない、と\r\n打ち明けてきたのだ",
+      "source_en": "It seems that he also wanted to keep it a secret\r\nat first, but he confided in me that there may be\r\na disturbance in Kingal.",
+      "text": "Zuerst wollte er es wohl für sich behalten.\r\nSpäter vertraute er mir an, dass in Kingal\r\netwas nicht mit rechten Dingen zugeht."
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "俺からも族長として礼を言おう\r\n村の危機を救ってくれて感謝する",
+      "source_en": "I, as the chief, shall also express my gratitude.\r\nThank you for saving the village from crisis.",
+      "text": "Auch als Stammesoberhaupt danke ich Euch.\r\nIhr habt das Dorf aus großer Not gerettet."
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "――異なる竜に仕えているというのに\r\nフィンダムにも救いの手を差し伸べてくれるとは\r\n貴君も人が良いのだな",
+      "source_en": "To think that even while serving different\r\ndragons, you would extend a\r\nhelping hand to Phindym.\r\nYou truly are a kind-hearted person.",
+      "text": "Ihr dient einem anderen Drachen, und doch\r\nreicht Ihr Phindym die Hand. Ihr habt ein gutes\r\nHerz."
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "ひとつ――\r\n聞き流してくれて構わんのだが\r\n少し耳を貸してくれないだろうか",
+      "source_en": "One thing―― I don't mind if you just let it pass\r\nyou by, but could you lend me your\r\near for a moment?",
+      "text": "Darf ich Euch um einen Augenblick bitten? Ihr\r\ndürft meine Worte gern vergessen, wenn Euch\r\ndie Sache zu weit geht."
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "《<SPOT 911>》から魔物が這い出して\r\nきているという報告が入ってきている\r\nどうしても中を改めねばならん時がきているようだ",
+      "source_en": "We have received reports that monsters are\r\ncrawling out from [<SPOT 911>].\r\nIt seems that the time has come when we\r\nabsolutely need to make changes inside.",
+      "text": "Man meldet mir, dass aus\r\n„<SPOT 911>“ Monster\r\nhervorkriechen. Es wird Zeit, dass wir\r\nnachsehen, was sich darin verbirgt."
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "異国の者を頼るということに\r\n村の内部ではまだ抵抗する者が多い――\r\nしかし、フィンダムの覚者が不在である今\r\n頼れるのは貴君しかいないのだ",
+      "source_en": "There are still many within the village who\r\nresist the idea of relying on outsiders.\r\nHowever, with the absence of Phindym's Arisen,\r\nyou are the only one we can depend on right now.",
+      "text": "Viele im Dorf wollen keine Hilfe von Fremden.\r\nDoch Phindym hat derzeit keinen Erweckten.\r\nIhr seid der Einzige, auf den wir zählen\r\nkönnen."
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "もし貴君さえよければ\r\nかの遺跡の内部を調べてきて\r\nもらえないだろうか――\r\n意にそわねば、聞かなかったことにしてくれ",
+      "source_en": "If you're willing, could you investigate the\r\ninterior of that ancient ruin?\r\nIf you don't feel like it, you can\r\npretend you didn't hear it.",
+      "text": "Würdet Ihr die Ruine von innen erkunden?\r\nWenn Ihr es lieber dabei belassen wollt,\r\nvergesst meine Bitte."
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "この考えは最近確信に変わったのだが\r\n貴君は――心からの良心によって\r\nグリンデュアを救おうとしてくれているのだな",
+      "source_en": "This belief has turned into a conviction for me\r\nrecently, and you... you're trying to save\r\nGlyndwr with all your heart.",
+      "text": "Mittlerweile bin ich mir sicher. Ihr wollt\r\nGlyndwr helfen, weil Ihr es aufrichtig gut mit\r\nuns meint."
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "確かに、この未曾有の危機にあって\r\n我らの覚者に頼ることもできないとあっては\r\n貴君の助けを受け入れた方がよいだろう",
+      "source_en": "Certainly, in this unprecedented crisis, we\r\ncan't rely on our Arisen.\r\nIt would be better to accept your help.",
+      "text": "Eine solche Not haben wir noch nie erlebt,\r\nund unseren eigenen Erweckten können wir\r\nnicht um Hilfe bitten. Wir sollten Eure Hilfe\r\nannehmen."
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "――ここは考え込んではいられない\r\n俺は、このグリンデュアの族長として\r\n正式に貴君の助けを請うことにしよう",
+      "source_en": "I cannot afford to hesitate here. As the chief of\r\nGlyndwr, I have decided to formally\r\nrequest your assistance.",
+      "text": "Genug des Zögerns. Als Stammesoberhaupt\r\nvon Glyndwr bitte ich Euch nun förmlich um\r\nEure Hilfe."
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "村人の中にはまだ貴君のことを\r\n受け入れられない者も多いかもしれないが\r\nどうか、大目に見てやってほしい",
+      "source_en": "There may still be many villagers who cannot\r\naccept you, but please, be understanding.",
+      "text": "Vielen im Dorf mag es noch schwerfallen, Euch\r\nanzunehmen. Bitte übt Nachsicht mit ihnen."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "過去を守ることで存続してきた村なのだ\r\nそう簡単に全てを変えられるわけではない――\r\nだが、過去に囚われ前進を拒む姿勢は\r\n俺が正してゆこう",
+      "source_en": "This village has endured by upholding its past.\r\nIt's not so simple to change everything, but I\r\nwill rectify the mindset that refuses to move\r\nforward, bound by the past.",
+      "text": "Unsere Bräuche haben das Dorf erhalten. Das\r\nlässt sich nicht von heute auf morgen ändern.\r\nDoch dafür, dass wir uns dem Neuen öffnen,\r\nwerde ich sorgen."
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "なんといっても、文句を言う者たちも\r\n《<SPOT 947>》に現れた魔物を\r\n打ち倒す力を持ってはいないのだから――",
+      "source_en": "After all, even those who complain themselves\r\ndon't have the power to slay the monsters\r\nthat have appeared in\r\n<SPOT 947>...",
+      "text": "Selbst die lautesten Kritiker im Dorf haben\r\nnicht die Kraft, das Monster bei „<SPOT 947>“ zu\r\nbezwingen."
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "あの場に魔物がとどまっているせいで\r\n南東の遺跡の調査に進めない状態なのだ",
+      "source_en": "We can't continue with the investigation of the\r\nsoutheastern ruins because monsters are\r\nlingering at that site.",
+      "text": "Solange das Monster dort lauert, können wir\r\ndie Ruinen im Südosten nicht untersuchen."
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "《<SPOT 947>》の近くを通ることがあれば\r\n魔物を追い払ってくれるよう\r\n頼めないだろうか",
+      "source_en": "If you happen to pass by near <SPOT 947>, could you please\r\nhelp drive away the monsters?",
+      "text": "Wenn Ihr in die Nähe von „<SPOT 947>“ kommt,\r\nwürdet Ihr das Monster für uns vertreiben?"
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "貴君はこの村において\r\nどんどん理解者を増やしているようだな",
+      "source_en": "It seems that you are steadily increasing your\r\nunderstanding of this village, Ser.",
+      "text": "Es scheint, als fändet Ihr im Dorf immer mehr\r\nMenschen, die Euch verstehen."
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "先日、シェドレアン大神殿前の橋の\r\n修繕が終わったのは知っているか？\r\n実は、そこへ魔族が現れ\r\nいまだ通行が難しくなっている",
+      "source_en": "Did you know that the bridge leading into the\r\nShadolean Great Temple was finally\r\nrepaired the other day?\r\nSome terrible abominations have appeared there,\r\nmaking it still difficult to pass through.",
+      "text": "Die Brücke vor dem Großen Tempel von\r\nShadolean ist wieder heil. Doch dort sind\r\nDämonen aufgetaucht, die den Übergang\r\nerschweren."
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "この件について、ボーデシアが\r\n貴君に言いたいことがあるというのだ",
+      "source_en": "Boadicea has something to tell you\r\nabout this matter.",
+      "text": "Boadicea möchte mit Euch über diese Sache\r\nsprechen."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "今まで若者との間に軋轢を生んでいた\r\nボーデシアでさえ、貴君に話がしたいと\r\nいうのだから大したものだな――",
+      "source_en": "Even Boadicea, who has been causing tension among\r\nthe young people, wants to talk to you –\r\nthat's quite something.",
+      "text": "Selbst Boadicea will mit Euch reden. Mit den\r\njungen Leuten gerät sie sonst dauernd\r\naneinander. Das will etwas heißen."
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "ああ、ボーデシアに話をしに行くのであれば\r\n俺にもう一度話しかけてほしい\r\n責任を持って取り次がせてもらおう",
+      "source_en": "Ah, if you're going to talk to Boadicea, please\r\ntalk to me again. I'll make sure to\r\nrelay it responsibly.",
+      "text": "Wenn Ihr Boadicea sprechen wollt, kommt\r\nnoch einmal zu mir. Ich werde Euch persönlich\r\nbei ihr ankündigen."
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "異国の覚者よ、聞いてほしい――\r\n《<SPOT 912>》はこのキンガルに\r\nおいてもかなり大規模な遺跡だ",
+      "source_en": "Listen, foreign Arisen. <SPOT 912> is quite a large ruin\r\neven here in Kingal.",
+      "text": "Erweckter aus fremdem Land, hört mich an.\r\n„<SPOT 912>“ zählt zu den\r\ngrößten Ruinen in Kingal."
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "しかし、実はここについても\r\n気軽に調査ができるわけではないのだ\r\nなんといっても、入口は厳重に封印されている",
+      "source_en": "However, the truth is that you can't just\r\ncasually investigate this place.\r\nAfter all, the entrance is securely sealed.",
+      "text": "Auch diese Ruine lässt sich nicht ohne\r\nWeiteres erkunden. Ihr Eingang ist mit einem\r\nstarken Siegel verschlossen."
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "《<SPOT 912>》は元々神殿として\r\n使われていた遺跡――",
+      "source_en": "<SPOT 912> was originally an ancient ruin that served\r\nas a Temple.",
+      "text": "„<SPOT 912>“ war einst ein\r\nTempel …"
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "恐らくその場で働いていたと思われる\r\n巫女が《<SPOT 913>》に葬られている",
+      "source_en": "It is believed that the shrine maiden who was\r\nprobably working there is buried at <SPOT 913>.",
+      "text": "Eine Priesterin, die wohl dort diente, wurde in\r\n„<SPOT 913>“ beigesetzt."
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "彼女の墓である《<SPOT 913>》を\r\n調査することで、封印を解く\r\n手がかりが得られるはずだ",
+      "source_en": "By investigating her grave at <SPOT 913>, you should be\r\nable to find clues to break the seal.",
+      "text": "Wenn wir ihr Grab in „<SPOT 913>“\r\nuntersuchen, finden wir vielleicht heraus, wie\r\nsich das Siegel brechen lässt."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "我々も調査隊を出そうとは思っているが\r\nまずは貴君に先行して魔物を討ち倒しておいて\r\nもらいたいのだ――頼めるだろうか",
+      "source_en": "We are also planning to send out an investigation\r\nteam, but first, we would like you to take the\r\nlead and defeat the enemies.\r\nCan we count on you for this?",
+      "text": "Wir wollen einen Erkundungstrupp schicken.\r\nKönntet Ihr vorausgehen und die Monster aus\r\ndem Weg räumen?"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "先日は世話になった――\r\n貴君に《<SPOT 913>》へ先行してもらった\r\nおかげで、後続の調査隊は安全に\r\n調査に集中できたという",
+      "source_en": "I am grateful for your assistance the other day.\r\nThanks to you, the subsequent investigation team\r\nwas able to safely concentrate on their\r\ninvestigation after you went ahead to <SPOT 913>.",
+      "text": "Ich danke Euch. Weil Ihr „<SPOT 913>“\r\nzuerst erkundet habt, konnte unser Trupp dort\r\nsicher arbeiten."
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "さらに、その時の調査によって\r\n《<SPOT 912>》の封印を解くための\r\n手がかりをえることができたのだ",
+      "source_en": "Furthermore, through the investigation at that\r\ntime, we were able to obtain clues to\r\nunlock the seal of <SPOT 912>.",
+      "text": "Bei der Untersuchung fanden wir einen\r\nHinweis, wie sich das Siegel von\r\n„<SPOT 912>“ brechen\r\nlässt."
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "――だが、悪い知らせもある\r\n封印を解こうとしている動きを\r\n魔物たちに察知されたようだ",
+      "source_en": "However, there is also bad news.\r\nIt seems that the movement to release the seal\r\nhas been detected by the enemy monsters.",
+      "text": "Doch ich bringe auch schlechte Nachrichten.\r\nDie Monster scheinen gemerkt zu haben, dass\r\nwir das Siegel brechen wollen."
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "《<SPOT 949>》に魔族が現れ\r\n我々の行く手を阻んでいる\r\nそれどころか、この村に侵攻しようとする\r\n動きすらあるのだ",
+      "source_en": "Fiends have appeared in [<SPOT 949>], blocking our path.\r\nNot only that, they are even trying to\r\ninvade this village.\r\nI've been wary of their movements.",
+      "text": "Bei „<SPOT 949>“ versperren uns\r\nDämonen den Weg. Sie scheinen sogar einen\r\nAngriff auf das Dorf vorzubereiten."
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "異国の――いや、白き竜の覚者よ\r\n我々が封印を解かんとしている間\r\n湧き出でる魔族を討伐してほしい――",
+      "source_en": "O Arisen of the White Dragon, While we are in the\r\nprocess of unsealing, We ask that you subdue\r\nthe resurgent Fiends.",
+      "text": "Erweckter aus fremdem … nein. Erweckter des\r\nWeißen Drachen, haltet bitte die Dämonen auf,\r\nwährend wir das Siegel brechen."
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "うまくいけば、あと少しで\r\nこの騒動にも決着がつくはずなのだ――",
+      "source_en": "If all goes well, there should be a resolution to\r\nthis turmoil soon—just a little further to go.",
+      "text": "Wenn alles gut geht, hat diese Sache bald ein\r\nEnde …"
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "白き竜の覚者よ――\r\nよい頃合いに来てくれた！",
+      "source_en": "Oh, Arisen of the White Dragon!\r\nYou have come at a good time!",
+      "text": "Erweckter des Weißen Drachen! Ihr kommt\r\ngerade zur rechten Zeit!"
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "かねてより封印を解かんと励んでいた\r\n《<SPOT 912>》の封印を\r\nついに解くことができたのだ！",
+      "source_en": "I had long striven to break the seal on the <SPOT 912>, and\r\nat last, I have succeeded!",
+      "text": "Wir haben es endlich geschafft! Das Siegel\r\nvon „<SPOT 912>“ ist\r\ngebrochen."
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "どうか、かの神殿に赴き\r\n魔族が活性化した理由を\r\n探ってきてもらえないだろうか",
+      "source_en": "Please, visit the Temple and investigate the\r\nreason behind the Fiends' resurgence.",
+      "text": "Würdet Ihr in den Tempel gehen und\r\nherausfinden, warum die Dämonen so aktiv\r\ngeworden sind?"
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "引き受けてもらえるのなら\r\nあの辺りの事情について詳しい者を\r\n貴君に紹介しよう\r\n準備ができたら俺に話しかけてくれ",
+      "source_en": "If you're willing to take on the task, I'll\r\nintroduce someone who knows the\r\nsituation in that area well.\r\nWhen you're ready, talk to me.",
+      "text": "Wenn Ihr Euch der Sache annehmt, stelle ich\r\nEuch jemanden vor, der die Gegend gut kennt.\r\nSprecht mich an, sobald Ihr bereit seid."
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "グリンデュアの様子を見にきてくれたのか\r\nありがたいことだ――",
+      "source_en": "Did you come to see the state of Glyndwr?\r\nI appreciate it.",
+      "text": "Ihr seid gekommen, um nach Glyndwr zu\r\nsehen? Das weiß ich zu schätzen."
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "あれ以来は静かなものだ――\r\n侵食という災いはいまだ大地をむしばんでいるが\r\n忌まわしい魔族に脅かされることはない",
+      "source_en": "Since then, it has been quiet— Though the\r\ncalamity of corruption still gnaws at the land,\r\nwe'll not be threatened by such\r\nloathsome abberations.",
+      "text": "Seither ist es ruhig. Der Befall zehrt noch\r\nimmer am Land, doch die Dämonen bedrohen\r\nuns nicht mehr."
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "貴君には続けて世話になったな\r\nこの辺りに来た時は、今日のように\r\nぜひ村に寄ってくれ",
+      "source_en": "I have relied on your kind\r\nassistance for some time now.\r\nWhen you come to this area, please be sure\r\nto visit the village.",
+      "text": "Immer wieder habt Ihr uns geholfen. Schaut\r\ngern im Dorf vorbei, sooft Euch der Weg\r\nhierher führt."
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "グリンデュアは貴君のために\r\nより質の良い支援品を集めておくことを\r\n約束しよう",
+      "source_en": "Glyndwr promises to gather better-quality\r\nsupport items for you.\r\nIt's thanks to your help that we were able to\r\nrecapture the Thines fort, after all.",
+      "text": "Ich verspreche Euch: Künftig legt Glyndwr\r\nbessere Versorgungsgüter für Euch zurück."
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "白き竜の覚者よ――\r\n実は、グリンデュアはまたも\r\n魔族の脅威にさらされているのだ――",
+      "source_en": "Arisen of the White Dragon, Glyndwr is once again\r\nthreatened by the forces of darkness.",
+      "text": "Erweckter des Weißen Drachen … Glyndwr\r\nwird erneut von Dämonen bedroht."
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "《シェレドアン大神殿》は一因にすぎないと\r\nすれば、どこかに魔族がやってくる\r\n元凶となる場があるはずなのだが――\r\n今のところ見つかっていない",
+      "source_en": "The \"Shadolean Great Temple\" is only one factor.\r\nThere must be a place where the monsters come\r\nfrom, the root cause.\r\nBut it hasn't been found yet.",
+      "text": "Wenn der Große Tempel von Shadolean nur\r\nein Teil des Problems war, muss es einen\r\nanderen Ort geben, von dem die Dämonen\r\nkommen. Wir haben ihn noch nicht gefunden."
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "過去の文献をあたることで手がかりが\r\nつかめるかと、文献が多数残されている小塔への\r\n門を開けることにした",
+      "source_en": "By accessing past records, we hope to find clues.\r\nSo, I decided to open the gate to the small\r\ntower, where numerous documents\r\nhave been preserved.",
+      "text": "Wir öffnen das Tor zum kleinen Turm. Dort sind\r\nviele alte Schriften erhalten. Vielleicht finden\r\nwir darin einen Hinweis."
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "また、このキンガル峡谷のため\r\n手を貸してはもらえないだろうか――",
+      "source_en": "Could you lend a hand for the Kingal Canyon too?",
+      "text": "Würdet Ihr der Kingal-Schlucht noch einmal zu\r\nHilfe kommen?"
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "白き竜の覚者よ\r\nどうか聞いてほしい――",
+      "source_en": "Oh, Arisen of the White Dragon, I hope\r\nyou will listen...",
+      "text": "Erweckter des Weißen Drachen, ich muss Euch\r\num Gehör bitten …"
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "キンガル峡谷北部には\r\n《<SPOT 914>》という\r\n大規模な遺跡があるのだが――",
+      "source_en": "In the northern part of Kingal Canyon, there's a\r\nlarge ruin called the <SPOT 914>, but –",
+      "text": "Im Norden der Kingal-Schlucht liegt eine\r\nausgedehnte Ruine:\r\n„<SPOT 914>“."
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "実は、その遺跡を中心に強力な魔物が\r\n徘徊しているという情報が入ってきているのだ",
+      "source_en": "In fact, there is information that powerful\r\nenemies are wandering around the ruins.",
+      "text": "Es wurde mir berichtet, dass mächtige Monster\r\num diese Ruine streifen."
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "我が村の者が魔物と対峙しても\r\n生きて戻ってくることは難しいだろう――\r\n覚者よ、どうかその白き竜の加護によって\r\n魔物を打ち払ってもらえないだろうか",
+      "source_en": "It is difficult for our villagers to confront the\r\nenemy and return alive.\r\nArisen, would you please help drive away the\r\nenemies with the protection of the White Dragon?",
+      "text": "Wenn sich unsere Leute den Monstern stellen,\r\nkehren sie wohl kaum lebend zurück.\r\nErweckter, könnt Ihr die Monster mit dem\r\nSegen des Weißen Drachen vertreiben?"
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "――《<SPOT 914>》の近くには\r\n《<SPOT 959>》という\r\n人の住まう塔がある",
+      "source_en": "Near <SPOT 914>, there is a tower inhabited\r\nby people called <SPOT 959>.",
+      "text": "In der Nähe von „<SPOT 914>“\r\nliegt ein bewohnter Turm: „<SPOT 959>“."
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "かの塔に暮らす人々は独自の文化を持つため\r\n交流になかなかの難しさがあるのだが――",
+      "source_en": "The people who live in that Tower have their own\r\nunique culture, so there are quite a few\r\ndifficulties in communication.",
+      "text": "Die Menschen im Turm haben ganz eigene\r\nBräuche. Das macht den Umgang mit ihnen\r\nbisweilen schwierig …"
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "昨今の魔族出現の件にて交渉を重ね、拠点として\r\n門戸を開放するよう約束を取り付けた",
+      "source_en": "Through repeated negotiations regarding the\r\nrecent appearance of Fiends, a promise was\r\nsecured to open the gates and\r\nestablish a Hall as a base.",
+      "text": "Seit die Dämonen aufgetaucht sind, haben wir\r\nlange mit ihnen verhandelt. Nun öffnen sie uns\r\ndie Tore und lassen uns den Turm als\r\nStützpunkt nutzen."
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "恐らく住民には歓迎されないだろうとは思うが\r\n《<SPOT 959>》を調査の足場として\r\nあるいは旅の疲れを癒すため\r\n役立ててほしい――",
+      "source_en": "It probably will not be welcomed by the\r\nresidents, but you can use <SPOT 959> as a base for your\r\ninvestigations, or to rest from your travels.",
+      "text": "Die Bewohner werden Euch wohl kaum\r\nwillkommen heißen. Doch „<SPOT 959>“\r\nkann Euch als Ausgangspunkt dienen und\r\neinen Ort zum Ausruhen bieten."
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "魔物の討伐を引き受けてもらえるなら\r\n俺にその件を話しかけてくれ\r\n詳しく説明しよう",
+      "source_en": "If you can take on the task of subduing monsters,\r\nplease approach me about that matter.\r\nI'll explain it in detail.",
+      "text": "Wenn Ihr die Monster jagen wollt, sprecht\r\nmich darauf an. Dann erzähle ich Euch mehr."
+    },
+    {
+      "key": "",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "貴君には度々力を貸してもらっているというのに\r\n不甲斐ないことだが、状況は悪化の\r\n一路を辿るばかりだ――",
+      "source_en": "I've had you lend your strength many times, and\r\nI'm sorry for my ineffectiveness.\r\nThe situation is only getting worse.",
+      "text": "Ihr habt uns so oft geholfen, und doch wird es\r\nimmer schlimmer. Es ist beschämend …"
+    },
+    {
+      "key": "",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "とうとう、これまで儀式に使われていた場にまで\r\n侵食魔の姿が確認されるように\r\nなってしまった――",
+      "source_en": "Finally, the appearance of the Corruption has\r\nbeen confirmed in the very place\r\nwhere rituals were held.",
+      "text": "Inzwischen hat man befallene Monster sogar\r\nan einem Ort gesichtet, an dem wir einst\r\nunsere Rituale abhielten."
+    },
+    {
+      "key": "",
+      "read_index": "82",
+      "tag_source": "source_en",
+      "source_jp": "《<SPOT 953>》――元は大地に\r\n季節の感謝を表す舞踊を奉じる場だったのだ\r\n最近は魔物の凶暴性が高まったがゆえに\r\n安全を考えて中止されていたが――",
+      "source_en": "[<SPOT 953>] ――Originally, it was a place to\r\nperform a dance that expressed gratitude for\r\nseasons of the earth.\r\nRecently, it has been cancelled for safety\r\nreasons due to the increased aggression of the\r\nenemies.",
+      "text": "Bei „<SPOT 953>“ dankten wir einst dem Land\r\nmit den Tänzen der Jahreszeiten. In letzter Zeit\r\nwar es wegen der wilden Monster zu gefährlich\r\ndafür …"
+    },
+    {
+      "key": "",
+      "read_index": "83",
+      "tag_source": "source_en",
+      "source_jp": "侵食は大地だけではなく\r\n我々の文化も蝕んでゆくという一例なのだろうな\r\n――もっと早くに対処していれば――",
+      "source_en": "Corruption not only consumes the land, but also\r\nserves as an example of how it erodes our culture.\r\nIf only we had dealt with it sooner...",
+      "text": "Der Befall zehrt am Land und an unseren\r\nBräuchen. Hätten wir doch früher etwas\r\nunternommen …"
+    },
+    {
+      "key": "",
+      "read_index": "84",
+      "tag_source": "source_en",
+      "source_jp": "今まで立ち入りを禁じていた\r\n《<SPOT 915>》も\r\nもはや封鎖している意味はないだろう",
+      "source_en": "There is now no longer any meaning in continuing\r\nto block off <SPOT 915> that was previously\r\nprohibited from being entered.",
+      "text": "Lange war\r\n„<SPOT 915>“\r\ngesperrt. Es hat wohl keinen Sinn mehr, den\r\nWeg weiterhin zu versperren."
+    },
+    {
+      "key": "",
+      "read_index": "85",
+      "tag_source": "source_en",
+      "source_jp": "封鎖はすでに解いてある――\r\nもしも貴君の調査によって\r\n何らかの手がかりとなるようであれば\r\nぜひ調べてみてくれ――",
+      "source_en": "The seal has already been broken. If your\r\ninvestigation could provide any\r\nclues, please examine it.",
+      "text": "Die Sperre ist bereits aufgehoben. Wenn Ihr\r\nmeint, dort einen Hinweis finden zu können,\r\nseht Euch bitte um."
+    },
+    {
+      "key": "",
+      "read_index": "86",
+      "tag_source": "source_en",
+      "source_jp": "来てくれてよかった――\r\nこちらから貴君へ遣いを出そうかと\r\n思案していたところだ",
+      "source_en": "I'm glad you came. I was considering sending\r\nsomeone to you to discuss matters.",
+      "text": "Gut, dass Ihr da seid. Ich habe gerade\r\nüberlegt, einen Boten zu Euch zu schicken."
+    },
+    {
+      "key": "",
+      "read_index": "87",
+      "tag_source": "source_en",
+      "source_jp": "先ほど判明したのだが、小塔に収められた\r\n書物に\"スカージ\"の名があったのだ\r\n――強大な悪魔の名前だ",
+      "source_en": "I found out earlier that the book stored in the\r\nsmall tower has the name \"Scourge.\" It's the name\r\nof a powerful demon.",
+      "text": "In den Schriften im kleinen Turm haben wir\r\nsoeben den Namen „Geißel“ entdeckt. Ein\r\nmächtiger Dämon."
+    },
+    {
+      "key": "",
+      "read_index": "88",
+      "tag_source": "source_en",
+      "source_jp": "今まで魔族が無尽蔵に襲来していたのは\r\nスカージが呼び寄せていたせいだろう",
+      "source_en": "The reason why the fiends have been invading\r\nendlessly until now is probably because of the\r\nScourge calling them.",
+      "text": "Die Geißel hat wohl all die Dämonen gerufen,\r\ndie uns immer wieder überrannt haben."
+    },
+    {
+      "key": "",
+      "read_index": "89",
+      "tag_source": "source_en",
+      "source_jp": "今、あの強大な魔物に太刀打ちできるのは\r\n白き竜の覚者――貴君だけだろう\r\nどうか、ヤツを討ってくれないだろうか",
+      "source_en": "Now, the one who can confront that mighty demon\r\nis the White Dragon's Arisen – perhaps you\r\ncan defeat it for us?",
+      "text": "Ihr allein, Erweckter des Weißen Drachen,\r\nkönnt es jetzt mit diesem Monster aufnehmen.\r\nWürdet Ihr es erschlagen?"
+    },
+    {
+      "key": "",
+      "read_index": "90",
+      "tag_source": "source_en",
+      "source_jp": "今までの敵とは違う、あまりにも\r\n危険すぎる相手だ――\r\n無理にとは言えない――",
+      "source_en": "This is a different kind of danger from the\r\nenemies we've faced so far – it's not\r\nsomething we can force.",
+      "text": "Dieser Feind ist gefährlicher als alles, was uns\r\nbisher begegnet ist. Ich kann Euch nicht dazu\r\ndrängen …"
+    },
+    {
+      "key": "",
+      "read_index": "91",
+      "tag_source": "source_en",
+      "source_jp": "だが、もし――\r\nもしも、此度も力を貸してくれるのであれば\r\n再び俺に声をかけてほしい――",
+      "source_en": "However, if... if you are willing to lend your\r\nstrength again this time, please call\r\non me once more.",
+      "text": "Doch wenn Ihr uns auch diesmal helfen wollt,\r\nsprecht mich bitte noch einmal an."
+    },
+    {
+      "key": "",
+      "read_index": "92",
+      "tag_source": "source_en",
+      "source_jp": "おお、白き竜の覚者よ――\r\nよく来てくれた",
+      "source_en": "Oh, Arisen of the White Dragon ―― Thank\r\nyou for coming.",
+      "text": "Ah, Erweckter des Weißen Drachen. Gut, dass\r\nIhr gekommen seid."
+    },
+    {
+      "key": "",
+      "read_index": "93",
+      "tag_source": "source_en",
+      "source_jp": "侵食という未曾有の災害に見舞われたフィンダム\r\nその中でも、さらに魔族の脅威に繰り返し\r\nさらされたグリンデュアが――今もこうして\r\nあるのは全て貴君の力添えあってこそ",
+      "source_en": "Phindym was struck by the unprecedented disaster\r\nof Corruption. Even amidst that devastation,\r\nGlyndwr was relentlessly attacked by\r\nmonstrosities, but is still here today,\r\nthanks to your support.",
+      "text": "Der Befall hat Phindym schwer getroffen.\r\nGlyndwr wurde dazu immer wieder von\r\nDämonen bedroht. Dass unser Dorf noch\r\nsteht, verdanken wir Euch."
+    },
+    {
+      "key": "",
+      "read_index": "94",
+      "tag_source": "source_en",
+      "source_jp": "これまでの礼として\r\n今後、貴君への支給品の質をより向上させる\r\nことを決定した",
+      "source_en": "As a token of gratitude so far, we have decided\r\nto improve the quality of supplies to\r\nyou in the future.",
+      "text": "Zum Dank haben wir beschlossen, Euch\r\nkünftig bessere Versorgungsgüter\r\nbereitzustellen."
+    },
+    {
+      "key": "",
+      "read_index": "95",
+      "tag_source": "source_en",
+      "source_jp": "これは俺だけではなく\r\nこのグリンデュアの民の総意だ\r\nどうか受け取ってくれ",
+      "source_en": "This is not just from me, but the unanimous\r\ndecision of the people of\r\nGlyndwr. Please accept it.",
+      "text": "Das ganze Dorf hat diesen Beschluss\r\nmitgetragen. Bitte nehmt die Versorgungsgüter\r\nan."
+    },
+    {
+      "key": "",
+      "read_index": "96",
+      "tag_source": "source_en",
+      "source_jp": "白き竜の覚者よ\r\nきっと来てくれるものと思っていた",
+      "source_en": "Oh, Arisen of the White Dragon, I believed that\r\nyou would surely come.",
+      "text": "Erweckter des Weißen Drachen, ich wusste,\r\ndass Ihr kommen würdet."
+    },
+    {
+      "key": "",
+      "read_index": "97",
+      "tag_source": "source_en",
+      "source_jp": "今、フィンダムに覚者はいない\r\nセシリーが覚者としてすごしていたならば\r\n――いや、こんなことを言ってもしようがないな",
+      "source_en": "Currently, there are no Arisen in Phindym.\r\nIf Cecily had lived as an Arisen...\r\nNo, there's no point in saying such things.",
+      "text": "Phindym hat derzeit keinen Erweckten. Wenn\r\nCecily doch als Erweckte geblieben wäre …\r\nAch, es hat keinen Sinn, davon zu reden."
+    },
+    {
+      "key": "",
+      "read_index": "98",
+      "tag_source": "source_en",
+      "source_jp": "みな不安がっている\r\nもし、時間があればだが――\r\n頼りに思う貴君に声をかけられれば、少しは\r\n気も安らぐことだろう",
+      "source_en": "Everyone is feeling anxious. If you have the\r\ntime, it would be reassuring for us if you, whom\r\nwe rely on, could lend us your voice.",
+      "text": "Die Leute machen sich Sorgen. Wenn Ihr Zeit\r\nhabt, redet mit ihnen. Sie vertrauen Euch. Das\r\nwürde ihnen gewiss Mut machen."
+    },
+    {
+      "key": "",
+      "read_index": "99",
+      "tag_source": "source_en",
+      "source_jp": "ガラダがフィンダム中の族長に\r\nいち早く連携を提案してくれた\r\nこれは、先日の危機を乗り越えた賜物といえるな",
+      "source_en": "Gearóid reached out to the chieftains of Phindym,\r\nproposing cooperation swiftly.\r\nThis is truly a testament to\r\novercoming the recent crisis.",
+      "text": "Gearóid rief Phindyms Stammesoberhäupter\r\nrasch zur Zusammenarbeit auf. Das verdanken\r\nwir der letzten Krise, die wir gemeinsam\r\nüberstanden haben."
+    }
+  ]
+}

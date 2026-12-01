@@ -1,0 +1,686 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n1811.gmd",
+  "arc_path": "\\npc\\n1811.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "あら――\r\n死と名誉、欲とロマンのザンドラ東部へようこそ\r\n神殿付の真面目さん",
+      "source_en": "Oh, the serious person from the temple- Welcome\r\nto Eastern Zandora, a place of death and\r\nhonor, desire and romance.",
+      "text": "Sieh an … Willkommen in Ost-Zandora, wo Tod\r\nund Ehre, Gier und Abenteuer Hand in Hand\r\ngehen. Dich schickt wohl der Tempel, so ernst\r\nwie du schaust."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "私はナディア\r\nこのゾマ周辺のエリアマスターをしているの",
+      "source_en": "My name is Nadia.\r\nI am the Area Master of this area of Zoma.",
+      "text": "Ich bin Nadia, die Gebietsmeisterin hier in\r\nZoma und Umgebung."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "見てのとおり、ここは危険に満ちた土地\r\nだからこそ強い人を惹きつけ\r\nそして相応しい者をより輝かせる――",
+      "source_en": "As you can see, this is a land filled with\r\ndanger. And thus, it attracts strong individuals\r\nand makes those who are worthy\r\nshine even brighter-",
+      "text": "Wie du siehst, lauert hier überall Gefahr.\r\nGenau das zieht starke Leute an. Wer sich hier\r\nbewährt, glänzt umso heller …"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "もしくは、朽ちて彷徨う死者の１人にする――",
+      "source_en": "Or make them one of the wandering dead -",
+      "text": "Wer Pech hat, vereint sich mit den Toten, die\r\nhier verrotten und umherirren …"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "貴方はどうかしらね？\r\nさぁ、精一杯駆けまわって見せて",
+      "source_en": "How about you?\r\nCome on, let's see you run around as\r\nmuch as you can.",
+      "text": "Wie es dir wohl ergeht? Na los, zeig mir, was\r\nin dir steckt."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "諸々のご協力感謝するわ",
+      "source_en": "I appreciate all of your assistance.",
+      "text": "Danke für all deine Hilfe."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "貴方は面白い人だから\r\n次からの支援品に色をつけてあげるわね\r\nだから、もっといろいろして見せて頂戴――",
+      "source_en": "You are an interesting person, so I will add some\r\ncolor to the next support goods for you.\r\nTherefore, please show me more of\r\nyour various talents.",
+      "text": "Du bist interessant. Beim nächsten Mal lege\r\nich bei den Versorgungsgütern etwas drauf.\r\nMal sehen, was du mir noch zu bieten hast …"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "ねぇ。ザンドラ禁域へ続く《奇岩谷》の\r\nガレキが除去されて、通行可能になったわよ\r\nそれは良かったんだけど、道中に\r\n気味の悪い魔物がはびこっているの",
+      "source_en": "Hey. \r\nThe debris in the \"Odd Rock Valley\" that leads to the wastelands of Zandora has been removed, making it passable. \r\nThat's good news, but there are creepy enemies lurking along the way.",
+      "text": "Das Tal der bizarren Felsen ist wieder frei. Du\r\nkommst also ins Zandora-Sperrgebiet. Schön\r\nund gut, bloß wimmelt es unterwegs von\r\nwiderlichen Monstern."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "どうしてかしら\r\nあの辺りは、そういった魔物が湧きやすい\r\nらしくてね",
+      "source_en": "I wonder why that area is said to be prone to the\r\nemergence of such enemies.",
+      "text": "Was es wohl damit auf sich hat? In der Gegend\r\nscheinen solche Monster besonders leicht\r\naufzutauchen."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "不快だし、ロマンの地には似つかわしくない\r\n魔物だし――\r\n見かけたら掃除しておいてくれないかしら",
+      "source_en": "It's unpleasant and not suitable\r\nfor a romantic place.\r\nBecause it's an enemy — Could you please clean\r\nit up if you see it?",
+      "text": "Sie sind widerlich und verderben die\r\nAbenteuerstimmung. Wenn du welche siehst,\r\nräum doch ein bisschen auf, ja?"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "ザンドラでの冒険、慣れてきたようね",
+      "source_en": "Adventure in Zandora, you seem to be getting\r\nused to it, don't you?",
+      "text": "Du hast dich bei deinen Abenteuern in\r\nZandora wohl schon eingelebt."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "貴方にもっと輝いてもらうために\r\n紹介したい人がいるの",
+      "source_en": "To make you shine even more, There's someone I\r\nwant to introduce to you.",
+      "text": "Damit du noch ein bisschen heller glänzt,\r\nmöchte ich dir jemanden vorstellen."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "《オズワルドの店》に滞在している大剣豪\r\n《ウォリアー》のジョブマスター、オリバーよ",
+      "source_en": "To the esteemed Job Master of the Warrior,\r\nOliver, staying at Oswald's Shop.",
+      "text": "Bei Oswald im Rüstungsladen findest du\r\nOliver. Er ist ein Meister am Großschwert und\r\nder Klassenmeister der Krieger."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "あらゆるものを薙ぎ払い\r\n打ち砕く剛き一撃――",
+      "source_en": "Striking down and crushing everything\r\nwith a mighty blow—",
+      "text": "Ein mächtiger Hieb, der alles hinwegfegt und\r\nin Stücke schlägt …"
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "きっと貴方なら、その戦い方も\r\n使いこなせると思うわ",
+      "source_en": "I'm sure you'll be able to use\r\nthat fighting style too!",
+      "text": "Das ist doch sicher eine Kampfweise, die du\r\ndir zu eigen machen kannst."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "――ふふ、弟子入りの順番待ちをしてる\r\nソーニャには悪いけどね",
+      "source_en": "Hehe, I feel sorry for Sonia, who's waiting her\r\nturn to become an apprentice.",
+      "text": "Sonya wartet schon darauf, bei ihm in die\r\nLehre zu gehen. Sie wird sich wohl noch\r\ngedulden müssen. Hihi …"
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "《ウォリアー》として\r\nさらなる輝きを得たければ、会ってみて",
+      "source_en": "If you want to achieve even more brilliance as a\r\nWarrior, meet me and see for yourself.",
+      "text": "Wenn du dich als Krieger noch weiter\r\nhervortun willst, such ihn auf."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "そうだわ\r\nセラー湖の岸辺にある《禊の神殿　離殿》は\r\n通ったことがあるかしら？",
+      "source_en": "I see.\r\nHave you ever been to the Temple of Purification:\r\nSouth Chamber on the shores of Lake Cera?",
+      "text": "Ach ja. Warst du schon am Cera-See, beim\r\nAußenpavillon des Tempels der Läuterung?"
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "あの建物には地下があってね――\r\n《湖底連絡路》という、セラー湖の底を\r\n巡るように繋がれた水路よ",
+      "source_en": "In that building, there is an underground\r\npassage, called the \"Lakebottom Connecting\r\nPassage,\" which connects the bottom of\r\nLake Cera like a canal.",
+      "text": "Darunter liegt der Verbindungsgang unter dem\r\nSee. Das ist ein ganzes Netz von\r\nWasserwegen am Grund des Cera-Sees."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "あまりに広く、探索にいって迷う人が\r\n多いから封鎖していたのだけれど\r\nもしかしたら変わった魔物や財宝が\r\n眠ってる――かもしれないわね",
+      "source_en": "Because so many people get lost when they go\r\nexploring, we've had it blocked off.\r\nBut there might be unique enemies and treasures\r\nthat are sleeping there— maybe.",
+      "text": "Da unten haben sich so viele Leute verirrt,\r\ndass wir die Gänge gesperrt haben. Vielleicht\r\nverbergen sich dort seltsame Monster. Oder\r\nSchätze …"
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "入り口、入れるようにしておくわ\r\n興味があったらご自由にどうぞ――ふふ",
+      "source_en": "I will make sure to leave the\r\nentrance open for you.\r\nFeel free to come in if you're interested—hehe",
+      "text": "Ich lasse den Eingang öffnen. Wenn du Lust\r\nhast, sieh dich ruhig um …"
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "すごい活躍ね\r\n酒場でも貴方の噂をよく耳にするわ",
+      "source_en": "You're doing great!\r\nI often hear rumors about you at the Tavern.",
+      "text": "Du leistest Erstaunliches. In der Taverne reden\r\nsie dauernd über dich."
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "ここが活気づいてきたのも\r\n貴方のお陰かしら",
+      "source_en": "Is it thanks to you that this place\r\nhas become lively?",
+      "text": "Ob es dir zu verdanken ist, dass hier wieder\r\nmehr los ist?"
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "支援品に色をつけてあげるわ\r\nこれからも頼むわね",
+      "source_en": "I'll add some color to your support items.\r\nKeep up the good work.",
+      "text": "Ich lege bei deinen Versorgungsgütern was\r\ndrauf. Mach weiter so, ja?"
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "そうだわ、ちょっと気になることがあってね\r\n貴方の力をあてにさせてもらいたいの",
+      "source_en": "Yes, I'm a little concerned about something and\r\nI'd like to count on your help.",
+      "text": "Ach ja, mir geht etwas durch den Kopf. Dabei\r\nwürde ich gern auf dich zählen."
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "《東ザンドラ廃墟群》――\r\n丘を少し登った遺跡街に\r\n炎を纏ったゴーレムが現れたの",
+      "source_en": "\"East Zandora Ruins\" - As I approached the\r\nancient city on top of the hill, a Golem\r\nclad in flames appeared.",
+      "text": "Ein Stück den Hügel hinauf, in den Ruinen von\r\nOst-Zandora, ist ein Golem aufgetaucht. Er\r\nsteht in Flammen."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "突然どうして現れたのかしら\r\n誰かが遺跡にあった起動装置を\r\n動かしでもしたのかしら",
+      "source_en": "I wonder why it suddenly appeared.\r\nDid someone activate the power device that was\r\nin the ruins, perhaps?",
+      "text": "Warum wohl so plötzlich? Hat jemand etwa den\r\nMechanismus in den Ruinen wieder in Gang\r\ngesetzt?"
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "で、そのゴーレムがどうもゾマの方へ\r\n向かうそぶりを見せているらしいのよ\r\n怖いわね――ふふ",
+      "source_en": "And so, it seems that the Golem is showing signs\r\nof heading towards Zoma.\r\nHow scary... hehe",
+      "text": "Wie es aussieht, will der Golem nach Zoma.\r\nWie furchtbar, nicht wahr? Hihi …"
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "というわけで、何とかしてくれないかしら\r\n正式なお願いよ",
+      "source_en": "So please do something about it.\r\nIt's a formal request.",
+      "text": "Könntest du dich darum kümmern? Ich erteile\r\ndir hiermit einen offiziellen Auftrag."
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "ねぇ、そういえば\r\nこの地の北にある《ザンドラ灯台》のことは\r\n知ってる？",
+      "source_en": "Hey, speaking of which, do you know about the\r\nZandora Lighthouse located to the\r\nnorth of this area?",
+      "text": "Kennst du eigentlich den Leuchtturm von\r\nZandora nördlich von hier?"
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "灯台で、バルバロイの一派が魔獣を\r\n飼いはじめたようなの",
+      "source_en": "It seems like the faction of Barbarians has\r\nstarted keeping magickal beasts at the lighthouse.",
+      "text": "Anscheinend hält sich dort eine Gruppe der\r\nBarbaren von Zandora ein Ungeheuer."
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "噂によれば、トサカと大きな黒い翼を\r\n持つ魔物らしいわ",
+      "source_en": "According to rumors, it seems to be an enemy with\r\na crest and large black wings.",
+      "text": "Es soll einen Kamm und große schwarze Flügel\r\nhaben."
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "灯台や廃墟群にいる間はいいけれど\r\n野蛮なバルバロイ達がゾマにきたら厄介だわ",
+      "source_en": "While I'm at the lighthouse or in the ruins, it's\r\nfine, but it would be troublesome if those\r\nbarbarians come to Zoma.",
+      "text": "Solange die Barbaren beim Leuchtturm und in\r\nden Ruinen bleiben, geht's ja. In Zoma\r\nkönnten sie uns Ärger machen."
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "誰か強い人が――\r\n何とかしてくれないかしら\r\nねぇ――？",
+      "source_en": "Is there anyone strong- Who could do\r\nsomething, I wonder?\r\nHey-?",
+      "text": "Ob sich jemand mit genug Mumm darum\r\nkümmern würde? Was meinst du …?"
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "本当に大したものだわ\r\n荒くれ者ばかりのゾマで\r\n貴方ほど探索と戦いの両方に長けた人は\r\n見たことがない",
+      "source_en": "You're really something, aren't you?\r\nIn the rough Zoma where there are only thugs, I\r\nhave never seen anyone as skilled as you in both\r\nexploration and battle.",
+      "text": "Alle Achtung. In Zoma laufen genug Raufbolde\r\nherum, aber ich kenne niemanden, der beim\r\nErkunden und Kämpfen so geschickt ist wie\r\ndu."
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "貴方と知り合えて、嬉しく思うわ\r\n報酬というのもおこがましいけれど\r\nこれからは他の人とは違う、特別な支援を\r\nしてあげる――",
+      "source_en": "I am happy to have met you, although it feels\r\npresumptuous to talk about rewards.\r\nFrom now on, I will provide you with special\r\nsupport that is different from anyone else's.",
+      "text": "Ich bin froh, dass wir uns kennen. Vergelten\r\nkann ich's dir kaum, aber von nun an\r\nbekommst du besondere Unterstützung von\r\nmir."
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "私自身も惹かれてしまいそうね\r\nふふ――",
+      "source_en": "I myself am also drawn to it, it seems.\r\nHehe...",
+      "text": "Am Ende tust du's mir noch an. Hihi …"
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "ねぇ――\r\n死者の丘、ゾマの裏手に広がる\r\n高台に《呪詛の庭》と呼ばれる場所があるの",
+      "source_en": "Hey— At the back of Zoma, on a hill called the\r\nHill of the Dead, There is a place called\r\nthe \"Garden of Curses.\"",
+      "text": "Auf dem Hügel der Toten, oben hinter Zoma,\r\ngibt es einen Ort, den man den Garten der\r\nFlüche nennt."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "人の恨みと死者の魂を吸い\r\n得体の知れぬ\"実\"をぶらさげた木々が\r\n茂る、《虚ろの祠》に接した庭よ",
+      "source_en": "In the garden that adjoins the \"Shrine of\r\nEmptiness\", Trees hung with mysterious \"seeds\"\r\nthat absorb the grudges of people and the souls\r\nof the deceased flourish.",
+      "text": "Im Garten am Schrein der Leere wachsen\r\nBäume, die vom Groll der Lebenden und den\r\nSeelen der Toten zehren. Daran hängen\r\nseltsame Früchte."
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "そこでね、先日祠に盗掘にいった人達が\r\n皆殺しにされたの",
+      "source_en": "So you know, the people who went to desecrate the\r\nshrine the other day were all killed.",
+      "text": "Neulich sind ein paar Grabräuber zu dem\r\nSchrein aufgebrochen. Sie wurden allesamt\r\ngetötet."
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "何が彼らの命を奪ったのかしらね――\r\n気になると思わない？",
+      "source_en": "I wonder what took their lives— Don't\r\nyou think it's curious?",
+      "text": "Was sie wohl getötet hat? Macht dich das\r\nnicht neugierig?"
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "そろそろあなたに\r\nきちんと依頼を出してみようかしら",
+      "source_en": "Perhaps it's about time I properly\r\nrequest something from you.",
+      "text": "Vielleicht sollte ich dir langsam einen richtigen\r\nAuftrag geben."
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "私が頼みたいのは\r\n死者の丘、最大の謎――\r\n\"亡霊騎士と呪いの秘宝\"の解明なの",
+      "source_en": "I'm asking you to help me solve the greatest\r\nmystery of the Hill of the Dead-- \"The Ghost\r\nKnight and the Cursed Relic\".",
+      "text": "Ich möchte das größte Rätsel am Hügel der\r\nToten lösen. Es geht um den Geisterritter und\r\ndas verfluchte Relikt."
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "その秘宝があると言われているのは\r\nザンドラ礼拝堂の地下に広がる\r\n《死王の迷宮》よ",
+      "source_en": "It is said that the cursed relic is located in\r\nthe underground of Zandora Chapel, spread out in\r\nthe Dead Lord's Labyrinth.",
+      "text": "Man sagt, das Relikt liege im Labyrinth des\r\nTotenkönigs, tief unter der Kapelle von\r\nZandora."
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "――私はその奥に何があるのか\r\n知りたいの",
+      "source_en": "—I want to know what's behind it",
+      "text": "Ich will wissen, was sich dort unten verbirgt."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "そのためだけに\r\nここで貴方のような人を待ちながら\r\nエリアマスターをしてきたのかも――",
+      "source_en": "Perhaps, it was for the sake of waiting for\r\nsomeone like you here that I\r\nbecame an Area Master.",
+      "text": "Vielleicht bin ich nur deshalb Gebietsmeisterin\r\ngeworden. Um hier auf jemanden wie dich zu\r\nwarten …"
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "でも、あそこは冗談抜きで危険な場所\r\n挑むかどうかは貴方に委ねるわ",
+      "source_en": "But that's a dangerous place, no joke.\r\nI'll leave it up to you to decide if you want to\r\ntake on the challenge.",
+      "text": "Dort unten ist es wirklich gefährlich. Die\r\nEntscheidung, ob du dich hineinwagst, liegt\r\nbei dir."
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "本当に大したものだわ\r\n荒くれ者ばかりのゾマで、貴方ほど\r\n探索と戦いの両方に長けた人は見たことがない",
+      "source_en": "You're really something, aren't you?\r\nIn the rough Zoma where there are only thugs, I\r\nhave never seen anyone as skilled as you in both\r\nexploration and battle.",
+      "text": "Alle Achtung. In Zoma laufen genug Raufbolde\r\nherum, aber ich kenne niemanden, der beim\r\nErkunden und Kämpfen so geschickt ist wie\r\ndu."
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "貴方と知り合えて、嬉しく思うわ\r\n報酬というのもおこがましいけれど\r\nこれを持って行って",
+      "source_en": "I am happy to have met you, although it feels\r\npresumptuous to talk about rewards.\r\nFrom now on, I will provide you with special\r\nsupport that is different from anyone else's.",
+      "text": "Ich bin froh, dass wir uns kennen. Vergelten\r\nkann ich's dir kaum, aber nimm das hier mit."
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "――ん、私自身も惹かれてしまいそう\r\nふふ――",
+      "source_en": "I myself am also drawn to it, it seems.\r\nHehe...",
+      "text": "Hm. Am Ende tust du's mir noch an. Hihi …"
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "すごい活躍だそうね\r\n酒場でも貴方の噂をよく耳にするわ",
+      "source_en": "I often hear rumors about your great\r\nachievements. Your fame reaches even the Tavern.",
+      "text": "Du sollst Erstaunliches leisten. In der Taverne\r\nreden sie dauernd über dich."
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "ここが活気づいてきたのも貴方のお陰かしら\r\nはい、このところの働きへの贈り物よ\r\nまた頼むわね",
+      "source_en": "Is it thanks to you that this place has\r\nbecome lively, I wonder?\r\nYes, this is a gift for your recent work.\r\nI will rely on you again.",
+      "text": "Ob es dir zu verdanken ist, dass hier wieder\r\nmehr los ist? Hier, ein Geschenk für die Arbeit\r\nder letzten Zeit. Mach weiter so, ja?"
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "諸々のご協力感謝するわ\r\nはい、これを受け取って\r\nゾマを代表して私から、あなたへの贈り物よ",
+      "source_en": "Thanks for all your help.\r\nYes, take this.\r\nMy gift to you on behalf of Zoma.",
+      "text": "Danke für all deine Hilfe. Hier, nimm das. Ein\r\nGeschenk von mir im Namen aller in Zoma."
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "――逞しい人って、素敵\r\nいつも良くしてくれるあなたには\r\nこれを進呈するわ",
+      "source_en": "A reliable person is wonderful, isn't it?\r\nFor always treating me well, I offer this to you.",
+      "text": "Starke Leute gefallen mir … Du bist immer so\r\ngut zu uns. Das hier ist für dich."
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "あなたにだけ特別よ――\r\n他の連中には内緒ね",
+      "source_en": "This is just for you— It's a secret\r\nfrom the others.",
+      "text": "Das ist nur für dich. Den anderen verrätst du\r\ndavon nichts, ja?"
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "いつでも待っているわ、ふふ――",
+      "source_en": "Any time, I'll be waiting, hehe...",
+      "text": "Du weißt ja, wo du mich findest. Hihi …"
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "はい、今回の支援品よ\r\n貴方には粗品じゃ物足りないだろうと思って\r\n少しグレードを上げてみたわ",
+      "source_en": "Yes, this time's support goods.\r\nI thought regular goods wouldn't be enough for\r\nyou, so I upgraded them a bit.",
+      "text": "Hier, deine Versorgungsgüter. Mit einer\r\nKleinigkeit gebe ich mich bei dir nicht\r\nzufrieden, also habe ich etwas Besseres\r\nausgesucht."
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "役に立てて頂戴",
+      "source_en": "Please make use of it.",
+      "text": "Mach guten Gebrauch davon."
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "ちょうど今日は、探索者の支援日なの\r\nこれ、差し入れよ、使ってちょうだい",
+      "source_en": "Today is the day of support for adventurers.\r\nHere, please take this as a treat and use it.",
+      "text": "Heute geben wir denen, die auf Erkundung\r\ngehen, etwas mit. Hier, eine kleine Stärkung\r\nfür unterwegs."
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "ゾマにようこそ\r\n何か相談事かしら",
+      "source_en": "Welcome to Zoma.\r\nIs there something you wish to discuss?",
+      "text": "Willkommen in Zoma. Was liegt dir auf dem\r\nHerzen?"
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "ふふ――\r\n私はここに集う人達を見るのが好き",
+      "source_en": "Hehe...\r\nI like seeing the people gathered here.",
+      "text": "Hihi … Ich beobachte gern die Leute, die es\r\nhierhertreibt."
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "野望とか夢とか、ロマンとか力試しとか\r\nそんな漠然としたモノに酔ってる人達って\r\n可愛いと思わない？",
+      "source_en": "Don't you think people who are intoxicated by\r\nsuch vague things like ambition, dreams, romance,\r\nand tests of strength are adorable?",
+      "text": "Ehrgeiz, Träume, Abenteuerlust, der Wunsch,\r\nsich zu beweisen … Sie berauschen sich\r\ndaran. Sind sie nicht drollig?"
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "チャンスの一欠片を、少しでも多くの人に\r\n伝えてあげたいの\r\nここには、そういう話が集まるから",
+      "source_en": "I want to convey a fragment of a chance to as\r\nmany people as possible.\r\nBecause stories like that gather here.",
+      "text": "Wenn ich von einer Gelegenheit höre, erzähle\r\nich möglichst vielen davon. In Zoma laufen\r\nsolche Geschichten alle zusammen."
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "ゾマにはもっと華やかに、より危険に\r\nなってもらいたいわ\r\nそして、ぎらぎらした人を呼び込むの",
+      "source_en": "I want Zoma to become more\r\nglamorous and dangerous.\r\nAnd thus, attract dazzling people.",
+      "text": "Zoma soll bunter werden und ein bisschen\r\ngefährlicher. So locken wir Leute an, denen\r\nder Ehrgeiz aus den Augen blitzt."
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "そういう人の中から、失われた黄金郷へ\r\n真に辿りつける人が出るかもしれないから",
+      "source_en": "Because among such people, there might be someone\r\nwho can truly reach the lost golden paradise.",
+      "text": "Vielleicht ist unter ihnen ja jemand, der das\r\nverlorene Goldene Land wirklich erreicht."
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "そして、深い迷宮の奥にもね――",
+      "source_en": "And thus, even in the depths of a\r\nprofound labyrinth...",
+      "text": "Oder gar in die Tiefen des Labyrinths vordringt\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "《辺境の礎》ってあるわよね\r\nこの辺りにあるソレが全て使えるようになったそうよ\r\nついさっき、神殿からの使いがそう言っていたわ",
+      "source_en": "There's a \"Sub Portcrystal\".\r\nIt seems like everything around\r\nhere can be used now.\r\nJust a moment ago, a messenger\r\nfrom the temple said so.",
+      "text": "Du kennst doch die kleinen Zielkristalle? Der\r\nBote aus dem Tempel hat eben erzählt, dass\r\nhier in der Gegend jetzt alle freigeschaltet\r\nsind."
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "不便だったところへも一瞬で移動できる\r\n優れものだと聞いたけど――\r\n何だか無粋だわ",
+      "source_en": "I've heard it's great to get to places that were\r\ninconvenient in an instant, but—\r\nit's kind of tacky.",
+      "text": "Sie sollen dich blitzschnell selbst an entlegene\r\nOrte bringen. Praktisch, sagen sie. Aber wo\r\nbleibt da der Reiz?"
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "私はね、ザンドラ東部に来たのなら自分の足で\r\n移動してほしいと思ってるのよ\r\nこの荒れ地に転がる数々のロマンの欠片を\r\n見落としてほしくないもの――",
+      "source_en": "You know, if you've come to Eastern Zandora, I'd\r\nlike you to move on your own.\r\nI don't want you to miss the scattered fragments\r\nof romance that lie in this wild land—",
+      "text": "Wer nach Ost-Zandora kommt, sollte es zu Fuß\r\nerkunden. Überall hier liegen Geschichten\r\nverborgen. Wär doch schade, sie zu verpassen\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "ねぇ――最近、ここから東の方で\r\n大きな鎧が暴れているらしいのよ――",
+      "source_en": "Hey... Lately, it seems like there's a big armor\r\ncausing trouble somewhere east from here...",
+      "text": "Neuerdings treibt weiter östlich ein riesiger\r\nHarnisch sein Unwesen …"
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "きっと何らかの魔力で操られた鎧が\r\nあの場所に染みついた死臭に導かれて\r\nやって来たのね",
+      "source_en": "The armor, likely manipulated by some kind of\r\nmagick, has come to that place guided by the\r\nstench of death that permeates it.",
+      "text": "Bestimmt lenkt ihn irgendeine Magie. Der\r\nGeruch des Todes, der dort überall hängt,\r\nmuss ihn angelockt haben."
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "ふふ、この辺りでは珍しいことじゃないわ――\r\n特にあそこは人獣問わず死体が多くて\r\n《屍のすすり泣く地》なんて呼ばれているんですもの",
+      "source_en": "Hehe, not unusual around here...\r\nThat area gathers corpses of human and beast\r\nalike - known as the \"Weeping Corpse Ground.\"",
+      "text": "Hier wundert das niemanden. Dort liegen so\r\nviele Tote, Menschen wie Tiere, dass man den\r\nOrt Feld der klagenden Toten nennt."
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "だけど、鎧のうろつく範囲が\r\n段々拡がってきているらしいのが気がかりなの\r\nこのゾマにまでやってきたら――",
+      "source_en": "But I'm concerned that the range of armor\r\nwandering around seems to be\r\ngetting wider and wider.\r\nIf it gets to this Zoma...",
+      "text": "Mir macht nur Sorge, dass der Harnisch immer\r\nweitere Kreise zieht. Wenn er am Ende bis\r\nZoma kommt …"
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "探求者たちを支える町が潰えては、大変\r\n頼もしい誰かが討伐に行ってくれないかしら――\r\nねぇ？",
+      "source_en": "If the town that supports the adventurers\r\ncollapses, it will be a disaster.\r\nI wonder if someone reliable could go and\r\nsubdue it, I wonder...\r\nHey?",
+      "text": "Wenn Zoma untergeht, wo sollen die\r\nAbenteurer hin? Ob wohl jemand Verlässliches\r\nden Harnisch erledigen könnte? Na …?"
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "そうね、《幽玄の霊堂》のことはもう知っていて？\r\nどんな場所かって？\r\nカタコンベ――そう、地下墓地よ",
+      "source_en": "So then, do you already know about the\r\nMysterious Mausoleum?\r\nWhat kind of place is it?\r\nCatacombs—yes, an underground graveyard.",
+      "text": "Kennst du das Geheimnisvolle Mausoleum?\r\nDas ist eine Katakombe, ein unterirdisches\r\nGrab."
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "元は歴史ある霊堂だったそうよ\r\nけど、今は眠りにつくことができない死者たちが\r\n彷徨い続けているんだとか――",
+      "source_en": "Originally, it was a historic mausoleum, they say.\r\nBut now, it seems that the deceased who cannot\r\nfind rest continue to wander.",
+      "text": "Es soll einst ein ehrwürdiges Mausoleum\r\ngewesen sein. Doch jetzt irren dort die Toten\r\numher, die keine Ruhe finden …"
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "死者たちは本当に眠りにつくことが\r\nできなかったのかしら？\r\nそれとも故郷であるザンドラがこんなことになって\r\n無念さのあまり眠りから覚めてしまったのかしら――",
+      "source_en": "I wonder if the deceased were truly unable to\r\nrest in peace, or if their homeland, Zandora,\r\nbecoming like this caused them to awaken from\r\ntheir slumber out of overwhelming regret.",
+      "text": "Finden sie wirklich keine Ruhe? Oder hat sie\r\nder Anblick ihrer verwüsteten Heimat so\r\nverbittert, dass sie aus ihrem Schlaf\r\nerwachten?"
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "そういえば\r\nあの人たちまだ帰ってこないのよね――",
+      "source_en": "Speaking of which, that guy hasn't\r\ncome back yet...",
+      "text": "Wo wir gerade davon reden. Die sind immer\r\nnoch nicht zurück …"
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "ふふ、この前《幽玄の霊堂》に\r\n意気揚々と盗掘に行った若者のことよ",
+      "source_en": "Hmmm, I'm talking about the young man who went to\r\nthe other day to steal from the\r\nMysterious Mausoleum.",
+      "text": "Du weißt schon, die jungen Leute, die neulich\r\nmit großem Eifer ins Geheimnisvolle\r\nMausoleum aufbrachen, um Gräber zu\r\nplündern."
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "まだ若い子たちだったんだけど\r\n若さ故の無謀さで\r\n死者の仲間入りをしちゃったのかしら",
+      "source_en": "They were still young, but in their youthful\r\nrecklessness, I wonder if they joined the dead.",
+      "text": "Sie waren noch so jung. Ob ihr Leichtsinn sie\r\nzu den Toten gesellt hat?"
+    },
+    {
+      "key": "",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "あら、貴方――\r\n気になるって顔してるわね\r\nよっぽど人が良いのかしら？",
+      "source_en": "Oh, you...\r\nYou have such an interested look on your face.\r\nI wonder if you're a really kind person?",
+      "text": "Sieh an. Man sieht dir an, dass du mehr\r\nwissen willst. Du hast wohl ein besonders\r\ngutes Herz?"
+    },
+    {
+      "key": "",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "いいわ、もし様子を見に行きたいなら\r\n私に相談して",
+      "source_en": "If you wish to go and see for yourself,\r\nplease consult with me.",
+      "text": "Wenn du nach ihnen sehen möchtest, sprich\r\nmich an."
+    },
+    {
+      "key": "",
+      "read_index": "82",
+      "tag_source": "source_en",
+      "source_jp": "今や貴方はこのゾマで\r\n一番の探索者、そして戦士よ\r\n貴方のような存在そのものがロマンと言っても\r\nいいんじゃないかしら",
+      "source_en": "Now, you are the greatest explorer and\r\nwarrior in this Zoma.\r\nIt might even be right to call an\r\nexistence like you 'romance'.",
+      "text": "In ganz Zoma erkundet und kämpft niemand so\r\ngut wie du. Jemand wie du gehört selbst in\r\neine Abenteuergeschichte, findest du nicht?"
+    },
+    {
+      "key": "",
+      "read_index": "83",
+      "tag_source": "source_en",
+      "source_jp": "貴方と知り合えて、嬉しく思うわ\r\n支援品をうんと格上のものにするから\r\nまた話を聞かせてちょうだい",
+      "source_en": "I am glad to have met you.\r\nI will upgrade the support goods even more, So\r\nplease let me hear your story again.",
+      "text": "Ich bin froh, dass wir uns kennen. Du\r\nbekommst noch bessere Versorgungsgüter.\r\nDafür will ich wieder von deinen Abenteuern\r\nhören."
+    },
+    {
+      "key": "",
+      "read_index": "84",
+      "tag_source": "source_en",
+      "source_jp": "――ん、私ったら貴方に惹かれてるのかしら\r\nふふ――",
+      "source_en": "Hmm, I wonder if I'm attracted to you. Hehe...",
+      "text": "Hm. Am Ende hast du's mir wirklich angetan.\r\nHihi …"
+    }
+  ]
+}

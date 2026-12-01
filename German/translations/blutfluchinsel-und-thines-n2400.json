@@ -1,0 +1,126 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n2400.gmd",
+  "arc_path": "\\npc\\n2400.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "それにしても、よくこんなに\r\nきれいな洞窟を見つけられたものね\r\n休息の場を早々に確保できたのは恵まれているわ",
+      "source_en": "Anyway, it's amazing that we were able to find\r\nsuch a beautiful cave.\r\nWe are fortunate to have secured a\r\nresting place so quickly.",
+      "text": "Erstaunlich, dass wir so eine schöne Höhle\r\ngefunden haben. Wir können froh sein, so früh\r\neinen Platz zum Ausruhen zu haben."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "私のところに来るってことは\r\n自分を万全の状態に整えたいってことね\r\n良い心がけだわ",
+      "source_en": "The fact that you come to me means that you want\r\nto prepare yourself to the\r\nbest possible condition.\r\nThat's a good attitude.",
+      "text": "Wenn du zu mir kommst, willst du wohl wieder\r\nganz auf die Beine kommen. Vernünftig."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "覚者たる者、常に万全の体調を維持すべきね\r\nそのための休息も務めのうちと思って\r\n自分の状態を冷静に把握して",
+      "source_en": "As an Arisen, one should always maintain\r\noptimal physical condition.\r\nRest and recuperation should be\r\nconsidered part of our duty.\r\nIt is important to calmly assess one's own state.",
+      "text": "Als Erweckter musst du auf deine Gesundheit\r\nachten. Ruhe gehört zur Pflicht. Nimm dir\r\neinen Augenblick, um einzuschätzen, wie es\r\ndir geht."
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "体は全ての資本よ\r\n少しでも違和感を感じたら\r\n無理せず休んだ方がいい結果が出る",
+      "source_en": "Your body is your most valuable asset.\r\nIf you ever feel any discomfort, it's better to\r\ntake a break without pushing yourself.\r\nBetter results will follow.",
+      "text": "Dein Körper ist dein wichtigstes Gut. Wenn dir\r\netwas fehlt, schon dich lieber. So erreichst du\r\nam Ende mehr."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "最後に頼れるのは自分の体だけ\r\n後悔したくなければ、体調には常に気を配りなさい",
+      "source_en": "In the end, the only one you can rely\r\non is your own body.\r\nIf you want to avoid regrets, always be mindful\r\nof your physical condition.",
+      "text": "Am Ende musst du dich auf deinen Körper\r\nverlassen können. Achte immer auf deine\r\nGesundheit, damit du es später nicht bereust."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "休息も務めのうちよ\r\n臨時の拠点だけど、それなりの寝床は用意したわ\r\n<VAL PRICE_INN>かかるけど、泊まっていく？",
+      "source_en": "Rest is also part of the duty.\r\nIt's a temporary base, but I've prepared\r\ndecent sleeping quarters.\r\nIt will cost <VAL PRICE_INN>, would you like to stay?",
+      "text": "Ruhe gehört zur Pflicht. Auch in diesem Lager\r\ngibt es ordentliche Betten. Die Nacht kostet\r\n<VAL PRICE_INN>. Möchtest du bleiben?"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》が必要？\r\n<VAL PRICE_WEAK>かかるけど、いい？",
+      "source_en": "Is [Weakness Treatment] required?\r\nIt costs <VAL PRICE_WEAK>, is that acceptable?",
+      "text": "Soll ich deine Schwäche behandeln? Das\r\nkostet <VAL PRICE_WEAK>. Einverstanden?"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "ん？　《弱化》していないようね\r\n健康で何よりだわ",
+      "source_en": "Hmm? It seems you haven't weakened, huh?\r\nBeing healthy is the most\r\nimportant thing after all.",
+      "text": "Hm? Du bist gar nicht geschwächt. Gut, dass\r\ndu gesund bist."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "休息も務めのうちよ\r\nちょうど寝床が空いているから\r\n好きに休んでいくといいわ",
+      "source_en": "Rest is also part of the job, you know.\r\nSince the bed is empty right now, feel free to\r\ntake a rest as you like.",
+      "text": "Ruhe gehört zur Pflicht. Gerade ist ein Bett\r\nfrei. Ruh dich aus, solange du magst."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    }
+  ]
+}

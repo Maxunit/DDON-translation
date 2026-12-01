@@ -1,0 +1,166 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\custom_skill_info_09.gmd",
+  "arc_path": "\\skill\\custom_skill_data_09.arc",
+  "entries": [
+    {
+      "key": "CUSTOM_SKILL_INFO_09_105",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "拳を地面に突き立て、自身を囲むように\r\n柱状の錬成物質を生成する。高所から行うことで\r\n威力が上昇する。空中でも発動可能\r\n<COL ffdc78>LV UP毎に錬成値の上昇\r\nLV.６で錬成物質の生成回数増加（１→２）</COL>",
+      "source_en": "Drives fist into ground, creating encircling \r\nalchemical pillars. Power increases when used \r\nfrom heights. Aerial activation possible.\r\n<COL ffdc78>LV↑: Alchemical charge ↑ \r\nLV.6: Extra pillar wave (1→2)</COL>",
+      "text": "Ramme die Faust in den Boden. Ringsum\r\nentstehen alchemistische Säulen.\r\nAus größerer Höhe steigt der Schaden.\r\nAuch in der Luft einsetzbar.\r\n<COL ffdc78>Je Stufe mehr Alchemiewert.\r\nStufe 6: Zwei Säulenwellen statt einer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_104",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "掌を地面に添え、振り上げると同時に\r\n地を這う錬成物質の波を放つ\r\n<COL ffdc78>LV UP毎に錬成値の上昇\r\nLV.６で錬成物質の本数増加（３→５）／\r\n敵を転倒させる効果追加</COL>",
+      "source_en": "Presses palm to ground, releasing\r\ncrawling waves of alchemical\r\nsubstances when raised.\r\n<COL ffdc78>LV↑: Alchemical charge ↑ \r\nLV.6: +Waves (3→5)/Adds knockup</COL>",
+      "text": "Lege die Hand auf den Boden und reiße\r\nsie hoch. Alchemistische Wellen laufen\r\nüber den Boden.\r\n<COL ffdc78>Je Stufe mehr Alchemiewert.\r\nStufe 6: Fünf Wellen statt drei. Sie können\r\nGegner zu Fall bringen.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_108",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "炎、氷、雷の主要３属性を纏った\r\n錬成式を地面から生成し空中に配置する\r\n<COL ffdc78>LV UP毎に錬成式の継続時間が延長\r\nLV.６で聖・闇の２属性追加</COL>",
+      "source_en": "Generates an alchemical formula imbued\r\nwith fire, ice, or lightning, then\r\npositions it mid-air.\r\n<COL ffdc78>LV↑: Duration ↑ \r\nLV6: +Holy/Dark attributes</COL>",
+      "text": "Erzeuge ein alchemistisches Feld aus\r\ndem Boden und platziere es in der Luft.\r\nEs verleiht Feuer, Eis oder Blitz.\r\n<COL ffdc78>Je Stufe bleibt das Feld länger bestehen.\r\nStufe 6: Heilig und Dunkel zur Auswahl.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_109",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "乗った者を高所へ跳ね上げる効果を持つ\r\n錬成式を地面に配置する\r\n<COL ffdc78>LV UP毎に錬成式の継続時間が延長\r\nLV.６で空中にも設置可能になり、\r\n空中に配置された場合は横方向に跳躍可能</COL>",
+      "source_en": "Places an alchemical device on the\r\nground that propels users upward.\r\n<COL ffdc78>LV↑: Device duration ↑ \r\nLV6: Can place mid-air + \r\nhorizontal launch when airborne</COL>",
+      "text": "Platziere ein Feld am Boden, das jeden\r\nnach oben schleudert, der es betritt.\r\n<COL ffdc78>Je Stufe bleibt das Feld länger bestehen.\r\nStufe 6: Auch in der Luft platzierbar.\r\nDort stößt es dich seitwärts ab.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_107",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "風を纏った錬成物質を生成し配置する\r\n後退後に風の錬成球を叩くと、風圧が発生する\r\n<COL ffdc78>LV UP毎に錬成球の継続時間が延長\r\nLV.６で叩いた時に発生する風圧範囲が拡張</COL>",
+      "source_en": "Creates a wind-wrapped alchemical\r\norb. Striking it after placement\r\ngenerates wind pressure.\r\n<COL ffdc78>LV↑: Duration ↑ \r\nLV.6: Wind pressure range ↑</COL>",
+      "text": "Setze eine Windkugel aus Materie ab\r\nund tritt zurück. Ein Schlag auf die\r\nKugel löst eine Druckwelle aus.\r\n<COL ffdc78>Je Stufe bleibt die Kugel länger bestehen.\r\nStufe 6: Größere Druckwelle.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_106",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "素早く敵との間合いを詰め、錬成杭を打ち込む\r\n杭を叩くと錬成値が増加する\r\n<COL ffdc78>LV UP毎に杭の継続時間が延長\r\nLV.６で移動距離が延長／始動後に範囲攻撃追加\r\n杭を叩いた時の錬成値が上昇</COL>",
+      "source_en": "Rapidly closes distance to drive\r\nalchemical stakes into enemies.\r\nStriking the stakes increases the\r\nalchemical charge. \r\n<COL ffdc78>LV↑: Duration ↑ LV6: +Range/+AoE/+Charge gain</COL>",
+      "text": "Stürme vor und ramme einen Pfahl\r\nin den Gegner. Treffer auf den Pfahl\r\nerhöhen seinen Alchemiewert.\r\n<COL ffdc78>Je Stufe bleibt der Pfahl länger stecken.\r\nStufe 6: Weiterer Ansturm, Flächenangriff\r\nzu Beginn und mehr Alchemiewert pro Treffer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_110",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "錬成物質で罠を生成する。この罠に敵が\r\n近付くと自動的に棘が放出され、対象を貫く\r\n<COL ffdc78>LV UP毎に錬成罠の起動回数増加\r\nLV.６で棘の本数が増加（１→３）</COL>",
+      "source_en": "Generates a trap from alchemical\r\nsubstance. Automatically releases\r\nspikes when enemies approach,\r\npiercing targets.\r\n<COL ffdc78>LV↑: Activations ↑ LV6: Spikes (1→3)</COL>",
+      "text": "Lege eine alchemistische Falle.\r\nNähern sich Gegner, durchbohrt die\r\nFalle sie automatisch mit Stacheln.\r\n<COL ffdc78>Je Stufe löst die Falle öfter aus.\r\nStufe 6: Drei Stacheln statt einem.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_111",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "自身の体を金で覆い、敵の攻撃を遮断する\r\nさらに攻撃した敵に対し黄金化の異常値を与える\r\n空中でも発動可能\r\n<COL ffdc78>LV UP毎に黄金化の異常値上昇\r\nLV.６でダウン、拘束中を除きいつでも発動可能</COL>",
+      "source_en": "Covers your body in gold, nullifying\r\nenemy attacks. Inflicts [Gilded] status\r\non attackers. Aerial activation possible.\r\n<COL ffdc78>LV↑: Gilding potency ↑ \r\nLV6: Usable anytime (except grabs)</COL>",
+      "text": "Hülle dich in Gold und wehre Angriffe ab.\r\nBei Angreifern baust du Vergoldung auf.\r\nAuch in der Luft einsetzbar.\r\n<COL ffdc78>Je Stufe mehr Vergoldung.\r\nStufe 6: Auch bei Treffern einsetzbar.\r\nAusgenommen liegend oder festgehalten.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_112",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "敵を直接攻撃し、攻撃対象に付着している錬成物質を\r\n解放して大爆発を起こす。しがみつき状態から発動可\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６でヒット数増加／爆発に周囲の敵を巻き込む</COL>",
+      "source_en": "Directly attacks enemies, releasing attached \r\nalchemical substances to trigger a massive \r\nexplosion. Usable while climbing.\r\n<COL ffdc78>LV↑: +Damage \r\nLV.6: Hit count ↑/Hits nearby foes</COL>",
+      "text": "Triff den Gegner, um anhaftende Materie\r\nin einer heftigen Explosion freizusetzen.\r\nAuch beim Festklammern einsetzbar.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Mehr Treffer. Die Explosion\r\nerfasst auch Gegner in der Nähe.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_113",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "垂直に跳び上がり、空中に錬成物質で生成した罠を\r\n配置する。その後、後方に素早く身を引く\r\n<COL ffdc78>LV UP毎に罠の攻撃回数上昇\r\nLV.６で空中でも発動可能</COL>",
+      "source_en": "Leaps vertically, deploying alchemical trap \r\nmid-air before quickly launching backward.\r\n<COL ffdc78>LV↑: Trap activations ↑ LV6: Can activate mid-air</COL>",
+      "text": "Springe gerade hoch, platziere eine\r\nalchemistische Falle in der Luft\r\nund weiche dann schnell zurück.\r\n<COL ffdc78>Je Stufe greift die Falle öfter an.\r\nStufe 6: Auch in der Luft einsetzbar.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_114",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "放射状に錬成物質の粒を発射する\r\n近距離で複数ヒットすると敵を弾き飛ばす\r\n空中でも発動可能\r\n<COL ffdc78>LV UP毎に攻撃性能上昇\r\nLV.６で攻撃範囲拡大／ヒット数増加（３→５）</COL>",
+      "source_en": "Fires alchemical particles in a\r\nradial pattern. Multiple close-range\r\nhits launch enemies backward.\r\nAerial activation possible.\r\n<COL ffdc78>LV↑: Attack potency ↑ LV.6: +Range/+Hits (3→5)</COL>",
+      "text": "Feuere alchemistische Partikel im Fächer.\r\nMehrere Treffer aus der Nähe schleudern\r\nGegner weg. Auch in der Luft einsetzbar.\r\n<COL ffdc78>Je Stufe stärkerer Angriff.\r\nStufe 6: Größerer Wirkungsbereich.\r\nFünf Treffer statt drei.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_115",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "味方へのダメージを無効化し、敵へエリクシルの\r\n状態異常を付与する支援エリアを生成する\r\nタイミングよくボタンを押すと展開時間が延長する\r\n<COL ffdc78>LV UP毎に状態異常値上昇\r\nLV.６で最大入力回数が増加し、展開時間が延長</COL>",
+      "source_en": "Generates a protective zone that nullifies\r\nall damage to allies inside while applying\r\nElixir status to enemies. Properly timed\r\nbutton inputs extend the duration.\r\n<COL ffdc78>LV↑: Status potency ↑ LV6: +Inputs/Duration</COL>",
+      "text": "Erzeuge ein Feld, das Verbündete vor\r\nSchaden schützt und bei Gegnern den\r\nElixier-Zustand auslöst. Gut getimte\r\nEingaben halten das Feld länger aufrecht.\r\n<COL ffdc78>Je Stufe mehr Zustandsaufbau.\r\nStufe 6: Mehr Eingaben und längere Dauer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_189",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nダメージ量が増加\r\n打ち込まれた錬成杭の錬成値が徐々に増加する\r\nしがみついた状態で発動可能",
+      "source_en": "EX Additional Effects:\r\nIncrease damage.\r\nThe stake struck by this skill slowly builds up automatically.\r\nCan be used when climbing.",
+      "text": "Zusätzliche EX-Effekte\r\nMehr Schaden. Der Alchemiewert\r\ndes Pfahls steigt allmählich von selbst.\r\nAuch beim Festklammern einsetzbar."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_190",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n錬成杭を打ち込んだ敵へ放った\r\nエリクシル／アルケム・バーストの\r\n状態異常値が上昇",
+      "source_en": "EX Additional Effects:\r\nIncrease status effect accumulation when detonating the\r\nstake struck by this skill using Elixir/Alchemical Burst.",
+      "text": "Zusätzliche EX-Effekte\r\nTrifft „Elixier auslösen“ oder\r\n„Alchemiesprengsatz“ einen Gegner\r\nmit Pfahl, steigt der Zustandsaufbau."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_191",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nダメージ量が増加\r\n黄金化の状態異常を付与\r\n<COL ff7878>人間／竜族／錬金系の敵に与えるダメージ量が増加</COL>",
+      "source_en": "EX Additional Effects:\r\nIncrease damage.\r\nAdd Gilded status abnormality.\r\n<COL ff7878>Further increase damage against\r\nHuman/Dragonkin/Alchemized enemies.</COL>",
+      "text": "Zusätzliche EX-Effekte\r\nMehr Schaden und zusätzlicher\r\nVergoldungsaufbau.\r\n<COL ff7878>Mehr Schaden gegen Menschen,\r\nDrachenartige und alchemistische Gegner.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_192",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n発動中は物理防御力と魔法防御力が増加しつつ\r\n攻撃を受けても体勢を崩されにくくなる\r\n敵に与える錬成値と吹き飛ばし力が増加\r\nのけぞり、吹き飛び中でも発動可能",
+      "source_en": "EX Additional Effects:\r\nIncrease Physical and Magick defense during execution.\r\nIncrease endurance during execution.\r\nIncrease the amount of alchemical substance and Knockdown Power.\r\nPossible to use when being knocked back.",
+      "text": "Zusätzliche EX-Effekte\r\nWährend des Einsatzes steigen beide\r\nVerteidigungswerte und die Standfestigkeit.\r\nMehr Alchemiewert und Wucht gegen Gegner.\r\nAuch beim Taumeln oder Wegschleudern\r\neinsetzbar."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_229",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n錬成物質が強化されダメージ量と錬成値が増加\r\n強化される錬成物質の数は一定確率で変化するが\r\nカウンテラ・アウルム発動時は全ての錬成物質が強化される",
+      "source_en": "EX Additional Effects:\r\nMay employ strengthened alchemical substances that deal\r\nmore damage and has faster alchemical buildup.\r\nNormal alchemical substance has a chance to be strengthened.\r\nIf used in conjunction with Counterra Aurum, all substances\r\nare strengthened.",
+      "text": "Zusätzliche EX-Effekte\r\nVerstärkte Materie verursacht mehr\r\nSchaden und bringt mehr Alchemiewert.\r\nWie viel Materie stärker wird, ist Zufall.\r\nMit Counterra Aurum wird alles verstärkt."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_230",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n錬成物質の生成数と生成速度が増加し\r\n攻撃距離が延長される\r\n物防低下／魔防低下の状態異常を付与",
+      "source_en": "EX Additional Effects:\r\nIncrease the number of alchemical waves created and\r\ngeneration speed.\r\nIncrease attack distance.\r\nInflict Physic/Magick Defense Down effects.",
+      "text": "Zusätzliche EX-Effekte\r\nErzeugt schneller mehr Materie und\r\ntrifft weiter entfernte Gegner. Senkt\r\nphysische und magische Verteidigung."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_231",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nエンチャントの効果を受けると\r\n自身のみエンチャント属性の状態異常蓄積値が\r\n大幅に増加",
+      "source_en": "EX Additional Effects:\r\nWhen you receive the enchant from this skill, elemental\r\ndebilitation is greatly increased only on yourself.",
+      "text": "Zusätzliche EX-Effekte\r\nDie Elementverzauberung steigert deinen\r\nZustandsaufbau für das verliehene Element\r\nstark. Gilt nur für dich."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_09_232",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n設置時のみ広範囲にエンチャント効果を付与",
+      "source_en": "EX Additional Effects:\r\nGrant enchantment to surrounding allies when you place the\r\norb.",
+      "text": "Zusätzliche EX-Effekte\r\nBeim Platzieren erhalten Verbündete\r\nin einem weiten Umkreis eine Verzauberung."
+    }
+  ]
+}

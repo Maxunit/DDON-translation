@@ -1,0 +1,230 @@
+{
+  "gmd_path": "ui\\00_message\\enemy\\enemy_name.gmd",
+  "arc_path": "\\ui\\gui_cmn.arc",
+  "entries": [
+    {
+      "key": "ENEMY_NAME_16",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "スライム",
+      "source_en": "Slime",
+      "text": "Schleim"
+    },
+    {
+      "key": "ENEMY_NAME_20",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "ウーズ",
+      "source_en": "Ooze",
+      "text": "Gallertling"
+    },
+    {
+      "key": "ENEMY_NAME_31",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "ダイアウルフ",
+      "source_en": "Direwolf",
+      "text": "Terrorwolf"
+    },
+    {
+      "key": "ENEMY_NAME_53",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "ファットアンデッド",
+      "source_en": "Stout Undead",
+      "text": "Beleibter Untoter"
+    },
+    {
+      "key": "ENEMY_NAME_56",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "ハーピーアルケミー",
+      "source_en": "Alchemized Harpy",
+      "text": "Alchemieharpyie"
+    },
+    {
+      "key": "ENEMY_NAME_79",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "キメラ",
+      "source_en": "Chimera",
+      "text": "Chimäre"
+    },
+    {
+      "key": "ENEMY_NAME_84",
+      "read_index": "84",
+      "tag_source": "source_en",
+      "source_jp": "グリフィン",
+      "source_en": "Griffin",
+      "text": "Greif"
+    },
+    {
+      "key": "ENEMY_NAME_87",
+      "read_index": "87",
+      "tag_source": "source_en",
+      "source_jp": "グリフィンアルケミー",
+      "source_en": "Alchemized Griffin",
+      "text": "Alchemiegreif"
+    },
+    {
+      "key": "ENEMY_NAME_96",
+      "read_index": "96",
+      "tag_source": "source_en",
+      "source_jp": "グール",
+      "source_en": "Ghoul",
+      "text": "Ghul"
+    },
+    {
+      "key": "ENEMY_NAME_201",
+      "read_index": "197",
+      "tag_source": "source_en",
+      "source_jp": "フットバイター",
+      "source_en": "Foot-Biter",
+      "text": "Fußbeißer"
+    },
+    {
+      "key": "ENEMY_NAME_212",
+      "read_index": "208",
+      "tag_source": "source_en",
+      "source_jp": "セイレーン",
+      "source_en": "Siren",
+      "text": "Sirene"
+    },
+    {
+      "key": "ENEMY_NAME_213",
+      "read_index": "209",
+      "tag_source": "source_en",
+      "source_jp": "スチュパリデス",
+      "source_en": "Stymphalídes",
+      "text": "Stymphalide"
+    },
+    {
+      "key": "ENEMY_NAME_239",
+      "read_index": "230",
+      "tag_source": "source_en",
+      "source_jp": "ゴアサイクロプス",
+      "source_en": "Gorecyclops",
+      "text": "Gorezyklop"
+    },
+    {
+      "key": "ENEMY_NAME_241",
+      "read_index": "232",
+      "tag_source": "source_en",
+      "source_jp": "狂侵ゴアサイクロプス",
+      "source_en": "Severely Infected Gorecyclops",
+      "text": "Schwer befallener Gorezyklop"
+    },
+    {
+      "key": "ENEMY_NAME_242",
+      "read_index": "233",
+      "tag_source": "source_en",
+      "source_jp": "マンティコア",
+      "source_en": "Manticore",
+      "text": "Mantikor"
+    },
+    {
+      "key": "ENEMY_NAME_250",
+      "read_index": "240",
+      "tag_source": "source_en",
+      "source_jp": "スパインバック",
+      "source_en": "Spineback",
+      "text": "Stachelrücken"
+    },
+    {
+      "key": "ENEMY_NAME_281",
+      "read_index": "264",
+      "tag_source": "source_en",
+      "source_jp": "ホワイトグリフィン",
+      "source_en": "White Griffin",
+      "text": "Weißer Greif"
+    },
+    {
+      "key": "ENEMY_NAME_287",
+      "read_index": "270",
+      "tag_source": "source_en",
+      "source_jp": "グリゴリベアード",
+      "source_en": "Bearded Grigori",
+      "text": "Bärtiger Grigori"
+    },
+    {
+      "key": "ENEMY_NAME_320",
+      "read_index": "301",
+      "tag_source": "source_en",
+      "source_jp": "ヘルハウンド",
+      "source_en": "Hellhound",
+      "text": "Höllenhund"
+    },
+    {
+      "key": "ENEMY_NAME_322",
+      "read_index": "303",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンワーグ",
+      "source_en": "Skeleton Warg",
+      "text": "Skelettwarg"
+    },
+    {
+      "key": "ENEMY_NAME_325",
+      "read_index": "306",
+      "tag_source": "source_en",
+      "source_jp": "ジオリザードマン",
+      "source_en": "Geo Saurian",
+      "text": "Geo-Echsenmensch"
+    },
+    {
+      "key": "ENEMY_NAME_326",
+      "read_index": "307",
+      "tag_source": "source_en",
+      "source_jp": "ラージジオリザード",
+      "source_en": "Giant Geo Saurian",
+      "text": "Geo-Riesenechse"
+    },
+    {
+      "key": "ENEMY_NAME_339",
+      "read_index": "318",
+      "tag_source": "source_en",
+      "source_jp": "ブレイズキメラ",
+      "source_en": "Blaze Chimera",
+      "text": "Flammenchimäre"
+    },
+    {
+      "key": "ENEMY_NAME_340",
+      "read_index": "319",
+      "tag_source": "source_en",
+      "source_jp": "ゴアマンティコア",
+      "source_en": "Goremanticore",
+      "text": "Blutmantikor"
+    },
+    {
+      "key": "ENEMY_NAME_344",
+      "read_index": "322",
+      "tag_source": "source_en",
+      "source_jp": "クラッガー",
+      "source_en": "Cragger",
+      "text": "Felsenbestie"
+    },
+    {
+      "key": "ENEMY_NAME_345",
+      "read_index": "323",
+      "tag_source": "source_en",
+      "source_jp": "リトルクラッグ",
+      "source_en": "Little Crag",
+      "text": "Kleine Felsenbestie"
+    },
+    {
+      "key": "ENEMY_NAME_351",
+      "read_index": "329",
+      "tag_source": "source_en",
+      "source_jp": "カトブレパス",
+      "source_en": "Catoblepas",
+      "text": "Katoblepas"
+    },
+    {
+      "key": "ENEMY_NAME_371",
+      "read_index": "348",
+      "tag_source": "source_en",
+      "source_jp": "サラマンダー",
+      "source_en": "Pyre Saurian",
+      "text": "Salamander"
+    }
+  ]
+}

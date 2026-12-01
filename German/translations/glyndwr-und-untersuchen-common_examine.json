@@ -1,0 +1,614 @@
+{
+  "gmd_path": "ui\\00_message\\examine_message\\common\\common_examine.gmd",
+  "arc_path": "\\game_common.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "レバーがある",
+      "source_en": "There is a lever.",
+      "text": "Hier ist ein Hebel."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "引きますか",
+      "source_en": "Pull the lever?",
+      "text": "Hebel ziehen?"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "引く",
+      "source_en": "Pull",
+      "text": "Ziehen"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "引かない",
+      "source_en": "Don't Pull",
+      "text": "Nicht ziehen"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "扉には鍵がかかっている――",
+      "source_en": "The door is locked",
+      "text": "Die Tür ist verschlossen."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "鍵を使いますか",
+      "source_en": "Use the key?",
+      "text": "Schlüssel benutzen?"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "使う",
+      "source_en": "Use",
+      "text": "Benutzen"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "使わない",
+      "source_en": "Don't Use",
+      "text": "Nicht benutzen"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "エリアマスターにより封鎖されている――",
+      "source_en": "It is blocked by the Area Master.",
+      "text": "Der Gebietsmeister hat den Zugang gesperrt."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "鍵がかかっている――\r\n開くには<COL ffdc78>《<NAME ITEM>》</COL>が必要だ",
+      "source_en": "It's locked—\r\nYou need <COL ffdc78>[<NAME ITEM>]</COL> to open it.",
+      "text": "Die Tür ist verschlossen.\r\nZum Öffnen brauchst du:\r\n<COL ffdc78><NAME ITEM></COL>"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "こちら側からは開かないようだ",
+      "source_en": "It cannot open from this side.",
+      "text": "Von dieser Seite lässt sich die Tür nicht\r\nöffnen."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "不思議な力で封印されている",
+      "source_en": "It is sealed with a mysterious force.",
+      "text": "Eine rätselhafte Kraft hält den Zugang\r\nversiegelt."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "何かが引っ掛かって開かない",
+      "source_en": "It appears to be caught on something.",
+      "text": "Etwas klemmt. Die Tür geht nicht auf."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "厳重に封印されている――",
+      "source_en": "It has been strongly sealed.",
+      "text": "Ein starkes Siegel versperrt den Zugang."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "文字はかすれていて読めない",
+      "source_en": "The characters are faint and cannot be read.",
+      "text": "Die Schrift ist zu blass, um sie zu lesen."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "すでに息絶えている――",
+      "source_en": "Out of breath...",
+      "text": "Keine Lebenszeichen mehr …"
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "特に気になるものはない",
+      "source_en": "Nothing of interest here.",
+      "text": "Hier ist nichts Auffälliges."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "何か仕掛けがあるようだ",
+      "source_en": "Something feels off here.",
+      "text": "Hier scheint es einen Mechanismus zu geben."
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "この先は他の覚者とパーティーを組んだ\r\n状態では進入できません",
+      "source_en": "You cannot enter alone.\r\nForm a party with other Arisen.",
+      "text": "Mit anderen Erweckten in der Gruppe ist der\r\nZutritt gesperrt."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "一人、またはポーンのみを連れて\r\n訪れてください",
+      "source_en": "Please take only one person or pawn.",
+      "text": "Du kannst allein oder mit Vasallen hinein."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "行き先選択",
+      "source_en": "Select Destination",
+      "text": "Reiseziel wählen"
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "各ステージ名",
+      "source_en": "Name of each stage",
+      "text": "Zielname"
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "やめる",
+      "source_en": "Quit",
+      "text": "Abbrechen"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "門のような意匠がある\r\nわずかに不思議な気配を感じる――",
+      "source_en": "It seems to have a design similar to a gate.\r\nIt makes you feel slightly strange...",
+      "text": "Das Muster erinnert an ein Tor. Von ihm geht\r\neine seltsame Kraft aus …"
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "――扉は閉ざされている――\r\nメンバー全員が集まらなければ\r\nこの先へは進めません\r\nメンバーを招集しますか？",
+      "source_en": "The door is closed.\r\nYou can proceed ahead if you gather the party.\r\nDo you want to begin gathering party?",
+      "text": "Die Tür ist verschlossen. Erst wenn die ganze\r\nGruppe versammelt ist, könnt ihr weiter.\r\nGruppenmitglieder rufen?"
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "――扉は閉ざされている――\r\nリーダーアクションがなければ\r\nこの先へは進めません",
+      "source_en": "The door is closed.\r\nCannot proceed without the leader.",
+      "text": "Die Tür ist verschlossen. Nur die\r\nGruppenleitung kann sie öffnen."
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "扉を開き先へ向かいますか？\r\n（全メンバーが準備完了しました）",
+      "source_en": "Do you want to go through the door?\r\n(Party Ready)",
+      "text": "Tür öffnen und weitergehen?\r\n(Alle Gruppenmitglieder sind bereit.)"
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "いいえ（パーティー招集中止）",
+      "source_en": "No (stop gathering party)",
+      "text": "Nein, Ruf abbrechen"
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "鍵を使用して扉を開きますか？\r\n（全メンバーが準備完了しました）",
+      "source_en": "Do you want to open the door using the key?\r\n(Party Ready)",
+      "text": "Die Tür mit dem Schlüssel öffnen?\r\n(Alle Gruppenmitglieder sind bereit.)"
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "扉は固く閉ざされており\r\n開きそうにない",
+      "source_en": "The door is firmly shut.\r\nUnlikely to be opened.",
+      "text": "Die Tür sitzt fest und lässt sich wohl nicht\r\nöffnen."
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "特定のコンテンツ中は\r\nこの先に移動できません",
+      "source_en": "You cannot move beyond this point\r\nduring certain content",
+      "text": "Während bestimmter Aktivitäten kannst du hier\r\nnicht weiter."
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "残り時間が追加されました",
+      "source_en": "Remaining time added",
+      "text": "Die Restzeit wurde verlängert."
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "鍵がかかっている――\r\n開くには<COL ffdc78>《未来の装飾鍵》</COL>が必要だ",
+      "source_en": "It is locked.\r\n<COL ffdc78>[Futuristic Decorative key]</COL> is\r\nneeded to open.",
+      "text": "Die Tür ist verschlossen.\r\nZum Öffnen brauchst du:\r\n<COL ffdc78>Schmuckschlüssel aus der Zukunft</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "鍵がかかっている――\r\n開くには<COL ffdc78>《竜力の鍵》</COL>が必要だ",
+      "source_en": "It is locked.\r\n<COL ffdc78>[Key of Dragon Force]</COL> is needed\r\nto open.",
+      "text": "Die Tür ist verschlossen.\r\nZum Öffnen brauchst du:\r\n<COL ffdc78>Schlüssel der Drachenkraft</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "鍵がかかっている――\r\n開くには<COL ffdc78>《昌石の鍵》</COL>が必要だ",
+      "source_en": "It is locked.\r\n<COL ffdc78>[Key of Gemstones]</COL> is needed to\r\nopen.",
+      "text": "Die Tür ist verschlossen.\r\nZum Öffnen brauchst du:\r\n<COL ffdc78>Edelsteinschlüssel</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "鍵がかかっている――\r\n開くには<COL ffdc78>《財宝の鍵》</COL>が必要だ",
+      "source_en": "It is locked.\r\n<COL ffdc78>[Key of Treasures]</COL> is needed to\r\nopen.",
+      "text": "Die Tür ist verschlossen.\r\nZum Öffnen brauchst du:\r\n<COL ffdc78>Schatzschlüssel</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "鍵がかかっている――\r\n開くには<COL ffdc78>《宝飾の鍵》</COL>が必要だ",
+      "source_en": "It is locked.\r\n<COL ffdc78>[Key of Jewelry]</COL> is needed to\r\nopen.",
+      "text": "Die Tür ist verschlossen.\r\nZum Öffnen brauchst du:\r\n<COL ffdc78>Schmuckschlüssel</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "白竜杯に参加可能になりました",
+      "source_en": "You can now participate in the White Dragon Cup",
+      "text": "Du kannst jetzt am Pokal des Weißen Drachen\r\nteilnehmen."
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "鍵がかかっている――\r\n解放には<COL ffdc78>《宝飾の鍵》</COL>が必要だ",
+      "source_en": "It's locked—\r\nYou need <COL ffdc78>[Key of Jewelry]</COL> to open\r\nit.",
+      "text": "Die Tür ist verschlossen.\r\nZum Öffnen brauchst du:\r\n<COL ffdc78>Schmuckschlüssel</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "<COL ffdc78>敵との戦闘で一度も死亡状態になりませんでした\r\nクリア時のボーナス報酬が多くなります</COL>",
+      "source_en": "<COL ffdc78>Never died in combat.\r\nMore Bonus Rewards for clearing.</COL>",
+      "text": "<COL ffdc78>Niemand ist im Kampf gestorben.\r\nBeim Abschluss gibt es eine höhere\r\nBonusbelohnung.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "<COL ffdc78>パーティーメンバーが死亡状態になりました\r\nクリア時のボーナス報酬が下がります</COL>",
+      "source_en": "<COL ffdc78>Party members have died.\r\nBonus Rewards for clearing are lowered.</COL>",
+      "text": "<COL ffdc78>Ein Gruppenmitglied ist gestorben.\r\nDie Bonusbelohnung beim Abschluss sinkt.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "<COL ffdc78>胞子の広がりを阻止――！\r\nクリア時のボーナス報酬が追加されます</COL>",
+      "source_en": "<COL ffdc78>Stopped the spread of spores!\r\nBonus Rewards for clearing will be added!</COL>",
+      "text": "<COL ffdc78>Die Ausbreitung der Sporen wurde verhindert!\r\nBeim Abschluss gibt es eine zusätzliche\r\nBelohnung!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "敵はあわてて逃げ出した！",
+      "source_en": "The enemy panicked and ran away!",
+      "text": "Der Gegner ist in Panik geflohen!"
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "胞子が集まり始めている――",
+      "source_en": "Spores are starting to gather",
+      "text": "Die Sporen sammeln sich …"
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "汚染植物が出現――！",
+      "source_en": "Infected plants have appeared!",
+      "text": "Befallene Pflanzen sind aufgetaucht!"
+    },
+    {
+      "key": "",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "胞子の広がりを阻止――\r\nクリア時のボーナス報酬が追加！",
+      "source_en": "Prevent the spread of spores!\r\nBonus reward is added!",
+      "text": "Die Ausbreitung der Sporen wurde verhindert!\r\nBeim Abschluss gibt es eine zusätzliche\r\nBelohnung!"
+    },
+    {
+      "key": "",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "隠れていた魔物が姿を現した――！",
+      "source_en": "The hidden monster has appeared!",
+      "text": "Das versteckte Monster hat sich gezeigt!"
+    },
+    {
+      "key": "",
+      "read_index": "82",
+      "tag_source": "source_en",
+      "source_jp": "傷ついた魔物の痕跡は、\r\n住処へと続いているようだ――",
+      "source_en": "There are traces from the wounded monster.\r\nIt seems to lead towards its den.",
+      "text": "Die Spuren des verwundeten Monsters führen\r\nwohl zu seinem Versteck …"
+    },
+    {
+      "key": "",
+      "read_index": "83",
+      "tag_source": "source_en",
+      "source_jp": "救助対象が疲れてきたようだ――",
+      "source_en": "Your rescue target seems to be getting tired...",
+      "text": "Die Person, die du retten sollst, wird müde …"
+    },
+    {
+      "key": "",
+      "read_index": "84",
+      "tag_source": "source_en",
+      "source_jp": "救助対象はかなり辛そうだ――",
+      "source_en": "Your rescue target seems to be struggling...",
+      "text": "Die Person, die du retten sollst, hält kaum\r\nnoch durch …"
+    },
+    {
+      "key": "",
+      "read_index": "85",
+      "tag_source": "source_en",
+      "source_jp": "救助対象が戦線離脱した――",
+      "source_en": "Your rescue target has left the battlefield...",
+      "text": "Die Person, die du retten sollst, hat sich aus\r\ndem Kampf zurückgezogen."
+    },
+    {
+      "key": "",
+      "read_index": "86",
+      "tag_source": "source_en",
+      "source_jp": "<COL ffdc78>迅速な救助に成功しました\r\nクリア時のボーナス報酬が追加されます</COL>",
+      "source_en": "<COL ffdc78>Quick Rescue successful!\r\nBonus Rewards gained!</COL>",
+      "text": "<COL ffdc78>Rettung rechtzeitig gelungen!\r\nBeim Abschluss gibt es eine zusätzliche\r\nBelohnung.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "87",
+      "tag_source": "source_en",
+      "source_jp": "<COL ffdc78>迅速な救助に失敗しました\r\nクリア時のボーナス報酬は追加されません</COL>",
+      "source_en": "<COL ffdc78>Quick Rescue has failed!\r\nBonus Rewards are lost.</COL>",
+      "text": "<COL ffdc78>Die Rettung dauerte zu lange.\r\nBeim Abschluss gibt es keine zusätzliche\r\nBelohnung.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "88",
+      "tag_source": "source_en",
+      "source_jp": "鍵がかかっている――\r\n開くには<COL ffdc78>《<NAME ITEM>》</COL>が必要だ",
+      "source_en": "It's locked—\r\nYou need <COL ffdc78>[<NAME ITEM>]</COL> to open it.",
+      "text": "Die Tür ist verschlossen.\r\nZum Öffnen brauchst du:\r\n<COL ffdc78><NAME ITEM></COL>"
+    },
+    {
+      "key": "",
+      "read_index": "89",
+      "tag_source": "source_en",
+      "source_jp": "今は転移の力を失っているようだ――",
+      "source_en": "It seems to have lost the power to teleport...",
+      "text": "Offenbar ist die Kraft der Teleportation\r\nerloschen …"
+    },
+    {
+      "key": "",
+      "read_index": "97",
+      "tag_source": "source_en",
+      "source_jp": "新たな証拠品を手に入れた！",
+      "source_en": "Got a new piece of evidence!",
+      "text": "Du hast ein neues Beweisstück gefunden!"
+    },
+    {
+      "key": "",
+      "read_index": "98",
+      "tag_source": "source_en",
+      "source_jp": "誰かの話し声が聞こえる――",
+      "source_en": "Someone's voice can be heard...",
+      "text": "Du hörst jemanden sprechen …"
+    },
+    {
+      "key": "",
+      "read_index": "99",
+      "tag_source": "source_en",
+      "source_jp": "憲兵が見張っている――この先には行けなさそうだ",
+      "source_en": "The Military Police are on the lookout.\r\nI don't think we can go any further.",
+      "text": "Die Militärpolizei hält Wache.\r\nHier kommst du wohl nicht weiter."
+    },
+    {
+      "key": "",
+      "read_index": "100",
+      "tag_source": "source_en",
+      "source_jp": "誰かが襲われている！　助けなければ――",
+      "source_en": "Someone is being attacked!　We have to help...",
+      "text": "Jemand wird angegriffen! Du musst helfen …"
+    },
+    {
+      "key": "",
+      "read_index": "101",
+      "tag_source": "source_en",
+      "source_jp": "遠くから悲鳴が聞こえた――",
+      "source_en": "Heard a scream in the distance.",
+      "text": "Aus der Ferne war ein Schrei zu hören …"
+    },
+    {
+      "key": "",
+      "read_index": "102",
+      "tag_source": "source_en",
+      "source_jp": "どこからか剣戟の音が聞こえる――",
+      "source_en": "I can hear the sound of sword fighting\r\ncoming from somewhere.",
+      "text": "Irgendwo hört man Schwerter\r\naufeinanderprallen …"
+    },
+    {
+      "key": "",
+      "read_index": "103",
+      "tag_source": "source_en",
+      "source_jp": "レジスタンスに新たな仲間が加わった！",
+      "source_en": "A new friend joins the resistance!",
+      "text": "Der Widerstand hat Verstärkung bekommen!"
+    },
+    {
+      "key": "",
+      "read_index": "104",
+      "tag_source": "source_en",
+      "source_jp": "諜報活動領域外へ移動したため、クエストを終了しました",
+      "source_en": "Quest ended due to moving out of the espionage\r\nactivity area",
+      "text": "Du hast das Einsatzgebiet verlassen. Die\r\nQuest wurde beendet."
+    },
+    {
+      "key": "",
+      "read_index": "105",
+      "tag_source": "source_en",
+      "source_jp": "諜報任務が進行した――",
+      "source_en": "The espionage mission progressed...",
+      "text": "Der Spionageauftrag ist vorangekommen."
+    },
+    {
+      "key": "",
+      "read_index": "106",
+      "tag_source": "source_en",
+      "source_jp": "ハントターゲットを討伐した！",
+      "source_en": "Hunt target subjugated!",
+      "text": "Jagdziel besiegt!"
+    },
+    {
+      "key": "",
+      "read_index": "107",
+      "tag_source": "source_en",
+      "source_jp": "ボーナスターゲットを討伐した！",
+      "source_en": "Bonus target subjugated!",
+      "text": "Bonusziel besiegt!"
+    },
+    {
+      "key": "",
+      "read_index": "108",
+      "tag_source": "source_en",
+      "source_jp": "闇の力によって封じられている",
+      "source_en": "Sealed by the power of darkness",
+      "text": "Eine dunkle Macht versiegelt den Zugang."
+    },
+    {
+      "key": "",
+      "read_index": "109",
+      "tag_source": "source_en",
+      "source_jp": "ハントターゲットを発見した！",
+      "source_en": "Hunt target found!",
+      "text": "Jagdziel entdeckt!"
+    },
+    {
+      "key": "",
+      "read_index": "110",
+      "tag_source": "source_en",
+      "source_jp": "ボーナスターゲットを発見した！",
+      "source_en": "Bonus target found!",
+      "text": "Bonusziel entdeckt!"
+    },
+    {
+      "key": "",
+      "read_index": "111",
+      "tag_source": "source_en",
+      "source_jp": "封鎖されたエリアが解放された――",
+      "source_en": "The cordoned off area is now open...",
+      "text": "Die Sperre für das Gebiet wurde aufgehoben."
+    },
+    {
+      "key": "",
+      "read_index": "112",
+      "tag_source": "source_en",
+      "source_jp": "メインクエストが進行可能になりました\r\n一度パーティーを解散してからトラバースに話しかけて下さい",
+      "source_en": "The main quest is now ready to proceed.\r\nOnce you break up the party,\r\nplease talk to Travers.",
+      "text": "Die Hauptquest kann weitergehen.\r\nLöse die Gruppe auf und sprich mit Travers."
+    }
+  ]
+}

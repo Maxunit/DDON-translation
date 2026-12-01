@@ -1,0 +1,454 @@
+{
+  "gmd_path": "ui\\00_message\\examine_message\\stage\\stage_examine_st0137.gmd",
+  "arc_path": "\\stage\\st0137\\st0137.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "敵に見つかってしまった！",
+      "source_en": "The enemy has spotted us!",
+      "text": "Der Feind hat uns entdeckt!"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "任務を離脱してしまった――",
+      "source_en": "We've abandoned the mission—",
+      "text": "Der Einsatz wurde abgebrochen …"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "ソネルのやる気がなくなってしまった――",
+      "source_en": "Sonel has lost motivation...",
+      "text": "Sonel hat die Lust verloren …"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "この先《第一捕虜収容所》\r\n捕虜を連れて来た者は報告すること！",
+      "source_en": "Ahead is the \"First Prison Camp.\"\r\nThose who bring captives must report in!",
+      "text": "Hier geht's zum Ersten Gefangenenlager.\r\nWer Gefangene bringt, muss sich melden!"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "この先《集会場》\r\n只今警備体制強化中！",
+      "source_en": "Assembly Hall\r\nCurrently strengthening security measures!",
+      "text": "Hier geht's zur Versammlungshalle.\r\nDie Wachen sind gerade verstärkt!"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "この先《兵士詰所》\r\n捕虜の檻が閉まっているか確認すること！　",
+      "source_en": "Ahead is the \"Guardroom.\" Make sure the\r\nprisoner cages are closed!",
+      "text": "Hier geht's zur Wachstube.\r\nPrüft, ob die Käfige geschlossen sind!"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "この先《兵士詰所》\r\n敵の侵入は決して許してはならない！",
+      "source_en": "Beyond here is the \"Guardroom.\" Enemy\r\nincursion is absolutely forbidden!",
+      "text": "Hier geht's zur Wachstube.\r\nLasst bloß keine Feinde durch!"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "この先《兵舎》\r\n休息は必ず交代して行うこと",
+      "source_en": "Barracks ahead.\r\nRest must always be taken in shifts.",
+      "text": "Hier geht's zur Kaserne.\r\nImmer abwechselnd ausruhen!"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "この先《集会場》\r\n掲示板で仕事を確認すること！",
+      "source_en": "Ahead is the \"Assembly Hall.\"\r\nCheck the bulletin board for assignments!",
+      "text": "Hier geht's zur Versammlungshalle.\r\nDie Aufträge stehen am Schwarzen Brett!"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "この先《隔離兵舎》\r\n許可のない者、入るべからず！",
+      "source_en": "Isolation Barracks ahead.\r\nEntry prohibited without permission!",
+      "text": "Hier geht's zur Abgesonderten Kaserne.\r\nZutritt nur mit Genehmigung!"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "この先《隔離兵舎》\r\n許可のない者、入るべからず！",
+      "source_en": "Isolation Barracks ahead.\r\nEntry prohibited without permission!",
+      "text": "Hier geht's zur Abgesonderten Kaserne.\r\nZutritt nur mit Genehmigung!"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "この先《第二捕虜収容所》\r\n捕虜を連れて来た者は報告すること！",
+      "source_en": "Ahead is the \"Second Prison Camp.\"\r\nThose who bring captives must report in!",
+      "text": "Hier geht's zum Zweiten Gefangenenlager.\r\nWer Gefangene bringt, muss sich melden!"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "この先《大演習場》\r\nすべての隔離部屋の閉鎖を確認すること！",
+      "source_en": "\"Large Training Area\" ahead.\r\nEnsure the closure of all isolation rooms!",
+      "text": "Hier geht's zum Großen Übungsplatz.\r\nPrüft, ob alle Einzelzellen zu sind!"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "この先《大演習場》\r\nすべての隔離部屋の閉鎖を確認すること！",
+      "source_en": "\"Large Training Area\" ahead.\r\nEnsure the closure of all isolation rooms!",
+      "text": "Hier geht's zum Großen Übungsplatz.\r\nPrüft, ob alle Einzelzellen zu sind!"
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "\"隊長の部屋\"",
+      "source_en": "Captain's Room",
+      "text": "„Zimmer des Hauptmanns“"
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "気高く、力強いイメージを表現してみた\r\nなかなかの傑作だと思う",
+      "source_en": "I tried to convey a noble, powerful image. I\r\nthink it's quite a masterpiece.",
+      "text": "Ich wollte, dass es edel und mächtig wirkt.\r\nIst mir doch gut gelungen, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "疲れた時は、この\"わら\"で\r\nゆっくりしていってほしい",
+      "source_en": "When you're tired, please take your time and\r\nrelax with this \"straw\".",
+      "text": "Wer müde ist, kann sich hier\r\nim Stroh ausruhen."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "隊長は、絶対に気に入ってくれると\r\nボクは信じて疑わない",
+      "source_en": "I have no doubt that the captain will absolutely\r\nlove it.",
+      "text": "Dem Hauptmann gefällt das bestimmt.\r\nDa bin ich mir ganz sicher."
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "\"ボロい木箱\"",
+      "source_en": "\"shabby wooden box\"",
+      "text": "„Klapprige Holzkiste“"
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "中に隠れつつ、隙間から偵察できる\r\n見た目はボロいが侮れない箱だ",
+      "source_en": "While hiding inside, you can conduct\r\nreconnaissance through the gaps.\r\nThough it may look shabby, this box cannot be\r\nunderestimated.",
+      "text": "Man kann sich drin verstecken und durch\r\ndie Ritzen spähen. Die Kiste sieht morsch\r\naus, ist aber ein gutes Versteck."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "箱に隠れたまま移動しようと\r\n試みたが、足が出せず断念した",
+      "source_en": "I tried to move while hidden in the box, but gave\r\nup because I couldn't get my legs out.",
+      "text": "Ich hab versucht, mich in der Kiste\r\nfortzubewegen. Die Beine passten nicht\r\nraus. Also hab ich's gelassen."
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "隊長はこれを壊すのが好きらしい\r\nきっとこいつも餌食になるだろう",
+      "source_en": "The captain seems to enjoy breaking things.\r\nSurely this one will also become prey.",
+      "text": "Der Hauptmann zertrümmert so was gern.\r\nDiese Kiste ist bestimmt auch bald dran."
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "――もうなってるかもしれないが",
+      "source_en": "—It might be too late already.",
+      "text": "Wenn es nicht schon zu spät ist."
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "\"わら\"",
+      "source_en": "\"Straw\"",
+      "text": "„Stroh“"
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "言わずと知れたフカフカなヤツ\r\nこれには何度も世話になった",
+      "source_en": "It goes without saying, this fluffy one. I've\r\nrelied on it countless times.",
+      "text": "Immer wieder schön weich.\r\nDas hat mir schon oft gute Dienste getan."
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "このフカフカに包まれていると\r\n身を隠している以上の安心感がある",
+      "source_en": "Being enveloped in this softness, there is a\r\nsense of security that goes beyond mere hiding.",
+      "text": "Wenn ich mich da reinkuschel,\r\nfühle ich mich erst richtig sicher.\r\nVersteckt bin ich obendrein."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "ここに寝っ転がって本を散らかすのが\r\nボクの至福の時間だ",
+      "source_en": "Lying here, scattering books all over the place\r\nis my idea of bliss.",
+      "text": "Hier rumzuliegen und überall Bücher\r\nzu verteilen, ist für mich das Größte."
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "ただ、\"アレ\"がいないかどうかだけは\r\n必ずチェックするようにしている",
+      "source_en": "However, I always make sure to check if \"that\r\nthing\" is present or not.",
+      "text": "Ich guck aber immer erst nach,\r\nob dieses Ding da drin ist."
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "\"丸太\"",
+      "source_en": "\"Logs\"",
+      "text": "„Baumstamm“"
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "こいつはとても恐ろしい",
+      "source_en": "This one is truly terrifying.",
+      "text": "Der ist wirklich gefährlich."
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "一見、地面との間の隙間が\r\n最高の隠れ場所に見えるが――",
+      "source_en": "At first glance, the gap between the ground seems\r\nlike the perfect hiding spot but—",
+      "text": "Auf den ersten Blick sieht die Lücke\r\nunter dem Stamm wie ein gutes Versteck aus."
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "それは罠だ",
+      "source_en": "It's a trap.",
+      "text": "Eine Falle!"
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "一度その中に潜り込んだが最後\r\n二度と出られなくなってしまうからだ",
+      "source_en": "Once you have entered that place, you can never\r\nescape again.",
+      "text": "Wer da einmal reinkriecht,\r\nkommt nie wieder raus."
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "あの時ほど、背中に杖を背負ったことを\r\n後悔した日はなかった",
+      "source_en": "There was no day when I regretted carrying a\r\nstaff on my back as much as I did back then.",
+      "text": "Nie hab ich es so bereut, einen Stab\r\nauf dem Rücken zu tragen, wie damals."
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "それまで、一度も後悔したことも\r\nなかったけど",
+      "source_en": "Until then, I had never regretted anything.",
+      "text": "Vorher hab ich es allerdings\r\nauch noch nie bereut."
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "\"《熟成爆弾カボチャ》栽培場\"",
+      "source_en": "\"Ripened bomb pumpkin\" cultivation area.",
+      "text": "„Beet für gereifte Bombenkürbisse“"
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "関係者以外立ち入り禁止！",
+      "source_en": "Entry prohibited except for authorized personnel!",
+      "text": "Zutritt nur für Befugte!"
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "関係者も立ち入り禁止！",
+      "source_en": "No entry, even for authorized personnel!",
+      "text": "Auch Befugte bleiben draußen!"
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "一度にたくさん育て過ぎて\r\nどれが爆発しそうか\r\n自分でも分からなくなってしまった",
+      "source_en": "I ended up growing too many at once,\r\nand now I can't even tell which ones\r\nare on the verge of exploding.",
+      "text": "Ich hab zu viele auf einmal gezüchtet.\r\nJetzt weiß ich selbst nicht mehr, welche\r\nkurz vorm Explodieren sind."
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "こうなってしまってはもう\r\n食い意地のはったカラスくんの\r\n勇気ある行動に期待したい",
+      "source_en": "In this situation, I can only hope\r\nfor brave actions from Mr. Crow,\r\nwho's always hungry for food.",
+      "text": "Jetzt kann ich wohl nur noch auf\r\nden Mut der verfressenen Krähe hoffen."
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "「大砲は１日１時間！」",
+      "source_en": "\"Cannons can only be used for 1 hour a day!\"",
+      "text": "„Kanonen höchstens eine Stunde pro Tag!“"
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "どうやらここが\"自分の部屋\"のようだ――",
+      "source_en": "It looks like this is my \"personal room.\"",
+      "text": "Das scheint dein eigenes Zimmer zu sein …"
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "《オオワラカミツキ》！？",
+      "source_en": "\"The Great Wyvern\"!?",
+      "text": "Ein Großer Strohbeißer?!"
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "は、いないようだ",
+      "source_en": "Seems like it's not here.",
+      "text": "Es scheint hier keiner zu sein."
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "ソネルの机のようだ――\r\n次はいったいどんな作戦を\r\n考えているのだろうか",
+      "source_en": "Looks like Sonel's desk...\r\nI wonder what kind of strategy\r\nhe is conjuring up next.",
+      "text": "Das dürfte Sonels Schreibtisch sein.\r\nWas er sich wohl als Nächstes ausdenkt?"
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "今にも爆発しそうだ！",
+      "source_en": "It's about to explode any moment!",
+      "text": "Das Ding fliegt uns gleich um die Ohren!"
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "これは食べられそうだね！",
+      "source_en": "This looks edible!",
+      "text": "Das kann man wohl essen!"
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "無数の大砲の弾に紛れて\r\n何故かカボチャが置かれている",
+      "source_en": "Mixed in with the countless cannonballs\r\nis a pumpkin for some reason.",
+      "text": "Zwischen all den Kanonenkugeln liegt\r\nausgerechnet ein Kürbis."
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "いったい何に使うのだろうか――",
+      "source_en": "I wonder what they are used for...",
+      "text": "Wozu der wohl gut ist?"
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "大量の石像が積み上げられている――",
+      "source_en": "A large number of stone statues are piled up...",
+      "text": "Hier stapeln sich jede Menge Steinfiguren."
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "どこから運んできたかも気になるが\r\n何に使うのかはもっと気になる",
+      "source_en": "I'm curious about where it was transported from,\r\nbut I'm even more curious\r\nabout what it will be used for.",
+      "text": "Woher all die Figuren kommen, ist schon\r\nseltsam. Wozu sie hier sind, erst recht."
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "真ん中の石像だけ粉々になっている",
+      "source_en": "Only the middle statue is completely shattered.",
+      "text": "Nur die mittlere Figur ist völlig zertrümmert."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "ソネルはここで何をしているのだろうか――",
+      "source_en": "I wonder what Sonel is doing here...",
+      "text": "Was Sonel hier wohl treibt …"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "城外に張り巡らされた古井戸だ――",
+      "source_en": "An old well that extends beyond the castle's\r\nperimeter...",
+      "text": "Ein alter Brunnen. Seine Gänge führen\r\ndurch das Gelände vor der Burg."
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "絶え間なく増援が来る！ここは一時撤退！",
+      "source_en": "Reinforcements keep coming!\r\nWe should stage a temporary retreat from here!",
+      "text": "Es kommt immer mehr Verstärkung!\r\nWir ziehen uns erst mal zurück!"
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "この先《大演習場》\r\n捕虜の檻が閉まっているか確認すること！　",
+      "source_en": "Ahead is the \"Large Training Area.\"\r\nMake sure the prisoner cages are closed!",
+      "text": "Hier geht's zum Großen Übungsplatz.\r\nPrüft, ob die Käfige geschlossen sind!"
+    }
+  ]
+}

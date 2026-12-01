@@ -20,6 +20,16 @@ Gegenstands- und Ausrüstungsnamen übersetzen wir ins Deutsche. Derselbe Name s
 | Dünnes Holz | Thin Wood |
 | Trockener Knochen | Dry Bone |
 
+### Sonels Suche vor Burg Weitblick
+
+| Japanischer Text | Deutsch im Spiel |
+| --- | --- |
+| オオワラカミツキ | Großer Strohbeißer |
+| ワラカミツキモドキ | Strohbeißer-Nachahmer |
+| ニセワラカミツキ | Falscher Strohbeißer |
+| ワラカミツキダマシ | Trugstrohbeißer |
+| 熟成爆弾カボチャ | Gereifter Bombenkürbis |
+
 ## Ortsnamen
 
 Auf Karte und Reisemenü, in Gebietslisten und in Questtexten verwenden wir denselben deutschen Ortsnamen. Eigennamen wie Tel, Hidell oder Gritten bleiben erkennbar. Beschreibende Bestandteile und etablierte Spielbegriffe übersetzen wir auch bei Dungeons.
@@ -104,12 +114,34 @@ Die Tabelle enthält die Ortsnamen aus dem lokalen Stand von Goal 4.4 und ihre E
 | Volden-Stollen | Volden Large Tunnels |
 | Vor Burg Weitblick | Lookout Castle Exterior |
 | Vor Burg Weitblick: Sonels Lager | Lookout Castle Exterior: Sonel's Camp |
+| Wachstube | Guardroom |
+| Versammlungshalle | Assembly Hall |
+| Erstes Gefangenenlager | First Prison Camp |
+| Erster Verteidigungsbezirk | First Defense Area |
+| Großer Übungsplatz | Large Training Area |
+| Abgesonderte Kaserne | Isolation Barracks |
+| Zweites Gefangenenlager | Second Prison Camp |
+| Zweiter Verteidigungsbezirk | Second Defense Area |
+| Letzter Verteidigungsbezirk | Final Defense Area |
 | Vor dem Audienzsaal | Before the Audience Chamber |
 | Vor dem Haupttor | Front Gate |
 | Vor dem Schönheitssalon | Beauty Salon |
 | Wachtbezirk Mergoda | Mergoda Security District |
 | Werkstatt | Craft Room |
 | Wirbel gestauter Drachenkraft | Vortex of Stagnation |
+
+### Weitere Reiseziele und Kartenpunkte
+
+| Deutsch im Spiel | Englische GMD-Basis |
+| --- | --- |
+| Alter unterirdischer Palast | Ancient Underground Shrine |
+| Alter Weg von Megadosys | Megadosys Old Road |
+| Garten des Bestiengenerals | Beastmaster's Garden |
+| Halle der Zauberhörner | Hall of the Magick Horns |
+| Höhle des Höllenabstiegs | Hell's Descent Cave |
+| Palastebene von Mergoda | Mergoda Royal Palace Level |
+| Terrasse des Trugnebels | Misty Illusion Terrace |
+| Vorhalle der Bonusverliese | Bonus Dungeon Lobby |
 | Zandora-Sperrgebiet | Zandora Wastelands |
 | Zentralplatz | Central Plaza |
 | Zweites Tor | Second Gate |
@@ -133,3 +165,7 @@ Für NPC-Dialogboxen gilt die native UI-Größe als Referenz. Der Arbeitswert li
 | 1080p mit `Enlarge UI = 44` | Rund 0,60 Screenshot-Pixel je Schrifteinheit | Der frühere Arbeitswert von 700 Einheiten entspricht rund 420 Pixeln. |
 
 Die Zeilen anhand der Zeichenvorschübe prüfen und feste GMD-Umbrüche als `\r\n` an Satz- oder Wortgrenzen setzen. Bei Alfred standen die beiden beobachteten Umbrüche bereits in der englischen GMD-Vorlage. Beim Sichttest auch die letzte Zeile und den Abstand zum Fensterrand kontrollieren.
+
+## Umbrüche bei Vasallensprüchen im Chat
+
+Die Sprüche in `pw/pwtlk01.gmd` bis `pw/pwtlk08.gmd` ohne feste Zeilenumbrüche speichern. Der Text beginnt in derselben Zeile wie der Name. Die Breite des Zeitstempels und des eingesetzten Vasallennamens beeinflusst den automatischen Umbruch. Die Gesprächsfenster im eigenen Zimmer verwenden eigene Texte und folgen den Regeln für Dialogboxen.

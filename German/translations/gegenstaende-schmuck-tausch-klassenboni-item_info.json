@@ -1,0 +1,2038 @@
+{
+  "gmd_path": "ui\\00_message\\common\\item_info.gmd",
+  "arc_path": "\\ui\\item_info.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "866",
+      "tag_source": "source_en",
+      "source_jp": "クラフトで使用する事で、一定グレード以上の\r\n装備品カラーを「赤」に変更できる\r\n（一部装備はカラー変更不可です）",
+      "source_en": "By using Crafting, you can change the color of\r\nequipment of a certain grade or higher to [Red].\r\n(Note: Some equipment cannot be color-changed.).",
+      "text": "Färbt beim Handwerk Ausrüstung ab einer\r\nbestimmten Güte rot.\r\nEinige Stücke lassen sich nicht färben."
+    },
+    {
+      "key": "",
+      "read_index": "867",
+      "tag_source": "source_en",
+      "source_jp": "クラフトで使用する事で、一定グレード以上の\r\n装備品カラーを「緑」に変更できる\r\n（一部装備はカラー変更不可です）",
+      "source_en": "By using it in crafting, you can change the color\r\nof equipment grade\r\nor higher to [green].\r\n(Note: Some equipment cannot have its color\r\nchanged).",
+      "text": "Färbt beim Handwerk Ausrüstung ab einer\r\nbestimmten Güte grün.\r\nEinige Stücke lassen sich nicht färben."
+    },
+    {
+      "key": "",
+      "read_index": "868",
+      "tag_source": "source_en",
+      "source_jp": "クラフトで使用する事で、一定グレード以上の\r\n装備品カラーを「青」に変更できる\r\n（一部装備はカラー変更不可です）",
+      "source_en": "By using Crafting, you can change the color of\r\nequipment of a certain Grade or higher to [Blue].\r\n(Note: Some equipment cannot be color-changed).",
+      "text": "Färbt beim Handwerk Ausrüstung ab einer\r\nbestimmten Güte blau.\r\nEinige Stücke lassen sich nicht färben."
+    },
+    {
+      "key": "",
+      "read_index": "869",
+      "tag_source": "source_en",
+      "source_jp": "クラフトで使用する事で、一定グレード以上の\r\n装備品カラーを「黄」に変更できる\r\n（一部装備はカラー変更不可です）",
+      "source_en": "By using Crafting, you can change the color of\r\nequipment of a certain grade or higher to\r\n[Yellow]. (Note: Some equipment cannot be\r\ncolor-changed.).",
+      "text": "Färbt beim Handwerk Ausrüstung ab einer\r\nbestimmten Güte gelb.\r\nEinige Stücke lassen sich nicht färben."
+    },
+    {
+      "key": "",
+      "read_index": "870",
+      "tag_source": "source_en",
+      "source_jp": "クラフトで使用する事で、一定グレード以上の\r\n装備品カラーを「桃」に変更できる\r\n（一部装備はカラー変更不可です）",
+      "source_en": "By using Crafting, you can change the color of\r\nequipment to [Pink] if it is of a certain grade or\r\nhigher.\r\n(Note: Some equipment cannot be color-changed.).",
+      "text": "Färbt beim Handwerk Ausrüstung ab einer\r\nbestimmten Güte rosa.\r\nEinige Stücke lassen sich nicht färben."
+    },
+    {
+      "key": "",
+      "read_index": "871",
+      "tag_source": "source_en",
+      "source_jp": "クラフトで使用する事で、一定グレード以上の\r\n装備品カラーを「黒」に変更できる\r\n（一部装備はカラー変更不可です）",
+      "source_en": "By using Crafting, you can change the color of\r\nequipment of a certain Grade or higher to [Black].\r\n(Note: Some equipment cannot be color-changed).",
+      "text": "Färbt beim Handwerk Ausrüstung ab einer\r\nbestimmten Güte schwarz.\r\nEinige Stücke lassen sich nicht färben."
+    },
+    {
+      "key": "",
+      "read_index": "872",
+      "tag_source": "source_en",
+      "source_jp": "クラフトで使用する事で、一定グレード以上の\r\n装備品カラーをどの色にも変更できる\r\n（一部装備はカラー変更不可です）",
+      "source_en": "By using Crafting, you can change the color of\r\nequipment of a certain Grade or higher to any\r\ncolor. (Note: Some equipment cannot be\r\ncolor-changed.).",
+      "text": "Färbt beim Handwerk Ausrüstung ab einer\r\nbestimmten Güte in einer Farbe deiner Wahl.\r\nEinige Stücke lassen sich nicht färben."
+    },
+    {
+      "key": "",
+      "read_index": "873",
+      "tag_source": "source_en",
+      "source_jp": "一度染色した装備品のカラーを元に戻す",
+      "source_en": "Removes Dye from items.",
+      "text": "Stellt die ursprüngliche Farbe gefärbter\r\nAusrüstung wieder her."
+    },
+    {
+      "key": "",
+      "read_index": "1050",
+      "tag_source": "source_en",
+      "source_jp": "強力な武具を作る際に必要な\r\n白竜の力が込められた物質\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "Material imbued with the power of the White\r\nDragon, necessary for crafting powerful equipment.\r\nCan be used as a crafting material for specific\r\npieces of equipment.",
+      "text": "Ein Stoff, der die Kraft des Weißen Drachen\r\nin sich trägt. Man braucht ihn für bestimmte\r\nmächtige Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1051",
+      "tag_source": "source_en",
+      "source_jp": "古種族の武具を再現する試みのため\r\n作り出された物質\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "A substance created in an attempt to reproduce\r\nancient race equipment.\r\nCan be used as a crafting material for specific\r\nequipment.",
+      "text": "Dieser Stoff entstand beim Versuch,\r\ndie Ausrüstung eines alten Volkes\r\nnachzubilden. Er dient als Material für\r\nbestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1052",
+      "tag_source": "source_en",
+      "source_jp": "錬金素材で特殊な武具を作る際に\r\n基盤として使う物質\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "A material used as a foundation when creating\r\nspecial equipment with alchemical materials.\r\nCan be used as a crafting material for specific\r\nequipment.",
+      "text": "Dient beim Alchemiehandwerk als Grundlage\r\nfür bestimmte besondere Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1054",
+      "tag_source": "source_en",
+      "source_jp": "まるで重さを感じないリング状プレート\r\nさまざまな素材を合成し鍛えた貴重品\r\n《鑑定交換》の取引対象になるようだ",
+      "source_en": "A ring-shaped plate that feels almost weightless.\r\nA precious item forged by combining various\r\nmaterials.\r\nIt seems to be eligible for [Appraisal Exchange]\r\nas a trading object.",
+      "text": "Eine fast schwerelose Ringplatte,\r\naus verschiedenen Werkstoffen gefertigt.\r\nSie eignet sich wohl für\r\n„Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1055",
+      "tag_source": "source_en",
+      "source_jp": "竜の祝福が込められたリング状プレート\r\n覚者の力に呼応する性質がある貴重品\r\n《鑑定交換》の取引対象になるようだ",
+      "source_en": "A ring-shaped plate imbued with the blessing of\r\nthe dragon, a valuable item that resonates with\r\nthe power of the Arisen.\r\nIt seems to be eligible for an [Appraisal\r\nExchange] transaction.",
+      "text": "Eine kostbare Ringplatte mit dem Segen\r\nder Drachen. Sie reagiert auf die Kraft\r\nder Erweckten. Sie eignet sich wohl für\r\n„Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1067",
+      "tag_source": "source_en",
+      "source_jp": "戦徒との契約に必要な神秘の石片\r\n新たな契約のためには規定個数必要",
+      "source_en": "Mystic stone fragments required for a contract\r\nwith Myrmidons.\r\nA certain number is necessary for a new contract.",
+      "text": "Ein geheimnisvolles Steinbruchstück für\r\nVerträge mit Gefolgsleuten.\r\nFür einen neuen Vertrag brauchst du\r\neine bestimmte Anzahl davon."
+    },
+    {
+      "key": "",
+      "read_index": "1068",
+      "tag_source": "source_en",
+      "source_jp": "《グリッテン砦攻防戦》\r\nで高い戦果を上げた者に送られる勲章\r\n高値で売却することができる",
+      "source_en": "Medal awarded to those who achieve great results\r\nin the Battle for Fort Gritten.\r\nCan be sold at a high price.",
+      "text": "Orden für hohe Verdienste in der\r\n„Schlacht um Fort Gritten“.\r\nEr lässt sich teuer verkaufen."
+    },
+    {
+      "key": "",
+      "read_index": "1069",
+      "tag_source": "source_en",
+      "source_jp": "《グリッテン砦攻防戦》\r\nで優れた戦果を上げた者に送られる勲章\r\n高値で売却することができる",
+      "source_en": "Medal awarded to those who achieved outstanding\r\nresults in the Battle for Fort Gritten.\r\nIt can be sold at a high price.",
+      "text": "Orden für herausragende Verdienste\r\nin der „Schlacht um Fort Gritten“.\r\nEr lässt sich teuer verkaufen."
+    },
+    {
+      "key": "",
+      "read_index": "1070",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアの守り手たる者に送られる品\r\n大いなる白竜の力を帯びている",
+      "source_en": "Item sent to the protector of Lestania.\r\nIt is imbued with the power of the Great White\r\nDragon.",
+      "text": "Eine Auszeichnung für die Beschützer\r\nLestanias. Sie trägt die gewaltige Kraft\r\ndes Weißen Drachen in sich."
+    },
+    {
+      "key": "",
+      "read_index": "1072",
+      "tag_source": "source_en",
+      "source_jp": "《竜の巣》でのみ手に入る\r\nわずかな竜力が宿る石片\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "A stone fragment imbued with a trace amount of\r\nDragon Force, obtainable only in the Dragon's\r\nNest.\r\nCan be used as a crafting material for specific\r\nequipment.",
+      "text": "Nur im Drachennest erhältlich.\r\nEin Steinsplitter mit geringer Drachenkraft.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1073",
+      "tag_source": "source_en",
+      "source_jp": "《竜の巣》でのみ手に入る\r\n竜力が宿る大きな石\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "A large stone imbued with Dragon Force,\r\nobtainable only in the Dragon's Nest.\r\nCan be used as a crafting material for specific\r\nequipment.",
+      "text": "Nur im Drachennest erhältlich.\r\nEin großer Stein voller Drachenkraft.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1074",
+      "tag_source": "source_en",
+      "source_jp": "《竜の巣》でのみ手に入る\r\n強い竜力で輝く美しい石\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "Obtainable only in the [Dragon's Nest], a\r\nbeautiful stone that shines with powerful Dragon\r\nForce.\r\nCan be used as a crafting material for specific\r\nequipment.",
+      "text": "Nur im Drachennest erhältlich.\r\nEin schöner Stein, der vor Drachenkraft\r\nleuchtet. Material für bestimmte Waffen\r\nund Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1075",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアを巡る竜力を精製した結晶\r\nその結晶は、覚者にとって\r\n強力な武具の材料となる",
+      "source_en": "A crystal that refines the Dragon Force\r\ncirculating in Lestania.\r\nThat crystal serves as a powerful material for\r\nthe Arisen's equipment.",
+      "text": "Ein Kristall aus der geläuterten Drachenkraft\r\nLestanias. Erweckte fertigen daraus\r\nmächtige Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1076",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアを巡る竜力を精製した結晶\r\n高純度の結晶は、覚者にとって\r\n強力な武具の材料となる",
+      "source_en": "A crystal that refines the Dragon Force\r\ncirculating in Lestania.\r\nHigh-purity crystals serve as powerful materials\r\nfor Arisen's equipment.",
+      "text": "Ein hochreiner Kristall aus der geläuterten\r\nDrachenkraft Lestanias. Erweckte fertigen\r\ndaraus mächtige Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1077",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアを巡る竜力を精製した結晶\r\n輝きに包まれた結晶は、覚者にとって\r\n強力な武具の材料となる",
+      "source_en": "A crystal that refines the Dragon Force\r\ncirculating in Lestania.\r\nCrystals enveloped in radiance serve as powerful\r\nmaterials for Arisen's equipment.",
+      "text": "Ein strahlender Kristall aus der geläuterten\r\nDrachenkraft Lestanias. Erweckte fertigen\r\ndaraus mächtige Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1078",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアを巡る竜力を精製した結晶\r\n白竜の祝福を受けた結晶は、覚者にとって\r\n強力な武具の材料となる",
+      "source_en": "A crystal that refines the Dragon Force revolving\r\naround Lestania.\r\nThe crystal blessed by the White Dragon is a\r\npowerful material for the equipment of the Arisen.",
+      "text": "Ein Kristall aus der geläuterten Drachenkraft\r\nLestanias, gesegnet vom Weißen Drachen.\r\nErweckte fertigen daraus mächtige Ausrüstung."
+    },
+    {
+      "key": "",
+      "read_index": "1079",
+      "tag_source": "source_en",
+      "source_jp": "黄金竜を生みだす錬金秘術に\r\n用いられたとされる楔\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The wedge said to have been used in the\r\nalchemized secret technique that gives birth to\r\nthe Golden Dragon. Can be used as a crafting\r\nmaterial for specific equipment.",
+      "text": "Dieser Keil soll bei der geheimen Alchemie\r\nzur Erschaffung des Golddrachen gedient haben.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1080",
+      "tag_source": "source_en",
+      "source_jp": "黄金竜を生みだす錬金秘術に\r\n用いられたとされる祭器\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The sacred artifact said to have been used in the\r\nalchemized secret technique that births the Golden\r\nDragon. Can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Dieses Ritualgefäß soll bei der geheimen\r\nAlchemie zur Erschaffung des Golddrachen\r\ngedient haben. Material für bestimmte\r\nWaffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1081",
+      "tag_source": "source_en",
+      "source_jp": "黄金竜を生みだす錬金秘術に\r\n用いられたとされる竜力の宝珠\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The orb of Dragon Force, said to have been used\r\nin the alchemized secret technique that gives\r\nbirth to the Golden Dragon.\r\nCan be used as a crafting material for specific\r\nequipment.",
+      "text": "Eine Kugel voller Drachenkraft, die bei der\r\ngeheimen Alchemie zur Erschaffung des\r\nGolddrachen gedient haben soll.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1082",
+      "tag_source": "source_en",
+      "source_jp": "《ハイデル平原》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in the Hidell\r\nPlains.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Hidell-Ebene“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1083",
+      "tag_source": "source_en",
+      "source_jp": "《ブリア海岸》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in the Breya\r\nCoast.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Breya-Küste“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1084",
+      "tag_source": "source_en",
+      "source_jp": "《ミスリウ森林》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in the Mysree\r\nForest.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Mysree-Wald“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1085",
+      "tag_source": "source_en",
+      "source_jp": "《ボルド鉱山》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in the Volden\r\nMines.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Volden-Minen“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1086",
+      "tag_source": "source_en",
+      "source_jp": "《ダウ渓谷》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in Dowe\r\nValley.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Dowe-Tal“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1087",
+      "tag_source": "source_en",
+      "source_jp": "《ミスリウ森林深部》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in the depths\r\nof the Mysree Forest.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Tiefer Mysree-Wald“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1088",
+      "tag_source": "source_en",
+      "source_jp": "《バートランド平原》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in the Betland\r\nPlains.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Betland-Ebene“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1089",
+      "tag_source": "source_en",
+      "source_jp": "《ディナン深層林》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in the Deenan\r\nWoods.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Deenan-Wald“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1090",
+      "tag_source": "source_en",
+      "source_jp": "《バートランド平原北部》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in the\r\nNorthern Betland Plains.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Nördliche Betland-Ebene“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1091",
+      "tag_source": "source_en",
+      "source_jp": "《ザンドラ東部》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in Eastern\r\nZandora.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Ost-Zandora“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1092",
+      "tag_source": "source_en",
+      "source_jp": "《ザンドラ禁域》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in the Zandora\r\nWastelands.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Zandora-Sperrgebiet“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1093",
+      "tag_source": "source_en",
+      "source_jp": "《亡都メルゴダ》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in the Mergoda\r\nRuins.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Ruinen von Mergoda“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1094",
+      "tag_source": "source_en",
+      "source_jp": "《竜の巣》でのみ手に入る\r\n竜鱗が風化した特殊な砂\r\n特定武具の強化素材になる",
+      "source_en": "Obtainable only in the [Dragon's Nest,] it is\r\nsand from a special ancient layer where dragon\r\nscales have weathered.\r\nIt can be used as a strengthening material for\r\ncertain equipment.",
+      "text": "Nur im Drachennest erhältlich.\r\nBesonderer Sand aus verwitterten Schuppen.\r\nVerstärkt bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1095",
+      "tag_source": "source_en",
+      "source_jp": "《竜の巣》でのみ手に入る\r\n竜鱗が風化した特殊な大粒の砂\r\n特定武具の強化素材になる",
+      "source_en": "Obtainable only in the [Dragon's Nest,] it is\r\nsand from a special ancient layer where dragon\r\nscales have weathered.\r\nIt can be used as a strengthening material for\r\ncertain equipment.",
+      "text": "Nur im Drachennest erhältlich.\r\nGrober Sand aus verwitterten Drachenschuppen.\r\nVerstärkt bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1096",
+      "tag_source": "source_en",
+      "source_jp": "《竜の巣》でのみ手に入る\r\n竜鱗が風化した特殊な古地層の砂\r\n特定武具の強化素材になる",
+      "source_en": "Obtainable only in the [Dragon's Nest,] it is\r\nsand from a special ancient layer where dragon\r\nscales have weathered.\r\nIt can be used as a strengthening material for\r\ncertain equipment.",
+      "text": "Nur im Drachennest erhältlich.\r\nSand aus altem Gestein, entstanden aus\r\nverwitterten Drachenschuppen.\r\nVerstärkt bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1097",
+      "tag_source": "source_en",
+      "source_jp": "ダッシュ時に消費するスタミナ量が\r\n軽減される",
+      "source_en": "The amount of Stamina consumed during a dash is\r\nreduced.",
+      "text": "Sprinten kostet weniger Ausdauer."
+    },
+    {
+      "key": "",
+      "read_index": "1098",
+      "tag_source": "source_en",
+      "source_jp": "ジャンプ時、より高く跳びあがれる",
+      "source_en": "Increases jump height.",
+      "text": "Du kannst höher springen."
+    },
+    {
+      "key": "",
+      "read_index": "1099",
+      "tag_source": "source_en",
+      "source_jp": "クライム時の移動速度が上昇する",
+      "source_en": "Movement speed increases during climbing.",
+      "text": "Du kletterst schneller."
+    },
+    {
+      "key": "",
+      "read_index": "1100",
+      "tag_source": "source_en",
+      "source_jp": "風を模した紋章入りのリング状プレート\r\nさまざまな素材を合成し鍛えた貴重品\r\n《鑑定交換》の取引対象になるようだ",
+      "source_en": "A ring-shaped plate with a coat of arms design,\r\nmodeled after the wind.\r\nA precious item forged by combining various\r\nmaterials.\r\nIt seems to be eligible for [Appraisal Exchange]\r\nas a trading object.",
+      "text": "Eine Ringplatte mit einem Wappen in Form\r\ndes Windes. Ein kostbares Stück, gefertigt\r\naus verschiedenen Werkstoffen.\r\nGeeignet für „Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1101",
+      "tag_source": "source_en",
+      "source_jp": "翼を模した紋章入りのリング状プレート\r\nさまざまな素材を合成し鍛えた貴重品\r\n《鑑定交換》の取引対象になるようだ",
+      "source_en": "A ring-shaped plate with a coat of arms design,\r\nmodeled after wings.\r\nA precious item forged by combining various\r\nmaterials.\r\nIt seems to be eligible for [Appraisal Exchange]\r\nas a trading object.",
+      "text": "Eine Ringplatte mit einem Flügelwappen.\r\nEin kostbares Stück, gefertigt aus\r\nverschiedenen Werkstoffen.\r\nGeeignet für „Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1102",
+      "tag_source": "source_en",
+      "source_jp": "掌を模した紋章入りのリング状プレート\r\nさまざまな素材を合成し鍛えた貴重品\r\n《鑑定交換》の取引対象になるようだ",
+      "source_en": "A ring-shaped plate with a coat of arms design,\r\nmodeled after a hand.\r\nA precious item forged by combining various\r\nmaterials.\r\nIt seems to be eligible for [Appraisal Exchange]\r\nas a trading object.",
+      "text": "Eine Ringplatte mit einem Handwappen.\r\nEin kostbares Stück, gefertigt aus\r\nverschiedenen Werkstoffen.\r\nGeeignet für „Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1154",
+      "tag_source": "source_en",
+      "source_jp": "金属系のクラフト系素材\r\nフロスト・マキナの装甲に含まれる\r\n霜が付くほど超低温の金属塊",
+      "source_en": "Metal Crafting Material\r\nContained in the armor of Frost Machina, a metal\r\nmass that reaches ultra-low temperatures, enough\r\nto frost over.",
+      "text": "Handwerksmaterial (Metall)\r\nEin Metallstück aus dem Panzer einer\r\nFrost-Machina. Es ist so kalt, dass sich\r\nReif darauf bildet."
+    },
+    {
+      "key": "",
+      "read_index": "1155",
+      "tag_source": "source_en",
+      "source_jp": "《魔赤島》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in Bloodbane\r\nIsle.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Blutfluchinsel“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1186",
+      "tag_source": "source_en",
+      "source_jp": "レスタニア全土で高い功績をあげ、白騎団に\r\n認められた者にのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "An honorable badge sent only to those who have\r\nachieved great merits throughout all of Lestania\r\nand have been recognized by the White Knights.\r\nCan be used as a crafting material for specific\r\nequipment.",
+      "text": "Auszeichnung der Weißen Garde für\r\nbesondere Verdienste in ganz Lestania.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1187",
+      "tag_source": "source_en",
+      "source_jp": "レスタニア全土で高い功績をあげ、神殿に\r\n認められた者にのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "An honorable badge sent only to those who have\r\nachieved great merits throughout all of Lestania\r\nand have been recognized by the Temple.\r\nCan be used as a crafting material for specific\r\nequipment.",
+      "text": "Auszeichnung des Tempels für besondere\r\nVerdienste in ganz Lestania.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1310",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できる宝珠\r\nレウスシリーズ防具と交換できる\r\n（ファイター/ウォリアー/ハンター/シーカー\r\n　/スピリットランサー用）",
+      "source_en": "Gemstones available for Appraisal Exchange:\r\nCan be exchanged for Rathalos Series armor\r\n(for Fighter/Warrior/Hunter/Seeker/Spirit Lancer).",
+      "text": "Kugel für „Begutachtung und Tausch“.\r\nTauschbar gegen Rathalos-Rüstung für\r\nKämpfer, Krieger, Jäger, Kundschafter\r\nund Geisterlancier."
+    },
+    {
+      "key": "",
+      "read_index": "1311",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できる宝珠\r\nレイアシリーズ防具と交換できる\r\n（プリースト/ソーサラー/エレメントアーチャー\r\n　/シールドセージ/アルケミスト用）",
+      "source_en": "Gemstones available for Appraisal Exchange:\r\nCan be exchanged for Rathian Series armor\r\n(for Priest/Sorcerer/Element Archer/\r\nShield Sage/Alchemist).",
+      "text": "Kugel für „Begutachtung und Tausch“.\r\nTauschbar gegen Rathian-Rüstung für\r\nPriester, Erzmagier, Elementarschützen,\r\nSchildweise und Alchemisten."
+    },
+    {
+      "key": "",
+      "read_index": "1368",
+      "tag_source": "source_en",
+      "source_jp": "怪盗が残したカード\r\n《鑑定交換》で利用できる",
+      "source_en": "Cards left behind by phantom thief.\r\nCan be used for [Appraisal Exchange].",
+      "text": "Eine Karte, die ein Meisterdieb hinterließ.\r\nFür „Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1418",
+      "tag_source": "source_en",
+      "source_jp": "《ファーラナ平原》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in the Farana\r\nPlains.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Farana-Ebene“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1419",
+      "tag_source": "source_en",
+      "source_jp": "《エラン水林》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in the Elan\r\nWater Grove.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Elan-Auenwald“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1420",
+      "tag_source": "source_en",
+      "source_jp": "《モロー樹林》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in Morrow\r\nForest.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Morrow-Wald“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1421",
+      "tag_source": "source_en",
+      "source_jp": "《キンガル峡谷》で高い功績をあげた者に\r\nのみ送られる名誉ある記章\r\n特定武具のクラフト素材に使用できる",
+      "source_en": "The honorable emblem that is only awarded to\r\nthose who have achieved great feats in the Kingal\r\nCanyon.\r\nIt can be used as a crafting material for\r\nspecific equipment.",
+      "text": "Auszeichnung für große Verdienste\r\nim Gebiet „Kingal-Schlucht“.\r\nMaterial für bestimmte Waffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "1705",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nファイター用のアビリティ効果を持つ\r\nジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Fighters.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Kämpfer“."
+    },
+    {
+      "key": "",
+      "read_index": "1706",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nシーカー用のアビリティ効果を持つ\r\nジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Seekers.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Kundschafter“."
+    },
+    {
+      "key": "",
+      "read_index": "1707",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nハンター用のアビリティ効果を持つ\r\nジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Hunters.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Jäger“."
+    },
+    {
+      "key": "",
+      "read_index": "1708",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nプリースト用のアビリティ効果を持つ\r\nジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Priests.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Priester“."
+    },
+    {
+      "key": "",
+      "read_index": "1709",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nシールドセージ用のアビリティ効果を持つ\r\nジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Shield Sages.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Schildweiser“."
+    },
+    {
+      "key": "",
+      "read_index": "1710",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nソーサラー用のアビリティ効果を持つ\r\nジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Sorcerers.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Erzmagier“."
+    },
+    {
+      "key": "",
+      "read_index": "1711",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nウォリアー用のアビリティ効果を持つ\r\nジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Warriors.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Krieger“."
+    },
+    {
+      "key": "",
+      "read_index": "1713",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nアルケミスト用のアビリティ効果を持つ\r\nジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Alchemists.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Alchemist“."
+    },
+    {
+      "key": "",
+      "read_index": "1760",
+      "tag_source": "source_en",
+      "source_jp": "【炎】をかたどった刻印\r\n武器から取り外す事はできない",
+      "source_en": "Seal shaped like Fire.\r\nCannot be removed from the weapon.",
+      "text": "Eine Gravur in Form einer Flamme.\r\nSie lässt sich von der Waffe nicht entfernen."
+    },
+    {
+      "key": "",
+      "read_index": "1761",
+      "tag_source": "source_en",
+      "source_jp": "【氷】をかたどった刻印\r\n武器から取り外す事はできない",
+      "source_en": "Seal shaped like Ice.\r\nCannot be removed from the weapon.",
+      "text": "Eine Gravur in Form von Eis.\r\nSie lässt sich von der Waffe nicht entfernen."
+    },
+    {
+      "key": "",
+      "read_index": "1762",
+      "tag_source": "source_en",
+      "source_jp": "【雷】をかたどった刻印\r\n武器から取り外す事はできない",
+      "source_en": "Seal shaped like Lightning.\r\nCannot be removed from the weapon.",
+      "text": "Eine Gravur in Form eines Blitzes.\r\nSie lässt sich von der Waffe nicht entfernen."
+    },
+    {
+      "key": "",
+      "read_index": "1763",
+      "tag_source": "source_en",
+      "source_jp": "【天】をかたどった刻印\r\n武器から取り外す事はできない",
+      "source_en": "Seal shaped like [Heaven].\r\nCannot be removed from the weapon.",
+      "text": "Eine Gravur, die den Himmel darstellt.\r\nSie lässt sich von der Waffe nicht entfernen."
+    },
+    {
+      "key": "",
+      "read_index": "1764",
+      "tag_source": "source_en",
+      "source_jp": "【冥】をかたどった刻印\r\n武器から取り外す事はできない",
+      "source_en": "Seal shaped like [Netherworld].\r\nCannot be removed from the weapon.",
+      "text": "Eine Gravur, die die Unterwelt darstellt.\r\nSie lässt sich von der Waffe nicht entfernen."
+    },
+    {
+      "key": "",
+      "read_index": "1765",
+      "tag_source": "source_en",
+      "source_jp": "特にモチーフのない奇妙な刻印\r\n武器から取り外す事はできない",
+      "source_en": "A strange inscription with no particular motif.\r\nCannot be removed from the weapon.",
+      "text": "Eine seltsame Gravur ohne erkennbares Motiv.\r\nSie lässt sich von der Waffe nicht entfernen."
+    },
+    {
+      "key": "",
+      "read_index": "1788",
+      "tag_source": "source_en",
+      "source_jp": "2017年新春に豪華賞品が当たる抽選券",
+      "source_en": "Lottery Ticket to Win Luxurious Prizes in the\r\n2017 New Year's Celebration.",
+      "text": "Los für die Neujahrsverlosung 2017\r\nmit wertvollen Preisen."
+    },
+    {
+      "key": "",
+      "read_index": "1789",
+      "tag_source": "source_en",
+      "source_jp": "美しい彫刻の施された銀の宝珠\r\n《鑑定交換》で利用できる",
+      "source_en": "A beautiful silver orb adorned with exquisite\r\nsculptures.\r\nCan be used for [Appraisal Exchange].",
+      "text": "Eine silberne Kugel mit feiner Gravur.\r\nFür „Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1790",
+      "tag_source": "source_en",
+      "source_jp": "美しい彫刻の施された金の宝珠\r\n《鑑定交換》で利用できる",
+      "source_en": "A beautiful Orb adorned with intricately carved\r\ngold sculptures. Can be used for [Appraisal\r\nExchange].",
+      "text": "Eine goldene Kugel mit feiner Gravur.\r\nFür „Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1795",
+      "tag_source": "source_en",
+      "source_jp": "歴戦のドワーフオークであることを\r\nたたえる魔軍の印\r\n《鑑定交換》の取引対象になるようだ",
+      "source_en": "The emblem of the Demon Army that honors a High\r\nDwarf Orc who has achieved great war merit. It\r\nseems to be a target for [Appraisal Exchange].",
+      "text": "Das Abzeichen der Dämonenarmee ehrt\r\neinen kampferprobten Zwergork.\r\nEs eignet sich wohl für\r\n„Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1848",
+      "tag_source": "source_en",
+      "source_jp": "マンドラゴラの育成に欠かせない\r\n栄養たっぷりの土",
+      "source_en": "Nutrient-rich soil essential for cultivating\r\nMandragoras.",
+      "text": "Nährstoffreiche Erde, die Mandragoras\r\nzum Wachsen brauchen."
+    },
+    {
+      "key": "",
+      "read_index": "1853",
+      "tag_source": "source_en",
+      "source_jp": "ウォーミッション《ダクレイム砦奪還戦》\r\nで高い戦果を上げた者に送られる勲章",
+      "source_en": "The Medal awarded to those who achieve high\r\nresults in the War Mission [Dacreim Fortress\r\nRecapture Battle].",
+      "text": "Auszeichnung für große Verdienste\r\nin der Kriegsmission „Rückeroberung\r\nder Festung Dacreim“."
+    },
+    {
+      "key": "",
+      "read_index": "1854",
+      "tag_source": "source_en",
+      "source_jp": "ウォーミッション《ジフール砦攻略戦》\r\nで高い戦果を上げた者に送られる勲章",
+      "source_en": "Medal awarded to those who achieve high results\r\nin the War Mission [Jifule Fortress Capture\r\nBattle].",
+      "text": "Auszeichnung für große Verdienste\r\nin der Kriegsmission „Angriff auf\r\ndie Festung Jifule“."
+    },
+    {
+      "key": "",
+      "read_index": "1855",
+      "tag_source": "source_en",
+      "source_jp": "友体/友活/友攻/友魔/友防/友護\r\n上記アビリティが付与される\r\n《至高ジュエリー【戦徒】》と交換可能な\r\nリング状プレート",
+      "source_en": "A ring-shaped plate that can be exchanged for the\r\nSupreme Jewelry [Myrmidon], which grants the\r\naugments:\r\nCompanion Health, Companion Stamina, Companion\r\nAttack, Companion Magick, Companion Defense,\r\nCompanion Magick Defense.",
+      "text": "Tauschbar gegen den Schmuck „Gefolgsmann“.\r\nEr gewährt Vasallen-LP, -Ausdauer, -Stärke,\r\n-Magie, -Abwehr und -Magieabwehr."
+    },
+    {
+      "key": "",
+      "read_index": "1856",
+      "tag_source": "source_en",
+      "source_jp": "探採/宝眼/延泉/安着/流断/薬効\r\n上記アビリティが付与される\r\n《至高ジュエリー【探究】》と交換可能な\r\nリング状プレート",
+      "source_en": "A ring-shaped plate that can be exchanged for the\r\nSupreme Jewelry [Inquiry], which grants the\r\naugments:\r\nGathering, Treasure Eye, Extended Springs, Safe\r\nLanding, Flow, Efficacy.",
+      "text": "Tauschbar gegen „Entdeckergeist“.\r\nDer Schmuck gewährt Gespür für Fundstellen,\r\nSchatzblick, Lang wirkendes Bad,\r\nSichere Landung, Ungehinderter Schritt\r\nund Arzneikunde."
+    },
+    {
+      "key": "",
+      "read_index": "1857",
+      "tag_source": "source_en",
+      "source_jp": "侵壊/侵護/減侵/豪握/強壮\r\n上記アビリティが付与される\r\n《至高ジュエリー【侵滅】》と交換可能な\r\nリング状プレート",
+      "source_en": "A ring-shaped plate that can be exchanged for the\r\nSupreme Jewelry [Purge], which grants the\r\naugments:\r\nInfected Destroyer, Infected Safeguard, Reduced\r\nCorruption, Great Grasp, Hardy.",
+      "text": "Tauschbar gegen „Bann des Befalls“.\r\nDer Schmuck gewährt Kernbrecher,\r\nSchutz vor Befallenen, Widerstand gegen\r\nBefall, Mächtiger Griff und Ausdauernde Kraft."
+    },
+    {
+      "key": "",
+      "read_index": "1858",
+      "tag_source": "source_en",
+      "source_jp": "羅刹/夜叉/空滅/速離/聖体\r\n上記アビリティが付与される\r\n《至高ジュエリー【夜帝】》と交換可能な\r\nリング状プレート",
+      "source_en": "A ring-shaped plate that can be exchanged for the\r\nSupreme Jewelry [Night Emperor], which grants the\r\naugments:\r\nRakshasa, Yasha, Sky Annihilation, Egression,\r\nHoly Body.",
+      "text": "Tauschbar gegen „Herrscher der Nacht“.\r\nDer Schmuck gewährt Rakshasa, Yaksha,\r\nWucht aus der Luft, Befreiung\r\nund Heiliger Leib."
+    },
+    {
+      "key": "",
+      "read_index": "1859",
+      "tag_source": "source_en",
+      "source_jp": "至高のジュエリーの元となる\r\nリングプレートの生産素材",
+      "source_en": "The production material for the ring plate, which\r\nserves as the foundation for exquisite jewelry.",
+      "text": "Material zur Herstellung von Ringplatten,\r\naus denen höchstrangiger Schmuck entsteht."
+    },
+    {
+      "key": "",
+      "read_index": "1860",
+      "tag_source": "source_en",
+      "source_jp": "友体/友活/友攻/友魔/友防/友護\r\n上記アビリティのLV.6より高い効果が付与される\r\nポーンが装備した場合は効果なし",
+      "source_en": "Grant the effect beyond LV.6 of the following\r\naugments:\r\nCompanion Health, Companion Stamina, Companion\r\nAttack,\r\nCompanion Magick, Companion Defense, Companion\r\nMagick Defense.\r\nNo effect when equipped on pawn.",
+      "text": "Vasallen-LP, -Ausdauer, -Stärke, -Magie,\r\n-Abwehr und -Magieabwehr wirken stärker\r\nals auf St. 6.\r\nWirkt nur bei Erweckten."
+    },
+    {
+      "key": "",
+      "read_index": "1861",
+      "tag_source": "source_en",
+      "source_jp": "探採/宝眼/延泉/安着/流断/薬効\r\n探採と宝眼以外はLV.6より高い効果が付与される\r\nポーンが装備した場合、探採/宝眼の効果なし",
+      "source_en": "Grants the following augments:\r\nGathering, Treasure Eye.\r\nGrant the effect beyond LV.6 of the following\r\naugments:\r\nExtended Springs, Safe Landing, Flow, Efficacy.\r\nGathering, Treasure Eye have no effect when\r\nequipped on pawn.",
+      "text": "Gewährt Gespür für Fundstellen und\r\nSchatzblick. Lang wirkendes Bad, Sichere\r\nLandung, Ungehinderter Schritt und\r\nArzneikunde wirken stärker als auf St. 6.\r\nDie ersten beiden wirken nur bei Erweckten."
+    },
+    {
+      "key": "",
+      "read_index": "1862",
+      "tag_source": "source_en",
+      "source_jp": "侵壊/侵護/減侵/豪握/強壮\r\n上記アビリティのLV.6より高い効果が付与される",
+      "source_en": "Grant the effect beyond LV.6 of the following\r\naugments:\r\nInfected Destroyer, Infected Safeguard,\r\nReduced Corruption, Great Grasp, Hardy.",
+      "text": "Kernbrecher, Schutz vor Befallenen,\r\nWiderstand gegen Befall, Mächtiger Griff\r\nund Ausdauernde Kraft wirken stärker\r\nals auf St. 6."
+    },
+    {
+      "key": "",
+      "read_index": "1863",
+      "tag_source": "source_en",
+      "source_jp": "羅刹/夜叉/空滅/速離/聖体\r\n上記アビリティのLV.6より高い効果が付与される",
+      "source_en": "Grant the effect beyond LV.6 of the following\r\naugments:\r\nRakshasa, Yasha, Sky Annihilation,\r\nEgression, Holy Body.",
+      "text": "Rakshasa, Yaksha, Wucht aus der Luft,\r\nBefreiung und Heiliger Leib wirken stärker\r\nals auf St. 6."
+    },
+    {
+      "key": "",
+      "read_index": "1870",
+      "tag_source": "source_en",
+      "source_jp": "エピタフロードに眠る魂\r\n英霊眠りし道 ラスニテ山麓の\r\n深部へ踏み入れるための力となる",
+      "source_en": "The noble souls of the fallen resting upon\r\nthe Epitaph Road now become the strength to venture deeper\r\ninto the Rathnite Foothills.",
+      "text": "Eine Seele, die auf dem Pfad der Heldengeister\r\nruht. Sie verleiht Kraft, um tiefer in den\r\nPfad im Rathnite-Vorgebirge vorzudringen."
+    },
+    {
+      "key": "",
+      "read_index": "1871",
+      "tag_source": "source_en",
+      "source_jp": "エピタフロードに眠る魂\r\n英霊眠りし道 フェルヤナ荒原の\r\n深部へ踏み入れるための力となる",
+      "source_en": "The noble souls of the fallen resting upon\r\nthe Epitaph Road now become the strength to venture deeper\r\ninto the Feryana Wilderness.",
+      "text": "Eine Seele, die auf dem Pfad der Heldengeister\r\nruht. Sie verleiht Kraft, um tiefer in den\r\nPfad in der Feryana-Wildnis vorzudringen."
+    },
+    {
+      "key": "",
+      "read_index": "1872",
+      "tag_source": "source_en",
+      "source_jp": "エピタフロードに眠る魂\r\nメガドシスの記憶の\r\n深部へ踏み入れるための力となる",
+      "source_en": "The noble souls of the fallen resting upon\r\nthe Epitaph Road now become the strength to venture deeper\r\ninto the Memory of Megadosys.",
+      "text": "Eine Seele, die auf dem Pfad der Heldengeister\r\nruht. Sie verleiht Kraft, um tiefer in die\r\n„Erinnerung von Megadosys“ vorzudringen."
+    },
+    {
+      "key": "",
+      "read_index": "1873",
+      "tag_source": "source_en",
+      "source_jp": "エピタフロードに眠る魂\r\nウルテカの記憶の\r\n深部へ踏み入れるための力となる",
+      "source_en": "The noble souls of the fallen resting upon\r\nthe Epitaph Road now become the strength to venture deeper\r\ninto the Memory of Urteca.",
+      "text": "Eine Seele, die auf dem Pfad der Heldengeister\r\nruht. Sie verleiht Kraft, um tiefer in die\r\n„Erinnerung von Urteca“ vorzudringen."
+    },
+    {
+      "key": "",
+      "read_index": "1878",
+      "tag_source": "source_en",
+      "source_jp": "神秘的な薄青色をした真珠\r\n非常に稀少なためか、手にした者に\r\n幸せをもたらすという噂もある",
+      "source_en": "A mysterious pearl with a pale blue color. It is\r\nsaid to bring happiness to those who possess it,\r\npossibly due to its extreme rarity.",
+      "text": "Eine geheimnisvolle, hellblaue Perle.\r\nVielleicht weil sie so selten ist, heißt\r\nes, sie bringe ihrem Besitzer Glück."
+    },
+    {
+      "key": "",
+      "read_index": "1887",
+      "tag_source": "source_en",
+      "source_jp": "ラスニテ山麓でのみ流通するコイン\r\n他の地方では手に入らず、ある意味稀少品\r\n《鑑定交換》の取引対象になるようだ",
+      "source_en": "Coins that are only circulated in the Rathnite\r\nFoothills.\r\nThey cannot be obtained in other regions and are\r\nsomewhat rare.\r\nIt seems they can be traded for [Appraisal\r\nExchange].",
+      "text": "Diese seltene Münze ist nur im\r\nRathnite-Vorgebirge im Umlauf.\r\nSie eignet sich wohl für\r\n„Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1888",
+      "tag_source": "source_en",
+      "source_jp": "フェルヤナ荒原でのみ流通するコイン\r\n他の地方では手に入らず、ある意味稀少品\r\n《鑑定交換》の取引対象になるようだ ",
+      "source_en": "Coins that are only circulated in the Feryana\r\nWilderness.\r\nThey cannot be obtained in other regions and are\r\nsomewhat rare.\r\nIt seems they can be traded for [Appraisal\r\nExchange].",
+      "text": "Diese seltene Münze ist nur in der\r\nFeryana-Wildnis im Umlauf.\r\nSie eignet sich wohl für\r\n„Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1889",
+      "tag_source": "source_en",
+      "source_jp": "メガドシス高地でのみ流通するコイン\r\n他の地方では手に入らず、ある意味稀少品\r\n《鑑定交換》の取引対象になるようだ ",
+      "source_en": "Coins that are only circulated in the Megadosys\r\nPlateau.\r\nThey cannot be obtained in other regions and are\r\nsomewhat rare.\r\nIt seems they can be traded for [Appraisal\r\nExchange].",
+      "text": "Diese seltene Münze ist nur im\r\nMegadosys-Hochland im Umlauf.\r\nSie eignet sich wohl für\r\n„Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1894",
+      "tag_source": "source_en",
+      "source_jp": "ウルテカ山岳でのみ流通するコイン\r\n他の地方では手に入らず、ある意味稀少品\r\n《鑑定交換》の取引対象になるようだ ",
+      "source_en": "Coins that are only circulated in the Urteca\r\nMountains.\r\nThey cannot be obtained in other regions and are\r\nsomewhat rare.\r\nIt seems they can be traded for [Appraisal\r\nExchange].",
+      "text": "Diese seltene Münze ist nur im\r\nUrteca-Gebirge im Umlauf.\r\nSie eignet sich wohl für\r\n„Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1895",
+      "tag_source": "source_en",
+      "source_jp": "一定の期間中に集めることができる\r\n調査兵団の証\r\n《鑑定交換》で利用できる",
+      "source_en": "Survey Corps Token.\r\nCan be collected within a certain period of time.\r\nCan be used in [Appraisal Exchange].",
+      "text": "Ein Abzeichen der Erkundungstruppe,\r\ndas du nur für begrenzte Zeit sammeln\r\nkannst. Für „Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1905",
+      "tag_source": "source_en",
+      "source_jp": "鑑定交換用素材\r\n黄金に輝くヤシの実からとれる繊維\r\n華やかな色に加え、しなやかで丈夫",
+      "source_en": "Appraisal Exchange Material:\r\nFiber obtained from golden shining coconuts.\r\nIn addition to its dazzling color, it is supple\r\nand sturdy.",
+      "text": "Material für „Begutachtung und Tausch“.\r\nFasern aus einer golden leuchtenden\r\nPalmfrucht. Sie sind geschmeidig, robust\r\nund von prachtvoller Farbe."
+    },
+    {
+      "key": "",
+      "read_index": "1985",
+      "tag_source": "source_en",
+      "source_jp": "ダッシュ時に消費するスタミナ量が\r\nさらに軽減され、速度がアップする",
+      "source_en": "The amount of stamina consumed during a dash is\r\nfurther reduced, and the speed increases.",
+      "text": "Sprinten kostet noch weniger Ausdauer.\r\nAußerdem sprintest du schneller."
+    },
+    {
+      "key": "",
+      "read_index": "1986",
+      "tag_source": "source_en",
+      "source_jp": "クライム時の移動速度がより上昇する",
+      "source_en": "Movement speed increases even further during\r\nclimbing.",
+      "text": "Du kletterst noch schneller."
+    },
+    {
+      "key": "",
+      "read_index": "1987",
+      "tag_source": "source_en",
+      "source_jp": "ジャンプ時、一層より高く跳びあがれる",
+      "source_en": "Increases jump height even further.",
+      "text": "Du kannst noch höher springen."
+    },
+    {
+      "key": "",
+      "read_index": "1988",
+      "tag_source": "source_en",
+      "source_jp": "装備した武器/防具の重量が\r\nさらに軽減される",
+      "source_en": "Reduces the weight of equipped weapons/armor even\r\nfurther.",
+      "text": "Deine ausgerüsteten Waffen und Rüstungen\r\nwiegen noch weniger."
+    },
+    {
+      "key": "",
+      "read_index": "1989",
+      "tag_source": "source_en",
+      "source_jp": "翼を模した紋章入りの欠片\r\n《鑑定交換》の取引対象になるようだ",
+      "source_en": "A fragment with a coat of arms resembling wings.\r\nIt appears to be eligible for an Appraisal\r\nExchange.",
+      "text": "Ein Splitter mit einem Flügelwappen.\r\nEr eignet sich wohl für\r\n„Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1990",
+      "tag_source": "source_en",
+      "source_jp": "掌を模した紋章入りの欠片\r\n《鑑定交換》の取引対象になるようだ",
+      "source_en": "A fragment with a coat of arms resembling a hand.\r\nIt appears to be eligible for an Appraisal\r\nExchange.",
+      "text": "Ein Splitter mit einem Handwappen.\r\nEr eignet sich wohl für\r\n„Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1991",
+      "tag_source": "source_en",
+      "source_jp": "風を模した紋章入りの欠片\r\n《鑑定交換》の取引対象になるようだ",
+      "source_en": "A fragment with a coat of arms resembling the\r\nwind.\r\nIt appears to be eligible for an Appraisal\r\nExchange.",
+      "text": "Ein Splitter mit einem Wappen in Form\r\ndes Windes. Er eignet sich wohl für\r\n„Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "1992",
+      "tag_source": "source_en",
+      "source_jp": "まるで重さを感じない欠片\r\n《鑑定交換》の取引対象になるようだ",
+      "source_en": "It seems to be a fragment that feels as if it has\r\nno weight.\r\nIt appears to be eligible for an Appraisal\r\nExchange.",
+      "text": "Ein beinahe schwereloser Splitter.\r\nEr eignet sich wohl für\r\n„Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "2006",
+      "tag_source": "source_en",
+      "source_jp": "特定の期間のみ入手できる禍々しい力の塊\r\n用途は無いが、欲しがる人物もいるようだ",
+      "source_en": "A sinister mass of power that can only be\r\nobtained during a specific period.\r\nIt seems that there are people who desire it,\r\neven though it has no use.",
+      "text": "Ein Klumpen unheilvoller Kraft, nur für\r\nbegrenzte Zeit erhältlich. Er hat keinen\r\nfesten Verwendungszweck, aber so mancher\r\nscheint ihn haben zu wollen."
+    },
+    {
+      "key": "",
+      "read_index": "2084",
+      "tag_source": "source_en",
+      "source_jp": "硬い鱗に覆われ、炎の力によって発光する翼膜\r\n《鑑定交換》の取引対象になるようだ",
+      "source_en": "Covered in tough scales, with wing membranes that\r\nglow with the power of fire.\r\nIt seems to be a suitable item for appraisal\r\nexchange.",
+      "text": "Eine Flügelhaut mit harten Schuppen.\r\nDie Kraft des Feuers lässt sie leuchten.\r\nSie eignet sich wohl für\r\n„Begutachtung und Tausch“."
+    },
+    {
+      "key": "",
+      "read_index": "2085",
+      "tag_source": "source_en",
+      "source_jp": "きめ細やかで華やかな香りのココアパウダー\r\n製菓材料として最適の品質",
+      "source_en": "A cocoa powder with a delicate and vibrant aroma.\r\nOptimal quality for confectionery ingredients.",
+      "text": "Fein gemahlenes, duftendes Kakaopulver.\r\nSeine Qualität macht es ideal zum Backen."
+    },
+    {
+      "key": "",
+      "read_index": "2086",
+      "tag_source": "source_en",
+      "source_jp": "後を引く甘味をもつはちみつ\r\nレスタニアの花々の風味が心地よく\r\n野生動物にも人にも大人気",
+      "source_en": "Lestania honey, with a lingering sweetness has a\r\ndelightful aroma of Lestania flowers, which is\r\nloved by both wild animals and humans.",
+      "text": "Ein Honig mit lang anhaltender Süße.\r\nEr schmeckt nach den Blumen Lestanias\r\nund ist bei Mensch und Tier beliebt."
+    },
+    {
+      "key": "",
+      "read_index": "2087",
+      "tag_source": "source_en",
+      "source_jp": "ウォーミッション《霧の森》\r\nで高い戦果を上げた者に送られる勲章",
+      "source_en": "Medal awarded to those who achieve high results\r\nin the War Mission [Forest of Mist].",
+      "text": "Auszeichnung für große Verdienste\r\nin der Kriegsmission im Nebelwald."
+    },
+    {
+      "key": "",
+      "read_index": "2088",
+      "tag_source": "source_en",
+      "source_jp": "ウォーミッション《蘇りし絶望の炎》\r\nで高い戦果を上げた者に送られる勲章",
+      "source_en": "Medal awarded to those who achieve high results\r\nin the War Mission [Resurrection of the Flame of\r\nDespair].",
+      "text": "Auszeichnung für große Verdienste\r\nin der Kriegsmission „Die Flamme\r\nder Verzweiflung kehrt zurück“."
+    },
+    {
+      "key": "",
+      "read_index": "2100",
+      "tag_source": "source_en",
+      "source_jp": "2018年新春に豪華賞品が当たる抽選券",
+      "source_en": "Lottery Ticket to Win Luxurious Prizes in the\r\n2018 New Year's Celebration.",
+      "text": "Los für die Neujahrsverlosung 2018\r\nmit wertvollen Preisen."
+    },
+    {
+      "key": "",
+      "read_index": "2105",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nファイター用のアビリティ効果を\r\n持つジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Fighters.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Kämpfer“."
+    },
+    {
+      "key": "",
+      "read_index": "2106",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nハンター用のアビリティ効果を\r\n持つジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Hunters.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Jäger“."
+    },
+    {
+      "key": "",
+      "read_index": "2107",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nプリースト用のアビリティ効果を\r\n持つジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Priest.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Priester“."
+    },
+    {
+      "key": "",
+      "read_index": "2108",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nシールドセージ用のアビリティ効果を\r\n持つジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Shield Sages.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Schildweiser“."
+    },
+    {
+      "key": "",
+      "read_index": "2109",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nシーカー用のアビリティ効果を\r\n持つジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Seekers.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Kundschafter“."
+    },
+    {
+      "key": "",
+      "read_index": "2110",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nソーサラー用のアビリティ効果を\r\n持つジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Sorcerers.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Erzmagier“."
+    },
+    {
+      "key": "",
+      "read_index": "2112",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nウォリアー用のアビリティ効果を\r\n持つジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Warriors.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Krieger“."
+    },
+    {
+      "key": "",
+      "read_index": "2113",
+      "tag_source": "source_en",
+      "source_jp": "《鑑定交換》で利用できるジュエリー\r\nアルケミスト用のアビリティ効果を\r\n持つジュエリーになる",
+      "source_en": "Jewelry that can be used for [Appraisal Exchange]\r\nand has augment effects for Alchemists.",
+      "text": "Schmuck für „Begutachtung und Tausch“.\r\nNach der Begutachtung verleiht er eine\r\nBegabung für die Klasse „Alchemist“."
+    },
+    {
+      "key": "",
+      "read_index": "2122",
+      "tag_source": "source_en",
+      "source_jp": "因果律に選ばれた者が持つ運命にあるもの\r\n《鑑定交換》で利用できる他\r\n特定装備の強化素材としても利用できる",
+      "source_en": "Something inherent in the fate of those chosen by\r\ncausality.\r\nCan be used in [Appraisal Exchange] and also as a\r\nstrengthening material for specific equipment.",
+      "text": "Wer vom Schicksal erwählt wurde, soll\r\ndieses Stück bei sich tragen.\r\nFür „Begutachtung und Tausch“ und zum\r\nVerstärken bestimmter Ausrüstung."
+    },
+    {
+      "key": "",
+      "read_index": "2131",
+      "tag_source": "source_en",
+      "source_jp": "おばけのようにフワフワと浮かんでいる布\r\nマンドラゴラに着せると、可愛くも怖い\r\n「おばけマンドラゴラ」に変身する",
+      "source_en": "Cloth that floats like a ghost, fluffy and light.\r\nWhen worn by a Mandragora, it transforms into the\r\ncute yet eerie \"Ghost Mandragora\".",
+      "text": "Ein Stoff, der wie ein Gespenst schwebt.\r\nZiehst du ihn einer Mandragora an, wird\r\nsie zur niedlich-gruseligen Geistermandragora."
+    },
+    {
+      "key": "",
+      "read_index": "2132",
+      "tag_source": "source_en",
+      "source_jp": "モスを連想させる見た目の発光する宝石\r\nマンドラゴラに肥料として与えると、美しく光輝く\r\n「ルミナスマンドラ･ランプ」に変身する",
+      "source_en": "A gem that resembles a glowing moth, it\r\ntransforms into a beautiful and radiant \"Luminous\r\nMandra Lamp\" when used as fertilizer for the\r\nMandragora.",
+      "text": "Ein leuchtender Stein, der an eine Motte\r\nerinnert. Als Dünger verwandelt er eine\r\nMandragora in eine leuchtende\r\nMandragora-Lampe."
+    },
+    {
+      "key": "",
+      "read_index": "2133",
+      "tag_source": "source_en",
+      "source_jp": "赤と白のまだら模様の苔が生えた珍しい宝石\r\nマンドラゴラに肥料として与えると、王の威厳が溢れる\r\n「おうさまマンドラゴラ」に変身する",
+      "source_en": "A rare gem with a mottled pattern of red and\r\nwhite moss growing on it.\r\nWhen used as fertilizer for the Mandragora, it\r\ntransforms into the majestic \"King Mandragora\".",
+      "text": "Ein seltener Stein mit rot und weiß\r\ngesprenkeltem Moos. Als Dünger lässt er\r\neine Mandragora zur stattlichen\r\nKönigsmandragora werden."
+    },
+    {
+      "key": "",
+      "read_index": "3618",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮でのみ入手できるアイテム\r\n宝石の中に何かが封印されている\r\n取り出すには特殊な技術が必要",
+      "source_en": "Items that can only be obtained in the\r\nBitterblack Maze.\r\nSomething is sealed within the gem.\r\nSpecial techniques are required to extract it.",
+      "text": "Nur im Finstergram-Labyrinth erhältlich.\r\nIn diesem Edelstein ist etwas versiegelt.\r\nUm es zu lösen, braucht man eine\r\nbesondere Technik."
+    },
+    {
+      "key": "",
+      "read_index": "3634",
+      "tag_source": "source_en",
+      "source_jp": "光りない夜空の色をした宝石\r\n邪悪な魔力を帯びている",
+      "source_en": "A jewel with the color of the dark night sky,\r\ndevoid of light, and imbued with wicked magick.",
+      "text": "Ein Edelstein, schwarz wie der Nachthimmel\r\nohne Sterne. Er birgt finstere Magie."
+    },
+    {
+      "key": "",
+      "read_index": "3635",
+      "tag_source": "source_en",
+      "source_jp": "極限まで蓄積された禍々しい力の塊\r\n強大なる力を持つ者を象った装具の強化素材",
+      "source_en": "A cluster of ominous power accumulated to its\r\nutmost limit,\r\na strengthening material resembling one who\r\npossesses immense strength.",
+      "text": "Ein Klumpen aus verdichteter finsterer Kraft.\r\nVerstärkt Ausrüstung, die mächtige\r\nGestalten zum Vorbild hat."
+    },
+    {
+      "key": "",
+      "read_index": "3636",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Fighter's Slash\r\nattribute increases.\r\n*The effect is activated when attacking or when\r\nit matches the physical attribute of the status\r\napplication.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Kämpfer“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3637",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Fighter's Impact\r\nattribute increases. *This effect is activated\r\nwhen attacking or when it matches the physical\r\nattribute of the status application.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Kämpfer“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3638",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの射属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Fighter's Pierce\r\nattribute increases. *This effect is activated\r\nwhen attacking or when it matches the physical\r\nattribute of the status application.",
+      "text": "Erhöht den Stichschaden der Klasse\r\n„Kämpfer“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3639",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The amount of damage inflicted by the Fighter's\r\nnon-elemental magick attacks increases.\r\n*This effect is activated when attacking or when\r\nmatching the attribute of the status application.\r\n(Note: This effect is invalid during enchantment\r\nchanges).",
+      "text": "Erhöht als „Kämpfer“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3640",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The amount of damage inflicted by the Fighter's\r\nFire attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Kämpfer“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3641",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The amount of damage inflicted by the Fighter's\r\nIce attribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Kämpfer“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3642",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "Increases the damage inflicted by the Fighter's\r\nLightning attribute. *This effect is activated\r\nwhen attacking or when the magick attribute matches\r\nthe applied status. (Note: This effect is invalid\r\nduring enchantment changes).",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Kämpfer“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3643",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "Increases the amount of damage inflicted by the\r\nFighter's Holy attribute. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Kämpfer“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3644",
+      "tag_source": "source_en",
+      "source_jp": "ファイターの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Fighter's Dark\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Kämpfer“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3645",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Hunter's Slash\r\nattribute increases.\r\n*This effect is activated when attacking or when\r\nmatching the physical attribute of the status\r\napplication.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Jäger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3646",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The amount of damage inflicted by the Hunter's\r\nstriking attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nphysical attribute of the status application.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Jäger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3647",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの射属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "Hunter's damage is increased by their piercing\r\nattribute.\r\n*This effect is activated when attacking or when\r\nmatching the physical attribute of the status\r\napplication.",
+      "text": "Erhöht den Stichschaden der Klasse\r\n„Jäger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3648",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Hunter's\r\nnon-elemental magick increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht als „Jäger“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3649",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The amount of damage inflicted by the Hunter's\r\nFire attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Jäger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3650",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The amount of damage inflicted by the Hunter's\r\nIce attribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Jäger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3651",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Hunter's Lightning\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Jäger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3652",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Hunter's Holy\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Jäger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3653",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Hunter's Dark\r\nattribute increases. *This effect is activated\r\nwhen attacking or when it matches the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Jäger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3654",
+      "tag_source": "source_en",
+      "source_jp": "プリーストの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The amount of damage inflicted by the Priest's\r\nSlash attribute increases. *Effective when\r\nattacking or when matching the physical attribute\r\nof the status application.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Priester“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3655",
+      "tag_source": "source_en",
+      "source_jp": "プリーストの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The amount of damage inflicted by the Priest's\r\nImpact attribute increases. *The effect is\r\nactivated when attacking or when it matches the\r\nphysical attribute of the status application.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Priester“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3656",
+      "tag_source": "source_en",
+      "source_jp": "プリーストの射属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The amount of damage inflicted by the Priest's\r\nPierce attribute increases. *Effective when\r\nattacking or when matching the physical attribute\r\nof the status application.",
+      "text": "Erhöht den Stichschaden der Klasse\r\n„Priester“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3657",
+      "tag_source": "source_en",
+      "source_jp": "プリーストの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "Increases the amount of damage inflicted by the\r\nPriest's non-elemental magick. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht als „Priester“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3658",
+      "tag_source": "source_en",
+      "source_jp": "プリーストの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Priest's Fire\r\nattribute is increased.\r\n*This effect is activated when attacking or when\r\nmatching the attribute of the status application.\r\n(Note: This effect is invalid during enchantment\r\nchanges).",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Priester“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3659",
+      "tag_source": "source_en",
+      "source_jp": "プリーストの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "Increases the amount of damage\r\ninflicted by the Priest's Ice attribute.\r\n*This effect is activated when attacking or when\r\nmatching the attribute of the status application.\r\n(Note: This effect is invalid during enchantment\r\nchanges).",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Priester“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3660",
+      "tag_source": "source_en",
+      "source_jp": "プリーストの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage amount inflicted by the Priest's\r\nLightning attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Priester“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3661",
+      "tag_source": "source_en",
+      "source_jp": "プリーストの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Priest's Holy\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Priester“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3662",
+      "tag_source": "source_en",
+      "source_jp": "プリーストの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Priest's Dark\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Priester“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3663",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Shield Sage's Slash\r\nattribute increases.\r\n*The effect is activated when attacking or when\r\nit matches the physical attribute of the status\r\napplication.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Schildweiser“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3664",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Shield Sage's Impact\r\nattribute increases.\r\n*The effect is activated when attacking or when\r\nit matches the physical attribute of the status\r\napplication.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Schildweiser“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3665",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの射属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Shield Sage's Pierce\r\nattribute increases. *The effect is activated when\r\nattacking or when it matches the physical\r\nattribute of the status application.",
+      "text": "Erhöht den Stichschaden der Klasse\r\n„Schildweiser“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3666",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Shield Sage's\r\nnon-elemental magick increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht als „Schildweiser“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3667",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage amount inflicted by the Shield Sage's\r\nFire attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Schildweiser“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3668",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Shield Sage's Ice\r\nattribute increases.\r\n*This effect is activated when attacking or when\r\nmatching the attribute of the status application.\r\n(Note: This effect is invalid during enchantment\r\nchanges).",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Schildweiser“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3669",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage amount inflicted by the Shield Sage's\r\nLightning attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Schildweiser“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3670",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Shield Sage's Holy\r\nattribute increases.\r\n*This effect is activated when attacking or when\r\nmatching the attribute of the status application.\r\n(Note: This effect is invalid during enchantment\r\nchanges).",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Schildweiser“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3671",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage amount inflicted by the Shield Sage's\r\nDark attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Schildweiser“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3672",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The amount of damage inflicted by the Seeker's\r\nSlash attribute increases. *Effective when\r\nattacking or when matching the physical attribute\r\nof the status application.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Kundschafter“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3673",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Seeker's Impact\r\nattribute increases.\r\n*The effect is activated when attacking or when\r\nit matches the physical attribute of the status\r\napplication.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Kundschafter“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3674",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの射属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The amount of damage inflicted by the Seeker's\r\nPierce attribute increases. *Effective when\r\nattacking or when matching the physical attribute\r\nof the status application.",
+      "text": "Erhöht den Stichschaden der Klasse\r\n„Kundschafter“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3675",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Seeker's\r\nnon-elemental magick increases.\r\n*This effect is activated when attacking or when\r\nmatching the attribute of the status application.\r\n(Note: This effect is invalid during enchantment\r\nchanges).",
+      "text": "Erhöht als „Kundschafter“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3676",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Seeker's Fire\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Kundschafter“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3677",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Seeker's Ice\r\nattribute increases.\r\n*This effect is activated when attacking or when\r\nmatching the attribute of the status application.\r\n(Note: This effect is invalid during enchantment\r\nchanges).",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Kundschafter“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3678",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Seeker's Lightning\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Kundschafter“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3679",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Seeker's Lightning\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Kundschafter“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3680",
+      "tag_source": "source_en",
+      "source_jp": "シーカーの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Seeker's Dark\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Kundschafter“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3681",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The amount of damage inflicted by the Sorcerer's\r\nSlash attribute increases. *Effective when\r\nattacking or when matching the physical attribute\r\nof the status application.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3682",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Sorcerer's Impact\r\nattribute increases. *The effect is activated when\r\nattacking or when it matches the physical\r\nattribute of the status application.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3683",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの射属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Sorcerer's Pierce\r\nattribute increases.\r\n*The effect is activated when attacking or when\r\nit matches the physical attribute of the status\r\napplication.",
+      "text": "Erhöht den Stichschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3684",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Sorcerer's\r\nnon-elemental magick increases.*This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht als „Erzmagier“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3685",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Sorcerer's Fire\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3686",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage amount inflicted by the Sorcerer's Ice\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3687",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Sorcerer's Lightning\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3688",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Sorcerer's Holy\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3689",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Sorcerer's Dark\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Erzmagier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3690",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Element Archer's\r\nSlash attribute increases. *This effect is\r\nactivated when attacking or when it matches the\r\nphysical attribute of the status application.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Elementarschütze“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3691",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Element Archer's\r\nstriking attribute increases.\r\n*This effect is activated when attacking or when\r\nit matches the physical attribute of the status\r\napplication.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Elementarschütze“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3692",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの射属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Element Archer's\r\nPierce attribute increases.\r\n*The effect is activated when attacking or when\r\nit matches the physical attribute of the status\r\napplication.",
+      "text": "Erhöht den Stichschaden der Klasse\r\n„Elementarschütze“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3693",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage dealt by the Element Archer's\r\nnon-elemental magick attacks increases.\r\n*This effect is activated when attacking or when\r\nmatching the attribute of the status application.\r\n(Note: This effect is invalid during enchantment\r\nchanges).",
+      "text": "Erhöht als „Elementarschütze“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3694",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Element Archer's fire\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Elementarschütze“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3695",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage amount inflicted by the Element\r\nArcher's Ice attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Elementarschütze“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3696",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Element Archer's\r\nLightning attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Elementarschütze“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3697",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Element Archer's Holy\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Elementarschütze“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3698",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage amount inflicted by the Element\r\nArcher's Dark attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Elementarschütze“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3699",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The amount of damage inflicted by the Warrior's\r\nSlash attribute increases. *Effective when\r\nattacking or when matching the physical attribute\r\nof the status application.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Krieger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3700",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Warrior's Impact\r\nattribute increases. *The effect is activated when\r\nattacking or when it matches the physical\r\nattribute of the status application.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Krieger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3701",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの射属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The amount of damage inflicted increases based on\r\nthe Warrior's Pierce attribute.\r\n*This effect is activated when attacking or when\r\nit matches the physical attribute of the status\r\napplication.",
+      "text": "Erhöht den Stichschaden der Klasse\r\n„Krieger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3702",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Warrior's\r\nnon-elemental magick increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht als „Krieger“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3703",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Warrior's Fire\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Krieger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3704",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage amount inflicted by the Warrior's Ice\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Krieger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3705",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Warrior's Lightning\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Krieger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3706",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Warrior's Holy\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Krieger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3707",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Warrior's Dark\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Krieger“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3708",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Alchemist's Slash\r\nattribute increases. *The effect is activated when\r\nattacking or when it matches the physical\r\nattribute of the status application.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Alchemist“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3709",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Alchemist's Impact\r\nattribute increases. *The effect is activated when\r\nattacking or when it matches the physical\r\nattribute of the status application.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Alchemist“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3710",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの射属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted increases based on the\r\nAlchemist's Pierce attribute. *The effect is\r\nactivated when attacking or when it matches the\r\nphysical attribute of the status application.",
+      "text": "Erhöht den Stichschaden der Klasse\r\n„Alchemist“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3711",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Alchemist's\r\nnon-elemental magick increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht als „Alchemist“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3712",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Alchemist's fire\r\nattribute is increased.\r\n*This effect is activated when attacking or when\r\nmatching the attribute of the status application.\r\n(Note: This effect is invalid during enchantment\r\nchanges).",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Alchemist“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3713",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Alchemist's Ice\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Alchemist“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3714",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage amount inflicted by the Alchemist's\r\nLightning attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Alchemist“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3715",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Alchemist's Holy\r\nattribute increases. *This effect is activated\r\nwhen attacking or when matching the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Alchemist“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3716",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage amount inflicted by the Alchemist's\r\nDark attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Alchemist“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3717",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the Spirit Lancer's Slash\r\nattribute increases. *Effective when attacking or\r\nwhen matching the physical attribute of the status\r\napplication.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Geisterlancier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3718",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The amount of damage inflicted by the Spirit\r\nLancer's Impact attribute increases. *This effect\r\nis activated when attacking or when matching the\r\nphysical attribute of the status application.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Geisterlancier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3719",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの射属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The amount of damage inflicted increases based on\r\nthe Spirit Lancer's Pierce attribute. *This effect\r\nis activated when attacking or when it matches the\r\nphysical attribute of the status application.",
+      "text": "Erhöht den Stichschaden der Klasse\r\n„Geisterlancier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3720",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the Spirit Lancer's\r\nnon-elemental magick increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht als „Geisterlancier“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3721",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage amount inflicted by the Spirit\r\nLancer's Fire attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Geisterlancier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3722",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage amount inflicted by the Spirit\r\nLancer's Ice attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Geisterlancier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3723",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage amount inflicted by the Spirit\r\nLancer's Lightning attribute increases. *This\r\neffect is activated when attacking or when\r\nmatching the attribute of the status application.\r\n(Note: This effect is invalid during enchantment\r\nchanges).",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Geisterlancier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3724",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage amount inflicted by the Spirit\r\nLancer's Holy attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Geisterlancier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3725",
+      "tag_source": "source_en",
+      "source_jp": "スピリットランサーの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage amount inflicted by the Spirit\r\nLancer's Dark attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Geisterlancier“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3726",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの斬属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the High Scepter's Slash\r\nattribute increases.\r\n*The effect is activated when attacking or when\r\nit matches the physical attribute of the status\r\napplication.",
+      "text": "Erhöht den Schnittschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3727",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの打属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "The damage inflicted by the High Scepter's Impact\r\nattribute increases. *The effect is activated when\r\nattacking or when it matches the physical\r\nattribute of the status application.",
+      "text": "Erhöht den Schlagschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3728",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの射属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の\r\n物理属性と一致する場合、効果を発揮する",
+      "source_en": "High Scepter's damage is increased by their\r\npiercing attribute.\r\n*This effect is activated when attacking or when\r\nmatching the physical attribute of the status\r\napplication.",
+      "text": "Erhöht den Stichschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn die physische\r\nSchadensart übereinstimmt."
+    },
+    {
+      "key": "",
+      "read_index": "3729",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの魔法無属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "Damage inflicted by the High Scepter's\r\nnon-elemental magick increases.\r\n*This effect is activated when attacking or when\r\nmatching the attribute of the status application.\r\n(Note: This effect is invalid during enchantment\r\nchanges).",
+      "text": "Erhöht als „Zauberklinge“ den Schaden\r\nohne Element.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3730",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの炎属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The amount of damage inflicted by the High\r\nScepter's Fire attribute increases. *This effect\r\nis activated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Feuerschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3731",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの氷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The amount of damage inflicted by the High\r\nScepter's Ice attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Eisschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3732",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの雷属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the High Scepter's\r\nLightning attribute increases. *This effect is\r\nactivated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Blitzschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3733",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの聖属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The amount of damage inflicted by the High\r\nScepter's Holy attribute increases. *This effect\r\nis activated when attacking or when matching the\r\nattribute of the status application. (Note: This\r\neffect is invalid during enchantment changes).",
+      "text": "Erhöht den Heiligschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3734",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターの闇属性によって\r\n与えるダメージ量が増加する\r\n※攻撃時や、ステータス適用の魔法属性と一致する\r\n場合、効果を発揮する (エンチャント変化時は無効)",
+      "source_en": "The damage inflicted by the High Scepter's Dark\r\nattribute increases. *This effect is activated\r\nwhen attacking or when it matches the attribute of\r\nthe status application. (Note: This effect is\r\ninvalid during enchantment changes).",
+      "text": "Erhöht den Dunkelschaden der Klasse\r\n„Zauberklinge“.\r\nWirkt bei Angriffen und bei der\r\nWerteberechnung, wenn das passende\r\nMagieattribut vorliegt. Ändert eine\r\nVerzauberung das Element, entfällt der Bonus."
+    },
+    {
+      "key": "",
+      "read_index": "3745",
+      "tag_source": "source_en",
+      "source_jp": "白竜神殿への日々の貢献を認めて発行されるメダル\r\n集めることでそれに応じた品物と交換することができる",
+      "source_en": "Medals issued in recognition of daily\r\ncontributions to the White Dragon Temple.\r\nBy collecting them, you can exchange them for\r\ncorresponding items.",
+      "text": "Medaille für die tägliche Hilfe im\r\nTempel des Weißen Drachen.\r\nSammle sie und tausche sie gegen\r\nentsprechende Gegenstände ein."
+    },
+    {
+      "key": "",
+      "read_index": "3746",
+      "tag_source": "source_en",
+      "source_jp": "壊れかけの石造りの鍵\r\n強力な闇の力を帯びており、異なる\r\n大陸へ繋がる扉を開く",
+      "source_en": "A partially broken stone key imbued with powerful\r\ndark magick, capable of opening a door leading to a\r\ndifferent continent.",
+      "text": "Ein brüchiger Schlüssel aus Stein.\r\nIn ihm steckt mächtige Finsternis.\r\nEr öffnet eine Tür zu einem anderen\r\nKontinent."
+    },
+    {
+      "key": "",
+      "read_index": "3751",
+      "tag_source": "source_en",
+      "source_jp": "特殊なクラフトに用いる素材\r\nポーンのみが扱うことができる液体",
+      "source_en": "A liquid that only Pawns can handle, used for\r\nspecial Crafts.",
+      "text": "Eine Flüssigkeit für besondere\r\nHandwerksarbeiten, mit der nur\r\nVasallen umgehen können."
+    },
+    {
+      "key": "",
+      "read_index": "3777",
+      "tag_source": "source_en",
+      "source_jp": "赤色の表紙が付いた一般的な魔道書",
+      "source_en": "A typical Grimoire with a red cover.",
+      "text": "Ein gewöhnliches Zauberbuch\r\nmit rotem Einband."
+    },
+    {
+      "key": "",
+      "read_index": "3778",
+      "tag_source": "source_en",
+      "source_jp": "青色の表紙が付いた一般的な魔道書",
+      "source_en": "A typical Grimoire with a blue cover.",
+      "text": "Ein gewöhnliches Zauberbuch\r\nmit blauem Einband."
+    },
+    {
+      "key": "",
+      "read_index": "3779",
+      "tag_source": "source_en",
+      "source_jp": "緑色の表紙が付いた一般的な魔道書",
+      "source_en": "A typical Grimoire with a green cover.",
+      "text": "Ein gewöhnliches Zauberbuch\r\nmit grünem Einband."
+    },
+    {
+      "key": "",
+      "read_index": "3780",
+      "tag_source": "source_en",
+      "source_jp": "黄色の表紙が付いた一般的な魔道書",
+      "source_en": "A typical Grimoire with a yellow cover.",
+      "text": "Ein gewöhnliches Zauberbuch\r\nmit gelbem Einband."
+    },
+    {
+      "key": "",
+      "read_index": "3781",
+      "tag_source": "source_en",
+      "source_jp": "紫色の表紙が付いた一般的な魔道書",
+      "source_en": "A typical Grimoire with a purple cover.",
+      "text": "Ein gewöhnliches Zauberbuch\r\nmit violettem Einband."
+    },
+    {
+      "key": "",
+      "read_index": "3921",
+      "tag_source": "source_en",
+      "source_jp": "異界の狭間にて入手できる不思議な結晶\r\n覚者がポーンの民と契約を結ぶために必要なもの",
+      "source_en": "Mysterious crystals that are found in the Rift.\r\nUsed to sign a contract with a new Pawn.",
+      "text": "Ein rätselhafter Kristall aus dem Rift.\r\nErweckte brauchen ihn, um mit einem\r\nVasallen einen Pakt zu schließen."
+    },
+    {
+      "key": "",
+      "read_index": "3926",
+      "tag_source": "source_en",
+      "source_jp": "メルゴダ護政区、《軍事指導官室》の鍵\r\nこの建物のどこかで使えるかもしれない",
+      "source_en": "The key to the [Military leaders' room].\r\nIt might be usable somewhere in this building.",
+      "text": "Schlüssel zum Büro des Militärberaters\r\nim Wachtbezirk Mergoda. Er passt\r\nvielleicht zu einer Tür in diesem Gebäude."
+    },
+    {
+      "key": "",
+      "read_index": "3927",
+      "tag_source": "source_en",
+      "source_jp": "メルゴダ護政区・《特別研究区》の鍵\r\n大石塊と同じ紋章が彫り込まれている",
+      "source_en": "The key to the Mergoda District's [Special\r\nResearch District].\r\nA symbol is engraved, reminiscent of large rocks.",
+      "text": "Schlüssel zum Sonderforschungsbereich\r\nim Wachtbezirk Mergoda. Er trägt dasselbe\r\nWappen wie der gewaltige Steinblock."
+    },
+    {
+      "key": "",
+      "read_index": "3928",
+      "tag_source": "source_en",
+      "source_jp": "ガルドノック砦の巨大な鍵\r\n正面の大門を開くためのものらしい",
+      "source_en": "Gardnock Fortress' huge key.\r\nIt seems to open the main gate of the fort.",
+      "text": "Der riesige Schlüssel von Fort Gardnox.\r\nEr öffnet wohl das Haupttor."
+    },
+    {
+      "key": "",
+      "read_index": "3929",
+      "tag_source": "source_en",
+      "source_jp": "イベント封鎖用アイテム\r\n欠番だがIDはOM側で使用",
+      "source_en": "Event Blocked Item.\r\nOnly used Server-Side.",
+      "text": "Interner Gegenstand für Ereignissperren.\r\nDer Eintrag ist ausgelassen.\r\nOM verwendet die ID."
+    },
+    {
+      "key": "",
+      "read_index": "3930",
+      "tag_source": "source_en",
+      "source_jp": "ドリード城地下に保管されていた旧時代の遺物\r\n謎の魔物が持っていたものと同じ物のようだが――？",
+      "source_en": "An ancient artifact that had been stored in the \r\nbasement of Dreed Castle.\r\nIt appears to be the same item that the \r\nmysterious monster was carrying—but...?.",
+      "text": "Ein Relikt aus alter Zeit, das unter\r\nBurg Dreed aufbewahrt wurde. Es sieht\r\naus wie das Gefäß des rätselhaften Monsters."
+    },
+    {
+      "key": "",
+      "read_index": "3931",
+      "tag_source": "source_en",
+      "source_jp": "キースヒルトの命を収めた命の器\r\n清らかな光が静かに満たされている",
+      "source_en": "The legendary Vessel of Life.\r\nSeems to be filled with light.",
+      "text": "Ein Gefäß, in dem Kieshildts Lebenskraft\r\nruht. Ein reines Licht erfüllt es."
+    },
+    {
+      "key": "",
+      "read_index": "3932",
+      "tag_source": "source_en",
+      "source_jp": "ズールの命を収めた命の器\r\n赤い光が禍々しく脈動している",
+      "source_en": "The Vessel of Life corrupted by Zuhl.\r\nIt is pulsating with a violent red glow.",
+      "text": "Ein Gefäß mit Zuhls Lebenskraft.\r\nUnheilvolles rotes Licht pulsiert darin."
+    },
+    {
+      "key": "",
+      "read_index": "3933",
+      "tag_source": "source_en",
+      "source_jp": "テオドールが制作した命の器\r\nディアマンテスの命を収めるためのもの",
+      "source_en": "The Vessel of Life created by Theodore.\r\nUsed to accomodate Diamantes.",
+      "text": "Ein von Theodor gefertigtes Gefäß, das\r\nDiamantes’ Lebenskraft aufnehmen sollte."
+    },
+    {
+      "key": "",
+      "read_index": "3934",
+      "tag_source": "source_en",
+      "source_jp": "グリッテン砦補強のため準備された資材\r\n砦の副官ヴァネッサに届けよう",
+      "source_en": "Materials prepared to reinforce Fort Gritten.\r\nDeliver this to Lieutenant Vanessa.",
+      "text": "Material zur Verstärkung von Fort Gritten.\r\nBring es zu Vanessa, der stellvertretenden\r\nKommandantin des Forts."
+    },
+    {
+      "key": "",
+      "read_index": "3935",
+      "tag_source": "source_en",
+      "source_jp": "相当古い時代の難解な文書\r\n複雑な図とともに記された古語は、ほぼ読みとれない",
+      "source_en": "An esoteric document of considerable age.\r\nAncient words written with complicated figures,\r\ntoo damaged to read.",
+      "text": "Ein rätselhaftes Schriftstück aus\r\nferner Zeit. Die alte Sprache ist trotz\r\nder aufwendigen Zeichnungen kaum lesbar."
+    },
+    {
+      "key": "",
+      "read_index": "3937",
+      "tag_source": "source_en",
+      "source_jp": "ディアマンテスの命を収めた命の器\r\nレスタニアの運命を揺るがすほど\r\n強大な力を秘めている",
+      "source_en": "Diamantes Life Vessel.\r\nIts mighty power can shake the fate of Lestania.",
+      "text": "Gefäß mit Diamantes’ Lebenskraft.\r\nEs birgt genug Macht, um Lestanias\r\nSchicksal zu erschüttern."
+    },
+    {
+      "key": "",
+      "read_index": "3939",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの弓矢による攻撃に\r\n状態異常【毒】を付与",
+      "source_en": "Used in attacks with a Hunter's bow and arrow.\r\nCauses the [Poison] debilitation.",
+      "text": "Verleiht den Pfeilangriffen des Jägers\r\nden Zustand „Gift“."
+    },
+    {
+      "key": "",
+      "read_index": "3940",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの弓矢による攻撃に\r\n状態異常【油濡れ】を付与",
+      "source_en": "Used in attacks with a Hunter's bow and arrow.\r\nCauses the [Tarred] debilitation.",
+      "text": "Verleiht den Pfeilangriffen des Jägers\r\nden Zustand „Öl“."
+    },
+    {
+      "key": "",
+      "read_index": "3941",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの弓矢による攻撃に\r\n状態異常【睡眠】を付与",
+      "source_en": "Used in attacks with a Hunter's bow and arrow.\r\nCauses the [Sleep] debilitation.",
+      "text": "Verleiht den Pfeilangriffen des Jägers\r\nden Zustand „Schlaf“."
+    },
+    {
+      "key": "",
+      "read_index": "3942",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの弓矢による攻撃に\r\n状態異常【スキル封印】を付与",
+      "source_en": "Used in attacks with a Hunter's bow and arrow.\r\nCauses the [Skills Stifled] debilitation.",
+      "text": "Verleiht den Pfeilangriffen des Jägers\r\nden Zustand „Fertigkeitssiegel“."
+    },
+    {
+      "key": "",
+      "read_index": "3943",
+      "tag_source": "source_en",
+      "source_jp": "ハンターの弓矢による攻撃に\r\n状態異常【遅延】を付与",
+      "source_en": "Used in attacks with a Hunter's bow and arrow.\r\nCauses the [Slow] debilitation.",
+      "text": "Verleiht den Pfeilangriffen des Jägers\r\nden Zustand „Verlangsamung“."
+    }
+  ]
+}

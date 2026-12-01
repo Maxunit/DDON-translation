@@ -309,10 +309,10 @@
     {
       "key": "ana_bitterblack_match_014",
       "read_index": "571",
-      "tag_source": "source_en",
+      "tag_source": "source_jp",
       "source_jp": "<COL ffdc78>黄金石</COL>を使って即時クリアしますか？\r\n<COL ffdc78>黄金石 <VAL GS></COL>を消費します（所持数：<HAVE GS>）\r\n即時クリア報酬として\r\n以下のアイテムが追加で獲得できます",
       "source_en": "Do you want to use the <COL ffdc78>Golden\r\nGemstone</COL> for an instant clear?\r\nIt will consume the <COL ffdc78>Golden\r\nGemstone</COL> (current amount: <HAVE GS>).\r\nAs an instant clear reward,\r\nyou can also obtain the following items:",
-      "text": "Möchtest du das Labyrinth für <COL ffdc78>Goldsteine\r\nsofort abschließen</COL>?\r\nDafür werden <COL ffdc78>Goldsteine\r\nverbraucht</COL> (im Besitz: <HAVE GS>).\r\nBeim sofortigen Abschluss erhältst du\r\naußerdem folgende Gegenstände:"
+      "text": "Möchtest du das Labyrinth mit <COL ffdc78>Goldsteinen</COL>\r\nsofort abschließen?\r\nKosten: <COL ffdc78><VAL GS> Goldsteine</COL>\r\n(Im Besitz: <HAVE GS>)\r\nBeim sofortigen Abschluss erhältst du\r\naußerdem folgende Gegenstände:"
     },
     {
       "key": "ana_bitterblack_match_015",
@@ -360,7 +360,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET>を\r\nブラックリストに追加します。よろしいですか？",
       "source_en": "<NAME TARGET> \r\nwill be added to your blacklist.\r\nAre you sure?",
-      "text": "Möchtest du <NAME TARGET>\r\n\r\nauf deine Sperrliste setzen?"
+      "text": "Möchtest du\r\n<NAME TARGET>\r\nauf deine Sperrliste setzen?"
     },
     {
       "key": "ana_blist_del",
@@ -432,7 +432,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME ETC> が切れました",
       "source_en": "<NAME ETC> \r\nhas expired.",
-      "text": "<NAME ETC>\r\n ist abgelaufen."
+      "text": "<NAME ETC>\r\nist abgelaufen."
     },
     {
       "key": "ana_charge_course_limit_1h",
@@ -440,7 +440,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME ETC> の期限が、残り1時間をきりました",
       "source_en": "<NAME ETC> \r\nhas 1 hour remaining.",
-      "text": "<NAME ETC>\r\nläuft in einer Stunde ab."
+      "text": "<NAME ETC>\r\nläuft in weniger als einer Stunde ab."
     },
     {
       "key": "ana_charge_course_limit_24h",
@@ -448,7 +448,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME ETC> の期限が、残り24時間をきりました",
       "source_en": "<NAME ETC> \r\nhas 24 hours remaining.",
-      "text": "<NAME ETC>\r\nläuft in 24 Stunden ab."
+      "text": "<NAME ETC>\r\nläuft in weniger als 24 Stunden ab."
     },
     {
       "key": "ana_charge_course_start",
@@ -456,7 +456,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME ETC> が発動しました",
       "source_en": "<NAME ETC> \r\nhas been activated.",
-      "text": "<NAME ETC>\r\n wurde aktiviert."
+      "text": "<NAME ETC>\r\nwurde aktiviert."
     },
     {
       "key": "ana_clan_authority_settings_err_01",

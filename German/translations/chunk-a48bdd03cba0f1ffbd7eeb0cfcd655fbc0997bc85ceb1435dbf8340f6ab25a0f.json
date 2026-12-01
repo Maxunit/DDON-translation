@@ -224,7 +224,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME CLAN>に\r\n加入申請をします。よろしいですか？\r\n（一定期間承認されない場合、申請はキャンセルされます）",
       "source_en": "You will submit an application to\r\njoin \r\n<NAME CLAN>.\r\nAre you sure?\r\n(If it is not accepted within a period of time,\r\nthe invite will be canceled)",
-      "text": "Du bewirbst dich beim Clan\r\n\r\n<NAME CLAN>.\r\nFortfahren?\r\n(Die Bewerbung verfällt, wenn sie\r\nnicht rechtzeitig angenommen wird.)"
+      "text": "Du bewirbst dich beim Clan\r\n<NAME CLAN>. Fortfahren?\r\n(Die Bewerbung verfällt, wenn sie\r\nnicht rechtzeitig angenommen wird.)"
     },
     {
       "key": "ana_clan_join_result",
@@ -304,7 +304,7 @@
       "tag_source": "source_en",
       "source_jp": "クランの情報を公開してメンバーを募集しますか？\r\n（クラン編集から設定変更できます）",
       "source_en": "Are you sure you want to recruit members using the public information of the clan?\r\n(You can change these settings in Edit Clan)",
-      "text": "Möchtest du mit dem öffentlichen Clanprofil nach neuen Mitgliedern suchen?\r\n(Änderungen sind unter „Clan bearbeiten“ möglich.)"
+      "text": "Möchtest du über das öffentliche\r\nClanprofil neue Mitglieder suchen?\r\n(Änderbar unter „Clan bearbeiten“.)"
     },
     {
       "key": "ana_cmd_error",
@@ -400,7 +400,7 @@
       "tag_source": "source_en",
       "source_jp": "コンテンツ中はパーティーから抜けられません",
       "source_en": "You cannot leave party while searching for\r\ncontent.",
-      "text": "Während der Missionssuche kannst du\r\ndie Gruppe nicht verlassen."
+      "text": "Während einer Aktivität kannst du\r\ndie Gruppe nicht verlassen."
     },
     {
       "key": "ana_countdown_die",
@@ -456,7 +456,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME PAWN>の\r\nクラフトスキルをリセットしました",
       "source_en": "I have reset \r\n<NAME PAWN>'s Crafting Skills.",
-      "text": "Die Herstellungsfertigkeiten von\r\n<NAME PAWN>wurden zurückgesetzt."
+      "text": "Die Herstellungsfertigkeiten von\r\n<NAME PAWN> wurden zurückgesetzt."
     },
     {
       "key": "ana_craftskillreset_dec_guide",
@@ -464,7 +464,7 @@
       "tag_source": "source_en",
       "source_jp": "クラフトスキルリセットのご利用は\r\nリムストーンでおこなえます",
       "source_en": "Crafting Skill Reset can be performed using Rift\r\nCrystals.",
-      "text": "Du kannst Herstellungsfertigkeiten mit\r\nRiftkristallen zurücksetzen."
+      "text": "Du kannst Herstellungsfertigkeiten\r\nam Riftstein zurücksetzen."
     },
     {
       "key": "ana_craftskillreset_ng_0point",

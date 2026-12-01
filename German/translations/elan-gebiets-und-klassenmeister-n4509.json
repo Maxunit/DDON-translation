@@ -1,0 +1,614 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n4509.gmd",
+  "arc_path": "\\npc\\n4509.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "ようこそ、《守り人の庵》へ\r\nエラン水林について、何か？",
+      "source_en": "Welcome to the Protector's Retreat.\r\nRegarding Elan Water Grove, is there something\r\nyou would like to know?",
+      "text": "Willkommen in der Hütte der Hüter. Möchtest\r\ndu etwas über den Elan-Auenwald wissen?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "所持品に不足があったり\r\n休息が必要であれば、そこにいる\r\nディリスが手配いたしますわ",
+      "source_en": "If there are any shortages in your supplies or if\r\nyou need rest, Dílis will make the\r\nnecessary arrangements.",
+      "text": "Wenn dir Vorräte fehlen oder du dich ausruhen\r\nmöchtest, wende dich an Dílis dort drüben."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "わたしも元はモルフォールにて\r\n勉学を修めるつもりだったのです",
+      "source_en": "I, too, was originally planning to\r\nstudy at Morfaul.",
+      "text": "Eigentlich wollte ich mein Studium in Morfaul\r\nabschließen."
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "ですが、この庵を守る者の座が空いてしまい――\r\n先代に恩があることもあって\r\nこの森の復興をお手伝いしています",
+      "source_en": "However, the seat of guardian of this hermitage\r\nhas become vacant— We are deeply indebted to the\r\nprevious guardian's efforts.\r\nNow, I shall assist in the\r\nrestoration of this forest.",
+      "text": "Doch diese Hütte brauchte jemanden, der sie\r\nhütet. Ich stehe bei meinem Vorgänger in der\r\nSchuld. Darum helfe ich beim Wiederaufbau\r\ndes Waldes."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "うふふ――\r\nあ、ごめんなさい\r\nちょっと考え事をしていました",
+      "source_en": "Hehehe... Oh, I'm sorry.\r\nI was just lost in thought.",
+      "text": "Hihi … Ach, verzeih. Ich war gerade in\r\nGedanken."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "えっと――\r\nそうそう、自己紹介をしておかないとですね\r\nわたしはエラン水林のエリアマスター\r\nミューセルと申します",
+      "source_en": "Um... Oh, right. I should introduce\r\nmyself, shouldn't I?\r\nI am Muirgel, the Area Master of Elan Water Grove.",
+      "text": "Ach ja, ich sollte mich vorstellen. Ich heiße\r\nMuirgel und bin die Gebietsmeisterin des\r\nElan-Auenwalds."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "このエラン水林は\r\nフィンダムの中でも特に美しい光景に\r\n恵まれた場所なのです",
+      "source_en": "This Elan Water Grove is a place blessed with\r\nparticularly beautiful scenery in Phindym.",
+      "text": "Der Elan-Auenwald gehört zu den schönsten\r\nGegenden Phindyms."
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "その自然に敬意を表し、そして守るために\r\n人の定住を制限された区域でもあります",
+      "source_en": "In order to show respect for that nature, and to\r\nprotect it, this is also an area where\r\nsettlement is restricted.",
+      "text": "Aus Achtung vor der Natur dürfen sich hier\r\nnur wenige Menschen niederlassen. So wollen\r\nwir den Wald schützen."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "特に「全ての水はエランより湧き出る」とまで\r\n言われる、豊富で清らかな水はこの森無くしては\r\nありえないものですわ",
+      "source_en": "This forest is said to be the source of\r\nall water in the land.\r\nAs the saying goes, \"All water springs from\r\nElan.\" Its abundance and purity are\r\ntruly irreplaceable.",
+      "text": "Man sagt, alles Wasser entspringe in Elan.\r\nOhne den Wald gäbe es hier nicht so viel\r\nklares Wasser."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "他の村に森の魔物が降りないよう\r\nまた、エラン水林の環境が荒れぬよう\r\n見守るのがわたしの役目ですね",
+      "source_en": "My role is to watch over and ensure that the\r\nforest monsters do not descend upon other\r\nvillages, and that the environment of Elan\r\nWater Grove is well kept.",
+      "text": "Ich achte darauf, dass die Monster aus dem\r\nWald die anderen Dörfer in Ruhe lassen und\r\ndass der Elan-Auenwald heil bleibt."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "この美しい水林を探索する上で\r\n何かわからないことがあれば\r\nいつでも、この守り人の庵にいらしてくださいませ",
+      "source_en": "If you have any questions while exploring this\r\nbeautiful water forest, please feel free to visit\r\nthis Protector's Retreat at any time.",
+      "text": "Wenn du bei deinen Streifzügen im Auenwald\r\nFragen hast, kannst du jederzeit in die Hütte\r\nder Hüter kommen."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "これ、よかったらお持ちください\r\n何かの足しになれば",
+      "source_en": "I would be honored if you would\r\naccept this small token.\r\nIt is my hope that it might prove\r\nuseful to you in some way.",
+      "text": "Bitte nimm das hier mit, wenn du magst.\r\nVielleicht kannst du es gebrauchen."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "ふふ、エラン水林を気にかけてくださって\r\nありがとうございます\r\nこれ、お役にたちますように――",
+      "source_en": "Ah, thank you for caring for the Elan Water Grove.\r\nI appreciate it.\r\nI hope this will be of help to you...",
+      "text": "Danke, dass du dich um den Elan-Auenwald\r\nkümmerst. Ich hoffe, das hier hilft dir ein\r\nwenig."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "そうそう、これをあなたにお渡ししなきゃ――\r\nディリスがあなたのためにって\r\nわざわざ取っておいたものなんですよ、ふふ\r\n日頃の感謝の気持ちです",
+      "source_en": "Oh, right, I have to give this to you— Dílis\r\nprepared this specifically for\r\nyou, you know, hehe.\r\nIt's a token of gratitude for\r\nyour everyday support.",
+      "text": "Ach, das wollte ich dir noch mitgeben. Dílis hat\r\nes eigens für dich aufgehoben. Es ist ein\r\nkleines Zeichen unseres Dankes."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "以前にもご説明したかと思いますが\r\nこのエラン水林は美しい環境を守るため\r\n人々の立ち入りを制限しております",
+      "source_en": "As I mentioned before, the Elan Water Grove\r\nrestricts people's access in order to protect the\r\nbeautiful environment.",
+      "text": "Ich glaube, ich habe es schon erwähnt. Damit\r\nder Elan-Auenwald seine Schönheit bewahrt,\r\ndürfen nur wenige Menschen hinein."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "ですが、過去には人々が小さな村を作り\r\n森林に配慮しながら生活していたこともあるのです\r\n文献を手繰るに、上手くいっていたようですわ",
+      "source_en": "However, in the past, there were also times when\r\npeople created small villages and lived while\r\nrespecting the forest. According to the\r\nliterature, it seems that it worked well.",
+      "text": "Früher bauten die Menschen hier kleine Dörfer\r\nund schonten den Wald. Nach den alten\r\nSchriften ist ihnen das gelungen."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "残念ながら、その村はある日突然\r\n滅んでしまったのですが――\r\n原因は何一つとしてわかっておりません",
+      "source_en": "Unfortunately, that village suddenly perished one\r\nday... and we have no idea what caused it.",
+      "text": "Doch eines Tages ging das Dorf ganz plötzlich\r\nunter. Was dazu führte, weiß bis heute\r\nniemand."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "異国の覚者様\r\nわたしは、このエランに\r\n村を再興したいと考えています\r\nどうかお力添えいただけないでしょうか――",
+      "source_en": "Master Arisen of a foreign land, I am eager to\r\nrevive this village and I humbly\r\nrequest your assistance.\r\nPlease...",
+      "text": "Erweckter aus der Ferne, ich möchte in Elan\r\nwieder ein Dorf aufbauen. Könntest du mir\r\ndabei helfen?"
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "今回の侵食によって\r\n住んでいた村を追われた人々――\r\nエンナやゴビネットのような人たちが、将来安心して\r\n暮らせる場を作りたいのです",
+      "source_en": "We want to create a place where people who were\r\nforced to leave their villages because of this\r\ncorruption— people like Enna and Gobinet—can live\r\nin peace in the future!",
+      "text": "Viele mussten vor dem Befall aus ihren Dörfern\r\nfliehen. Für Menschen wie Enna und Gobinet\r\nmöchte ich einen Ort schaffen, an dem sie\r\nsicher leben können."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "まずは調査の足掛かりとして\r\n<SPOT 928>の様子を探るつもりです\r\n――覚者様にも、お心に留めおいていただけると\r\n嬉しく思いますわ",
+      "source_en": "To start with, as a first step in our\r\ninvestigation, we intend to\r\nexplore the situation at <SPOT 928>.\r\n... I would be grateful if you, too, could keep\r\nthis in mind, noble Arisen.",
+      "text": "Als Erstes möchte ich bei\r\n„<SPOT 928>“ nachsehen. Wenn\r\ndu im Wald unterwegs bist, behalt den Ort\r\nbitte im Hinterkopf."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "このところ、よくこちらへ足を\r\n運んでくださいますね――",
+      "source_en": "Lately, you have been coming to visit\r\nus here quite often...",
+      "text": "Du kommst in letzter Zeit oft zu uns …"
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "こんなことを聞かれて\r\n驚かれるかも知れませんが\r\n覚者様、子供はお好きでしょうか？",
+      "source_en": "You might be surprised to be asked this, but do\r\nyou like children, Ser Arisen?",
+      "text": "Die Frage überrascht dich vielleicht, aber\r\nmagst du Kinder, Erweckter?"
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "一つ、お願いしたいことがあるのです\r\nもし聞き入れてくださるようなら\r\nもう一度、わたしにお声をかけて\r\nいただけないでしょうか",
+      "source_en": "There's one thing I'd like to ask of you.\r\nIf you're willing to grant it, could you\r\nplease speak to me again?",
+      "text": "Ich möchte dich um etwas bitten. Wenn du\r\nmich anhören möchtest, sprich mich noch\r\neinmal an."
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "ここのところ悩まされていたワーグの群れ――\r\nどうやら<STG 814>がワーグの巣と\r\nなっているらしいことを突き止めました",
+      "source_en": "Lately, we have been plagued by a pack of Wargs.\r\nIt seems that <STG 814>\r\nhas become their den.",
+      "text": "Du weißt ja, dass uns ein Rudel Warge zusetzt.\r\nJetzt haben wir herausgefunden, dass sie in\r\n„<STG 814>“ hausen."
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "あの場を制圧することができれば\r\nワーグの数は減るに違いありませんわ！\r\nこれは叩かないわけにはまいりません！",
+      "source_en": "If we can take control of that area, the number\r\nof Wargs will surely decrease!\r\nI cannot let this opportunity pass!",
+      "text": "Wenn wir ihren Bau einnehmen, werden es\r\nbestimmt weniger. Diese Gelegenheit sollten\r\nwir nutzen!"
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "ふふ、興奮してしまってごめんなさい\r\n物事が進展していくのが楽しくて――",
+      "source_en": "Haha, I'm sorry for getting excited.\r\nI just find it delightful when things\r\nprogress smoothly...",
+      "text": "Verzeih, ich bin ganz aufgeregt. Es freut mich\r\nso, dass wir endlich vorankommen!"
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "今日は良いお知らせがあるんですよ！\r\nワーグが減ったお陰で\r\n崖が崩れていた<SPOT 930>の\r\n復旧作業を進めることができたんです",
+      "source_en": "I have goodly news for ye today!\r\nThanks to the decrease in Wargs, we were able to\r\nproceed with the restoration work on the\r\ncollapsed cliff at <SPOT 930>.",
+      "text": "Ich habe gute Neuigkeiten! Seit es weniger\r\nWarge gibt, konnten wir den Weg bei\r\n„<SPOT 930>“ nach dem\r\nFelssturz wieder freimachen."
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "もう通行可能となっておりますので\r\nいつでもお通りくださいませ！",
+      "source_en": "The passage is now passable, so please feel free\r\nto head there at any time!",
+      "text": "Der Weg ist wieder frei. Du kannst jederzeit\r\nhinüber."
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "ああ、あの先は今どうなっているのでしょう――\r\nワクワクしてしまいます",
+      "source_en": "Ah, I wonder how things are now\r\nbeyond that point...\r\nIt brings much excitement!",
+      "text": "Wie es jetzt wohl dahinter aussieht? Ich kann\r\nes kaum erwarten, es zu erfahren."
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "すでに狩猟と採取のエキスパートの方に\r\n調査を依頼してありますの\r\nどんな調査結果をいただけるのかと\r\n今から胸を膨らませて待ってるんですよ",
+      "source_en": "I have already requested an investigation from\r\nexperts in hunting and gathering.\r\nI am eagerly waiting to see what kind of\r\nresults we will receive.",
+      "text": "Ich habe schon Leute losgeschickt, die sich\r\nmit Jagd und Sammeln auskennen. Ich bin so\r\ngespannt, was sie herausfinden!"
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "そうだ\r\n調査、覚者様もいかがでしょうか？\r\nいろんな方の調査結果が聞きたいのです\r\nご興味があれば、もう一度わたしにお声を！",
+      "source_en": "That's right.\r\nWould you be interested in conducting a survey,\r\nSer Arisen?\r\nI would like to hear the research results from\r\nvarious individuals.\r\nIf you're interested, please let me know!",
+      "text": "Ach ja. Möchtest du dich auch umsehen? Ich\r\nwürde gern verschiedene Berichte hören.\r\nWenn du Lust hast, sprich mich noch einmal\r\nan!"
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "はぁ――困ったことが起こりました――\r\nお話することもためらわれるなのですが――",
+      "source_en": "Haah... Something troublesome has happened...\r\nI hesitate to speak about it, but...",
+      "text": "Ach … Es ist etwas Beunruhigendes passiert,\r\nund es fällt mir schwer, darüber zu reden …"
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "もしもお耳を貸していただけるのなら\r\n再度お声をかけてくださいませ――",
+      "source_en": "If you would be so kind as to lend an ear, please\r\ndo call upon me again...",
+      "text": "Wenn du mich anhören möchtest, sprich mich\r\nbitte noch einmal an."
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "廃村の調査を進めておりましたら\r\n新しい事実が判明したのです",
+      "source_en": "As we were progressing with the investigation of\r\nthe abandoned village, a new fact came to light.",
+      "text": "Bei der Erkundung des verlassenen Dorfes\r\nhaben wir etwas Neues entdeckt."
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "廃村の村人たちは、何かに追われ\r\n《<STG 844>》に逃げ込んだようなのです\r\n怯え、惑いながら逃げる村人たちの\r\n痕跡が残っていました――",
+      "source_en": "It seems that the villagers of the abandoned\r\nvillage were chased by\r\nsomething and fled to [<STG 844>].\r\nThere were traces of frightened and confused\r\nvillagers running away--",
+      "text": "Die Dorfbewohner wurden verfolgt und flohen\r\noffenbar nach\r\n„<STG 844>“. Ihre\r\nSpuren zeigen, wie panisch sie flohen."
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "次なる調査地は《<STG 844>》――\r\nあそこを調べることで、村が滅んだ\r\n手がかりを掴むことができるはずです",
+      "source_en": "The next place to investigate is [<STG 844>] -- By looking\r\nthere, we should be able to get some clues that\r\nthe village was destroyed!",
+      "text": "Als Nächstes untersuchen wir\r\n„<STG 844>“. Dort\r\nfinden wir vielleicht heraus, warum das Dorf\r\nunterging."
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "もっとも、それだけに危険な調査となるでしょう\r\n覚者様もあの辺りを通行される時には\r\nくれぐれもお気をつけください",
+      "source_en": "However, because of that, it will be a\r\ndangerous investigation.\r\nWhen you, Arisen, pass through that area, please\r\nbe extremely careful.",
+      "text": "Das dürfte gefährlich werden. Wenn du dort\r\nvorbeikommst, pass bitte besonders gut auf."
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "異国の覚者様――\r\nどうも最近、森の様子がおかしいとは思いませんか？\r\n魔物たちがいつになく活性化しているように感じます",
+      "source_en": "Master Arisen of a foreign land— Don't you think\r\nthat the forest has been\r\nbehaving strangely lately?\r\nI feel like the monsters have\r\nbecome unusually active.",
+      "text": "Findest du nicht auch, dass mit dem Wald\r\netwas nicht stimmt, Erweckter? Die Monster\r\nsind unruhiger denn je."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "《<SPOT 889>》にも今まで見なかった\r\n強力な魔物が出現していると\r\n旅の方より情報が寄せられています",
+      "source_en": "We have received information from travelers that\r\npowerful monsters we've never seen before have\r\nappeared in [<SPOT 889>] as well.",
+      "text": "Reisende haben selbst bei\r\n„<SPOT 889>“ mächtige\r\nMonster gesehen, die es dort früher nicht gab."
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "一体何が原因なのかは判明しておりませんが――\r\n不穏な流れとなっていることは確かです\r\n覚者様もお気づきになったことがあれば\r\nぜひご連絡くださいね",
+      "source_en": "The exact cause is still unknown, but it is\r\ncertain that an unsettling trend is emerging.\r\nIf there is anything that the esteemed Arisen has\r\nnoticed, please do not hesitate to contact us.",
+      "text": "Wir wissen nicht, was sie hergelockt hat, aber\r\nes verheißt nichts Gutes. Wenn dir etwas\r\nauffällt, sag mir bitte Bescheid."
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "これからの調査は一層危険なものとなるでしょう\r\nより良い支援品を揃えることで\r\nわたしも微力ながら覚者様をお支えいたします",
+      "source_en": "The upcoming investigation will become\r\neven more dangerous.\r\nBy gathering better support goods, I will do my\r\nbest to assist you, Ser Arisen.",
+      "text": "Die Erkundung wird immer gefährlicher. Ich\r\nstelle dir bessere Versorgungsgüter\r\nzusammen, damit ich wenigstens ein wenig\r\nhelfen kann."
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "少し前から気になっていた、森の魔物の活性化――\r\nどうやらこれは聖域から流れ込んだ魔物に\r\nよるもののようです",
+      "source_en": "I've been growing increasingly concerned about\r\nthe recent surge in monster\r\nactivity within the forest.\r\nIt appears that these creatures are emanating\r\nfrom the Sacred Grounds.",
+      "text": "Ich frage mich schon länger, warum die\r\nWaldmonster so unruhig sind. Offenbar liegt es\r\nan den Monstern aus dem Heiligtum."
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "今のうちに聖域の魔物を抑え込まねば\r\n手の付けられない状態になる可能性もあります\r\nどうか、かの魔物の討伐をお願いできないでしょうか",
+      "source_en": "We must suppress the monsters in the Sacred\r\nGrounds while we can.\r\nIt could get out of hand.\r\nPlease, can you help us defeat these monsters?",
+      "text": "Wenn wir die Monster aus dem Heiligtum nicht\r\nbald zurückdrängen, geraten sie womöglich\r\naußer Kontrolle. Könntest du sie für uns\r\nbesiegen?"
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "討伐を引き受けてくださるのであれば\r\nもう一度わたしに話しかけてください\r\nどうか――お願いいたします",
+      "source_en": "If you are willing to undertake the subjugation,\r\nplease speak to me again.\r\nPlease... I beg of you.",
+      "text": "Wenn du den Auftrag annimmst, sprich mich\r\nnoch einmal an. Bitte hilf uns."
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "覚者様、いつもこのエラン水林を\r\n気にかけてくださってありがとうございます",
+      "source_en": "Ser Arisen, many thanks for always showing\r\nconcern for the Elan Water Grove.",
+      "text": "Ich danke dir, dass du dich immer wieder um\r\nden Elan-Auenwald kümmerst."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "お陰様で、エランにもう一度村を作るという\r\nわたしの計画も進めることができ\r\n嬉しい限りですわ",
+      "source_en": "Thanks to you, my plan to build another village\r\nin Elan can finally come to fruition.",
+      "text": "Dank dir komme ich mit dem Plan voran, in\r\nElan wieder ein Dorf aufzubauen. Das macht\r\nmich glücklich."
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "わたしたちからの感謝の気持ちとして\r\nささやかではありますが\r\n支援品の質を上げられるよう手配いたしました",
+      "source_en": "Although it may be modest, as a token of our\r\ngratitude, we have made arrangements to improve\r\nthe quality of the support goods.",
+      "text": "Als Zeichen unseres Dankes stellen wir dir\r\nkünftig bessere Versorgungsgüter bereit."
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "ふふ、まだまだ道のりは遠いようですが\r\n覚者様がついていてくださると思えば――\r\n今後ともどうぞよろしくお願いしますね",
+      "source_en": "Hehe, it seems like we still have a long way to\r\ngo, but if I believe that you, Ser Arisen, are\r\nwith me— I look forward to your continued support.",
+      "text": "Der Weg ist noch lang. Doch mit dir an unserer\r\nSeite bin ich zuversichtlich. Bitte hilf uns auch\r\nweiterhin."
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "白き竜の覚者様――\r\n以前、聖域からの魔物を\r\n討伐していただきましたね",
+      "source_en": "Ser Arisen of the White Dragon.\r\nYou've once aided us before by exterminating the\r\nmonsters that came from the Sacred\r\nGrounds, didn't you?",
+      "text": "Erweckter des Weißen Drachen, du hast\r\nneulich Monster aus dem Heiligtum für uns\r\nbesiegt."
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "しかし、エランに入り込んだ聖域の魔物は\r\n他にもいたようなのです\r\nこのところ、いたるところでその姿を見かけます",
+      "source_en": "However, it seems that more creatures from there\r\nhave made their way to Elan.\r\nLately, they can be seen everywhere.",
+      "text": "Doch offenbar sind noch weitere davon nach\r\nElan gelangt. In letzter Zeit sieht man sie\r\nüberall."
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "船頭や旅人たちが休憩をとるのに使っている\r\n《<SPOT 933>》でも魔物の出現を\r\n確認しています",
+      "source_en": "Monsters have been observed at [<SPOT 933>], a common\r\nresting spot for ferrymen and travelers.",
+      "text": "Selbst bei „<SPOT 933>“, wo\r\nFährleute und Reisende rasten, wurden\r\nMonster gesichtet."
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "覚者様も、森の中で休憩を取られる際は\r\n周囲の状況をご確認くださいね\r\nこれまで安全な場であっても\r\n今はそうでないかもしれません",
+      "source_en": "Arisen, when taking a rest in the forest, please\r\nmake sure to check your surroundings.\r\nEven if it used to be a safe place, it may not\r\nbe the case anymore.",
+      "text": "Wenn du im Wald Rast machst, sieh dich\r\nvorher gut um. Manche vertrauten Rastplätze\r\nsind nicht mehr sicher."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "はぁ――それにしても、以前船頭たちが\r\n休憩所として使っていた《<SPOT 890>》も\r\n少し前に魔物に乗っ取られてしまいましたし――",
+      "source_en": "*Sigh*...\r\nCome to think of it, <SPOT 890>, which the boatmen used to\r\nuse as a rest stop, was taken o'er by monsters a\r\nlittle while ago, too...",
+      "text": "Ach, selbst\r\n„<SPOT 890>“ ist von\r\nMonstern besetzt. Früher haben die Fährleute\r\ndort Rast gemacht …"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "これから船頭たちはどこで休めばいいのか――\r\n悩ましい問題ですわ",
+      "source_en": "Where should the boatmen rest from now on—\r\nIt's a vexing question!",
+      "text": "Wo sollen die Fährleute jetzt rasten? Das\r\nmacht mir Kopfzerbrechen."
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "――そうですわ、覚者様\r\n《<SPOT 890>》の封鎖を解いておきますので\r\n近くにお立ち寄りの際に、中を覗いてきて\r\nいただけませんか？",
+      "source_en": "Yes, Ser Arisen.\r\nI will release the seal of <SPOT 890>, so when you are\r\nnearby, could you please take a look inside?",
+      "text": "Ich lasse\r\n„<SPOT 890>“ öffnen.\r\nKönntest du dort kurz hineinschauen, wenn du\r\nvorbeikommst?"
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "もし魔物が去っていれば、わたしに\r\n知らせてくださいませ\r\nもちろん、その場合は覚者様も休憩所として\r\nお使いくださって構いませんわ",
+      "source_en": "Please inform me if the monsters have departed.\r\nIn that case, you are more than welcome to use\r\nthis resting place as well, Arisen.",
+      "text": "Wenn die Monster fort sind, sag mir bitte\r\nBescheid. Dann kannst du dort natürlich auch\r\nselbst rasten."
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "ふふふ、ちょうど今ディリスと\r\n覚者様について話していたところですわ",
+      "source_en": "Hehehe, just now with Dílis, we were talking\r\nabout you, Ser Arisen.",
+      "text": "Hihi, du kommst gerade recht. Dílis und ich\r\nhaben eben von dir gesprochen."
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "実は、この度――長らく閉鎖されていた\r\n《エラン大門》の門を開放することに\r\nなったのです！",
+      "source_en": "In fact, we are pleased to announce that - after\r\nbeing closed for a long time- we've decided to\r\nopen the \"Elan Front Gate\"!",
+      "text": "Wir haben beschlossen, das Haupttor von Elan\r\nzu öffnen. Es war lange geschlossen!"
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "これも全て覚者様が魔物を\r\n抑えてくださったおかげですわ！",
+      "source_en": "All of this is thanks to the esteemed Arisen, who\r\nkeeps the monsters well at bay!",
+      "text": "Das verdanken wir dir. Du hast die Monster\r\nzurückgedrängt!"
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "開門によって他の村からの旅人も\r\n増えるでしょうから、有益な情報が入ってくる\r\nことをつい期待してしまいます",
+      "source_en": "With the gates newly open, travelers from other\r\nvillages will visit more.\r\nI look forward to the new flow of information!",
+      "text": "Sobald das Tor offen ist, kommen gewiss mehr\r\nReisende aus anderen Dörfern. Vielleicht\r\nbringen sie nützliche Nachrichten mit."
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "あら――そういえば\r\nディリスが覚者様にお願いしたいことがあると\r\n言っていましたっけ――",
+      "source_en": "Oh, speaking of which, did Dílis mention that\r\nthere was aught she wished to ask of you?",
+      "text": "Ach ja, Dílis wollte dich noch um etwas bitten\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "あとでディリスに取り次いでも\r\nよろしいでしょうか？\r\nご都合の良い時にでも、私にお声掛けくださいませ",
+      "source_en": "May I relay this to Dílis later?\r\nFeel free to approach me whenever\r\nit's convenient for you.",
+      "text": "Darf ich dich später zu Dílis bringen? Sprich\r\nmich einfach an, wenn du Zeit hast."
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "ああ、ちょうど良いところに来てくださいました\r\n聖域からの魔物について新しく\r\nわかったことがありますの",
+      "source_en": "Ah, you've come at just the right time.\r\nI have some new information about the monsters\r\nfrom the Sacred Grounds.",
+      "text": "Du kommst genau richtig! Wir haben etwas\r\nNeues über die Monster aus dem Heiligtum\r\nerfahren."
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "以前、採石場として掘り進めていたという\r\n《<SPOT 891>》――\r\nある時魔物の襲撃を受け、逃げ遅れた人もろとも\r\n閉鎖されたという痛ましい事件が起こった場所です",
+      "source_en": "'Tis said that this area,\r\n<SPOT 891>― was once being excavated as a quarry.\r\n'Tis the site of a tragic incident wherein the\r\nsite was sealed off, trapping those who were\r\nunable to escape in time during a monster attack.",
+      "text": "„<SPOT 891>“ war einst ein\r\nSteinbruch. Als Monster angriffen, schloss\r\nman ihn. Wer nicht rechtzeitig floh, blieb\r\neingeschlossen."
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "実は、その混乱の最中、洞窟内の一部が\r\n崩落したという記録も残っておりました――",
+      "source_en": "In fact, amidst that chaos, part of\r\nthe cave collapsed.",
+      "text": "Es gibt einen alten Bericht, laut dem bei dem\r\nAufruhr ein Teil der Höhle einstürzte …"
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "どうやら、その崩落跡から聖域の魔物が\r\n入り込んできているようなのです",
+      "source_en": "It seems that the beasts from the Sacred Grounds\r\nhave found their way into those collapsed ruins.",
+      "text": "Durch die Einsturzstelle dringen wohl Monster\r\naus dem Heiligtum ein."
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "覚者様、《<SPOT 891>》の近くを\r\n通られた際には、中を改めてきては\r\nいただけないでしょうか",
+      "source_en": "Ser Arisen, when you pass by near [<SPOT 891>], could you\r\nplease take a look inside?",
+      "text": "Wenn du bei „<SPOT 891>“\r\nvorbeikommst, könntest du einmal drinnen\r\nnachsehen?"
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "ああ、覚者様！\r\nついにわたしたちはここまで辿り着いたのですわ！",
+      "source_en": "Oh, Ser Arisen!\r\nOur journey has brought us here at last!",
+      "text": "Ah, Erweckter! Jetzt sind wir endlich so weit!"
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "エラン水林のどこに潜んでいたのか\r\nとうとう巨大なフィンダーエントの姿を\r\n確認したのです――！",
+      "source_en": "We finally spotted the enormous Phindymian Ent\r\nlurking about in the Elan Water Grove!",
+      "text": "Wir haben endlich einen riesigen Phindym-Ent\r\nim Elan-Auenwald gesichtet. Wo er sich wohl\r\nall die Zeit verborgen hat?"
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "おそらくは、このフィンダーエントこそが\r\nかつてエランにあった村を滅ぼした元凶です\r\n村の復興には、この脅威の排除こそが\r\n最優先事項――そして必須事項と言えるでしょう",
+      "source_en": "It could be that this Phindymian Ent is the one\r\nwho destroyed Elan's past settlement.\r\nThe elimination of this threat is top priority-\r\nand imperative for the restoration of the village!",
+      "text": "Vermutlich hat dieser Phindym-Ent das alte\r\nDorf zerstört. Bevor wir Elan wiederaufbauen\r\nkönnen, müssen wir diese Gefahr beseitigen."
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "覚者様、悲願であるエランの村復興のため\r\nどうか力をお貸しください――！",
+      "source_en": "Ser Arisen, please lend us your strength for the\r\nlong-awaited revival of Elan Village—!",
+      "text": "Bitte hilf uns, Erweckter! Ich wünsche mir\r\nnichts sehnlicher, als dass Elan wieder ein\r\nDorf hat."
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "とはいえ、これほどの討伐ですもの――\r\nお気持ちが固まりましたら\r\n再びわたしにお声掛けください\r\nその時、詳しくご説明いたしますわ",
+      "source_en": "However, with such a large-scale task...\r\nWhen you have made a clear decision, please\r\ncall out to me again.\r\nThen, I will provide a detailed explanation.",
+      "text": "Das ist keine leichte Jagd. Wenn du dich\r\nentschieden hast, sprich mich noch einmal an.\r\nDann erkläre ich dir alles."
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "ふふふ、エランに村を復興するという\r\nわたしの夢が、着々と実現に向かっています",
+      "source_en": "Hehehe, my dream of reviving the village in Elan\r\nis steadily coming true.",
+      "text": "Hihi, mein Traum von einem\r\nwiederaufgebauten Dorf in Elan rückt immer\r\nnäher."
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "これも覚者様のお力無くしては\r\n成しえなかったこと――\r\nこの感謝の気持ちをどう表せば良いのやら",
+      "source_en": "This would not have been possible without the\r\nhelp of the esteemed Arisen— I don't know how to\r\nexpress my gratitude.",
+      "text": "Das alles wäre ohne dich nicht möglich\r\ngewesen. Ich weiß kaum, wie ich dir danken\r\nsoll."
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "ささやかではございますが\r\n支援品の質を向上できるよう\r\n今、ディリスと共に計画しています",
+      "source_en": "Although it may be modest, we are currently\r\nplanning with Dílis to improve the quality of\r\nsupport goods so that we can\r\nprovide better assistance.",
+      "text": "Dílis und ich sorgen dafür, dass du künftig\r\nbessere Versorgungsgüter bekommst. Es ist\r\nnur ein kleines Dankeschön."
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "これからもどうぞお力をお貸しくださいね\r\nエランの自然も、覚者様を歓迎していることでしょう",
+      "source_en": "Please continue to lend us your aid in\r\nthe future, Ser Arisen.\r\nThe Grove itself surely welcomes you.",
+      "text": "Bitte hilf uns auch weiterhin. Die Natur von\r\nElan wird dich bestimmt ebenfalls willkommen\r\nheißen."
+    }
+  ]
+}

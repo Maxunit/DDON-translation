@@ -1,0 +1,646 @@
+{
+  "gmd_path": "ui\\00_message\\pawn\\talk\\stage\\feature9001\\persona04.gmd",
+  "arc_path": "\\pw_talk\\pt_feature9001_persona04.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "我が主、本日は私から戦技をご提案する",
+      "source_en": "Master, today I propose a new combat technique.",
+      "text": "Mein Herr, heute habe ich einen Vorschlag für\r\neine Kampftechnik."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "主に従う日々により\r\n私の意思疎通力が向上した",
+      "source_en": "My days of following Master have improved my\r\ncommunication skills.",
+      "text": "Seit ich Euch diene, kann ich mich besser\r\nverständigen."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "主に従う日々により\r\n私の意思疎通力が向上した",
+      "source_en": "My days of following Master have improved my\r\ncommunication skills.",
+      "text": "Seit ich Euch diene, kann ich mich besser\r\nverständigen."
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "主よ、これからもよろしくお願い申し上げたい",
+      "source_en": "",
+      "text": "Mein Herr, ich hoffe, Euch weiterhin dienen zu\r\ndürfen."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "髪型を流行の形に変更した\r\n主の嗜好との合致を確認したいが、如何か？",
+      "source_en": "",
+      "text": "Ich habe die Frisur der Mode angepasst.\r\nEntspricht sie Eurem Geschmack?"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "予測通り――承知した\r\n主がこの髪型の継続を望むのなら\r\n《美容院》で髪型を変更する必要があるようだ\r\n――私の意志は主と共にある",
+      "source_en": "",
+      "text": "Wie erwartet. Wenn Ihr die Frisur behalten\r\nwollt, ist ein Besuch im Schönheitssalon nötig.\r\nIch richte mich ganz nach Euch."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "再考の必要あり――承知した",
+      "source_en": "",
+      "text": "Verstanden. Die Wahl der Frisur wird\r\nüberdacht."
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_jp",
+      "source_jp": "我が主よ、<COL b92828><NAME ITEM><VAL> 個</COL>頂戴したく",
+      "source_en": "",
+      "text": "Mein Herr, ich möchte um Folgendes bitten:\r\n<COL b92828><NAME ITEM> × <VAL></COL>."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "此度の厚遇、お礼申し上げる",
+      "source_en": "",
+      "text": "Ich danke Euch für Eure Großzügigkeit."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "――承知した",
+      "source_en": "",
+      "text": "Verstanden."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_jp",
+      "source_jp": "我が主よ、<COL b92828><NAME ITEM></COL>が不足している\r\n<COL b92828><VAL> 個</COL>のご用意を――",
+      "source_en": "",
+      "text": "Mein Herr, hiervon habt Ihr zu wenig:\r\n<COL b92828><NAME ITEM></COL>\r\nBitte besorgt <COL b92828><VAL> Stück</COL>."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "我が主よ、しばしの外出を要請する\r\n披露物の準備に時間を要する",
+      "source_en": "",
+      "text": "Mein Herr, verlasst bitte kurz das Zimmer. Die\r\nVorbereitung dessen, was ich Euch zeigen will,\r\nbenötigt etwas Zeit."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "パートナーを解除――本当に問題はないか？",
+      "source_en": "",
+      "text": "Ihr wollt mich als Gefährten entlassen. Seid Ihr\r\nsicher?"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "本日も、我が主の健康に問題無し",
+      "source_en": "",
+      "text": "Auch heute keine Auffälligkeiten bei Eurer\r\nGesundheit, mein Herr."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "本日の降水確率10％、晴れ時々曇り",
+      "source_en": "",
+      "text": "Regenwahrscheinlichkeit zehn Prozent. Heiter,\r\nzeitweise wolkig."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "ポーンの強さが覚者より大幅に劣っていると、\r\nポーンが積める戦いの経験量が増加する\r\n――ただし、逆の場合の経験量は激減する",
+      "source_en": "",
+      "text": "Ist ein Vasall viel schwächer als sein\r\nErweckter, sammelt er mehr Kampferfahrung.\r\nIst er hingegen stärker, fällt sein\r\nErfahrungsgewinn stark ab."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "出発準備は完了済み\r\nいつでも戦闘態勢への移行が可能",
+      "source_en": "",
+      "text": "Aufbruchbereitschaft hergestellt. Kampfeinsatz\r\njederzeit möglich."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "――食事、入浴ともに全て準備完了",
+      "source_en": "",
+      "text": "Essen und Bad sind vorbereitet."
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "――――？",
+      "source_en": "",
+      "text": "…?"
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "安心は、油断という毒になり得る\r\nしかし――今はしばし、その毒を楽しもう",
+      "source_en": "",
+      "text": "Sicherheit kann zum Gift werden, wenn sie\r\nsorglos macht. Doch jetzt will ich dieses Gift\r\neine Weile genießen."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "私は貴方のポーンである――\r\nその事実について、疑問も異論も無い",
+      "source_en": "",
+      "text": "Ich bin Euer Vasall. Daran gibt es für mich\r\nkeinen Zweifel."
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "ポーンである私を自室へ迎え入れる――\r\nその信頼に必ずや応えよう",
+      "source_en": "",
+      "text": "Ihr habt mich als Vasallen in Euer Zimmer\r\naufgenommen. Ich werde Eurem Vertrauen\r\ngerecht werden."
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "――何か？",
+      "source_en": "—What is it?",
+      "text": "Was gibt es?"
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "――は、私はここに",
+      "source_en": "",
+      "text": "Jawohl. Ich bin hier."
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "移ろいやすい感情など、理解するに値しない\r\nそう考えた時期もあった――我が主に出会うまでは",
+      "source_en": "",
+      "text": "Früher hielt ich wechselhafte Gefühle für die\r\nMühe nicht wert. Bis ich Euch begegnet bin,\r\nmein Herr."
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "任務達成に向けた作戦は\r\n想定する全パターンにおいて構築完了済",
+      "source_en": "",
+      "text": "Für alle erdenklichen Lagen liegt ein\r\nEinsatzplan vor."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "――うっ？！",
+      "source_en": "",
+      "text": "Uff?!"
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "我が主よ、休息の重要性へのご理解を",
+      "source_en": "",
+      "text": "Mein Herr, berücksichtigt bitte, wie wichtig\r\nRuhepausen sind."
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "――主よ\r\n出撃時には、私の帯同を推奨する",
+      "source_en": "",
+      "text": "Mein Herr, ich rate Euch, mich bei Einsätzen\r\nmitzunehmen."
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "体調の変化にはくれぐれも留意を",
+      "source_en": "",
+      "text": "Achtet gut auf Veränderungen Eurer\r\nVerfassung."
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "常に我が主の傍らにて控えている\r\nご用の際はお声を",
+      "source_en": "",
+      "text": "Ich halte mich stets zu Eurer Verfügung, mein\r\nHerr. Ruft mich, wenn Ihr mich braucht."
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "――っ！\r\nあ、主――？",
+      "source_en": "",
+      "text": "Ah! M-mein Herr …?"
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "――私は、最期までお傍に",
+      "source_en": "",
+      "text": "Ich bleibe bis zuletzt an Eurer Seite."
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "我が主、ご報告を\r\n庭に仔グリフィンが来訪していた模様――\r\n魔物であっても、幼体は素直で人によく懐く\r\n子供の様にあやしてやれば、新たな面が見える",
+      "source_en": "",
+      "text": "Mein Herr, ein junger Greif war im Garten.\r\nAuch junge Monster sind zutraulich. Beruhigt\r\nman sie wie ein Kind, lernt man eine neue\r\nSeite an ihnen kennen."
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "庭の動物は野性といえど、人に関心を持っている様子\r\nエモートで興味を惹く事――\r\nさすれば、動きを御する事も難しくはない",
+      "source_en": "",
+      "text": "Die Tiere im Garten sind wild, zeigen aber\r\nInteresse an Menschen. Erregt mit einem\r\nEmote ihre Aufmerksamkeit. Dann lassen sie\r\nsich leichter lenken."
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "クラフトや、共に冒険する事――\r\nそれこそ我が主を真に理解する為の道",
+      "source_en": "",
+      "text": "Beim Herstellen und auf gemeinsamen\r\nAbenteuern lerne ich Euch wirklich kennen,\r\nmein Herr."
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアンパペット？\r\n――我が無知を許されたい",
+      "source_en": "",
+      "text": "Lestania-Puppe? Verzeiht, davon weiß ich\r\nnichts."
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "クラフトの際は\r\n行うポーン選択に注意を\r\n能力に合わせた適切なポーン選択が肝要",
+      "source_en": "",
+      "text": "Wählt beim Herstellen mit Bedacht. Betraut\r\neinen Vasallen, dessen Stärken zur Aufgabe\r\npassen."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "神殿の外であっても戦技切り替えが可能\r\n――状況に合わせた戦技使用をさらに効率化できる",
+      "source_en": "",
+      "text": "Kampftechniken lassen sich auch außerhalb\r\ndes Tempels wechseln. So könnt Ihr sie der\r\nLage besser anpassen."
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "我が主を日々観察する事で、\r\n感情を身体表現より発露する方法を学んでいる――",
+      "source_en": "",
+      "text": "Ich beobachte Euch jeden Tag, mein Herr. So\r\nlerne ich, Gefühle durch Gesten\r\nauszudrücken."
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "我が主に出会ったことで、私は外の世界を知った――\r\nその恩は、この身尽きようとも返すと誓おう",
+      "source_en": "",
+      "text": "Ihr habt mir die Welt da draußen gezeigt, mein\r\nHerr. Ich schwöre, Euch das bis zu meinem\r\nletzten Atemzug zu vergelten."
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "常に最先端の服装を収集・解析し、\r\n主の下僕として相応しい容姿になるよう努める所存",
+      "source_en": "",
+      "text": "Ich sammle und vergleiche Kleidung nach der\r\nneuesten Mode. Als Euer Diener will ich\r\nangemessen aussehen, mein Herr."
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "常に我が主が最高能率で鍛錬に励めるよう\r\n《鍛錬の小部屋》は我が手により整備を行っている",
+      "source_en": "",
+      "text": "Ich halte den Trainingsraum instand. So könnt\r\nIhr jederzeit ohne Ablenkung trainieren, mein\r\nHerr."
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "さあ、行きましょう！",
+      "source_en": "",
+      "text": "Auf geht’s!"
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "お願い聞いてくれないんですか？",
+      "source_en": "",
+      "text": "Wollt Ihr mir den Gefallen nicht tun?"
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "早くいきましょう！",
+      "source_en": "",
+      "text": "Kommt, gehen wir schnell!"
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "聞き入れていただけるとは\r\n感謝する――",
+      "source_en": "",
+      "text": "Ihr erfüllt also meine Bitte. Ich danke Euch."
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "了解した――",
+      "source_en": "",
+      "text": "Verstanden …"
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "こ、これが――？\r\n――感謝する",
+      "source_en": "",
+      "text": "I-ist es das …? Vielen Dank."
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "主よ\r\n依頼品の調達は、いかがか？",
+      "source_en": "",
+      "text": "Mein Herr, wie steht es um den erbetenen\r\nGegenstand?"
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "――主の留守の間\r\nウェアの洗濯、室内の掃除、装備の手入れ\r\n全て完了した",
+      "source_en": "",
+      "text": "In Eurer Abwesenheit erledigt: Kleidung\r\ngewaschen, Zimmer gereinigt, Ausrüstung\r\ngepflegt."
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "主の留守の間\r\n洗濯、掃除、装備の手入れ――全て完了\r\n食事も用意しておいた",
+      "source_en": "",
+      "text": "Wäsche, Reinigung und Ausrüstungspflege\r\nsind abgeschlossen. Das Essen steht ebenfalls\r\nbereit."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "覚者はいずれ竜となる\r\nならば、そのポーンは一体どこへ――\r\n――いや、これは失言か\r\n忘れていただけるとありがたい",
+      "source_en": "",
+      "text": "Erweckte werden eines Tages zu Drachen.\r\nWohin gehen dann ihre Vasallen? Verzeiht,\r\ndas war unbedacht. Vergesst die Frage bitte."
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "主の観察により、多くの表現を会得した\r\n――これで、人と遜色ないかと",
+      "source_en": "",
+      "text": "Ich habe mir vieles bei Euch abgeschaut. Nun\r\ndürfte ich mich ähnlich wie ein Mensch\r\nausdrücken."
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "食事や運動は人に不可欠\r\n精神状態にも大きく影響を及ぼす様子\r\n――ポーンへの影響は――？",
+      "source_en": "",
+      "text": "Essen und Bewegung sind für Menschen\r\nunerlässlich. Beides beeinflusst ihr Gemüt.\r\nKönnte das bei Vasallen ebenso sein?"
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "ポーンに欲は存在しない――が\r\n最近は、主と常に共にある未来を考えてしまう\r\nこれが願うということか――？",
+      "source_en": "",
+      "text": "Vasallen haben keine eigenen Wünsche.\r\nDennoch stelle ich mir neuerdings vor, für\r\nimmer bei Euch zu bleiben. Ist es das, was\r\nman einen Wunsch nennt?"
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "主よ、近頃は自室活動が増えているようだが\r\n書物によると、植物とは種が花を咲かせることはなく\r\n花が芽を出すことなく、育成時宜が重要である――\r\nこの知識が生かせる時期も、そう遠くはないかと",
+      "source_en": "",
+      "text": "Ihr verbringt mehr Zeit im Zimmer. Laut einem\r\nBuch keimen Pflanzen, ehe sie blühen. Bei der\r\nPflege zählt also der rechte Zeitpunkt. Bald\r\nmag das nützen."
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "ポーン遠征隊は希少品を\r\n持ち帰ることもあると聞く――\r\nクランに所属しているならば、毎日の派遣を勧める",
+      "source_en": "",
+      "text": "Vasallenexpeditionen können seltene Funde\r\nheimbringen. Wenn Ihr einem Clan angehört,\r\nrate ich Euch, täglich eine loszuschicken."
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "ポーンの要求と聞いて――\r\n覚者は、どのように感じるものか？",
+      "source_en": "",
+      "text": "Was empfindet ein Erweckter, wenn sein Vasall\r\neine Bitte äußert?"
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "ダンジョンで稀に発見する奇妙な紙切れ――\r\nおそらくあれは書物の一部\r\n発見したら収集しておくことを進言する",
+      "source_en": "",
+      "text": "Die seltsamen Zettel in Verliesen sind\r\nvermutlich Teile eines Buchs. Ich rate dazu,\r\nsie aufzusammeln."
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "了解した――\r\n出発はいつでも可能",
+      "source_en": "",
+      "text": "Verstanden. Aufbruch jederzeit möglich."
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "了解した――\r\nすぐに別案を用意しよう",
+      "source_en": "",
+      "text": "Verstanden. Ich arbeite umgehend einen\r\nanderen Vorschlag aus."
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "――主よ、準備に手間取っている様子\r\n出発は中止だろうか？",
+      "source_en": "",
+      "text": "Mein Herr, die Vorbereitungen dauern an. Sagt\r\nIhr den Aufbruch ab?"
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "意義深き行楽であった――",
+      "source_en": "",
+      "text": "Ein lohnender Ausflug."
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "機会をいただき、感謝する",
+      "source_en": "",
+      "text": "Danke für die Gelegenheit."
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "日々の戦闘において、我が戦術に\r\n疑問が生じた\r\n主に伺いたい",
+      "source_en": "",
+      "text": "Im Kampf sind mir Zweifel an meiner Taktik\r\ngekommen. Ich möchte Euren Rat dazu hören."
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "我が戦術において――\r\n何か改善箇所はあるだろうか？",
+      "source_en": "",
+      "text": "Wo seht Ihr Verbesserungsbedarf bei meiner\r\nTaktik?"
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "指導、感謝する",
+      "source_en": "",
+      "text": "Danke für Eure Unterweisung."
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "承知した\r\n今しばらく、現戦術を継続する",
+      "source_en": "",
+      "text": "Verstanden. Ich behalte die bisherige Taktik\r\nvorerst bei."
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_jp",
+      "source_jp": "<VAL>に\r\n関してか――伺おう",
+      "source_en": "",
+      "text": "Es geht um dieses Thema?\r\n<VAL>\r\nIch höre."
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_jp",
+      "source_jp": "――それでは\r\n<VAL>については\r\n<VAL>\r\n問題ないだろうか？",
+      "source_en": "",
+      "text": "Beim folgenden Thema\r\n<VAL>\r\nsoll ich künftig so vorgehen?\r\n<VAL>"
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_jp",
+      "source_jp": "――それでは\r\n<VAL>に対しては\r\n<VAL>の使用頻度を<VAL>\r\nこの指針で、問題ないだろうか？",
+      "source_en": "",
+      "text": "Änderung der Einsatzhäufigkeit.\r\n<VAL>\r\n<VAL>\r\n<VAL>. Einverstanden?"
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_jp",
+      "source_jp": "――それでは今度から\r\n<VAL>ことの\r\n<VAL>は、より<VAL>\r\nこの指針で、問題ないだろうか？",
+      "source_en": "",
+      "text": "Änderung der Aktionspriorität.\r\n<VAL>\r\n<VAL> · <VAL>\r\nEinverstanden?"
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_jp",
+      "source_jp": "――それでは私は\r\nこれから<VAL>\r\n問題ないだろうか？",
+      "source_en": "",
+      "text": "Diese Anweisung soll künftig gelten?\r\n<VAL>"
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "承知した\r\n――他には何か？",
+      "source_en": "",
+      "text": "Verstanden. Gibt es noch etwas?"
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "我が主よ、指導感謝する\r\n――またよろしく頼む",
+      "source_en": "",
+      "text": "Danke für die Unterweisung, mein Herr. Gern\r\nwieder."
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "戦いの精度をより高めるためには\r\n主による指導が最良かつ最速\r\n――機会を頂き、感謝する\r\n以後も呼鈴を使用すれば、戦闘指導が可能だ",
+      "source_en": "",
+      "text": "Euer Rat verbessert meine Kampfweise am\r\nschnellsten. Danke für die Gelegenheit. Läutet\r\ndie Glocke, wenn Ihr mich wieder unterweisen\r\nwollt."
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_jp",
+      "source_jp": "――それでは\r\n<VAL>は\r\n自己判断に任せると？",
+      "source_en": "",
+      "text": "Hier soll ich also selbst entscheiden?\r\n<VAL>"
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_jp",
+      "source_jp": "――それでは\r\n<VAL>について\r\n<VAL>に対する行動は\r\n我が判断に任せると？",
+      "source_en": "",
+      "text": "Bei diesem Thema soll ich\r\n<VAL>\r\n<VAL>\r\nnach eigenem Ermessen vorgehen?"
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "tag_source": "source_jp",
+      "source_jp": "――それでは\r\n<VAL>に対しては\r\n<VAL>の使用頻度を<VAL>\r\nこの指針で、問題ないだろうか？",
+      "source_en": "",
+      "text": "Änderung der Einsatzhäufigkeit.\r\n<VAL>\r\n<VAL>\r\n<VAL>. Einverstanden?"
+    }
+  ]
+}

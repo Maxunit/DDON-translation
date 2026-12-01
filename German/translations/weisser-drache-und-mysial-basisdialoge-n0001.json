@@ -1,0 +1,814 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n0001.gmd",
+  "arc_path": "\\npc\\n0001.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "覚者よ――\r\n新たなるポーンとの《戦徒の契り》を望むか\r\nならばその資格たる証――\r\n<COL b92828><SPAI NAME> <SPAI NUM> 個</COL>を我に示せ",
+      "source_en": "Arisen...  \r\nDesirest thou another sworn ally in the \r\nguise of a Pawn? Then show the emblem  \r\nthat confirmeth thine entitlement—  \r\n<COL b92828><SPAI NAME>, <SPAI NUM> in number</COL>  \r\nand lay it before me.",
+      "text": "Erweckter … Willst du mit einem weiteren\r\nVasallen den Bund der Kampfvasallen\r\nschließen? Dann zeig mir den Nachweis:\r\n<COL b92828><SPAI NAME>, <SPAI NUM> Stück</COL>."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "――ううむ、覚者よ\r\nそなたはまだ新たな契約を交わす段階にあらず\r\nすでに己が器に応じた数の戦徒を統べているようだ",
+      "source_en": "...Mmm, Arisen.\r\nThou hast not yet reached the time\r\nto bind a new accord.\r\nIt appeareth thou already governest the full\r\nmeasure of pawns thy vessel can hold.",
+      "text": "Erweckter … Für einen weiteren Bund\r\nist es noch zu früh. Du führst bereits\r\nso viele Kampfvasallen, wie deine Kraft\r\ndir zu führen erlaubt."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "――覚者よ\r\nどうやらまだ、戦徒との新たな契約に\r\n必要な数の<COL b92828><SPAI NAME></COL>を\r\n持ってはおらぬようだな",
+      "source_en": "...Arisen, by mine eyes, thou hast not yet\r\nacquired the needed amount of <COL b92828><SPAI NAME></COL>\r\nto form a new covenant with a pawn.",
+      "text": "Erweckter, dir fehlen noch\r\n<COL b92828><SPAI NAME></COL> für den Bund\r\nmit einem weiteren Kampfvasallen."
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "契約に必要な数、<COL b92828><SPAI NUM> 個</COL>を手に入れてのち\r\n再び我にその証を示すがよい――",
+      "source_en": "Gather the tally demanded by the covenant,\r\n<COL b92828><SPAI NUM> in count</COL>, then return and lay bare thy\r\ntoken before mine eyes.",
+      "text": "Bring mir den Nachweis für den Bund,\r\nsobald du <COL b92828><SPAI NUM> Stück</COL> hast."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "――よかろう\r\n力を授かるべき者よ、我が前に――",
+      "source_en": "...Very well.\r\nThou who art worthy of power, stand before me...",
+      "text": "Wohlan. Tritt vor mich,\r\ndu, der dieser Kraft würdig ist."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "沈黙こそ我が意力の糧――",
+      "source_en": "In silence doth my power find its strength...",
+      "text": "Aus der Stille schöpfe ich meine Kraft …"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "語るべき言葉――今はない",
+      "source_en": "Words worthy of speech...\r\nnone, there are now.",
+      "text": "Jetzt ist die Zeit des Schweigens."
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "波を感じる――\r\nはるか遠く、地平の彼方――",
+      "source_en": "The waves do stir...\r\nFar yonder, beyond where thine eyes reach...",
+      "text": "Ich spüre Wellen …\r\nWeit jenseits des Horizonts."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "真に強き魂あらば、闇は消え去る――",
+      "source_en": "If thou possesseth a soul of true strength, the\r\ndarkness shall be banished...",
+      "text": "Wo eine Seele wahre Stärke besitzt,\r\nmuss die Finsternis weichen."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "覚者の使命、ゆめゆめ忘れるな",
+      "source_en": "Mind well thy mission as Arisen, and\r\nforget it not.",
+      "text": "Vergiss niemals, was dir als Erwecktem\r\naufgetragen ist."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "惑いし者よ、畏れずに眼（まなこ）を開け",
+      "source_en": "O thou who art lost, fear not— open thine eyes.",
+      "text": "Du, der du irrst … Fürchte dich nicht.\r\nÖffne die Augen."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "義なき怒りは、身を滅ぼす――",
+      "source_en": "Anger without righteousness consumeth the soul...",
+      "text": "Zorn ohne Gerechtigkeit\r\nstürzt dich ins Verderben."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "鍛錬せよ\r\nおまえたちは抜き身の刃――研がねば、朽ちる",
+      "source_en": "Temper thy strength.\r\nThou art as bare steel—without honing, thou\r\nshalt rust and crumble.",
+      "text": "Schärft eure Kräfte. Ihr seid wie blanke\r\nKlingen, die rosten, wenn keiner sie schleift."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "――いましばし――休息を許せ――",
+      "source_en": "...For a moment more... allow me respite...",
+      "text": "Gönn mir noch ein wenig Ruhe …"
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "全てを見通すことはまだ――できぬか――",
+      "source_en": "To see through all things...\r\nThou art not yet able...",
+      "text": "Noch vermag ich nicht, alles zu ergründen …"
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "広く伝えよ――\r\n覚者にならんと思う者――我は拒まぬ",
+      "source_en": "Let all hear this truth...\r\nWho wouldst become Arisen...\r\nI shall deny them not...",
+      "text": "Verkünde es überall. Wer ein Erweckter\r\nwerden will, den weise ich nicht ab."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "覚者よ――人の時代を記憶し――愛でるがいい",
+      "source_en": "Arisen...\r\nHold fast the memory of mortal days, and cherish\r\nit within thine breast...",
+      "text": "Erweckter … Bewahre die Erinnerung\r\nan das Zeitalter der Menschen\r\nund halte sie in Ehren."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "覚者よ、風となり大地を駆けよ――我が魂を運べ",
+      "source_en": "Arisen...\r\nBe the tempest's stride, unfettered upon the\r\nsoil— and deliver my essence unto its haven.",
+      "text": "Erweckter, eile wie der Wind\r\nüber dieses Land und trage meine Seele."
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "覚者よ――\r\n自らの出自を忘れるな",
+      "source_en": "O Arisen― Lose not the memory of\r\nwhence thou cam'st...",
+      "text": "Erweckter … Vergiss nie, woher du kommst."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "あれから３００年以上の時が過ぎている――",
+      "source_en": "Thrice a hundred winters hath fled since that\r\nselfsame hour was come...",
+      "text": "Mehr als dreihundert Jahre\r\nsind seither vergangen …"
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "我にとっても短くはない時間だ\r\nいわんや、人間にとっては――",
+      "source_en": "Not a brief span hath it been for me, and much\r\nless so for mortal men...",
+      "text": "Selbst für mich ist das eine lange Zeit.\r\nWie viel mehr für die Menschen …"
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "竜なき世界――",
+      "source_en": "A world bereft of Dragons...",
+      "text": "Eine Welt ohne Drachen …"
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "このレスタニアを竜なき世界にすることだけは\r\n避けねばならぬ――",
+      "source_en": "This realm of Lestania, thou must with steadfast\r\nheart prevent its fall to Dragonless ruin...",
+      "text": "Du musst verhindern, dass Lestania\r\nzu einem Land ohne Drachen wird."
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "――どうした",
+      "source_en": "...What aileth thee?",
+      "text": "Was ist?"
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "――いや、眠っていたわけではない\r\nただ、時折――意識が失せるのだ",
+      "source_en": "Nay, 'twas not slumber that held me...\r\nBut at times... my awareness doth wane.",
+      "text": "Nein, ich habe nicht geschlafen.\r\nManchmal … schwinden mir die Sinne."
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "覚者よ――何用だ",
+      "source_en": "Arisen...\r\nState thy purpose.",
+      "text": "Erweckter … Was führt dich zu mir?"
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "我が加護を、おまえたちの言葉に乗せて民たちに運ぶのだ",
+      "source_en": "Carry my blessing upon thy words...",
+      "text": "Tragt meinen Segen mit euren Worten\r\nzu den Menschen."
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "わたしには休息が必要だ",
+      "source_en": "I am in need of reprieve.",
+      "text": "Ich brauche Ruhe."
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "覚者よ\r\n我が目となり、耳となり――頼むぞ",
+      "source_en": "Arisen, bear witness for me...\r\nI charge thee with seeing and hearing true...",
+      "text": "Erweckter … Sei meine Augen und Ohren."
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "常ならぬ気配は弱まるどころかさらに強くなる\r\nあの娘が強い気を発してるが\r\nそれだけではない――",
+      "source_en": "The unnatural presence doth not wane— nay, it\r\ngroweth e'er stronger...\r\nThe maiden exudes a mighty force, yet...\r\nThat alone accounteth not for all— There is\r\nmore at play, unseen.",
+      "text": "Die seltsame Präsenz schwindet nicht.\r\nSie wird sogar stärker.\r\nViel Kraft geht von dem Mädchen aus,\r\ndoch da ist noch etwas …"
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "漂う穢れた気は――\r\n魔物どもが発するもののようだ",
+      "source_en": "Drifting defilement...\r\nThe noisome breath of fell spawn...",
+      "text": "Der Hauch des Verderbens …\r\nEr scheint von den Monstern auszugehen."
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "異国の娘から目を離すな――\r\n罪はなくとも、災いを呼び寄せるのはあの娘だ",
+      "source_en": "Watch with vigilance the\r\ndaughter of distant lands...\r\nThough no sin stains her,\r\nmisfortune heedeth her call...",
+      "text": "Behalt das Mädchen aus dem fremden\r\nLand im Auge. Sie trägt keine Schuld,\r\ndoch sie zieht das Unheil an."
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "黒き鎧の災いは――厄介だぞ",
+      "source_en": "The woe enshrined in dusk-wrought plate— a plight\r\nof dire consequence.",
+      "text": "Das Unheil in schwarzer Rüstung …\r\nEs wird uns noch zu schaffen machen."
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "覚者よ\r\n若い人間の不安定な心――",
+      "source_en": "Arisen, heed my words...\r\nThe wavering heart of youth calleth forth\r\nboth hope and ruin...",
+      "text": "Erweckter … Wie schwankend doch\r\ndie Herzen der jungen Menschen sind …"
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "その掌握は我が手に余る\r\n目を離すなよ",
+      "source_en": "The mastery thereof is beyond me— Turn\r\nnot thine gaze away.",
+      "text": "Ich vermag es nicht zu bändigen.\r\nLass es nicht aus den Augen."
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "ふむ――\r\n我が力、自覚以上に失われているようだ",
+      "source_en": "Hmmm...\r\nIt seemeth my power hath waned more\r\nthan I had reckoned.",
+      "text": "Hm … Meine Kraft ist mehr geschwunden,\r\nals ich dachte."
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "しばし眠るが――\r\nまどろみの中でも、気の変化はわかる\r\n――案ずることはない",
+      "source_en": "E'en midst thy dreams, the winds' change is known\r\nunto me— Worry not...",
+      "text": "Ich schlummere eine Weile.\r\nSelbst im Schlaf spüre ich, wenn sich\r\netwas regt. Hab keine Sorge."
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "去った者のことは忘れることだ\r\n頼りたいと思った時――\r\nおまえの負けが決まるだろう",
+      "source_en": "Cast aside thoughts of the departed...\r\nIf thou wouldst lean upon them— thy\r\ndownfall is certain.",
+      "text": "Lass die ziehen, die fort sind.\r\nWenn du dich auf sie verlassen willst,\r\nbist du schon geschlagen."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "目下の敵の向こうに真の敵がいるはずだ\r\nその姿を見逃すでないぞ",
+      "source_en": "Beyond the foe afore thee lurks\r\nthe true adversary...\r\nLet not thine eyes waver, lest his\r\nform elude thy sight...",
+      "text": "Hinter dem Feind vor dir\r\nmuss der wahre Gegner stehen.\r\nHalte nach ihm Ausschau."
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "覚者よ――\r\nレスタニアを巡り、民の力となれ\r\n我が加護を、あまねく伝えるのだ",
+      "source_en": "Arisen...\r\nTraverse Lestania's breadth, stand as shield and\r\nsuccor to its people.\r\nMake known mine boon, that none be\r\ndeprived of its light.",
+      "text": "Erweckter … Zieh durch Lestania.\r\nSteh den Menschen bei und bring\r\nmeinen Segen überallhin."
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "そこかしこの闇に潜む黒き悪意――",
+      "source_en": "Malevolence doth not fade...\r\nDark intent lurketh in every shadow.",
+      "text": "In jedem Schatten lauert Bosheit …"
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "覚者よ――\r\n自らの闇を凝視せよ――",
+      "source_en": "Arisen...\r\nFix thine eyes upon the abyss within— face it,\r\nlest it consume thee whole.",
+      "text": "Erweckter … Blicke in deine eigene\r\nFinsternis."
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "覚者よ――\r\n事を急げ――\r\n邪気は日ごと強くなる――",
+      "source_en": "Arisen...\r\nMake haste in thy task, ere the creeping\r\nmalevolence consume all...",
+      "text": "Erweckter … Beeil dich.\r\nDie finstere Macht wächst mit jedem Tag."
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "邪気が少しばかり薄らいだようだ\r\nおかしい――\r\nいや、息を潜めているつもりだろうか――",
+      "source_en": "The foul presence recedeth, yet\r\nsomething seemeth amiss...\r\nNay, 'tis not gone— merely holding its breath in\r\nstillness, watching, waiting...",
+      "text": "Die finstere Macht scheint etwas schwächer.\r\nSeltsam … Oder hält sie sich nur verborgen?"
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "邪悪な気の流れ――\r\nおまえたちも感ずることが\r\nできればいいのだが――",
+      "source_en": "A dark flow of sinister force— If only thou\r\ncouldst grasp its presence, ere\r\ncalamity unfoldeth...",
+      "text": "Ein Strom finsterer Macht …\r\nWenn ihr ihn doch auch spüren könntet."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "後悔の渦に足を取られるな\r\n前を見た者だけが川を渡ることができるのだ",
+      "source_en": "Succumb not to the vortex of lament— The river\r\nyieldeth passage only to those who see beyond.",
+      "text": "Lass dich nicht vom Strudel der Reue\r\nmitreißen. Nur wer nach vorne blickt,\r\nvermag den Fluss zu überqueren."
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "ふん――\r\nレオめ――",
+      "source_en": "Hmm... Leo...",
+      "text": "Hm … Leo …"
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "ふむ――いいだろう――",
+      "source_en": "Hmmm... so be it...",
+      "text": "Hm … So soll es sein."
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "セシリーは覚者ではあるが\r\n未だ途上の覚者――\r\n我が覚者よ――その原因を探すのだ",
+      "source_en": "Though Cecily be an Arisen, she remaineth yet\r\nuntried in her journey— My Arisen, thou\r\nmust uncover the reason.",
+      "text": "Cecily ist eine Erweckte, doch sie steht\r\nnoch am Anfang ihres Weges.\r\nMein Erweckter, finde heraus, woran es liegt."
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "覚者よ――\r\n我が力、レスタニアの外へは届かぬ\r\n大地と人を味方にして力とするがいい",
+      "source_en": "Arisen...\r\nMine own power reacheth not beyond\r\nthe bounds of Lestania.\r\nLet land and kin be thy allies, thy strength.",
+      "text": "Erweckter … Meine Kraft reicht nicht\r\nüber Lestania hinaus. Finde Rückhalt\r\nbei den Menschen und im Land selbst."
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "フィンダムの竜への敬意――\r\nけして忘れてはならぬ",
+      "source_en": "The reverence due unto Phyndim's Dragon...\r\nLet it ne'er wane.",
+      "text": "Vergiss nie, dem Drachen von Phindym\r\nAchtung zu erweisen."
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "敵意――悪意――我ら竜が最も鋭敏に\r\n感じる意識だ",
+      "source_en": "Enmity... Malevolence... The force most vividly\r\nfelt by we of Dragon's blood...",
+      "text": "Feindseligkeit … Böswilligkeit …\r\nDas spüren wir Drachen am deutlichsten."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "ふむ――異郷の匂いがするぞ",
+      "source_en": "Hmmm... a scent most foreign doth reach me.",
+      "text": "Hm … Ich rieche ein fremdes Land."
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "竜を救え――\r\n竜だけが我々に真実を語ることができるだろう",
+      "source_en": "Deliver the Dragon from peril...\r\nFor none but the Dragon may\r\nunveil the hidden truth...",
+      "text": "Rette den Drachen … Nur er\r\nkann uns die Wahrheit offenbaren."
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "異変の原因は大地の病か――\r\nふむ――\r\n覚者たちよ――これは根深いぞ――",
+      "source_en": "Doth the ailment of the land give rise to\r\nthis great turmoil...\r\nHmm...\r\nArisen, beware...\r\nThe roots of this plague run deep..",
+      "text": "Ist ein krankes Land die Ursache\r\nfür all diese Veränderungen? Hm …\r\nErweckte, das Übel sitzt tief."
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "《原始の雫》――はて、知らぬわ",
+      "source_en": "The Primeval Drop...—alas, 'tis unknown to me.",
+      "text": "Urquelltropfen … Nein, die kenne ich nicht."
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "竜と大地と民――\r\n崩れた均衡を調和の中に戻すのは\r\n難しい――心して、事に当たれ",
+      "source_en": "Dragon, land, and kin— To mend the harmony within\r\nshattered balance is no simple task...\r\nSteel thy spirit, and face thy\r\nduty with resolve...",
+      "text": "Drachen, Land und Volk … Das Gleichgewicht\r\nwiederherzustellen ist schwer.\r\nGeh mit Bedacht vor."
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "人は竜と大地の下僕のように思えるかもしれない",
+      "source_en": "Men may seem but thralls to Dragon and land...",
+      "text": "Es mag scheinen, als dienten die Menschen\r\nnur den Drachen und dem Land."
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "しかし、覚者よ――学ぶがよい\r\n人の思いは、時に、竜をも狂わせるのだ",
+      "source_en": "But mark thee well, Arisen— Know that the hearts\r\nof men at times hath madness\r\nenow to unmake Dragons.",
+      "text": "Doch merke dir, Erweckter …\r\nDie Regungen eines Menschenherzens\r\nkönnen selbst einen Drachen\r\num den Verstand bringen."
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "（目を閉じ、何かを考えているようだ）",
+      "source_en": "(With their eyes closed, they seem to be\r\ndeep in thought).",
+      "text": "(Er hat die Augen geschlossen\r\nund scheint nachzudenken.)"
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "フィンダムの竜を見よ\r\n意識が途切れ――乱れているようだ",
+      "source_en": "Look to Phyndim's mighty Dragon...\r\nThy thoughts break—adrift they are.",
+      "text": "Sieh dir den Drachen von Phindym an.\r\nSein Bewusstsein setzt aus …\r\nSein Geist scheint verwirrt."
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "竜に意識を向けろ\r\n一時たりとも忘れるな",
+      "source_en": "Fix thy gaze upon the Dragon, ne'er\r\nlet remembrance wane...",
+      "text": "Richte deine Gedanken auf den Drachen.\r\nVergiss ihn keinen Augenblick."
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "精霊竜は己を知っている\r\nそれ故、セシリーをここへ送り込んだのだ\r\n――判断の正しさを見せてやれ",
+      "source_en": "The Spirit Dragon knoweth itself well...\r\nThus did it send Cecily unto this place.\r\nShow that its judgment standeth true.",
+      "text": "Der Geisterdrache kennt sich selbst.\r\nDeshalb sandte er Cecily zu uns.\r\nZeig ihm, dass er richtig entschieden hat."
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "道理を外れた世界も、これで理の中に\r\n戻るだろう",
+      "source_en": "A realm untethered from Order shall, by this act,\r\nbe restored unto balance...",
+      "text": "So kann eine Welt, die aus den Fugen geriet,\r\nzu ihrer Ordnung zurückfinden."
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "過去に類無き空の火球――\r\n理の盤石が揺らいでいるというのか――",
+      "source_en": "A celestial inferno, unknown to history— can it\r\nbe that the foundation of Order doth falter?",
+      "text": "Ein Feuerball am Himmel, wie ihn noch\r\nniemand sah … Wanken selbst die Grundfesten\r\nder Ordnung?"
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "理の揺らぎを感じる――\r\n何が起こるというのか――",
+      "source_en": "The laws of Order waver...\r\nWhat unseen force hath set the world askew...",
+      "text": "Ich spüre, wie die Ordnung schwankt …\r\nWas steht uns bevor?"
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "ふむ――匂いが変わったな\r\n彼の地の竜力は焼けた匂いがする",
+      "source_en": "Hmmm... the air's scent doth alter, the power of\r\ndragons there reeketh of fire.",
+      "text": "Hm … Der Geruch hat sich verändert.\r\nDie Drachenkraft jenes Landes\r\nriecht nach Verbranntem."
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "\"悪しき竜\"の気配はないか――\r\n気の乱れを見逃すなよ",
+      "source_en": "Doth no trace of the accursed Dragon linger...?\r\nMark well the subtle shifts of the aether.",
+      "text": "Spürst du den Bösen Drachen?\r\nAchte auf jede Veränderung."
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "王子は、黒い竜に倒されたとする火竜と\r\n如何ほどの時を過ごしたのだろうか――",
+      "source_en": "How long a span hath the Prince passed with the\r\nfallen Fire Dragon...",
+      "text": "Wie lange mag der Prinz beim Feuerdrachen\r\ngewesen sein, ehe der Schwarze Drache\r\nihn niederstreckte?"
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "\"悪しき竜\"からの接触はないのか？",
+      "source_en": "Hath the fell Dragon not reached out to thee?",
+      "text": "Hat der Böse Drache keinen Kontakt\r\nzu dir aufgenommen?"
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "アッカーシェランの習わしでは\r\n王子が竜を継ぐはずだ",
+      "source_en": "'Tis the law of Acre Selund, that the prince\r\nshall take up the Dragon's legacy.",
+      "text": "Nach dem Brauch von Acre Selund\r\nsoll der Prinz das Drachenerbe antreten."
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "おまえが\"悪しき竜\"ならどうする\r\n野放しにしておくだろうか――",
+      "source_en": "If thou wert the accursed Dragon,\r\nhow wouldst thou act?\r\nWouldst thou leave them unbridled...?",
+      "text": "Denk dir, du wärst der Böse Drache.\r\nWürdest du sie gewähren lassen?"
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "アッカーシェランの幼き覚者を守り\r\n覚者の道を教えられるのは\r\nおまえたちの他にはいない",
+      "source_en": "To guard the young Arisen of Acre Selund, and to\r\nguide them upon the path of the Arisen,\r\nnone but thee are fit.",
+      "text": "Nur ihr könnt den jungen Erweckten\r\nvon Acre Selund schützen und ihn\r\nauf seinem Weg unterweisen."
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "\"悪しき竜\"の目的が見えぬ",
+      "source_en": "The purpose of the fell Dragon remaineth unseen.",
+      "text": "Ich kann die Absichten\r\ndes Bösen Drachen nicht erkennen."
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "よもやとは思うが――\r\nネド王子の言動に気をつけるがよい",
+      "source_en": "Perchance 'tis folly to think, yet— Beware thou\r\nwell the words and deeds of Prince Nedo.",
+      "text": "Wohl kaum, und doch … Achte gut darauf,\r\nwas Prinz Nedo sagt und tut."
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "\"悪しき竜\"が竜力を手放すとは思えん\r\nとなれば力尽くで奪うことになるのだろうか\r\n果たして可能だろうか――",
+      "source_en": "The fell Dragon wouldst ne'er\r\nsurrender its strength...\r\nThus, must it be taken by might alone?\r\nCould such a task be wrought...?",
+      "text": "Der Böse Drache wird seine Kraft\r\nkaum freiwillig hergeben.\r\nMuss man sie ihm mit Gewalt entreißen?\r\nOb das überhaupt möglich ist …"
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "\"悪しき竜\"が持つ竜力の行方が\r\nアッカーシェランの未来を決めることに\r\nなるだろう",
+      "source_en": "The dragon's might possessed by the evil Dragon\r\nshall decide what future awaits Acre Selund.",
+      "text": "Die Drachenkraft des Bösen Drachen\r\nentscheidet, wie es mit Acre Selund\r\nweitergeht."
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "\"悪しき竜\"の思惑がどうであれ\r\nその竜力はネド王子が継承可能となれば\r\n目指す道はひとつだな",
+      "source_en": "Whate'er the accursed Dragon's intent, if Prince\r\nNedo be fit to bear its strength, one path\r\nalone shall be afore him.",
+      "text": "Was der Böse Drache auch plant …\r\nWenn Prinz Nedo dessen Drachenkraft\r\nerben kann, bleibt nur ein Weg."
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "\"悪しき竜\"にはおごりがあるようだ\r\nまるで人間のようだな\r\nそれがあやつの弱点かもしれない",
+      "source_en": "The fell Dragon showeth arrogance—\r\nmuch like unto a human.\r\nMayhap this be its frailty.",
+      "text": "Der Böse Drache scheint hochmütig.\r\nGanz wie die Menschen.\r\nVielleicht ist das seine Schwäche."
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "\"悪しき竜\"にはおごりがあるようだ\r\nまるで人間のようだな\r\nそれがあやつの弱点かもしれない",
+      "source_en": "The fell Dragon showeth arrogance—\r\nmuch like unto a human.\r\nMayhap this be its frailty.",
+      "text": "Der Böse Drache scheint hochmütig.\r\nGanz wie die Menschen.\r\nVielleicht ist das seine Schwäche."
+    },
+    {
+      "key": "",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "大きな戦いの時は\"悪しき竜\"の動向に\r\n気を配るのだ",
+      "source_en": "In the hour of strife, watch well the\r\nfell Dragon's course...",
+      "text": "In der großen Schlacht musst du\r\nden Bösen Drachen im Auge behalten."
+    },
+    {
+      "key": "",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "おまえたちの勝利は\"悪しき竜\"の思惑に\r\nどう影響するのか――",
+      "source_en": "How doth thy conquest influence the plots\r\nof the fell Dragon...?",
+      "text": "Was mag euer Sieg an den Plänen\r\ndes Bösen Drachen ändern?"
+    },
+    {
+      "key": "",
+      "read_index": "82",
+      "tag_source": "source_en",
+      "source_jp": "そろそろ姿を現すかもしれないぞ",
+      "source_en": "'Tis like the moment approacheth when the hidden\r\nform shall show itself.",
+      "text": "Vielleicht zeigt er sich bald."
+    },
+    {
+      "key": "",
+      "read_index": "83",
+      "tag_source": "source_en",
+      "source_jp": "いよいよ\"悪しき竜\"の本拠を目指すと聞く\r\n気の変化を見逃すなよ",
+      "source_en": "Thou art bound for the fell Dragon's stronghold\r\nat last— Overlook not the tremors in the very air.",
+      "text": "Wie ich höre, ziehst du bald zum Hort\r\ndes Bösen Drachen.\r\nAchte auf jede Veränderung in der Luft."
+    },
+    {
+      "key": "",
+      "read_index": "84",
+      "tag_source": "source_en",
+      "source_jp": "黒い鎧の騎士――\r\n正体の見極めを急いでくれ",
+      "source_en": "The knight enshrouded in sable plate— Haste thee\r\nto unravel the mystery of its form.",
+      "text": "Der Ritter in schwarzer Rüstung …\r\nFinde rasch heraus, wer er wirklich ist."
+    },
+    {
+      "key": "",
+      "read_index": "85",
+      "tag_source": "source_en",
+      "source_jp": "そうか――黒い鎧の騎士は\r\n姿を見せぬか",
+      "source_en": "Is it so... the knight clad in black armor\r\nshoweth not his visage?",
+      "text": "So ist es also … Der Ritter in schwarzer\r\nRüstung zeigt sich noch immer nicht?"
+    },
+    {
+      "key": "",
+      "read_index": "86",
+      "tag_source": "source_en",
+      "source_jp": "竜力を――取り返さねば――",
+      "source_en": "That which empowereth the Dragon...\r\nIt must be wrested back ere ruin cometh...",
+      "text": "Die Drachenkraft …\r\nWir müssen sie zurückholen …"
+    },
+    {
+      "key": "",
+      "read_index": "87",
+      "tag_source": "source_en",
+      "source_jp": "声が――聞こえる――",
+      "source_en": "A voice... I hear...",
+      "text": "Eine Stimme … Ich höre eine Stimme …"
+    },
+    {
+      "key": "",
+      "read_index": "88",
+      "tag_source": "source_en",
+      "source_jp": "ミシアル――",
+      "source_en": "Mysial—",
+      "text": "Mysial …"
+    },
+    {
+      "key": "",
+      "read_index": "89",
+      "tag_source": "source_en",
+      "source_jp": "あと少し――生かしてくれ――\r\nやり残した――ことが――",
+      "source_en": "But a moment more...\r\nLet me abide...\r\nThere be deeds...\r\nleft unfinished...",
+      "text": "Lass mich noch etwas länger leben …\r\nEs gibt noch Dinge, die ich tun muss …"
+    },
+    {
+      "key": "",
+      "read_index": "90",
+      "tag_source": "source_en",
+      "source_jp": "我が奪われし竜力はまだか――",
+      "source_en": "Bear it forth unto the people.",
+      "text": "Ist meine geraubte Drachenkraft\r\nnoch immer nicht zurück?"
+    },
+    {
+      "key": "",
+      "read_index": "91",
+      "tag_source": "source_en",
+      "source_jp": "幸い竜力はすべて戻ったようだ",
+      "source_en": "By fortune, all Dragon's might hath returned.",
+      "text": "Zum Glück scheint meine Drachenkraft\r\nganz zurückgekehrt zu sein."
+    },
+    {
+      "key": "",
+      "read_index": "92",
+      "tag_source": "source_en",
+      "source_jp": "我が肉体が潤えばじきに大地も\r\n元に戻るだろう",
+      "source_en": "As my body reneweth, so too shall\r\nthe realm thrive...",
+      "text": "Wenn mein Leib sich erholt,\r\nwird auch das Land bald wieder genesen."
+    },
+    {
+      "key": "",
+      "read_index": "93",
+      "tag_source": "source_en",
+      "source_jp": "さあ、行くがよい\r\nここは――わたしはもう大丈夫だ",
+      "source_en": "Go hence, now— Here I stay... I fare well enough.",
+      "text": "Nun geh. Um mich brauchst du dir\r\nkeine Sorgen mehr zu machen."
+    },
+    {
+      "key": "",
+      "read_index": "94",
+      "tag_source": "source_en",
+      "source_jp": "王子の行動は自信と確信に満ちている\r\nそうは思わないか？",
+      "source_en": "The Prince's deeds art brimming with surety\r\nand steadfast resolve.\r\nDost thou not perceive his unwavering conviction?",
+      "text": "Der Prinz handelt mit großer Sicherheit.\r\nFindest du nicht auch?"
+    },
+    {
+      "key": "",
+      "read_index": "95",
+      "tag_source": "source_en",
+      "source_jp": "\"悪しき竜\"はまだ動かぬか――",
+      "source_en": "Doth the fell Dragon yet stir not...?",
+      "text": "Rührt sich der Böse Drache noch immer nicht?"
+    },
+    {
+      "key": "",
+      "read_index": "96",
+      "tag_source": "source_en",
+      "source_jp": "王子の持つ笛とはいかなる理が\r\nはたらくものなのだろうか――",
+      "source_en": "What principle doth govern the flute\r\nthe Prince doth hold...",
+      "text": "Welche Kraft mag in der Flöte\r\ndes Prinzen wirken?"
+    },
+    {
+      "key": "",
+      "read_index": "97",
+      "tag_source": "source_en",
+      "source_jp": "笛があれば竜に勝てると\r\n王子は信じているようだが――",
+      "source_en": "The Prince trusteth in the flute's power,\r\nconvinced it shall lay the Dragon low...",
+      "text": "Der Prinz scheint zu glauben,\r\ner könne den Drachen mit der Flöte besiegen."
+    },
+    {
+      "key": "",
+      "read_index": "98",
+      "tag_source": "source_en",
+      "source_jp": "敵の狙いが見えぬ――\r\n理に傷を付け何を求めるのか――",
+      "source_en": "The foe's design is shrouded...\r\nWhat desire moveth them to sunder sacred law...",
+      "text": "Ich erkenne die Absicht des Feindes nicht …\r\nWarum sucht er die Ordnung zu verwunden?"
+    },
+    {
+      "key": "",
+      "read_index": "99",
+      "tag_source": "source_en",
+      "source_jp": "\"悪しき竜\"をよく見ておいてくれ\r\n同じことがこの地に起こらないとは\r\n言えないからな",
+      "source_en": "Fix thy watchful gaze upon the malevolent Dragon,\r\nfor naught may guarantee this land\r\nshall be spared its woe.",
+      "text": "Behalte den Bösen Drachen gut im Auge.\r\nEs kann sein, dass diesem Land\r\ndasselbe bevorsteht."
+    },
+    {
+      "key": "",
+      "read_index": "100",
+      "tag_source": "source_en",
+      "source_jp": "大切な話がある\r\n心身ともに健やかな時に――頼む",
+      "source_en": "I bear tidings of grave import...\r\nLet it be when thou art hale in mind and form.",
+      "text": "Ich habe dir etwas Wichtiges zu sagen.\r\nKomm wieder, wenn du gesund bist\r\nund dein Geist zur Ruhe gekommen ist."
+    }
+  ]
+}

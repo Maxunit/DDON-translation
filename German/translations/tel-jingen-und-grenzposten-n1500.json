@@ -1,0 +1,158 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n1500.gmd",
+  "arc_path": "\\npc\\n1500.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "小さな村だが、旅の準備くらいは整えられる\r\n必要なことがあれば言ってくれ",
+      "source_en": "It's a small village, but I can at least get you\r\nready for your trip.\r\nLet me know if you need anything else.",
+      "text": "Das Dorf ist klein, aber für deine Reise kannst\r\ndu dich hier rüsten. Sag Bescheid, wenn du\r\nwas brauchst."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "休んでいくか？\r\n谷道は慣れないうちは堪えるだろう",
+      "source_en": "You want to take a break?\r\nThe valley road will take some getting used to.",
+      "text": "Willst du dich ausruhen? Die Wege im Tal\r\nmachen einem zu schaffen, wenn man sie\r\nnicht gewohnt ist."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "ここは他の村との行き来が厳しくてな\r\n物資の補給も思うようにいっていない",
+      "source_en": "It's hard to get to and from the other villages\r\nhere and supplies are not coming in as\r\nfast as we would like.",
+      "text": "Die Wege zu den anderen Dörfern sind\r\nbeschwerlich. Darum kommt auch der\r\nNachschub oft nicht an."
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "もし手伝ってもらえるなら、奥にいる\r\nヘイデンに話を聞いてみてくれ",
+      "source_en": "If you can help, talk to Hayden in the back.",
+      "text": "Wenn du helfen willst, frag Hayden dort\r\nhinten, was zu tun ist."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "休憩なら\r\n<VAL PRICE_INN>いただくが、どうする？\r\n疲れは溜めないほうがいいぞ",
+      "source_en": "If you need a break, I'll take\r\n<VAL PRICE_INN>, what do you say?\r\nYou better not be tired.",
+      "text": "Wenn du rasten willst, kostet das <VAL PRICE_INN>.\r\nWas meinst du? Du solltest dich nicht zu sehr\r\nverausgaben."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》なら\r\n<VAL PRICE_WEAK>いただこう、どうかね？",
+      "source_en": "I'll take <VAL PRICE_WEAK> for the \"weakening\r\ncure\", how about that?",
+      "text": "Die Schwäche kann ich für <VAL PRICE_WEAK>\r\nbehandeln. Einverstanden?"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "うむ、《弱化の治療》は不要のようだな\r\n必要になればまた言ってくれ",
+      "source_en": "Mm, looks like you don't need the \"weakening\r\ncure\" Let me know if you need it again.",
+      "text": "Hm, du bist offenbar nicht geschwächt. Sag\r\nwieder Bescheid, wenn du eine Behandlung\r\nbrauchst."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "ジンゲンへようこそ、旅の方",
+      "source_en": "Welcome to Jingen, traveler!",
+      "text": "Willkommen in Jingen, Reisender."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "ああ、休憩なら空いてるベッドを好きに使うといい\r\nここが何とかやれているのもお前さんの\r\nおかげだからな、休むかね？",
+      "source_en": "Oh, and if you need a break, you can\r\nuse any available bed.\r\nThe only reason this place is still going\r\nstrong is because of you.\r\nWant to take a break?",
+      "text": "Wenn du dich ausruhen willst, nimm ein freies\r\nBett. Dass wir uns hier über Wasser halten,\r\nverdanken wir dir. Möchtest du bleiben?"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "ジンゲンへようこそ\r\n――こんな状況になっても\r\nここを気にかけてくれるとは",
+      "source_en": "Welcome to Jingen —I'm so glad you care about\r\nthis place even in this situation.",
+      "text": "Willkommen in Jingen. Selbst in solchen Zeiten\r\nkümmerst du dich noch um uns …"
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "ここは魔物も出るし、何より不便だ\r\nどこか平穏に暮らせる場所に引っ越したい――\r\nそう言い続けて、結局ジンゲンで人生を\r\n終えることになるなんて",
+      "source_en": "This place has monsters and is inconvenient above\r\nall.\r\nI want to move somewhere where I can live\r\npeacefully...\r\nI can't believe I kept saying that and ended up\r\nending my life\r\nin Jingen.",
+      "text": "Hier gibt’s Monster, und das Leben ist\r\nbeschwerlich. Ich wollte immer irgendwohin,\r\nwo ich in Frieden leben kann. Und nun bleib\r\nich wohl bis ans Ende in Jingen."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "年寄りが騒いだところで\r\n何も変わらんよ\r\nどうなろうと、静かに待つしかない",
+      "source_en": "No matter how much the elderly complain, nothing\r\nwill change Whatever happens, all we\r\ncan do is wait quietly",
+      "text": "Wenn ein alter Mann wie ich sich aufregt,\r\nändert das nichts. Was auch kommt, ich kann\r\nnur still abwarten."
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "ここまで来て疲れたろう\r\nせめて旅立ちの時間まで\r\nゆっくり休んでいくといい",
+      "source_en": "I'm sure you're tired after coming all this way\r\nat least until it's time to leave\r\nto get some rest.",
+      "text": "Der Weg hierher hat dich bestimmt müde\r\ngemacht. Ruh dich wenigstens aus, bis du\r\nwieder aufbrechen musst."
+    }
+  ]
+}

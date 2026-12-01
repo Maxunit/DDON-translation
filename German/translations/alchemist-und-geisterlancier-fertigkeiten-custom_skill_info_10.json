@@ -1,0 +1,150 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\custom_skill_info_10.gmd",
+  "arc_path": "\\skill\\custom_skill_data_10.arc",
+  "entries": [
+    {
+      "key": "CUSTOM_SKILL_INFO_10_143",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "斬り上げながら敵を打ち上げる\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６でボタンの追加入力により派生斬りが発動</COL>",
+      "source_en": "Launch enemies upward with a slash.\r\n<COL ffdc78>LV ↑: Increases damage of skill.\r\nLV.6: Invert direction of slash with an additional\r\nbutton press.</COL>",
+      "text": "Schleudere den Gegner mit einem\r\nAufwärtshieb in die Luft.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Erneut drücken für einen Folgehieb.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_144",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "槍を振り払い、周囲を巻き込みながら攻撃する\r\n空中発動可能\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６でのけぞり、吹き飛び中でも発動可能</COL>",
+      "source_en": "Swing the lance around, and attack\r\nthe surrounding area. Can be used in mid-air.\r\n<COL ffdc78>LV ↑: Increases damage of skill.\r\nLV.6: Can be used while taking damage, \r\nand even while being knocked off an enemy.</COL>",
+      "text": "Schwinge die Lanze und triff Gegner\r\num dich herum. Auch in der Luft einsetzbar.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Einsatz auch beim Taumeln\r\noder Wegschleudern möglich.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_146",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "力を溜めて離れた敵を攻撃する\r\n初段がヒットすることで連続ヒットする追撃が発生\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で溜め段階拡張（１→２）</COL>",
+      "source_en": "Gather energy and thrust forward,\r\nreleasing a blast of energy. The first strike always\r\nchases an enemy.\r\n<COL ffdc78>LV ↑: Increases damage of the skill.\r\nLV.6: Increases number of hits (1→2).</COL>",
+      "text": "Sammle Kraft und triff entfernte Gegner.\r\nTrifft der erste Stoß, folgt ein Angriff,\r\nder mehrmals trifft.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Zwei Ladestufen statt einer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_149",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "体力回復と防御力上昇効果の霊力エリアを展開する\r\nエリアに接触した味方へ一定時間効果を付与\r\n<COL ffdc78>LV UP毎に効果時間延長\r\nLV.６で展開エリアの設置時間延長</COL>",
+      "source_en": "Creates an energy pool that heals\r\nand grants Defense boost to allies\r\nwho enter. Lasts a limited time.\r\n<COL ffdc78>LV↑: Effect duration ↑ LV.6: Pool duration ↑</COL>",
+      "text": "Erschaffe ein Geisterfeld. Es heilt\r\nVerbündete und erhöht vorübergehend\r\nihre Verteidigung, wenn sie es berühren.\r\n<COL ffdc78>Je Stufe längere Wirkungsdauer.\r\nStufe 6: Das Feld bleibt länger bestehen.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_145",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "前方に連続して攻撃を繰り出す\r\n攻撃回数によって最後の一撃の威力が変化する\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で最大攻撃回数増加</COL>",
+      "source_en": "Spin the lance all-around, continuously slashing\r\nforward. The last blow's power changes \r\naccording to the number of attacks made.\r\n<COL ffdc78>LV ↑: Increases damage of skill.\r\nLV.6: Increases maximum number of attacks.</COL>",
+      "text": "Führe vor dir mehrere Angriffe aus.\r\nJe mehr Angriffe du ausführst, desto\r\nstärker wird der letzte Treffer.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Mehr Angriffe möglich.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_147",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "攻撃すると衝撃波が発生する霊球を発現する\r\n霊球は攻撃を受けることで霊力が溜まり\r\n起爆することも可能／起爆は空中発動可能\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で霊力最大の起爆ヒット数増加／溜まる霊力増加</COL> ",
+      "source_en": "Creates an orb that emits shockwaves\r\nwhen struck. Absorbs spirit energy\r\nfrom attacks. Manual detonation\r\navailable (ground/air).\r\n<COL ffdc78>LV↑: Damage ↑ LV.6: +Max hits/+Spirit gain</COL>",
+      "text": "Erschaffe eine Kugel, die bei Treffern\r\nSchockwellen erzeugt und Geisterkraft\r\nsammelt. Auch in der Luft zündbar.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Mehr Geisterkraft pro Treffer.\r\nVoll geladen trifft die Explosion öfter.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_150",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "自身を中心に体力回復と状態異常回復の霊球を展開\r\n溜め時間に応じて範囲が拡大し\r\n最大範囲になることで性能が上昇する\r\n<COL ffdc78>LV UP毎に展開時間延長\r\nLV.６で展開エリアの最大サイズが拡張</COL>",
+      "source_en": "Form spiritual spheres around yourself that recovers health\r\nand status abnormalities. The range grows dependingon the\r\ncharge time. The effectiveness rises upon a full charge.\r\n<COL ffdc78>LV ↑: Increases duration of skill.\r\nLV.6: Increases the area of effect of the skill.</COL>",
+      "text": "Erschaffe eine Geisterkugel um dich,\r\ndie LP heilt und Zustände entfernt.\r\nJe länger du lädst, desto größer das Feld.\r\nBei größter Ausdehnung wirkt es stärker.\r\n<COL ffdc78>Je Stufe bleibt das Feld länger bestehen.\r\nStufe 6: Größere maximale Ausdehnung.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_148",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "敵の攻撃を防ぐバリアを発現する。展開中に敵を攻撃すると\r\nバリアに霊力が溜まり、セットボタンで霊力を使って攻撃可能\r\nしがみつき状態から攻撃発動可\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇／バリア展開時間延長\r\nLV.６でバリアの耐久値増加（１→２）</COL>",
+      "source_en": "Forms a protective barrier that\r\nblocks attacks. Striking enemies\r\nstores spirit energy, releasable\r\nwith button input.\r\n<COL ffdc78>LV↑: Damage/Duration ↑ LV.6: Barrier charges (1→2)</COL>",
+      "text": "Errichte eine Barriere gegen Angriffe.\r\nEigene Treffer laden sie mit Geisterkraft.\r\nSetze die Kraft für einen Angriff frei,\r\nauch beim Festklammern.\r\n<COL ffdc78>Je Stufe mehr Schaden und längere Dauer.\r\nStufe 6: Die Barriere hält zwei\r\nstatt einen Treffer aus.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_153",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "強力な攻撃を広範囲に繰り出す\r\n初段を敵に接触させれば連撃に移行する\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６でモーション変化／攻撃ヒット数増加</COL>",
+      "source_en": "A high power skill that covers a wide area.\r\nIf the first hit is successfully landed, it will \r\nbecome a full on combo attack.\r\n<COL ffdc78>LV↑: Damage ↑ LV.6: +Hits +New skill animation</COL>",
+      "text": "Greife mit großer Wucht in einem\r\nweiten Bereich an. Trifft der erste\r\nAngriff, geht er in eine Hiebfolge über.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Andere Bewegung und mehr Treffer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_188",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "クレストを含むエンチャント攻撃力と吹き飛ばし力を\r\n増加する霊力エリアを展開。攻撃を受け流し発動すると\r\n展開サイズを拡張しつつ自身の強化性能を更に上昇させる\r\n<COL ffdc78>LV UP毎に効果時間延長\r\nLV.６でエンチャント強化と吹き飛ばし力強化の性能上昇</COL>",
+      "source_en": "Expands an area that boosts\r\ndamage and knockback for nearby\r\nallies' enchantments/crests.\r\nIf used as a counter: Effect ↑ + Size ↑\r\n<COL ffdc78>LV↑: Duration ↑ LV.6: Buff effectiveness ↑</COL>",
+      "text": "Erschaffe ein Geisterfeld für mehr\r\nWucht und stärkere Elementverzauberung,\r\nauch durch Wappen. Beim Kontern wird\r\ndas Feld größer und dein Bonus stärker.\r\n<COL ffdc78>Je Stufe längere Wirkungsdauer.\r\nStufe 6: Stärkerer Bonus auf Wucht und\r\nElementverzauberung.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_195",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n防御力の上昇量が増加\r\nヒールブースト時の攻撃力の上昇量が増加",
+      "source_en": "EX Additional Effects:\r\nIncrease defense buff value.\r\nIncrease attack buff value during Heal Boost.",
+      "text": "Zusätzliche EX-Effekte\r\nStärkerer Verteidigungsbonus.\r\nNoch mehr Angriffskraft bei aktiver\r\nHeilverstärkung."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_196",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n攻撃を敵に接触させると\r\nスタミナが回復する効果を付与\r\n霊球の展開時間と効果時間が延長",
+      "source_en": "EX Additional Effects:\r\nRecover stamina when attacking enemies.\r\nExtend the duration of the pool.",
+      "text": "Zusätzliche EX-Effekte\r\nTreffer gegen Gegner stellen Ausdauer\r\nwieder her. Das Feld bleibt länger bestehen\r\nund der Effekt hält länger an."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_193",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nダメージ量が増加\r\n<COL ff7878>造魔／魔族／戦甲系の敵に与えるダメージ量が増加</COL>",
+      "source_en": "EX Additional Effects:\r\nIncrease damage.\r\n<COL ff7878>Further increase damage to \r\nMagickal Construct/Fiend/War-Ready enemies.</COL>",
+      "text": "Zusätzliche EX-Effekte\r\nMehr Schaden.\r\n<COL ff7878>Mehr Schaden gegen magische Konstrukte,\r\nDämonen und Gegner mit Kriegsrüstung.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_194",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n派生斬りを初段経由せずに空中で発動可能\r\nスピリットゲージ蓄積量が増加",
+      "source_en": "EX Additional Effects:\r\nPossible to activate in the air without\r\nexecuting the first hit.\r\nIncrease Spirit Gauge accumulation.",
+      "text": "Zusätzliche EX-Effekte\r\nIn der Luft ist der Folgehieb direkt\r\neinsetzbar. Die Geisterkraftleiste\r\nfüllt sich schneller."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_233",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n溜め満了の瞬間に攻撃を放つと威力が上昇する",
+      "source_en": "EX Additional Effects:\r\nIncrease damage if you release the attack\r\njust as the charge is completed.",
+      "text": "Zusätzliche EX-Effekte\r\nLass bei voller Ladung sofort los,\r\num mehr Schaden anzurichten."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_234",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n攻撃が最初にヒットした敵に\r\nエイド／エイド・モールを吸着させる",
+      "source_en": "EX Additional Effects:\r\nAttach an Aid/Aid Mór sphere at the impact point.",
+      "text": "Zusätzliche EX-Effekte\r\nHaftet eine Kugel von „Heilfeld“ oder\r\n„Heilfeld Mór“ an den zuerst getroffenen\r\nGegner."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_235",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n治癒上限値を徐々に回復する\r\nヒールブースト時の攻撃力の上昇量が増加",
+      "source_en": "EX Additional Effects:\r\nGradually recover the Recovery Limit of allies.\r\nFurther increase attack power during Heal Boost.",
+      "text": "Zusätzliche EX-Effekte\r\nStellt die Heilgrenze allmählich wieder her.\r\nNoch mehr Angriffskraft bei aktiver\r\nHeilverstärkung."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_10_236",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n耐久力を強化する効果を付与",
+      "source_en": "EX Additional Effects:\r\nIncrease Endurance for allies inside.",
+      "text": "Zusätzliche EX-Effekte\r\nSteigert die Standfestigkeit."
+    }
+  ]
+}

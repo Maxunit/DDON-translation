@@ -1,0 +1,118 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n3352.gmd",
+  "arc_path": "\\npc\\n3352.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "体調と戦技、それから装備――\r\n覚者殿には万端の状態でいていただかねば",
+      "source_en": "Physical condition, combat skills, and equipment—\r\nIt is essential for the Master Arisen to be\r\nin perfect condition.",
+      "text": "Ihr solltet bei Kräften sein und Eure\r\nKampftechniken und Ausrüstung vorbereiten,\r\nwerter Erweckter."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "ここでお休みになるならば<VAL PRICE_INN>です\r\nこの荒れ地で寝床を確保するために必要でして――\r\n覚者殿、どうかご了承ください",
+      "source_en": "If you wish to take a rest here, the price is\r\n<VAL PRICE_INN>.\r\nIt is necessary to secure a place to sleep\r\nin this barren land...\r\nMaster Arisen, please understand.",
+      "text": "Eine Rast kostet <VAL PRICE_INN>. Hier draußen ist es\r\nschwer, einen Schlafplatz bereitzustellen. Ich\r\ndanke Euch für Euer Verständnis."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "寝心地がいいとはお世辞にも言えぬ寝床ですが\r\nどうぞお休みください\r\n体調を整えていただくことが最優先です",
+      "source_en": "While I can't exactly call this bed\r\ncomfortable, please rest well.\r\nYour well-being is our top priority, so please\r\ntake the time to recover.",
+      "text": "Bequem ist das Bett wahrlich nicht. Doch ruht\r\nEuch bitte aus. Am wichtigsten ist, dass Ihr\r\nwieder zu Kräften kommt."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》でしょうか\r\n治療に必要な物資にも限りがあるため\r\nどうしても<VAL PRICE_WEAK>ほど\r\nいただかねばならぬこと、お許しを――",
+      "source_en": "Is it [Weakness Treatment]?\r\nBecause there is a limited supply of resources\r\nfor treatment, there is no choice but to ask for\r\n<VAL PRICE_WEAK>.\r\nPlease, understand, and forgive me...",
+      "text": "Möchtet Ihr Eure Schwäche behandeln\r\nlassen? Unsere Vorräte sind knapp. Verzeiht,\r\nwir müssen dafür <VAL PRICE_WEAK> berechnen."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "覚者殿、申し上げにくいことですが\r\n《弱化》されていないようです\r\nええ、間違いなく《弱化》されていません",
+      "source_en": "Master Arisen, 'tis difficult for me to really\r\nsay, but it seems that you have\r\nnot been [Weakened].\r\nYes, without a doubt.",
+      "text": "Verzeiht, werter Erweckter, aber Ihr seid gar\r\nnicht geschwächt. Ich bin mir ganz sicher."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "\"あの時\"メガドを護りきれなかった我らです\r\n\"今\"できることをやらせてください",
+      "source_en": "We couldn't protect Megado back then.\r\nLet us do what we can do now!",
+      "text": "Damals konnten wir Megado nicht beschützen.\r\nLasst uns jetzt wenigstens tun, was wir\r\nkönnen."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "火垂れ山へもお供したいのは山々ですが\r\n――我らでは足手まといになるだけでしょう\r\nここでお待ちしております",
+      "source_en": "While we would love to accompany you to Firefall\r\nMountain, we fear we would only\r\nhinder your progress.\r\n—We shall await your return here.",
+      "text": "Ich würde Euch gern zum Feuerfallberg\r\nbegleiten. Aber wir würden Euch wohl nur\r\naufhalten. Wir warten hier auf Euch."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "突然の怪我や物資不足――\r\n他にも、何かあった時には\r\nすぐにこのキャンプへお戻りください\r\nそのために我々がいるのですから",
+      "source_en": "Sudden injury or lack of supplies— If you have\r\nany other problems, please return to\r\nthis camp immediately.\r\nThat's what we're here for!",
+      "text": "Wenn Ihr Euch verletzt oder Euch die Vorräte\r\nausgehen, kommt sofort ins Lager zurück.\r\nGenau dafür sind wir hier."
+    }
+  ]
+}

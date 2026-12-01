@@ -1,0 +1,134 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n1302.gmd",
+  "arc_path": "\\npc\\n1302.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "ようこそ、テルへ\r\n旅の準備はこちらで承ろう\r\n何かご用かな？",
+      "source_en": "Welcome to Tel.\r\nLet us help you prepare for your journey;\r\nHow can we help you?",
+      "text": "Willkommen in Tel. Bei mir kannst du dich für\r\ndeine Reise rüsten. Was brauchst du?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "宿泊だったら<VAL PRICE_INN>だよ\r\n泊っていくかい？",
+      "source_en": "If you're staying overnight, it's <VAL PRICE_INN>.\r\nWant to stay the night?",
+      "text": "Eine Übernachtung kostet <VAL PRICE_INN>. Möchtest\r\ndu bleiben?"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》なら\r\n<VAL PRICE_WEAK>だよ、どうするね？",
+      "source_en": "If it's [Weakness Treatment], it's <VAL PRICE_WEAK>.\r\nWhat do you want to do?",
+      "text": "Die Schwäche kann ich für <VAL PRICE_WEAK>\r\nbehandeln. Was meinst du?"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》は必要ないようだ\r\nそれでも疲れているなら\r\nうちで休憩していくといい",
+      "source_en": "It seems that [Weakness\r\nTreatment] is not necessary.\r\nHowever, if you are still tired, it would be good\r\nto take a break at my place.",
+      "text": "Du bist offenbar nicht geschwächt. Wenn du\r\ntrotzdem müde bist, ruh dich gern bei mir aus."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "覚者さん、神殿からあんたには便宜を図るよう\r\n言われているよ\r\nさ、好きな部屋を自由に使ってくれ\r\n休んでいくか？",
+      "source_en": "Arisen, the Temple has told me to accommodate you.\r\nNow, feel free to use any room you like.\r\nShall we take a break?",
+      "text": "Der Tempel hat mich gebeten, dir zu helfen,\r\nErweckter. Du kannst dir ein Zimmer\r\naussuchen. Möchtest du dich ausruhen?"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "ただでさえ近頃大変だというのに\r\n西に墜ちてきたアレ――\r\nまったく、不安でたまらんよ",
+      "source_en": "Even though it's been tough lately that thing\r\nthat crashed in the west— I'm so\r\nanxious to see it, at all!",
+      "text": "Wir haben schon genug Sorgen. Und jetzt ist\r\nim Westen auch noch dieses Ding vom Himmel\r\ngestürzt … Das lässt mir keine Ruhe."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "覚者さん、良ければ力を貸して\r\nもらえないか？実は、今ここテルでは\r\n変な病が流行っていてな――",
+      "source_en": "Arisen, if you don't mind, can you help me?\r\nActually, there's a strange disease going around\r\nhere in Tel right now...",
+      "text": "Kannst du uns helfen, Erweckter? In Tel geht\r\nseit Kurzem eine seltsame Krankheit um …"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "ついに倒れる者もでるようになったんだ\r\n一応神殿にも連絡はしているんだが",
+      "source_en": "Folks are beginning to collapse now.\r\nWe did alert the temple, but...",
+      "text": "Inzwischen brechen die ersten Leute\r\nzusammen. Ich hab dem Tempel Bescheid\r\ngegeben, aber …"
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "この辺りの情報なら\r\n隣にいるアルフレドに聞いてみるといい",
+      "source_en": "You can ask Alfred next door for more\r\ninformation on this area.",
+      "text": "Wenn du etwas über die Gegend wissen willst,\r\nfrag Alfred nebenan."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "日頃の厄介事は、あいつを介して\r\n騎士団や覚者さんに取り次いでもらってる\r\nまぁ、私から直接の時もあるにはあるが",
+      "source_en": "Most issues get channeled to the Order and Arisen\r\nthrough him - though occasional\r\ndirect reports do happen.",
+      "text": "Bei Schwierigkeiten gibt Alfred unsere\r\nAnliegen an die Garde oder die Erweckten\r\nweiter. Gelegentlich wende ich mich auch\r\nselbst an sie."
+    }
+  ]
+}

@@ -56,7 +56,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME PAWN>が<VAL LV>になりました",
       "source_en": "<NAME PAWN> \r\nhas reached <VAL LV>.",
-      "text": "<NAME PAWN>\r\n hat <VAL LV> erreicht."
+      "text": "<NAME PAWN> hat <VAL LV> erreicht."
     },
     {
       "key": "syslog_levelup_job_someone",
@@ -200,7 +200,7 @@
       "tag_source": "source_en",
       "source_jp": "残り10秒になりました",
       "source_en": "Less than 10 seconds remain in the mission.",
-      "text": "Noch weniger als 10 Sekunden."
+      "text": "Noch 10 Sekunden."
     },
     {
       "key": "syslog_mission_time_less_30sec",
@@ -208,7 +208,7 @@
       "tag_source": "source_en",
       "source_jp": "残り30秒になりました",
       "source_en": "Less than 30 seconds remain in the mission.",
-      "text": "Noch weniger als 30 Sekunden."
+      "text": "Noch 30 Sekunden."
     },
     {
       "key": "syslog_mission_time_less_60sec",
@@ -216,7 +216,7 @@
       "tag_source": "source_en",
       "source_jp": "残り60秒になりました",
       "source_en": "Less than 60 seconds remain in the mission.",
-      "text": "Noch weniger als 60 Sekunden."
+      "text": "Noch 60 Sekunden."
     },
     {
       "key": "syslog_mission_time_over",
@@ -368,7 +368,7 @@
       "tag_source": "source_en",
       "source_jp": "滝の流れが止まった",
       "source_en": "The waterfall's flow has stopped.",
-      "text": "Der Wasserfall ist versiegt."
+      "text": "Der Wasserfall fließt nicht mehr."
     },
     {
       "key": "syslog_pap_get",
@@ -408,7 +408,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET>へのパーティー要請がキャンセルされました",
       "source_en": "<NAME TARGET> \r\nhas declined your party request.",
-      "text": "<NAME TARGET>\r\nhat deine Gruppenanfrage abgelehnt."
+      "text": "Die Gruppenanfrage an <NAME TARGET> wurde zurückgezogen."
     },
     {
       "key": "syslog_party_join_me",

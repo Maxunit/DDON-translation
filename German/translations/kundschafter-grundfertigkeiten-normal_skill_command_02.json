@@ -1,0 +1,118 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\normal_skill_command_02.gmd",
+  "arc_path": "\\skill\\normal_skill_data_02.arc",
+  "entries": [
+    {
+      "key": "NORMAL_SKILL_COMMAND_02_24",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "<KC ATTACK1>を連続して押す",
+      "source_en": "Repeatedly press <KC ATTACK1>.",
+      "text": "<KC ATTACK1> wiederholt drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_02_25",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "<KC ATTACK1>後、少し遅らせて<KC ATTACK1>を連続して押す",
+      "source_en": "After <KC ATTACK1>, delay a moment then\r\nrepeatedly press <KC ATTACK1>.",
+      "text": "<KC ATTACK1> drücken. Kurz warten.\r\nDann <KC ATTACK1> wiederholt drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_02_26",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "<KC ATTACK2>を連続して押す",
+      "source_en": "Repeatedly press <KC ATTACK2>.",
+      "text": "<KC ATTACK2> wiederholt drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_02_27",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "<KC ATTACK2>を連続して押す",
+      "source_en": "Repeatedly press <KC ATTACK2>.",
+      "text": "<KC ATTACK2> wiederholt drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_02_32",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "空中で<KC ATTACK1>を連続して押す",
+      "source_en": "Press <KC ATTACK1> while in the air.",
+      "text": "In der Luft <KC ATTACK1>\r\nwiederholt drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_02_33",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "空中で<KC ATTACK2>を押す",
+      "source_en": "While in the air, press <KC ATTACK2>.",
+      "text": "In der Luft <KC ATTACK2> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_02_28",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "<KC WEAPON_SUB>を押す",
+      "source_en": "Press <KC WEAPON_SUB>.",
+      "text": "<KC WEAPON_SUB> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_02_29",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "<KC WEAPON_SUB>を押しながら<KC THROW_ROPE>を押す",
+      "source_en": "Hold <KC WEAPON_SUB>, then press <KC THROW_ROPE>.",
+      "text": "<KC WEAPON_SUB> halten\r\nund <KC THROW_ROPE> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_02_30",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "<KC ROLLING>を押す",
+      "source_en": "Press <KC ROLLING>.",
+      "text": "<KC ROLLING> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_02_31",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "<KC CATAPULT>を押す",
+      "source_en": "Press <KC CATAPULT>.",
+      "text": "<KC CATAPULT> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_02_36",
+      "read_index": "10",
+      "tag_source": "source_jp",
+      "source_jp": "<PADM>空中で壁に対して逆に左スティックを倒しながら<KC JUMP>を押す<KEYM>空中で壁に対して逆に移動キーを押しながら<KC JUMP>を押す",
+      "source_en": "Press <PADM><KC JUMP><KEYM><KC JUMP></KEYM> while holding the <PADM>left stick<KEYM>movement key</KEYM>\r\nopposite a wall while in the air.",
+      "text": "<PADM>In der Luft den linken Stick von der Wand\r\nwegdrücken und <KC JUMP> drücken.<KEYM>In der Luft die Bewegungstaste halten,\r\ndie von der Wand wegführt. Dabei\r\n<KC JUMP> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_02_37",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "空中で<KC JUMP>を押す",
+      "source_en": "While in the air, press <KC JUMP>.",
+      "text": "In der Luft <KC JUMP> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_02_38",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "しがみつき中に<KC ATTACK1>を連続して押す",
+      "source_en": "While climbing an enemy,\r\nrepeatedly press <KC ATTACK1>",
+      "text": "Beim Festklammern <KC ATTACK1>\r\nwiederholt drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_02_39",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "しがみつき中に<KC ATTACK1>を連続して押す",
+      "source_en": "While climbing an enemy,\r\nrepeatedly press <KC ATTACK1>",
+      "text": "Beim Festklammern <KC ATTACK1>\r\nwiederholt drücken."
+    }
+  ]
+}

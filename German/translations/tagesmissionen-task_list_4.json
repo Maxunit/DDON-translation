@@ -1,0 +1,30 @@
+{
+  "gmd_path": "ui\\00_message\\daily_mission\\task_list_4.gmd",
+  "arc_path": "\\ui\\uGUIDailyMission.arc",
+  "entries": [
+    {
+      "key": "DAILY_MISSION_TASK_16",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "ウォーミッションをクリアする",
+      "source_en": "Clear War Mission",
+      "text": "Eine Kriegsmission abschließen"
+    },
+    {
+      "key": "DAILY_MISSION_TASK_17",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "エクストリームミッションをクリア　※大竜晶破壊戦を除く",
+      "source_en": "Clear Extreme Mission ※Except The Great Dragon\r\nCrystal War",
+      "text": "Eine Extremmission abschließen.\r\nAusnahme: Schlacht um den dunklen\r\nDrachenkristall."
+    },
+    {
+      "key": "DAILY_MISSION_TASK_18",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "ワイルドハントをクリアする",
+      "source_en": "Clear Wild Hunt",
+      "text": "Eine Monsterjagd abschließen"
+    }
+  ]
+}

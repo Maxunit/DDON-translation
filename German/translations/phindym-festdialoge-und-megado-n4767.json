@@ -1,0 +1,142 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n4767.gmd",
+  "arc_path": "\\npc\\n4767.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "ああ、ジフール砦の件だな？",
+      "source_en": "Ah, is this about the Jifule Fortress incident?",
+      "text": "Ach, es geht um Festung Jifule?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "ここ《フェルヤナ荒原》にあるジフール砦――\r\n幾度となくオーク達に占領されてきたが\r\nその度に取り返してきた",
+      "source_en": "The Jifule Fortress, located here in the Feryana\r\nWilderness, has been occupied by the Orcs\r\nnumerous times, but we have always\r\nmanaged to reclaim it.",
+      "text": "Die Orks haben Festung Jifule hier in der\r\nFeryana-Wildnis schon oft besetzt. Bis jetzt\r\nhaben wir sie jedes Mal zurückgeholt."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "そこに異国の覚者の力が加われば\r\n怖いものなしだな！\r\n――本当に、頼りになる存在だよ、お前たちは",
+      "source_en": "If the power of foreign Arisen is added there,\r\nthere will be nothing to fear!\r\nTruly, you lot are all reliable fellows.",
+      "text": "Mit euch Erweckten aus der Fremde kann uns\r\nnichts schrecken! Auf euch ist wirklich\r\nVerlass."
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "お前たちの姿を見るだけで\r\n勇気づけられるという者も多いんだ",
+      "source_en": "Many of us are encouraged by the mere\r\nsight of you.",
+      "text": "Viele fassen schon wieder Mut, wenn sie euch\r\nnur sehen."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "ダクレイム砦の奪還は鮮やかだったな！\r\n――今回も頼りにしてるぞ",
+      "source_en": "The recapture of Dacreim Fortress was brilliant!\r\n- I'm counting on you again this time.",
+      "text": "Wie ihr Festung Dacreim zurückgeholt habt,\r\nwar beeindruckend! Ich zähl auch diesmal auf\r\neuch."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "ジフール砦に出撃する前に\r\n少し休んでいきたいということか\r\n俺の顔で安く泊まれるように案内しよう\r\n<VAL PRICE_INN>はかかるが、それでいいか？",
+      "source_en": "Before heading out to Jifule Fortress, you\r\nwant to rest a bit, huh?\r\nLet me guide you to a place where you can stay\r\ncheaply using my connections.\r\nIt will cost <VAL PRICE_INN>, is that okay?",
+      "text": "Willst du vor dem Einsatz in Jifule noch\r\nrasten? Ich kann dir ein günstiges Bett\r\nbesorgen. Es kostet <VAL PRICE_INN>.\r\nEinverstanden?"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "疲れが溜まると本来の力を発揮できなくなる\r\nお前がそうなると困ることばかりだ！\r\n休みたいならそこらで好きに休憩していってくれ\r\n誰にも文句は言わせないからさ",
+      "source_en": "If you grow weary,\r\nyou won't be able to unleash your true power.\r\nBrings only trouble if you end up like that!\r\nIf you want to rest,\r\nfeel free to take a break wherever you like.\r\nI won't let anyone complain, so go ahead.",
+      "text": "Wer müde ist, kämpft unter seinen\r\nMöglichkeiten. Das können wir uns bei dir\r\nnicht leisten! Ruh dich hier aus. Keiner wird\r\nsich beschweren."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》か\r\nもちろん出撃前には大切なことだよな\r\n<VAL PRICE_WEAK>くらいでどうだ？",
+      "source_en": "Need [Weakness Treatment,] huh?\r\nOf course, it's important to do that before\r\ngoing into battle, right?\r\nHow about <VAL PRICE_WEAK>?",
+      "text": "Eine Schwächung behandeln? Vor dem\r\nAufbruch ist das wichtig. Sagen wir <VAL PRICE_WEAK>?"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "――んん？\r\nどこら辺が《弱化》してるんだ――？\r\nすまないが、よくわからんな",
+      "source_en": "—Hmm?\r\nIn what manner are you [Weakened]?\r\nI'm sorry, I don't understand.",
+      "text": "Hm? Wo bist du denn geschwächt? Tut mir\r\nleid, ich kann nichts erkennen."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "おいおい、既に別のミッションを\r\n受注しているじゃないか",
+      "source_en": "Hey now, you've already taken on another mission.",
+      "text": "Moment mal, du hast doch schon eine andere\r\nMission angenommen!"
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "こちらのミッションへ出撃する場合は、\r\n今受注しているミッションを解散してから\r\n改めて尋ねてきてくれ",
+      "source_en": "If you are going to sortie on this mission,\r\nplease dissolve the mission you are currently\r\nundertaking and then ask again.",
+      "text": "Wenn du hier mitkämpfen willst, brich zuerst\r\ndeine laufende Mission ab. Komm dann wieder\r\nzu mir."
+    }
+  ]
+}

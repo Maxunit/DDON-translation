@@ -144,7 +144,7 @@
       "tag_source": "source_en",
       "source_jp": "追従オートラン対象が同エリアにいません",
       "source_en": "Target is not in the same area for autorun.",
-      "text": "Das Ziel für automatisches Folgen ist in einem anderen Gebiet."
+      "text": "Das Ziel für automatisches Folgen ist\r\nnicht im selben Gebiet."
     },
     {
       "key": "ana_AUTORUN_ERR_PAWN",
@@ -248,7 +248,7 @@
       "tag_source": "source_en",
       "source_jp": "特定のコンテンツ中は解散できません",
       "source_en": "You cannot disband the party while searching for\r\ncontent.",
-      "text": "Während der Missionssuche kannst du die Gruppe\r\nnicht auflösen."
+      "text": "Während bestimmter Aktivitäten kannst du\r\ndie Gruppe nicht auflösen."
     },
     {
       "key": "ana_DEACTIVATE_ERR_QUICK_PT",
@@ -336,7 +336,7 @@
       "tag_source": "source_en",
       "source_jp": "特定のコンテンツ中はパーティーに誘えません",
       "source_en": "You cannot invite while searching for content.",
-      "text": "Während der Missionssuche kannst du niemanden einladen."
+      "text": "Während bestimmter Aktivitäten kannst du\r\nniemanden einladen."
     },
     {
       "key": "ana_INVITE_PARTY_ERR_CRAFT_PAWN",
@@ -440,7 +440,7 @@
       "tag_source": "source_en",
       "source_jp": "特定のコンテンツ中はキックできません",
       "source_en": "You cannot kick in this particular content.",
-      "text": "Während dieser Mission kannst du keine Mitglieder entfernen."
+      "text": "Während bestimmter Aktivitäten kannst du\r\nkeine Mitglieder entfernen."
     },
     {
       "key": "ana_KICK_ERR_EXIST_SUPPORT_PAWN",
@@ -456,7 +456,7 @@
       "tag_source": "source_en",
       "source_jp": "自分をキックすることはできません",
       "source_en": "Cannot kick yourself from a group chat.",
-      "text": "Du kannst dich nicht selbst aus dem Gruppenchat entfernen."
+      "text": "Du kannst dich nicht selbst aus der Gruppe entfernen."
     },
     {
       "key": "ana_KICK_ERR_NOT_LEADER",

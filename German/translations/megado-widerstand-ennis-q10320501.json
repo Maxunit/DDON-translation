@@ -1,0 +1,662 @@
+{
+  "gmd_path": "ui\\00_message\\quest\\q10320501.gmd",
+  "arc_path": "\\quest\\q10320501.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_jp",
+      "source_jp": "今日も引き続き、<NPC 681>の元へ\r\n《潜入調査》を頼む",
+      "source_en": "",
+      "text": "Ermittle auch heute wieder verdeckt\r\nbei <NPC 681>."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_jp",
+      "source_jp": "<NPC 691>が街で情報収集をしていて\r\n聞いた話らしいんだが――\r\n最近、メガドの街中でオークを見かけることが\r\n増えてきているらしい",
+      "source_en": "",
+      "text": "<NPC 691> hat sich in der Stadt umgehört.\r\nAnscheinend werden in Megado\r\nimmer öfter Orks gesichtet."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "覚者、お前はオークどもの宿敵と\r\n言える存在だ\r\nできるだけ、衝突は避けてくれ",
+      "source_en": "",
+      "text": "Für die Orks bist du der Erzfeind.\r\nGeh ihnen möglichst aus dem Weg."
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "さて――それじゃあ\r\n準備ができたら話しかけてくれ",
+      "source_en": "",
+      "text": "Sag Bescheid, sobald du bereit bist."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "さて、それじゃ――\r\n昼の《潜入調査》を開始するか？",
+      "source_en": "",
+      "text": "Also dann. Fangen wir mit den verdeckten\r\nErmittlungen an?"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "憲兵どころかオークまで――\r\n全く、敵だらけだな",
+      "source_en": "",
+      "text": "Als hätten wir mit der Militärpolizei\r\nnicht schon genug Ärger.\r\nJetzt auch noch Orks!"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_jp",
+      "source_jp": "オークの活動が活発になったということは\r\n<NPC 681>が何か動いたのかもしれん\r\nやはり、<NPC 586>は犠牲者だったのか？",
+      "source_en": "",
+      "text": "Wenn die Orks sich wieder so viel\r\nherumtreiben, hat <NPC 681> vielleicht\r\netwas unternommen. Wurde <NPC 586>\r\nam Ende doch nur geopfert?"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "何にせよ、気をつけろ",
+      "source_en": "",
+      "text": "Wie auch immer, sei vorsichtig."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_jp",
+      "source_jp": "<COL ff2600>《潜入調査》の任務を中断したいときは\r\n覚者の力を使って、自力で帰ってきてくれ\r\n</COL>俺は導いてやることができないからな",
+      "source_en": "",
+      "text": "<COL ff2600>Willst du die Ermittlungen abbrechen,\r\nkehr mit deiner Kraft als Erweckter\r\nselbst zurück.</COL>\r\nIch kann dir den Rückweg nicht zeigen."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "オーク相手となれば、相応の準備が必要だろう\r\n焦る必要はない",
+      "source_en": "",
+      "text": "Wenn du es mit Orks zu tun bekommst,\r\nsolltest du dich gut vorbereiten.\r\nLass dir Zeit."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "これはこれは覚者殿、ごきげんよう\r\n本日もお越しいただき\r\n感謝いたします",
+      "source_en": "",
+      "text": "Seid gegrüßt, werter Erweckter!\r\nIch danke Euch, dass Ihr auch heute\r\nwieder vorbeischaut."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_jp",
+      "source_jp": "覚者殿はもうご存知かもしれませんが――\r\n先日の<NPC 586>の件があって以来\r\nメガドの街中で\r\nオークの目撃情報が急増しております",
+      "source_en": "",
+      "text": "Ihr habt es vielleicht schon gehört.\r\nSeit der Sache mit <NPC 586> werden\r\nin Megado viel öfter Orks gesichtet."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "そこで――\r\nオークの狩人と言っても差支えないほどの\r\n専門家でいらっしゃる覚者殿に\r\nお願いがございます",
+      "source_en": "",
+      "text": "Ihr kennt Euch mit Orks besser aus als\r\njeder andere. Man könnte Euch einen\r\nOrkjäger nennen. Ich hätte da eine Bitte."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "いくつか寄せられている目撃情報――\r\nこれらの場所に出向き、オークがいた場合\r\n討伐して来ていただきたいのです",
+      "source_en": "",
+      "text": "Ich habe mehrere Meldungen bekommen.\r\nSucht die Orte auf und erledigt die Orks,\r\ndie Ihr dort findet."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "今回は特例として、憲兵隊が\r\n動き出しているのですが\r\nもし現場で彼らに会った場合は――\r\nどうぞ、よろしくお伝えください",
+      "source_en": "",
+      "text": "Ausnahmsweise ist die Militärpolizei\r\nbereits im Einsatz. Wenn Ihr ihr\r\nunterwegs begegnet, richtet den\r\nMännern bitte meine Grüße aus."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "市民に被害が出る前に\r\n何卒よろしくお願いいたします",
+      "source_en": "",
+      "text": "Bitte beeilt Euch, bevor einem Bürger\r\netwas zustößt."
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "これはこれは覚者殿、ごきげんよう\r\n本日は、メガド市内のパトロールを\r\nお願いしたいと思っております",
+      "source_en": "",
+      "text": "Seid gegrüßt, werter Erweckter!\r\nWürdet Ihr heute in Megado Patrouille\r\ngehen?"
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_jp",
+      "source_jp": "先日の<NPC 586>の件があって以来\r\nメガドの街中で\r\nオークの目撃情報が急増しておりましてな\r\n市民は不安な日々を過ごしているようです",
+      "source_en": "",
+      "text": "Seit der Sache mit <NPC 586> werden\r\nin Megado viel öfter Orks gesichtet.\r\nDie Bürger leben in ständiger Unruhe."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "すでに目撃情報も、いくつかこちらで\r\n把握しておりますが――\r\n覚者殿も、市民から話を聞きましたら\r\nぜひオークの討伐にご協力願いたい",
+      "source_en": "",
+      "text": "Uns liegen bereits mehrere Meldungen\r\nvor. Wenn Euch die Bürger etwas\r\nerzählen, helft uns bitte, die Orks\r\nzu bekämpfen."
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "今回は特例として、憲兵隊が\r\n動き出しているのですが\r\nもし現場で彼らに会った場合は――\r\nどうぞ、よろしくお伝えください",
+      "source_en": "",
+      "text": "Ausnahmsweise ist die Militärpolizei\r\nbereits im Einsatz. Wenn Ihr ihr\r\nunterwegs begegnet, richtet den\r\nMännern bitte meine Grüße aus."
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "これ以上被害が拡大する前に\r\n何卒よろしくお願いいたします",
+      "source_en": "",
+      "text": "Ich bitte Euch um Hilfe, bevor\r\nnoch mehr geschieht."
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "はい、なんでしょう\r\n――あら、覚者さまもオークの話を聞きに？\r\nさっきも、憲兵さんが来ていたんですよ\r\n今日はお客さんが多いですね～",
+      "source_en": "",
+      "text": "Was gibt's denn? Ach, Ihr wollt auch\r\netwas über die Orks wissen? Vorhin\r\nwar schon die Militärpolizei hier.\r\nGanz schön viel Besuch heute!"
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "あれは――つい昨夜のこと\r\nわたしが侯爵さまのお屋敷の見回りを\r\nしていたときです",
+      "source_en": "",
+      "text": "Das war gestern Nacht. Ich war gerade\r\nauf einem Rundgang im Anwesen\r\ndes Markgrafen."
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "あ、わたし、最近臨時で\r\nお屋敷の警備をしていたんですよね\r\n――で、その時に窓から見てしまったんです\r\n夜の陸橋を我が物顔で歩くオーク達を！",
+      "source_en": "",
+      "text": "Ich helfe dort seit Kurzem bei der Wache.\r\nAls ich aus dem Fenster sah, liefen Orks\r\nüber die Brücke. Als würde sie ihnen\r\ngehören!"
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "やつらはそのまま、階段を下りて行きました\r\n――メガドのどこかに潜んでいるのかしら？",
+      "source_en": "",
+      "text": "Sie sind die Treppe hinuntergegangen.\r\nOb sie sich irgendwo in Megado\r\nverstecken?"
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "わたしは任務中だったので\r\n追えませんでしたが――\r\n覚者さま、誰かがケガをする前に\r\n奴らの息の根を止めてやってくださいな",
+      "source_en": "",
+      "text": "Ich war im Dienst und konnte ihnen\r\nnicht folgen. Bringt sie bitte zur Strecke,\r\nErweckter, bevor jemand verletzt wird."
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "あれは――つい昨夜のこと\r\nわたしが侯爵さまのお屋敷の見回りを\r\nしていたときです",
+      "source_en": "",
+      "text": "Das war gestern Nacht. Ich war gerade\r\nauf einem Rundgang im Anwesen\r\ndes Markgrafen."
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "あ、わたし、最近臨時で\r\nお屋敷の警備をしていたんですよね\r\n――で、その時に窓から見てしまったんです\r\n夜の陸橋を我が物顔で歩くオーク達を！",
+      "source_en": "",
+      "text": "Ich helfe dort seit Kurzem bei der Wache.\r\nAls ich aus dem Fenster sah, liefen Orks\r\nüber die Brücke. Als würde sie ihnen\r\ngehören!"
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "やつらはそのまま、階段を下りて行きました\r\n――メガドのどこかに潜んでいるのかしら？",
+      "source_en": "",
+      "text": "Sie sind die Treppe hinuntergegangen.\r\nOb sie sich irgendwo in Megado\r\nverstecken?"
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "それにしても――\r\nこの辺りは憲兵さんたちも\r\n巡回しているはずなのに、おかしいですよね",
+      "source_en": "",
+      "text": "Seltsam. Die Militärpolizei müsste in\r\ndieser Gegend eigentlich auch streifen."
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "うふふ、おサボり中だったんでしょうか",
+      "source_en": "",
+      "text": "Hehe, haben die sich vielleicht\r\nvor der Arbeit gedrückt?"
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "何だ貴様は？",
+      "source_en": "",
+      "text": "Wer bist du?"
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "――目撃証言を元に\r\nオークの討伐をするよう侯爵に依頼された？\r\nフン、なるほどな\r\n我々と同じ任務に従事しているという訳か",
+      "source_en": "",
+      "text": "Der Markgraf hat dich losgeschickt,\r\num den Meldungen nachzugehen und Orks\r\nzu töten? Aha. Dann haben wir also\r\ndenselben Auftrag."
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "駆けつけてくれたところ、悪いが――\r\nこの場にいたオークは全て我々が処理済みだ\r\n他の場所を当たってくれ",
+      "source_en": "",
+      "text": "Danke, dass du so schnell gekommen bist.\r\nWir haben die Orks hier schon erledigt.\r\nVersuch's woanders."
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "なに、オークの目撃証言なら他にごまんとある\r\nよければ、他の目撃者を教えてやろうか",
+      "source_en": "",
+      "text": "Es gibt noch genug andere Sichtungen.\r\nSoll ich dir jemanden nennen, der mehr\r\ndarüber weiß?"
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_jp",
+      "source_jp": "隊のリストでは、《<NPC 3272>》さんから\r\n目撃証言が聞けるとのことだ\r\n――さぁさ、早く行ってくれ",
+      "source_en": "",
+      "text": "Laut unserer Liste hat <NPC 3272> etwas\r\ngesehen. Und jetzt geh bitte."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "駆けつけてくれたところ、悪いが――\r\nこの場にいたオークは全て我々が処理済だ\r\n他の場所を当たってくれ",
+      "source_en": "",
+      "text": "Danke, dass du so schnell gekommen bist.\r\nWir haben die Orks hier schon erledigt.\r\nVersuch's woanders."
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "なに、オークの目撃証言なら他にごまんとある\r\nよければ、他の目撃者を教えてやろうか",
+      "source_en": "",
+      "text": "Es gibt noch genug andere Sichtungen.\r\nSoll ich dir jemanden nennen, der mehr\r\ndarüber weiß?"
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_jp",
+      "source_jp": "隊のリストでは、《<NPC 3272>》さんから\r\n目撃証言が聞けるとのことだ\r\n――さぁさ、早く行ってくれ",
+      "source_en": "",
+      "text": "Laut unserer Liste hat <NPC 3272> etwas\r\ngesehen. Und jetzt geh bitte."
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "わたしに何かご用でしょうか\r\nオーク――オークですね\r\nええ、見ました",
+      "source_en": "",
+      "text": "Kann ich etwas für Euch tun?\r\nAch, es geht um die Orks.\r\nJa, ich habe einen gesehen."
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "水浴びへ行く途中――\r\nメガド西方の横道にて\r\nかの魔物と遭遇いたしました",
+      "source_en": "",
+      "text": "Ich wollte baden gehen. In einer\r\nSeitengasse im Westen von Megado\r\nbin ich der Kreatur begegnet."
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "大きな雄叫びを上げた後\r\n踵を返し去っていきましたが――\r\nかの魔物を求めるのなら\r\nまだあの辺りにいるでしょう",
+      "source_en": "",
+      "text": "Es hat laut gebrüllt, dann umgedreht\r\nund sich davongemacht.\r\nWenn Ihr nach ihm sucht, ist es wohl\r\nnoch irgendwo dort."
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "――向かわれるのならばお気をつけて\r\nあなたに竜の加護があらんことを",
+      "source_en": "",
+      "text": "Wenn Ihr dorthin wollt, gebt Acht.\r\nMöge der Drache Euch beschützen."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "メガド西方の横道にて\r\nかの魔物と遭遇いたしました――",
+      "source_en": "",
+      "text": "Ich bin der Kreatur in einer Seitengasse\r\nim Westen von Megado begegnet."
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "大きな雄叫びを上げた後\r\n踵を返し去っていきましたが――\r\nかの魔物を求めるのなら\r\nまだあの辺りにいるでしょう",
+      "source_en": "",
+      "text": "Es hat laut gebrüllt, dann umgedreht\r\nund sich davongemacht.\r\nWenn Ihr nach ihm sucht, ist es wohl\r\nnoch irgendwo dort."
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "ム――\r\n申し訳ありませんが、現在この付近は\r\n立ち入りを制限させていただいています",
+      "source_en": "",
+      "text": "Halt. Ihr dürft hier im Augenblick\r\nleider nicht weiter."
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "――って、あなたは覚者さん！\r\n侯爵様からオーク討伐の依頼を受けたって？\r\n自分たちも同じ任務なんですが――",
+      "source_en": "",
+      "text": "Ach, der Erweckte! Der Markgraf hat\r\nEuch mit der Orkjagd beauftragt?\r\nWir sind hier aus demselben Grund."
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "こちらで目撃証言のあったオーク達は\r\n我々憲兵隊の方で既に処理が完了しています\r\n現在確認している他の目撃証言も\r\n全て憲兵が対応中です",
+      "source_en": "",
+      "text": "Wir haben die Orks, die hier gesichtet\r\nwurden, bereits erledigt. Um alle\r\nanderen Meldungen kümmern sich\r\nauch schon unsere Leute."
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "あ、でも、そういえば――\r\nさっき路地の方で誰か騒いでいたような\r\n別件のオークの対応で話は聞けませんでしたが\r\nその人を尋ねてみたらいかがでしょう？",
+      "source_en": "",
+      "text": "Ach, in der Gasse hat sich vorhin\r\njemand laut bemerkbar gemacht.\r\nWegen eines anderen Orks hatte ich\r\nkeine Zeit. Vielleicht fragt Ihr dort nach?"
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "その――\r\n今お伝えした話は\r\n他の憲兵には内密にお願いしますね",
+      "source_en": "",
+      "text": "Bitte behaltet das unter Euch.\r\nDie anderen sollen davon nichts erfahren."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "現在出ている目撃証言には\r\n憲兵隊が全て対応中です\r\n覚者さんに来ていただく必要はありません",
+      "source_en": "",
+      "text": "Die Militärpolizei geht bereits jeder\r\nMeldung nach. Ihr müsst Euch darum\r\nnicht kümmern, Erweckter."
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "あ、でも、そういえば――\r\nさっき路地の方で誰か騒いでいたような\r\n別件のオークの対応で話は聞けませんでしたが\r\nその人を尋ねてみたらいかがでしょう？",
+      "source_en": "",
+      "text": "Ach, in der Gasse hat sich vorhin\r\njemand laut bemerkbar gemacht.\r\nWegen eines anderen Orks hatte ich\r\nkeine Zeit. Vielleicht fragt Ihr dort nach?"
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "その――\r\nこの話は他の憲兵には内密にお願いしますね",
+      "source_en": "",
+      "text": "Bitte behaltet das unter Euch.\r\nDie anderen sollen davon nichts erfahren."
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "大変だ！\r\nメガド上層で、オーク共の小隊と\r\n鉢合わせたんだ！",
+      "source_en": "",
+      "text": "Wir haben ein Problem!\r\nIch bin im oberen Viertel von Megado\r\neinem Trupp Orks begegnet!"
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "あの先は王宮や侯爵の屋敷に繋がる\r\n重要な地点――\r\n一体どこから侵入したんだ？",
+      "source_en": "",
+      "text": "Von dort geht es zum Palast und zum\r\nAnwesen des Markgrafen.\r\nWie sind die hier hereingekommen?"
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "頼む、手を貸して！\r\n私は報告と援軍の手配を行う――\r\nそれまでの間、奴らを食い止めてくれ！",
+      "source_en": "",
+      "text": "Bitte hilf mir! Ich erstatte Bericht\r\nund besorge Verstärkung.\r\nHalte sie so lange auf!"
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "メガド上層で、オーク共の小隊と\r\n鉢合わせたんだ！",
+      "source_en": "",
+      "text": "Ich bin im oberen Viertel von Megado\r\neinem Trupp Orks begegnet!"
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "あの先は王宮や侯爵の屋敷に繋がる\r\n重要な地点――\r\n一体どこから侵入したんだ？",
+      "source_en": "",
+      "text": "Von dort geht es zum Palast und zum\r\nAnwesen des Markgrafen.\r\nWie sind die hier hereingekommen?"
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "頼む、手を貸して！\r\n私は報告と援軍の手配を行う――\r\nそれまでの間、奴らを食い止めてくれ！",
+      "source_en": "",
+      "text": "Bitte hilf mir! Ich erstatte Bericht\r\nund besorge Verstärkung.\r\nHalte sie so lange auf!"
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "だ、誰か――！　誰か援軍を呼んで！",
+      "source_en": "",
+      "text": "Hilfe! Holt jemand Verstärkung!"
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "オーク軍を退けた覚者――\r\nこ、これほど強いとは――",
+      "source_en": "",
+      "text": "Der Erweckte, der das Orkheer vertrieben\r\nhat … So stark …"
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "申し訳――ありませ――",
+      "source_en": "",
+      "text": "Ver… zeiht …"
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "おや、覚者殿！\r\nご無事の帰還、なによりです\r\n――なんですって？",
+      "source_en": "",
+      "text": "Ah, werter Erweckter! Ich bin froh,\r\ndass Ihr wohlbehalten zurück seid.\r\nWie bitte?"
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "憲兵隊が、オークと結託して襲ってきたと？\r\n――ハッハッハ！　御冗談でしょう\r\n確かに憲兵隊と覚者殿は、何度か\r\n衝突があったと伺ってはおりますが",
+      "source_en": "",
+      "text": "Die Militärpolizei soll Euch gemeinsam\r\nmit den Orks angegriffen haben?\r\nHa! Ihr scherzt. Gewiss, man hat mir\r\nvon einigen Reibereien berichtet …"
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "ちなみに、その現場――\r\n誰か目撃者はいるのでしょうか？\r\n憲兵隊が覚者殿を襲ったのか、はたまた\r\n――覚者殿が憲兵隊を襲ったのか",
+      "source_en": "",
+      "text": "Gibt es Zeugen für das, was dort\r\ngeschehen ist? Hat meine Truppe Euch\r\nangegriffen? Oder habt womöglich\r\nIhr meine Truppe angegriffen?"
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "――――おっと！　失礼いたしました\r\nつい想像力が暴走してしまうのが悪い癖でして\r\nご気分を害されたなら、どうかお許しを",
+      "source_en": "",
+      "text": "Ach, verzeiht. Meine Fantasie geht\r\nmanchmal mit mir durch. Ich hoffe,\r\nich bin Euch nicht zu nahe getreten."
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "ともかく、オーク討伐のご協力\r\n誠に感謝いたします\r\n次回も何卒ご助力お願いしますぞ――",
+      "source_en": "",
+      "text": "Ich danke Euch jedenfalls für Eure\r\nHilfe bei der Orkjagd. Auch beim\r\nnächsten Mal zähle ich auf Euch."
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "――兄から爵位を受け継いでから、私は\r\nこの街のために全てをなげうって参りました\r\nそのやり方に異論を唱える者もおりますが\r\n誰もが納得する方法など存在しません",
+      "source_en": "",
+      "text": "Seit ich den Titel von meinem Bruder\r\ngeerbt habe, habe ich alles für diese\r\nStadt gegeben. Manche missbilligen\r\nmein Vorgehen. Man kann es\r\nnicht allen recht machen."
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "この国がどうなろうと――どんな邪魔が入ろうと\r\n私のやり方でメガドを遺し、市民の命を繋げる\r\nそこに迷いはありません",
+      "source_en": "",
+      "text": "Was auch immer aus dem Land wird\r\nund wer sich mir auch in den Weg stellt,\r\nich werde Megado und seine Bürger\r\nauf meine Weise retten. Das steht fest."
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "――そろそろ、あなたの帰りを待つ者が\r\n心配するのでは？\r\nお帰りならば私がお送りいたしましょう",
+      "source_en": "",
+      "text": "Die Leute, die auf Euch warten, machen\r\nsich bestimmt schon Sorgen. Wenn Ihr\r\nnach Hause möchtet, bringe ich Euch\r\nzurück."
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "遅かったな\r\n今日はどうだった？",
+      "source_en": "",
+      "text": "Du bist spät dran.\r\nWie ist es gelaufen?"
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "――――\r\n――そうか\r\nこれではっきりしたな",
+      "source_en": "",
+      "text": "…\r\nVerstehe. Damit ist es klar."
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_jp",
+      "source_jp": "憲兵隊とその主の<NPC 681>は――\r\n何らかの理由で、オーク軍に肩入れしている\r\n間違いない",
+      "source_en": "",
+      "text": "Die Militärpolizei und ihr Herr <NPC 681>\r\nunterstützen das Orkheer. Warum auch\r\nimmer, daran gibt's keinen Zweifel."
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "しかしオーク共の行動が、目に余る\r\nようになってきた――ってところか\r\nどこへ行っても憲兵が先回りしているのは\r\nその火消しのためだろう",
+      "source_en": "",
+      "text": "Jetzt fallen die Orks wohl zu sehr auf.\r\nDarum ist die Militärpolizei überall\r\nvor dir da. Sie will die Sache\r\nvertuschen."
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "憲兵をことある毎にお前へ差し向けるのも\r\nオーク側に邪魔な存在を、どさくさに紛れて\r\n消そうという魂胆だったのか――",
+      "source_en": "",
+      "text": "Darum also hetzen sie dir immer wieder\r\ndie Militärpolizei auf den Hals. Wenn\r\nsie dich als Gegner der Orks in dem Chaos\r\nloswerden, kommt ihnen das gerade recht."
+    },
+    {
+      "key": "",
+      "read_index": "80",
+      "tag_source": "source_jp",
+      "source_jp": "覚者、この《潜入調査》は次で終わりだ\r\n<NPC 681>の口ぶり――\r\nこちらに勘付いている危険性が高い",
+      "source_en": "",
+      "text": "Der nächste Auftrag ist unser letzter\r\nverdeckter Einsatz. So wie <NPC 681>\r\nredet, hat er uns wahrscheinlich\r\ndurchschaut."
+    },
+    {
+      "key": "",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "もう少しだけ頼むぞ、相棒――",
+      "source_en": "",
+      "text": "Nur noch ein bisschen, Partner.\r\nIch zähle auf dich."
+    }
+  ]
+}

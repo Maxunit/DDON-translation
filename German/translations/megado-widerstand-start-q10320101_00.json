@@ -1,0 +1,38 @@
+{
+  "gmd_path": "ui\\00_message\\quest_info\\q10320101_00.gmd",
+  "arc_path": "\\quest\\q10320101.arc",
+  "entries": [
+    {
+      "key": "q10320101_00_48",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "【尋問】怪しい無頼漢",
+      "source_en": "Interrogation: Suspicious Vagabond",
+      "text": "[Verhör] Ein verdächtiger Raufbold"
+    },
+    {
+      "key": "q10320101_00_48",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "<NPC 691>を尋問し\r\n<NPC 681>に関わる情報を引き出す",
+      "source_en": "Interrogate <NPC 691>\r\nExtract information related to <NPC 681>",
+      "text": "Verhöre <NPC 691> und finde heraus,\r\nwas er über <NPC 681> weiß."
+    },
+    {
+      "key": "q10320101_00_4237",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "メフィスに話しかけ、尋問を行う",
+      "source_en": "Speak with Mephis and conduct an interrogation",
+      "text": "Sprich mit Mephis und beginne das Verhör."
+    },
+    {
+      "key": "q10320101_00_4238",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "メフィスに報告する",
+      "source_en": "Report to Mephis",
+      "text": "Erstatte Mephis Bericht."
+    }
+  ]
+}

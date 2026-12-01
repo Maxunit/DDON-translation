@@ -8,7 +8,7 @@
       "tag_source": "source_en",
       "source_jp": "選択したバフと置き換えてもよろしいですか？",
       "source_en": "Select and replace the chosen buff. Is that\r\nacceptable?",
-      "text": "Wähle den Bonus, den du ersetzen willst.\r\nFortfahren?"
+      "text": "Aktiven Bonus durch den ausgewählten\r\nBonus ersetzen?"
     },
     {
       "key": "ana_epitaph_031",
@@ -40,7 +40,7 @@
       "tag_source": "source_en",
       "source_jp": "自分には使用できません",
       "source_en": "I can't use it.",
-      "text": "Das kannst du hier nicht benutzen."
+      "text": "Das kannst du nicht auf dich selbst anwenden."
     },
     {
       "key": "ana_err_not_enough_item",
@@ -160,7 +160,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET>のお気に入りを解除できませんでした",
       "source_en": "Could not remove \r\n<NAME TARGET> from favorites.",
-      "text": "\r\n<NAME TARGET> konnte nicht aus deinen Favoriten entfernt werden."
+      "text": "<NAME TARGET>\r\nkonnte nicht aus deinen Favoriten entfernt werden."
     },
     {
       "key": "ana_fav_release_friend_q",
@@ -280,7 +280,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET>によってグループチャットからキックされました",
       "source_en": "You have kicked \r\n<NAME TARGET> \r\nfrom the group chat.",
-      "text": "Du hast\r\n<NAME TARGET>\r\naus dem Gruppenchat entfernt."
+      "text": "Du wurdest von\r\n<NAME TARGET>\r\naus dem Gruppenchat entfernt."
     },
     {
       "key": "ana_gchat_kick_tg",

@@ -1,0 +1,118 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n2902.gmd",
+  "arc_path": "\\npc\\n2902.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "ようこそおいでくださいました\r\nさぁ、ゆっくり休んでいってくださいね",
+      "source_en": "Welcome, please come in and rest. Take\r\nyour time to relax.",
+      "text": "Willkommen! Ruht Euch nach Eurer Reise erst\r\nmal aus."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "ご宿泊は<VAL PRICE_INN>です\r\nロスギル名物、翡翠湖で採れた魚を使った\r\nお粥もサービスしますよ！\r\nきっと身も心も癒されるはずです",
+      "source_en": "Your accommodation is <VAL PRICE_INN>.\r\nWe'll also serve you some rice porridge made with\r\nfish from the famous Emerald Lake in Rothgill.\r\nIt should surely heal your body and soul.",
+      "text": "Eine Nacht kostet <VAL PRICE_INN>. Dazu gibt's\r\nunseren Fischbrei mit Fisch aus dem\r\nSmaragdsee. Das tut Leib und Seele gut!"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "ええ、どうぞこのロスギルで\r\n長旅の疲れを癒してください\r\n干し魚を使ったお粥、この辺りの名物なんです\r\nこちらも、よかったら食べていってくださいね！",
+      "source_en": "Well, feel free to rest in Rothgill.\r\nWe have a local specialty, fish porridge\r\nmade from dried fish.\r\nIt's a famous dish around here. You're welcome to\r\ntry it if you'd like!",
+      "text": "Ruht Euch in Rothgill aus. Hier gibt's einen\r\nBrei mit Trockenfisch, unsere Spezialität.\r\nBedient Euch gern!"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》ですね！\r\nはい、もちろん承っていますとも\r\n<VAL PRICE_WEAK>ですが、よろしいですか？",
+      "source_en": "It's [Weakness Treatment], right?\r\nYes, of course, I can do that.\r\n<VAL PRICE_WEAK>, is that okay?",
+      "text": "Ihr möchtet Eure Schwäche behandeln lassen?\r\nDas machen wir gern. Es kostet <VAL PRICE_WEAK>.\r\nEinverstanden?"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "あら、弱化していらっしゃいませんよ？\r\n弱化していないものを治療しろとは――\r\n謎かけみたいですね、フフフ",
+      "source_en": "Oh, you're not [Weakened,] are you?\r\nTo treat something that isn't afflicated...\r\nIt's like a riddle, isn't it? Hehehe.",
+      "text": "Aber Ihr seid doch gar nicht geschwächt. Wie\r\nsoll ich eine Schwäche behandeln, die gar\r\nnicht da ist? Klingt wie ein Rätsel. Hihi!"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "ロスギルの見どころ、ですか？\r\nそれはもちろん、翡翠湖です！\r\n美しい滝もご覧いただけますよ",
+      "source_en": "What are the highlights of Rothgill? Of course,\r\nit's Emerald Lake! You can also see\r\nbeautiful waterfalls.",
+      "text": "Was man in Rothgill gesehen haben sollte?\r\nNa, den Smaragdsee natürlich! Dort gibt es\r\nauch einen wunderschönen Wasserfall."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "翡翠湖で採れる魚は\r\nロスギルの食生活を支えてくれています\r\n煮てよし、焼いてよし、干してよし、なんです",
+      "source_en": "The fish caught in Emerald Lake\r\nsupports Rothgill's diet.\r\nIt can be boiled, grilled, or dried, offering\r\nvarious culinary options.",
+      "text": "Die Fische aus dem Smaragdsee sind unser\r\nwichtigstes Essen. Man kann sie kochen,\r\nbraten oder trocknen. Sie schmecken immer!"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "こうしてお仕事をし始めたのも\r\n最近のことなんです\r\n今はどこも大変ですからね",
+      "source_en": "I only began working like this recently. Things\r\nare tough everywhere right now.",
+      "text": "Ich arbeite hier erst seit Kurzem. Jetzt wird ja\r\nüberall Hilfe gebraucht."
+    }
+  ]
+}

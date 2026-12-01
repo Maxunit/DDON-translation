@@ -1,0 +1,22 @@
+{
+  "gmd_path": "ui\\00_message\\quest_info\\q40000173_00.gmd",
+  "arc_path": "\\quest\\q40000173.arc",
+  "entries": [
+    {
+      "key": "q40000173_00_173",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "素材採取代行探してます",
+      "source_en": "Requisition Agent Required",
+      "text": "Sammelhilfe gesucht"
+    },
+    {
+      "key": "q40000173_00_173",
+      "read_index": "1",
+      "tag_source": "source_jp",
+      "source_jp": "わたくし、この地の素材を扱っているのですが、手が足りぬため素材採取の代行者を探しております\r\n今回仕入れたいのは<LQIM>を<LQVA>個です\r\nお願いします",
+      "source_en": "I handle materials from this region, but I'm \r\nlooking for someone to assist with gathering. \r\nThis time, I need <LQVA> <LQIM>. \r\nPlease help.",
+      "text": "Ich handle mit Material aus der Gegend, habe\r\naber zu wenig Leute. Könntet Ihr für mich\r\nsammeln? Ich suche\r\n<LQIM> und brauche\r\n<LQVA> Stück. Vielen Dank."
+    }
+  ]
+}

@@ -1,0 +1,662 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n1701.gmd",
+  "arc_path": "\\npc\\n1701.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "あらぁ～、ホントよく来てくれたねぇ！！\r\nあんたみたいな人が来てくれると\r\nエンポリオの意固地にも意味があるってもんだ",
+      "source_en": "Ohh, you've come here again!\r\nWhen someone like you comes, it gives meaning to\r\nEmporio's stubbornness.",
+      "text": "Ach, wie schön, dass du da bist! Wenn so\r\njemand wie du vorbeischaut, war Emporios\r\nDickköpfigkeit wenigstens für etwas gut."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "ああ、エンポリオには会った？\r\nあれ、わたしの夫なんだよね",
+      "source_en": "Oh, have you met Emporio?\r\nThat's my husband.",
+      "text": "Kennst du Emporio schon? Das ist mein Mann."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "このあたりはオークに支配されてから\r\nすっかり荒れ地になっちまってね――",
+      "source_en": "This area has become a wasteland since it came\r\nunder the domination of the Orcs.",
+      "text": "Seit die Orks hier herrschen, ist die ganze\r\nGegend verödet …"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "だからハイデルあたりへ移住しようって\r\nいつも言ってるんだけど夫はどうしても\r\nこの故郷を守るって意地を張るんだ",
+      "source_en": "That's why I always say let's move to\r\nHidell or somewhere.\r\nBut my husband insists on protecting this\r\nhometown out of sheer obstinacy.",
+      "text": "Ich sag immer, wir sollten nach Hidell ziehen.\r\nAber mein Mann lässt sich nichts sagen. Er will\r\nunbedingt seine Heimat verteidigen."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "あの人、溜息ばっかりでしょ？\r\nそれを見てるとなんだかさぁ\r\n仕方ない、支えてやらなくちゃって、ここ――\r\nバートランド北部のエリアマスターをしてるわけ",
+      "source_en": "That person, always sighing, right?\r\nWhen I see that, somehow, I can't help but\r\nsupport them, because here— They are the\r\nArea Master of Betland.",
+      "text": "Du weißt ja, wie der immer seufzt. Da dacht\r\nich, ich muss ihn wohl unterstützen. Tja, und\r\njetzt bin ich Gebietsmeisterin der Nördlichen\r\nBetland-Ebene."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "張り切って手伝うから、神殿に戻ったら\r\nドラワンを見捨てるなって伝えてよね\r\nほら、神官様とか、えらい人にさ",
+      "source_en": "When we return to the temple, please let them\r\nknow not to abandon Drawan.\r\nYou know, the priests and important people. I'll\r\nhelp enthusiastically, so don't worry.\r\nFrom now on, we will take care of Drawan together.",
+      "text": "Ich helf dir, wo ich kann. Sag dafür im Tempel,\r\ndass sie Drawan nicht im Stich lassen sollen.\r\nDen Priestern oder sonst wem, der was zu\r\nsagen hat."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "もうさ、あんたがさ、ドラワンのために――\r\nここまで尽くしてくれて――\r\n顔見たら涙が滲んじまったよ",
+      "source_en": "You know, you've done so much for Drawan— I\r\ncouldn't help but tear up when I saw your face...",
+      "text": "Wie viel du für Drawan getan hast … Kaum seh\r\nich dich, steigen mir die Tränen in die Augen."
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "ううっ、わたしには大それたことできないけどさ\r\nこれでちょっとでもあんたの役に立てるなら――",
+      "source_en": "Ugh, I can't do much, but if this helps\r\nyou in any way...",
+      "text": "Ach, viel kann ich ja nicht tun. Aber wenn dir\r\ndas hier auch nur ein bisschen hilft …"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "ぐずっ！　あらやだ鼻が――",
+      "source_en": "*Sniff*! Oh no, my nose—",
+      "text": "Schnief! Ach herrje, meine Nase …"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "あんたが手伝ってくれて\r\nいつもほんっと助かってるよ！\r\n感謝してるんだから",
+      "source_en": "You always help me out, and I really appreciate\r\nit! I'm grateful to you.",
+      "text": "Du bist uns immer eine riesige Hilfe! Dafür bin\r\nich dir wirklich dankbar."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "そうだ、これをお礼にと思ってね\r\n使い勝手良さそうでしょ？\r\nこれからもお願いね！",
+      "source_en": "Oh yeah, and I thought I'd return the favor with\r\nthis one: Looks easy to use, doesn't it?\r\nKeep up the good work, please!",
+      "text": "Hier, das ist für dich als Dank. Sieht aus, als\r\nkönnte man's gut gebrauchen, was? Ich zähl\r\nauch weiter auf dich!"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "何かと手伝ってくれてありがとうね！\r\n大したことはできないけど、こいつぁ礼だよ",
+      "source_en": "Thank you so much for helping me out! I may not\r\nbe able to do much, but this is my\r\nway of saying thanks.",
+      "text": "Danke, dass du uns immer wieder hilfst! Viel\r\nhab ich nicht, aber das hier ist für dich."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "最近あんたが来てくれるのが楽しみでね！\r\nはりきってこんなもん用意しちゃったよ！\r\nさ、持っていっておくれ",
+      "source_en": "I've been looking forward to your visits lately!\r\nI'm so excited to have you here that I\r\nprepared this for you!\r\nGo ahead, take it.",
+      "text": "Ich freu mich in letzter Zeit jedes Mal, wenn du\r\nvorbeikommst. Da hab ich gleich was für dich\r\nvorbereitet! Na los, nimm's mit!"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "しょーもない村だけどさ\r\nみんなあんたにゃ感謝してるんだ\r\nいつでも来ておくれよ！",
+      "source_en": "It may be a trivial village, but\r\neveryone is thankful to you.\r\nPlease come visit anytime!",
+      "text": "Unser Dorf gibt nicht viel her. Aber wir sind dir\r\nalle dankbar. Komm vorbei, wann immer du\r\nmagst!"
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "いつも顔だしてくれて悪いね！\r\nせっかく来てくれて旦那の溜息ばっかりってのも\r\nあれだし、これをあげるよ",
+      "source_en": "I'm sorry for always bothering you!\r\nIt's not good for you to come all the way here\r\nand only hear my husband's sighs.\r\nSo, here's something for you.",
+      "text": "Danke, dass du immer wieder reinschaust! Du\r\nsollst ja nicht umsonst kommen und nur\r\nmeinen Mann seufzen hören. Hier, nimm das."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "遠慮せず使っておくれ",
+      "source_en": "Please feel free to use it.",
+      "text": "Nimm's ruhig. Bloß keine falsche Scheu!"
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "わざわざこんなヘンピなとこまで\r\n来てもらって悪いね！\r\nそうだ、これあげるよ、使っておくれ",
+      "source_en": "I'm sorry for making you come all the way\r\nto this strange place!\r\nOh, I know, I'll give you this. Please use it.",
+      "text": "Danke, dass du dich in diese Einöde bemüht\r\nhast! Ach ja, nimm das. Kannst du bestimmt\r\ngebrauchen."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "あらぁ、ドラワンによく来たね！\r\n仕事の相談かい？",
+      "source_en": "Oh, you come here to Drawan often, don't you?\r\nAre you here to discuss work?",
+      "text": "Na, willkommen in Drawan! Suchst du Arbeit?"
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "よーし、今日も張り切っていくよ！",
+      "source_en": "Alright, let's go! I'm all pumped up for today!",
+      "text": "Na dann! Heute pack ich's wieder an!"
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "あの人、いつも溜息ばっかりでしょ\r\n最初はつられてわたしも溜息出てたんだけど\r\nなんだか最近逆にやる気がでてきてね",
+      "source_en": "That person is always sighing, aren't they?\r\nAt first, I was caught up in it and found myself\r\nsighing too, but lately, I've strangely been\r\ngetting more motivated.",
+      "text": "Mein Mann seufzt ja dauernd. Erst hab ich bei\r\njedem Seufzer mitgemacht. Aber in letzter Zeit\r\nspornt mich das eher an."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "女房だし、支えてやらなきゃって\r\n思うのかしらね",
+      "source_en": "I wonder if she thinks I have to support her\r\nsince she's my wife.",
+      "text": "Vielleicht ist das so, wenn man verheiratet ist.\r\nMan will den anderen nicht hängen lassen."
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "手伝ってくれるならどんなことでも嬉しいよ！\r\nできる範囲でいいからね",
+      "source_en": "I would be glad to help with anything\r\nwithin my abilities!",
+      "text": "Über deine Hilfe freu ich mich immer. Tu\r\neinfach, was du kannst!"
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "何かと手伝ってくれてありがとうね！\r\nちょっとでもいいもんを、あんたに\r\n譲ったげるからさ",
+      "source_en": "Thank you for all the help!\r\nI'll give you something, even if\r\nit's just a little.",
+      "text": "Danke, dass du uns immer wieder hilfst! Das\r\nBeste, was wir haben, geb ich gern an dich\r\nweiter."
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "大したことはできないけど、こいつぁ礼だよ",
+      "source_en": "I can't do much, but here's a\r\ntoken of appreciation.",
+      "text": "Viel hab ich nicht, aber das hier ist für dich."
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "あ、あんた！\r\nいいとこに来たね、お知らせだよ",
+      "source_en": "Ah, there you are!\r\nYou've come at a good time, I have\r\nsome news for you.",
+      "text": "Ah, du kommst wie gerufen! Ich hab\r\nNeuigkeiten!"
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "《バートランド地下道》って道が、\r\n川を渡って東に行った高台の上にあるのさ",
+      "source_en": "The Betland Underground Passage is a road that is\r\nlocated on a hill east of a river.",
+      "text": "Der Unterirdische Gang von Betland liegt auf\r\neiner Anhöhe. Geh über den Fluss und dann\r\nnach Osten."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "あのあたり、ずっとオーク共が変なイヌを\r\n飼うのに使ってて、おまけに地下道も中から\r\n封鎖されてたのよね",
+      "source_en": "In that area, Orcs have been keeping strange\r\ncanines as pets, and on top of that, the\r\nunderground passage has been\r\nblocked from the inside.",
+      "text": "Die Orks haben da ewig ihre seltsamen Hunde\r\ngehalten. Und den unterirdischen Gang hatten\r\nsie von innen versperrt."
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "だけど、南の平原側から隊士さんが来て\r\n開通できたみたいなのよね\r\n今はオーク達もどっか行ってるみたいだし\r\nせっかくだから通ってみたら？",
+      "source_en": "But it seems like soldiers are coming\r\nfrom the southern plain.\r\nThey say it's now open for passage.\r\nThe Orcs seem to have gone somewhere else too.\r\nSince we've come this far, why not give it a try?",
+      "text": "Von Süden kamen ein paar Soldaten und\r\nhaben den Gang geöffnet. Die Orks sind jetzt\r\nweg. Warum schaust du nicht mal nach?"
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "ちょっと嫌な話があるのさ\r\nガルドノック砦――オーク達の砦前で\r\n出陣準備をしてる連中がいるみたいなのよ",
+      "source_en": "There's something unpleasant I need to tell you.\r\nIt seems that there are some folks preparing for\r\ndeparture outside the Gardnox\r\nFortress, the Orc stronghold.",
+      "text": "Schlechte Nachrichten. Die Orks vor Festung\r\nGardnox rüsten sich anscheinend zum\r\nAufbruch."
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "《砦前・千本棘の陣》さ\r\nもしそういうオーク達を見たら、邪魔して\r\nやってくれないかい？",
+      "source_en": "Fortress Outskirts: Thousand Needles, huh? If you\r\nhappen to come across those Orcs, could you\r\nplease intervene and get rid of them for me?",
+      "text": "Sie sind im Lager der Tausend Dornen vor\r\nGardnox. Wenn du sie siehst, kannst du ihnen\r\neinen Strich durch die Rechnung machen?"
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "オークの部隊なんてのが\r\nドラワンに来られちゃ、たまったもんじゃないよ！",
+      "source_en": "An orc squad coming to Drawan is\r\nno laughing matter!",
+      "text": "Eine ganze Truppe Orks in Drawan? Das fehlt\r\nuns gerade noch!"
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "グリッテンだっけ、そっちの方に\r\n行く連中かもしれないしさ",
+      "source_en": "Gritten, right? Maybe they're going to that way.",
+      "text": "Vielleicht wollen die ja auch nach Gritten. So\r\nhieß das doch, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "あんた！　ちょっと聞いてよ！",
+      "source_en": "Hey, listen up!",
+      "text": "He, hör mal kurz zu!"
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "ドラワン教会の《地下納骨堂》\r\nなんだけどさ――",
+      "source_en": "The Drawan Church's \"Underground Crypt\" - you\r\nknow, I was thinking...",
+      "text": "Es geht ums Unterirdische Beinhaus unter der\r\nKirche von Drawan …"
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "すっごく気になる事が分かってさ\r\nどうにか頼りになる人に中の様子を\r\n見て来てほしいのよ",
+      "source_en": "I just found out something that's really bugging\r\nme and I need someone I can count on to go take a\r\nlook at what's going on inside.",
+      "text": "Ich hab was gehört, das mir keine Ruhe lässt.\r\nDa müsste jemand rein, auf den man sich\r\nverlassen kann."
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "ねぇ、後生だから！！\r\nお願いできないかい？\r\n今は入れるようになってるからさ",
+      "source_en": "Hey, I'm younger, you know!\r\nCan't you do me a favor?\r\nBecause now I can join in.",
+      "text": "Bitte, tu mir den Gefallen! Man kommt jetzt\r\nrein. Siehst du für mich nach?"
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "あんたが手伝ってくれて、いつも\r\nほんっと助かってるよ！\r\n感謝してるんだから",
+      "source_en": "You always help me out, and I really appreciate\r\nit! I'm grateful to you.",
+      "text": "Du bist uns immer eine riesige Hilfe! Dafür bin\r\nich dir wirklich dankbar."
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "そうだ、これをお礼にと思ってね\r\n使い勝手良さそうなもの、回したげるよ！",
+      "source_en": "Oh yeah, and I thought I'd return the favor with\r\nthis one: Looks easy to use, doesn't it?\r\nKeep up the good work, please!",
+      "text": "Hier, das ist für dich als Dank. Ich hab dir was\r\nrausgesucht, das du bestimmt gebrauchen\r\nkannst!"
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "これからもお願いね！",
+      "source_en": "Keep up the good work!",
+      "text": "Ich zähl auch weiter auf dich!"
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "ちょっとちょっと、ニュースだよ！\r\n《フロックヴァルト大橋》の門が開いたのさ！",
+      "source_en": "Hey, hey, I've got news for you! The gates of the\r\nFlocwald Bridge have opened!",
+      "text": "He, hast du's gehört? Das Tor an der\r\nFlocwald-Brücke ist offen!"
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "なんで急に開いたかはわからないんだけど\r\nどうしてかね、禁域で何かあったのかね？",
+      "source_en": "I don't know why it suddenly opened, but I wonder\r\nif something happened in the Wastelands.",
+      "text": "Keine Ahnung, warum es plötzlich offen ist. Ob\r\ndrüben im Sperrgebiet was passiert ist?"
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "あたしらはどっちにしろあまり関わりたく\r\nない場所だけど、あんたにとっては\r\n禁域にいく理由があるかもしれないだろ",
+      "source_en": "We don't really want to get involved either way,\r\nbut there might be a reason for you to go\r\nto the Wastelands.",
+      "text": "Wir halten uns von dort lieber fern. Aber\r\nvielleicht hast du ja einen Grund, ins\r\nZandora-Sperrgebiet zu gehen."
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "もしそうなら、行ってみるといいよ",
+      "source_en": "If so, it's a good idea to go and check it out.",
+      "text": "Wenn ja, dann geh ruhig mal hin."
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "ちょっとちょっと、大変だよ！\r\n東の地下道前なんだけど、またいつの間にか\r\nオーク共がイヌの訓練を始めたみたいなんだ",
+      "source_en": "Hey, hey, it's a big deal!\r\nIn front of the East Underground Passage,\r\nsomehow, once again it looks like the Orcs have\r\nstarted training their dogs!",
+      "text": "He, wir haben Ärger! Vor dem unterirdischen\r\nGang im Osten trainieren die Orks wohl wieder\r\nihre Hunde."
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "せっかく居なくなったと思ってたのにさ！",
+      "source_en": "I thought they were gone for good!",
+      "text": "Dabei dacht ich, die wären endlich weg!"
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "やつら、この村や南の平原に攻め込むのに\r\nイヌ共を使う気に違いないさね",
+      "source_en": "Those guys, they must be planning to use dogs to\r\ninvade this village and the southern plains.",
+      "text": "Bestimmt wollen sie die Viecher auf unser Dorf\r\noder aufs Tiefland im Süden hetzen."
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "なんとか手を打てればいいんだけど――\r\nあんた《魔犬養育所》、何とかできないかい？",
+      "source_en": "I wish I could do something about it-- Can't you\r\ndo something about it, the [Demon Dog Kennel]?",
+      "text": "Da müssen wir was tun … Kannst du dich um\r\ndie Zwinger der Dämonenhunde kümmern?"
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "あんたに一つお知らせがあるよ！\r\nフロックヴァルト大橋近くの\r\n《テゴル治水路》なんだけどさ",
+      "source_en": "I have a piece of news for you! It's about the\r\n\"Tegor Floodway\" near Flocwald Bridge.",
+      "text": "Ich hab Neuigkeiten für dich! Es geht um den\r\nTegor-Kanal bei der Flocwald-Brücke."
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "あそこは、ガルドノック砦がオークに占領\r\nされた当時に、騎士団が封鎖した場所だったのよ",
+      "source_en": "At that time, Gardnox Fortress was occupied by\r\nOrcs, and it was the place that the\r\nKnights' Order blocked.",
+      "text": "Die Ritter haben ihn gesperrt, als die Orks\r\nFestung Gardnox besetzten."
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "それを引き継いで封鎖してきた\r\nわけなんだけど、\r\n古くても使える遺物があれば\r\n活用したほうがいいじゃない？",
+      "source_en": "To take over and block it, wouldn't it be better\r\nto make use of any ancient relics that\r\nare still functional?",
+      "text": "Seither haben wir ihn geschlossen gehalten.\r\nAber wenn da noch brauchbare alte Sachen\r\ndrinliegen, könnten wir sie doch nutzen, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "私らには危ないけど\r\nあんたには役立つものもあるかも\r\nしれないから、開けておいたよ",
+      "source_en": "It's not safe for us, but some of it might be\r\nuseful for you so I opened it.",
+      "text": "Für uns ist es da zu gefährlich. Aber vielleicht\r\nfindest du etwas Brauchbares. Ich hab den\r\nEingang geöffnet."
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "暇なら一度、覗いてみなよ！",
+      "source_en": "If you have free time, please take a look!",
+      "text": "Wenn du Zeit hast, schau doch mal rein!"
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "あぁ、どうしようかねぇ！\r\n困ったことになったんだよ",
+      "source_en": "Oh, I don't know what to do!\r\nI'm in trouble.",
+      "text": "Ach herrje, was machen wir jetzt? Wir haben\r\nein richtiges Problem!"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "ガルドノックから村に続く道の途中のさ\r\n《ガルドノック哨戒地》なんだけど――",
+      "source_en": "From Gardnox Patrol Area, along the road\r\nleading to the village...",
+      "text": "Auf dem Weg von der Festung zum Dorf\r\nkommst du am Wachgebiet von Gardnox vorbei\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "そこにすっごい大っきな牙のドラゴンが\r\n出たってのよ！",
+      "source_en": "There, a dragon with huge fangs appeared!",
+      "text": "Da soll ein Drache mit riesigen Fangzähnen\r\naufgetaucht sein!"
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "どうしよう、ついにドラワンも終わりなのかねぇ\r\nああいやだいやだ――",
+      "source_en": "I don't know, I wonder if this is\r\nfinally the end of Drawan.\r\nOh no, no, no...",
+      "text": "Was machen wir bloß? Ist es jetzt aus mit\r\nDrawan? Ach, ich mag gar nicht dran denken\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "誰か――、そうだ、あんただ！\r\nあんた、なんとかしておくれよ！\r\n後生さね！　",
+      "source_en": "Somebody—yes, you!\r\nYou've got to do something!\r\nFor God's sake!",
+      "text": "Irgendwer muss doch … Natürlich! Du! Bitte,\r\nkannst du da was machen?"
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "もうさ、あんたがさ、ドラワンのために――\r\nここまで尽くしてくれて――\r\n顔見たら涙が滲んじまったよ",
+      "source_en": "You know, you've done so much for Drawan— I\r\ncouldn't help but tear up when I saw your face...",
+      "text": "Wie viel du für Drawan getan hast … Kaum seh\r\nich dich, steigen mir die Tränen in die Augen."
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "ううぅっ、私には大それたことできないけどさ\r\nちょっとでもあんたの役に立てるなら――",
+      "source_en": "Ugh, I can't do much, but if I can be of any\r\nhelp to you at all...",
+      "text": "Ach, ich kann ja nicht viel tun. Wenn ich dir\r\nnur ein kleines bisschen helfen könnte …"
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "ぐずっ！　あらやだ鼻が――",
+      "source_en": "*Sniff*! Oh no, my nose—",
+      "text": "Schnief! Ach herrje, meine Nase …"
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "ねぇねぇ、この辺りにある《辺境の礎》が\r\nぜ～んぶ使えるようになったんだって！\r\nあんたの移動も楽になるよ、きっと！",
+      "source_en": "Hey hey, I heard that all the \"Sub Portcrystals\"\r\naround this area are now available for use! Your\r\nmovement will definitely become easier, I'm sure!",
+      "text": "Hast du schon gehört? Alle kleinen\r\nZielkristalle hier in der Gegend sind jetzt\r\nnutzbar! Das macht dir das Reisen leichter."
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "こっちにまで礎を作ってくれるってことは\r\n神殿もバートランド北部のこと\r\n見捨てたわけじゃなかったんだね――",
+      "source_en": "The fact that they're even building a Portcrystal\r\nover heremeans that the Temple didn't abandon the\r\nnorthern part of Betland—.",
+      "text": "Wenn der Tempel selbst hier draußen\r\nZielkristalle aufstellt, hat er die Nördliche\r\nBetland-Ebene wohl doch nicht aufgegeben …"
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "ぐすっ\r\nああいやだよ、涙腺がゆるんじまって――",
+      "source_en": "*Sob* Oh no, I'm tearing up....",
+      "text": "Schnief. Ach, ich fang in letzter Zeit bei allem\r\ngleich an zu heulen …"
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "そうだ、これはあんたに相談しといた方が\r\n良さそうな話なんだけどさ",
+      "source_en": "Yeah, I should probably talk to you about this",
+      "text": "Ach ja, da gibt's etwas, worüber ich mit dir\r\nreden wollte."
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "最近、ガルドノック砦の方が\r\n何だか騒がしいんだよ\r\nオークたちがやけに出たり入ったりしてるしね",
+      "source_en": "Lately, Gardnox Fortress has been quite noisy.\r\nThe Orcs seem to be going in and out quite a bit.",
+      "text": "Bei Festung Gardnox ist in letzter Zeit ganz\r\nschön was los. Die Orks laufen dauernd rein\r\nund raus."
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "もしも中でよからぬことが起こってたら\r\nこのドラワンだけじゃなく\r\nグリッテンも危ないかも知れないよ",
+      "source_en": "If something inappropriate were happening inside,\r\nnot only Drawan, but Gritten might also be\r\nin danger, you know.",
+      "text": "Wenn da drin etwas faul ist, könnte es für\r\nDrawan und auch für Gritten gefährlich\r\nwerden."
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "あんたさえ良ければ\r\n一度中を見て来てもらえると安心なんだけど――",
+      "source_en": "If you don't mind, I'd feel a lot safer if you\r\ncame by once to take a look inside...",
+      "text": "Wenn's dir nichts ausmacht, schau bitte\r\neinmal drinnen nach. Dann wär mir wohler."
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "あ、中を見てきてくれるっていうなら\r\nあたしに一声かけてから行ってね！\r\n分かってること全部教えてあげるから！",
+      "source_en": "Ah, if you're going to look inside,\r\nlet me know first!\r\nI'll tell you everything I know!",
+      "text": "Wenn du reingehst, sag mir vorher Bescheid!\r\nIch erzähl dir alles, was ich weiß."
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "ちょうどよかったよ！\r\nあんたに伝えておきたいことがあるんだ！",
+      "source_en": "That's great!\r\nI have something to tell you!",
+      "text": "Du kommst genau richtig! Ich muss dir was\r\nerzählen!"
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "この前見てきてもらったガルドノック砦に\r\n侵食されたオークがいただろ？\r\nそれを調査したいって騎士団の人たちが来てさ",
+      "source_en": "You know the Orcs that had invaded Gardnox\r\nFortress that I showed you the other day? Some\r\nmembers of the Knights' Order\r\ncame to investigate it.",
+      "text": "Du hast doch die befallenen Orks in Festung\r\nGardnox gesehen? Ein paar Ritter kamen her,\r\num das zu untersuchen."
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "その騎士さんたちがガルドノック砦の奥にある\r\n《ガルドノック廃水廊》ってところを調べたら\r\nもう侵食が進んで大変なことになってたらしいよ",
+      "source_en": "It seems that those knights have investigated the\r\nGardnox Sewers deep within Gardnox Fortress, and\r\nit appears that the corruption has advanced and\r\nbecome quite severe.",
+      "text": "Die Ritter haben die Abwasserkanäle von\r\nGardnox untersucht. Dahinten in der Festung\r\nhat sich der Befall wohl ziemlich weit\r\nausgebreitet."
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "入口は多分騎士さんが開けたままになってるから\r\nあんたも気になるなら見てくればいいよ",
+      "source_en": "The entrance is probably still open because the\r\nKnight didn't close it.\r\nIf you're curious, you can take a look.",
+      "text": "Den Eingang haben sie wohl offen gelassen.\r\nWenn du neugierig bist, schau ruhig selbst\r\nnach."
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "なんか調べてるんだろ？\r\nあの侵食魔ってやつのこと",
+      "source_en": "I wonder if you're looking up something?\r\nAbout that thing called the Corruption Magick.",
+      "text": "Du untersuchst doch diese befallenen\r\nMonster, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "ああ、あんたかい\r\nちょっと聞いておくれよ",
+      "source_en": "Ah, is it you?\r\nHey, could you listen for a moment?",
+      "text": "Ah, du bist's. Hör mal kurz zu."
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "何日か前さ、村の近くで\r\n気持ちの悪い魔物を見たんだよ――\r\n少なくともあたしはあんなの見たの初めてだよ",
+      "source_en": "A few days ago, I saw a creepy enemy near the\r\nvillage, you know. It's the first time I've ever\r\nseen something like that.",
+      "text": "Vor ein paar Tagen hab ich so ein widerliches\r\nMonster am Dorf gesehen. So eins ist mir noch\r\nnie begegnet."
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "怒った男の顔がついたような魔物でね\r\n目も赤く光ってたんだ！",
+      "source_en": "It was a monster with a face that looked like an\r\nangry man. Its eyes were also shining red!",
+      "text": "Es sah aus, als hätte es das Gesicht eines\r\nwütenden Mannes. Und die Augen haben rot\r\ngeleuchtet!"
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "――そこでお願いなんだけど、\r\n《ガルドノック廃水廊》に\r\nそいつが棲みついてないか\r\n確認してきてほしいんだよ",
+      "source_en": "—So, I have a favor to ask.\r\nCould you please go and check if it is residing\r\nin the \"Gardnox Sewers\"?\r\nI would really appreciate it.",
+      "text": "Könntest du nachsehen, ob sich das Ding in\r\nden Abwasserkanälen von Gardnox eingenistet\r\nhat?"
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "行ってくれるなら、くわしく説明するよ\r\nあたしに声かけてね",
+      "source_en": "If you go, I'll explain in detail.\r\nPlease contact me.",
+      "text": "Wenn du hingehst, erzähl ich dir mehr. Sprich\r\nmich vorher noch mal an."
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "ううっ、いつもありがとね、ホント――\r\n迷惑ばっかりかけてるっていうのに\r\nこんな小さな村に変わらず立ち寄ってくれて――",
+      "source_en": "Oh, thank you so much, really— Despite causing\r\nnothing but trouble, you still stop by this small\r\nvillage unchanged...",
+      "text": "Ach, ich danke dir von Herzen. Du hast nur\r\nScherereien mit uns und schaust doch immer\r\nwieder in unserem kleinen Dorf vorbei …"
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "問題を解決してくれるってことも嬉しいんだけどさ\r\nあんたがさ、ここまでドラワンのことを\r\n気にかけてくれるってこと自体が嬉しくて――",
+      "source_en": "I'm also happy that you solve problems for me,\r\nbut what makes me truly glad is that you cared so\r\nmuch about Drawan until now.",
+      "text": "Natürlich bin ich froh, dass du uns aus der\r\nPatsche hilfst. Aber dass dir Drawan so am\r\nHerzen liegt, das freut mich am meisten."
+    },
+    {
+      "key": "",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "あたしたちもあんたの役に立ちたいんだ\r\n何にもない村だけど、精一杯あんたを支援させてよ",
+      "source_en": "We also want to be of help to you.\r\nThough it's just a small village with nothing\r\nmuch, we will do our best to support you.",
+      "text": "Wir wollen auch mal was für dich tun. Viel\r\nhaben wir hier nicht, aber was wir entbehren\r\nkönnen, geben wir dir gern."
+    },
+    {
+      "key": "",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "ぐずっ！\r\nえへへ、目が赤くなっちゃったよ\r\nみっともなくてごめんね",
+      "source_en": "Oops!\r\nOh dear, my eyes have turned red.\r\nI'm sorry for being so embarrassing.",
+      "text": "Schnief! Hihi, jetzt sind meine Augen ganz rot.\r\nEntschuldige, ich seh bestimmt furchtbar aus."
+    }
+  ]
+}

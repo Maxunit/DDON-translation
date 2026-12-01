@@ -1,0 +1,2486 @@
+{
+  "gmd_path": "ui\\00_message\\event\\st0472\\ev000.gmd",
+  "arc_path": "\\event\\st0472\\st0472ev000.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "お前、尋問は初めてか？",
+      "source_en": "Is this your first time interrogating?",
+      "text": "Ist das dein erstes Verhör?"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "尋問では、欲しい情報を引き出すことが目的だ\r\nそのために、質問したり\r\n証拠となるアイテムを突きつけたり\r\n時には脅して口を割らせることが必要となる",
+      "source_en": "In an interrogation, \r\nthe goal is to extract the desired information. \r\nTo achieve this, you must ask questions, \r\npresent evidence, and sometimes use threats\r\nto force a confession.",
+      "text": "Beim Verhör wollen wir an Informationen\r\nkommen. Dazu stellst du Fragen, legst\r\nBeweise vor und drohst dem Gefangenen,\r\nwenn er sonst nicht redet."
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "――まぁ、実際やってみるのが早いだろう\r\nまずは、コイツに聞いてみたい《話題》を\r\n選択してくれ\r\n俺が聞き出してやるからな",
+      "source_en": "—Well, it's probably best to just try it out. \r\nFirst, \r\nchoose a [Topic] you want to ask this guy about. \r\nI'll get the information for you.",
+      "text": "Am schnellsten lernst du's, wenn du's\r\nselbst versuchst. Wähl ein Thema,\r\nzu dem du ihn befragen willst.\r\nIch stelle ihm die Fragen."
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "そうだな、今日はここまでにしよう――",
+      "source_en": "Well, I guess that's it for today...",
+      "text": "Na schön, für heute machen wir Schluss …"
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "と、いつもなら言いたいところだが\r\nそういう訳にはいかないんでな",
+      "source_en": "I'd usually say that, \r\nbut it's not that simple this time.",
+      "text": "Das würde ich sonst sagen,\r\naber so leicht kommst du mir nicht davon."
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "これからお前には何度も尋問を行ってもらう\r\nそのためにも、尋問のやり方に慣れてもらわないとな",
+      "source_en": "We're going to be conducting \r\na lot of interrogations with you.\r\nThat's why we're going to have to get you \r\nfamiliar with how to conduct one.",
+      "text": "Das hier wird nicht dein letztes Verhör sein.\r\nDu musst lernen, wie es abläuft."
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "まずは基本的な情報を聞いてみるのがいいだろう\r\n<COL ff2600>《話題》</COL>を選んでくれ",
+      "source_en": "I suggest asking for some basic information first.\r\nPick a <COL ff2600>[Topic].</COL>",
+      "text": "Frag ihn erst mal nach etwas Einfachem.\r\nWähl ein <COL ff2600>Thema</COL> aus."
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "名前について訊く",
+      "source_en": "Ask about the name",
+      "text": "Nach seinem Namen fragen"
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "さて――まずは名前から聞いてみるか",
+      "source_en": "Well—let's start with the name",
+      "text": "Also gut. Fangen wir mit deinem Namen an."
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "うう――俺が一体何したってんだ\r\nてめぇら絶対に許さねえぞ",
+      "source_en": "Ugh—What have I even done? \r\nI'll never forgive you all!",
+      "text": "Ugh … Was hab ich denn getan?\r\nDas zahl ich euch heim, das schwör ich!"
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "おい、聞こえなかったか？\r\n名前を聞いてんだよ",
+      "source_en": "Hey, didn't you hear me?\r\nI asked you what your name was.",
+      "text": "He! Hast du mich nicht gehört?\r\nIch will deinen Namen wissen."
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "ケッ――てめぇらなんかに誰が言うかよ",
+      "source_en": "Tch—Who would say anything to the likes of you?",
+      "text": "Pah. Euch erzähl ich gar nichts."
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "フン、いい度胸だな",
+      "source_en": "Hmph, you've got some nerve.",
+      "text": "Hm. Ganz schön mutig."
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "お前が話題を選び、俺がやりとりすることで\r\n尋問は進んでいく\r\n――だが、なかなか口を割りそうにないな",
+      "source_en": "You choose the topics, \r\nand I'll handle the questioning. \r\n\r\n—But it looks like they're not \r\ngoing to open up easily.",
+      "text": "Du wählst das Thema, ich stelle die Fragen.\r\nSo läuft das Verhör ab.\r\nDer hier wird wohl nicht so leicht reden."
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "<COL ff2600>だから、\"脅す\"ことで追加情報を探ったり\r\n決定的な \"《証拠》を突きつける\"ことで\r\n口を割らざるを得ない状況に追い込んでいくんだ</COL>",
+      "source_en": "<COL ff2600>So, you'll need to either [intimidate] them \r\nto extract more information or \r\n[present decisive evidence] to force them into a \r\nsituation where they have no choice but to talk.</COL>",
+      "text": "<COL ff2600>Mit „Drohen“ entlockst du ihm weitere\r\nInformationen. Wenn du entscheidende\r\nBeweise vorlegst, kann er sich nicht\r\nmehr herausreden.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "――ちょうど、コイツを確保した際に\r\n《証拠》として使えそうな物があった\r\n今回は、それを使ってみよう",
+      "source_en": "—Just when we secured this guy,\r\nwe found something we could use as [evidence].\r\nLet's use it this time.",
+      "text": "Wir haben bei seiner Festnahme etwas\r\ngefunden, das sich als Beweis eignet.\r\nDas nehmen wir jetzt."
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "さぁ、やってみろ\r\n\"脅す\"ことでさらなる情報を引き出したり\r\n\"《証拠》を突きつける\"ことで尋問を進め\r\nヤツを追い詰めることができるぞ",
+      "source_en": "Go ahead. \r\nYou can use [intimidation] to extract more \r\ninformation or [present evidence] to advance the \r\ninterrogation and corner them.",
+      "text": "Na los, versuch's. Mit „Drohen“ bringst\r\ndu ihn vielleicht zum Reden. Mit\r\n„Beweis vorlegen“ setzt du ihn weiter\r\nunter Druck."
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "この生意気なゴロツキに、一泡吹かせてやろう\r\nさぁ―― \"《証拠》を突きつける\" んだ",
+      "source_en": "Let's put this cheeky thug in his place. \r\nNow—present the evidence.",
+      "text": "Zeigen wir dem frechen Raufbold mal,\r\nwie ernst es ist. Wähl „Beweis vorlegen“."
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "これがなんだか分かるか？",
+      "source_en": "Do you know what this is?",
+      "text": "Weißt du, was das hier ist?"
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "あっ！\r\n俺のナイフ――返せ！",
+      "source_en": "Ah!\r\nMy knife—give it back!",
+      "text": "Ah! Mein Messer! Gib's zurück!"
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "少しかすれているが――柄に文字が刻んであるな？\r\nBーAーSーIーT――",
+      "source_en": "It's a little faint, \r\nbut it's engraved on the handle, isn't it?\r\nB-A-S-I-T—",
+      "text": "Schon etwas abgewetzt, aber da sind\r\nBuchstaben im Griff: B-A-S-I-T."
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "かなり使い込まれた古い物だが、この彫り癖は\r\n<NPC 3274>のものだな",
+      "source_en": "This is a very worn old item, \r\nbut this carving pattern is \r\ndefinitely from <NPC 3274>.",
+      "text": "Das Messer ist alt und abgenutzt,\r\naber die Gravur ist von <NPC 3274>."
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "奴が得物に掘る、銘以外の文字となると\r\nおそらくこれは持ち主の名前――",
+      "source_en": "Since it's not an inscription on the weapon, \r\nthis must be the owner's name.",
+      "text": "Wenn er mehr als seine eigene Marke\r\nin eine Waffe ritzt, ist es meist der\r\nName des Besitzers."
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "つまり、お前の名前は――",
+      "source_en": "In other words, your name is...",
+      "text": "Also heißt du …"
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "<NPC 3274>",
+      "source_en": "<NPC 3274>",
+      "text": "<NPC 3274>"
+    },
+    {
+      "key": "",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "<NPC 691>",
+      "source_en": "<NPC 691>",
+      "text": "<NPC 691>"
+    },
+    {
+      "key": "",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "<NPC 4>",
+      "source_en": "<NPC 4>",
+      "text": "<NPC 4>"
+    },
+    {
+      "key": "",
+      "read_index": "82",
+      "tag_source": "source_en",
+      "source_jp": "――ハァ？\r\n何言ってんだ、お前――",
+      "source_en": "- Huh?\r\nWhat are you talking about, you—",
+      "text": "Hä? Wovon redest du?"
+    },
+    {
+      "key": "",
+      "read_index": "83",
+      "tag_source": "source_en",
+      "source_jp": "今のように、重要な選択を選び損なったり\r\n突きつける《証拠》を間違えることは\r\nあまりオススメできない",
+      "source_en": "Making mistakes in important choices or \r\npresenting the wrong evidence, as you did now, \r\nis not advisable.",
+      "text": "Du solltest bei wichtigen Antworten\r\ngut aufpassen und die richtigen\r\nBeweise vorlegen."
+    },
+    {
+      "key": "",
+      "read_index": "84",
+      "tag_source": "source_en",
+      "source_jp": "失敗を繰り返し、あまりに目に余るようなら――\r\n俺のやり方で、手を下させてもらう",
+      "source_en": "Should you persist in making mistakes to the \r\npoint of being unacceptable, \r\nI'll deal with it my way.",
+      "text": "Wenn du dich zu oft vertust,\r\nübernehme ich das auf meine Weise."
+    },
+    {
+      "key": "",
+      "read_index": "85",
+      "tag_source": "source_en",
+      "source_jp": "簡単に言えば――<COL ff2600>尋問失敗を一定回数繰り返すと\r\nそれ以上尋問を行えなくなり、終了となる</COL>\r\n気を付けろよ",
+      "source_en": "In simple terms, \r\n<COL ff2600>if you fail the interrogation a certain number \r\nof times, you won't be able to continue \r\nand it will end.</COL> \r\nBe careful.",
+      "text": "Einfach gesagt: <COL ff2600>Nach zu vielen\r\nFehlversuchen endet das Verhör.\r\nDanach kannst du nicht weiterfragen.</COL>\r\nPass also auf."
+    },
+    {
+      "key": "",
+      "read_index": "86",
+      "tag_source": "source_en",
+      "source_jp": "つまり、お前の名前は――",
+      "source_en": "In other words, your name is...",
+      "text": "Also heißt du …"
+    },
+    {
+      "key": "",
+      "read_index": "87",
+      "tag_source": "source_en",
+      "source_jp": "<NPC 691>",
+      "source_en": "<NPC 691>",
+      "text": "<NPC 691>"
+    },
+    {
+      "key": "",
+      "read_index": "88",
+      "tag_source": "source_en",
+      "source_jp": "――だ、だからどうしたってんだ？\r\n別に、<NPC 691>なんて珍しい名前じゃねえだろ",
+      "source_en": "And what of it? \r\n<NPC 691> isn't exactly a rare name.",
+      "text": "U-Und wenn schon?\r\n<NPC 691> ist doch kein seltener Name."
+    },
+    {
+      "key": "",
+      "read_index": "89",
+      "tag_source": "source_en",
+      "source_jp": "よし、コイツの名前は<NPC 691>で間違いなさそうだ\r\n言葉は強気だが、動揺しているみたいだな",
+      "source_en": "Alright, this guy's name is definitely <NPC 691>. \r\nHe sounds confident, but he's clearly nervous.",
+      "text": "Der heißt also wirklich <NPC 691>.\r\nEr tut noch frech, aber der Schreck\r\nsitzt ihm in den Knochen."
+    },
+    {
+      "key": "",
+      "read_index": "90",
+      "tag_source": "source_en",
+      "source_jp": "時には、脅すことで《尋問》や《諜報活動》の\r\nヒントとなる話が聞けることもある\r\n――だが、むやみにやりすぎるなよ",
+      "source_en": "Threatening can sometimes yield useful \r\ninformation for interrogations or \r\nintelligence operations, but don't go overboard.",
+      "text": "Mit einer Drohung erfährst du manchmal\r\netwas fürs nächste Verhör oder für einen\r\nSpähauftrag. Aber übertreib's nicht."
+    },
+    {
+      "key": "",
+      "read_index": "91",
+      "tag_source": "source_en",
+      "source_jp": "さて――――\r\nおい！\r\n粋がっていられるのも今のうちだぞ",
+      "source_en": "Now then— \r\nHey! Enjoy your bravado while it still lasts.",
+      "text": "Also … He, du!\r\nMach nur so weiter. Dein Grinsen\r\nwird dir schon vergehen."
+    },
+    {
+      "key": "",
+      "read_index": "92",
+      "tag_source": "source_en",
+      "source_jp": "お、俺が嘘ついてるとでも言うのかよ？\r\n俺はメガド生まれメガド育ち――\r\n地元を愛するただのゴロツキさ",
+      "source_en": "Oh, are you saying I'm lying?\r\nI was born and raised in Megado—\r\nI'm just a thug who loves his hometown.",
+      "text": "W-Willst du sagen, ich lüge? Ich bin hier\r\nin Megado geboren und aufgewachsen.\r\nEin Raufbold, der seine Stadt liebt."
+    },
+    {
+      "key": "",
+      "read_index": "93",
+      "tag_source": "source_en",
+      "source_jp": "そうか、そんなに地元っ子だと言うのなら――\r\nお前の身元を保証する家族や友人はいるんだろうな",
+      "source_en": "Well, if you're such a local boy...\r\nI'm sure you have family and friends who can \r\nvouch for your identity.",
+      "text": "Du bist also von hier? Dann gibt's\r\nsicher Freunde oder Verwandte,\r\ndie das bestätigen können."
+    },
+    {
+      "key": "",
+      "read_index": "94",
+      "tag_source": "source_en",
+      "source_jp": "そ、そりゃあ――\r\n――――",
+      "source_en": "Well, that's...",
+      "text": "N-Na, das …\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "95",
+      "tag_source": "source_en",
+      "source_jp": "黙っちまったぞ、分かりやすい男だな\r\nどうやら周辺人物を探られると困るらしい\r\n――この男について、聞き込みしてみるか",
+      "source_en": "He's gone mute; what a straightforward fellow. \r\nIt looks like he's uncomfortable with \r\nquestions about his associates. \r\n\r\n—How about we investigate him further?",
+      "text": "Jetzt schweigt er. Der ist leicht\r\nzu durchschauen. Offenbar will er nicht,\r\ndass wir uns nach ihm erkundigen.\r\nHören wir uns mal um."
+    },
+    {
+      "key": "",
+      "read_index": "96",
+      "tag_source": "source_en",
+      "source_jp": "だが、正体を暴くためにはさらなる証拠が必要だ\r\n<COL ff2600>そして――それらの証拠は\r\n《潜入調査》と《諜報活動》によって入手できる</COL>",
+      "source_en": "However, in order to uncover the true identity, further evidence is needed.\r\n<COL ff2600>And—those pieces of evidence can be obtained \r\nthrough [undercover] and [intelligence activities].</COL>",
+      "text": "Wir brauchen mehr Beweise dafür,\r\nwer er wirklich ist. <COL ff2600>Die findest du\r\nbei verdeckten Ermittlungen und\r\nbei Spähaufträgen.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "97",
+      "tag_source": "source_en",
+      "source_jp": "<COL ff2600>《尋問》</COL>、<COL ff2600>《潜入調査》</COL>そして<COL ff2600>《諜報活動》</COL>\r\nその３つがお前と俺が取り組む任務の軸となる\r\n――よく覚えておいてくれ",
+      "source_en": "<COL ff2600>Interrogation</COL>, <COL ff2600>undercover work</COL>, and <COL ff2600>espionage</COL>\r\nare the three pillars of the mission \r\nthat you and I will be working on.\r\n—Remember that.",
+      "text": "<COL ff2600>Verhöre</COL>, <COL ff2600>verdeckte Ermittlungen</COL>\r\nund <COL ff2600>Spähaufträge</COL>. Das sind unsere drei\r\nAufgaben. Merk dir das gut."
+    },
+    {
+      "key": "",
+      "read_index": "98",
+      "tag_source": "source_en",
+      "source_jp": "あぁ、最後に――言い忘れていたが\r\n<COL ff2600>任務は、それぞれ1日に１度のみ行うことができる</COL>",
+      "source_en": "Oh, lastly — I forgot to mention that each\r\n<COL ff2600>mission can only be performed once a day</COL>",
+      "text": "Ach, noch was. <COL ff2600>Jeden Auftrag kannst du\r\nnur einmal pro Tag angehen.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "99",
+      "tag_source": "source_en",
+      "source_jp": "尋問に臨む前に、入念な調査と\r\n《証拠》の収集を忘れないように気をつけろ",
+      "source_en": "Be careful not to forget to do thorough research \r\nand gather [evidence] before going in \r\nfor an interrogation.",
+      "text": "Bevor du ein Verhör anfängst, sieh dich\r\ngenau um und sammle Beweise."
+    },
+    {
+      "key": "",
+      "read_index": "100",
+      "tag_source": "source_en",
+      "source_jp": "さて――今日はこれで終わりにしよう\r\n協力、感謝する",
+      "source_en": "Well... let's call it a day.\r\nThanks for your help, I appreciate it.",
+      "text": "Für heute machen wir Schluss.\r\nDanke für deine Hilfe."
+    },
+    {
+      "key": "",
+      "read_index": "101",
+      "tag_source": "source_en",
+      "source_jp": "さぁ、始めようか",
+      "source_en": "OK, let's get started.",
+      "text": "Fangen wir an."
+    },
+    {
+      "key": "",
+      "read_index": "102",
+      "tag_source": "source_en",
+      "source_jp": "――今日はこのくらいにしてやるか",
+      "source_en": "Well, that's enough for today.",
+      "text": "Für heute lassen wir ihn in Ruhe."
+    },
+    {
+      "key": "",
+      "read_index": "103",
+      "tag_source": "source_en",
+      "source_jp": "本当に、今日の尋問はこれで終了にしていいんだな？",
+      "source_en": "Are you sure you want to call it quits on today's interrogation?",
+      "text": "Willst du das Verhör für heute beenden?"
+    },
+    {
+      "key": "",
+      "read_index": "104",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "105",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "106",
+      "tag_source": "source_en",
+      "source_jp": "ハァ――？\r\nなんだそれ",
+      "source_en": "Huh?\r\nThe hell is that?",
+      "text": "Hä? Was soll das?"
+    },
+    {
+      "key": "",
+      "read_index": "107",
+      "tag_source": "source_en",
+      "source_jp": "――その《証拠》を突きつけるのは\r\nここではなさそうだな",
+      "source_en": "It seems that presenting that evidence isn't \r\nthe right approach here.",
+      "text": "Dieser Beweis bringt uns hier\r\nwohl nicht weiter."
+    },
+    {
+      "key": "",
+      "read_index": "108",
+      "tag_source": "source_en",
+      "source_jp": "脅してさらなる情報を引き出したり\r\n諜報で新たな《証拠》を探すのもいい\r\n――もう一度よく考えてみるんだ",
+      "source_en": "You can threaten them to extract more information \r\nor search for new evidence using intelligence\r\n— think about it again.",
+      "text": "Versuch es mit einer Drohung oder\r\nsuch beim Spähauftrag neue Beweise.\r\nÜberleg noch mal in Ruhe."
+    },
+    {
+      "key": "",
+      "read_index": "109",
+      "tag_source": "source_en",
+      "source_jp": "――は？\r\n何言ってんだ、お前？",
+      "source_en": "- Huh?\r\nWhat are you talking about?",
+      "text": "Hä? Wovon redest du?"
+    },
+    {
+      "key": "",
+      "read_index": "110",
+      "tag_source": "source_en",
+      "source_jp": "とぼけているようには見えない――\r\nその選択は、事実と異なっているようだ",
+      "source_en": "It doesn't seem like he's playing dumb... \r\nThat choice appears to be incorrect.",
+      "text": "Er scheint sich nicht zu verstellen.\r\nDas passt wohl nicht zu den Fakten."
+    },
+    {
+      "key": "",
+      "read_index": "111",
+      "tag_source": "source_en",
+      "source_jp": "もう一度、良く考えてみろ",
+      "source_en": "Think it over again.",
+      "text": "Denk noch mal nach."
+    },
+    {
+      "key": "",
+      "read_index": "112",
+      "tag_source": "source_en",
+      "source_jp": "もう沢山だ！！",
+      "source_en": "Enough!",
+      "text": "Jetzt reicht's!"
+    },
+    {
+      "key": "",
+      "read_index": "113",
+      "tag_source": "source_en",
+      "source_jp": "のんびりとお喋りするつもりはない\r\n一度痛い目を見ないと、どうやら\r\nこの男には分かってもらえないらしいな",
+      "source_en": "I'm not here to have a leisurely chat. \r\nIt seems this man won't understand \r\nuntil he experiences some pain.",
+      "text": "Ich bin nicht hier, um zu plaudern.\r\nAnscheinend kapiert der Kerl es erst,\r\nwenn's wehtut."
+    },
+    {
+      "key": "",
+      "read_index": "114",
+      "tag_source": "source_en",
+      "source_jp": "覚者、少しあっちを向いていろ\r\nお前に見せるには\r\n少し刺激が強いからな――",
+      "source_en": "Arisen, look away for a moment.\r\nWhat I'm about to do is a bit too intense for \r\nyou to see.",
+      "text": "Schau kurz weg, Erweckter.\r\nDas willst du nicht mitansehen."
+    },
+    {
+      "key": "",
+      "read_index": "115",
+      "tag_source": "source_en",
+      "source_jp": "まったく、手こずらせやがって\r\n明日はもう少し喋る気になるだろう――",
+      "source_en": "You're a real hassle.\r\nBy tomorrow, you'll be more willing to talk.",
+      "text": "Der macht's uns schwer.\r\nMorgen ist er bestimmt gesprächiger."
+    },
+    {
+      "key": "",
+      "read_index": "116",
+      "tag_source": "source_en",
+      "source_jp": "さぁ、何について尋ねようか？",
+      "source_en": "Now, what shall I ask about?",
+      "text": "Wonach soll ich ihn fragen?"
+    },
+    {
+      "key": "",
+      "read_index": "117",
+      "tag_source": "source_en",
+      "source_jp": "身元について",
+      "source_en": "About Identity",
+      "text": "Wer er ist"
+    },
+    {
+      "key": "",
+      "read_index": "118",
+      "tag_source": "source_en",
+      "source_jp": "《証拠》を確認する",
+      "source_en": "Check the [evidence]",
+      "text": "Beweise ansehen"
+    },
+    {
+      "key": "",
+      "read_index": "119",
+      "tag_source": "source_en",
+      "source_jp": "――今日はやめる",
+      "source_en": "—I'm not doing this today.",
+      "text": "Heute aufhören"
+    },
+    {
+      "key": "",
+      "read_index": "120",
+      "tag_source": "source_en",
+      "source_jp": "さて、<NPC 691>――\r\n一体何者なのか教えてもらおうか",
+      "source_en": "Now then, <NPC 691>—\r\nit's time you tell us who you really are.",
+      "text": "Na, <NPC 691>. Jetzt erzähl uns,\r\nwer du wirklich bist."
+    },
+    {
+      "key": "",
+      "read_index": "121",
+      "tag_source": "source_en",
+      "source_jp": "名乗るほどのモンじゃねえよ――\r\n字も書けなきゃ、宿も無し\r\nその日暮らしの無頼漢さ",
+      "source_en": "Not worth introducing—\r\nno writing skills, no home,\r\njust a vagabond scraping by.",
+      "text": "Ich bin niemand. Ich kann nicht schreiben\r\nund hab kein Dach überm Kopf.\r\nIch schlag mich so durch."
+    },
+    {
+      "key": "",
+      "read_index": "122",
+      "tag_source": "source_en",
+      "source_jp": "ふざけるな！\r\nお前はナヴィドの屋敷から出た俺達を尾行していた\r\n――ヤツの手の者か？",
+      "source_en": "Cut the crap!\r\nYou were tracking us after we left Navid's place.\r\n—Are you one of his lackeys?",
+      "text": "Mach dich nicht lächerlich! Du bist uns\r\ngefolgt, als wir aus Navids Anwesen kamen.\r\nArbeitest du für ihn?"
+    },
+    {
+      "key": "",
+      "read_index": "123",
+      "tag_source": "source_en",
+      "source_jp": "ナヴィドって――<NPC 681>・クルト侯爵のことか？\r\nおいおい、何の話か知らねえが面倒事はごめんだぞ！",
+      "source_en": "Navid? As in Marquis Kurt <NPC 681>?\r\nHey, whatever this is, \r\ncount me out of your problems!",
+      "text": "Navid? Meinst du Markgraf <NPC 681> Kurt?\r\nKeine Ahnung, was du willst,\r\naber ich brauche keinen Ärger."
+    },
+    {
+      "key": "",
+      "read_index": "124",
+      "tag_source": "source_en",
+      "source_jp": "チッ――おとなしく答えてはくれないか\r\nコイツが<COL ff2600>ただのゴロツキではない可能性を示す\r\n《証拠》</COL>があればいいんだが――",
+      "source_en": "Tch... He won't talk easily.\r\nWe need some \r\n<COL ff2600>evidence to show he's more than just a thug...</COL>",
+      "text": "Er gibt uns keine vernünftige Antwort.\r\nWir brauchen <COL ff2600>einen Beweis, dass in ihm\r\nmehr steckt als ein Raufbold</COL>."
+    },
+    {
+      "key": "",
+      "read_index": "125",
+      "tag_source": "source_en",
+      "source_jp": "さぁ、どうする？",
+      "source_en": "So what are we going to do?",
+      "text": "Na, was willst du tun?"
+    },
+    {
+      "key": "",
+      "read_index": "128",
+      "tag_source": "source_en",
+      "source_jp": "――やめる",
+      "source_en": "—Stop",
+      "text": "Aufhören"
+    },
+    {
+      "key": "",
+      "read_index": "129",
+      "tag_source": "source_en",
+      "source_jp": "この辺り一帯を仕切る、お前たちゴロツキどもの\r\nリーダーが最近変わったようだな\r\nちゃんと挨拶したのか？",
+      "source_en": "The one in charge of your gang around here \r\nseems to have changed.\r\nHave you introduced yourself yet?",
+      "text": "Die Raufbolde hier haben doch seit Kurzem\r\neinen neuen Anführer. Hast du dich\r\nbei ihm vorgestellt?"
+    },
+    {
+      "key": "",
+      "read_index": "130",
+      "tag_source": "source_en",
+      "source_jp": "は――あ、当たり前だろ\r\n急になんだよ",
+      "source_en": "Ah, of course I did.\r\nWhat's with the sudden question?",
+      "text": "Hä? J-Ja, natürlich.\r\nWieso fragst du?"
+    },
+    {
+      "key": "",
+      "read_index": "131",
+      "tag_source": "source_en",
+      "source_jp": "そのリーダーはある特技があるらしくてな\r\nなんと――縄張りにいる奴ら全員の顔と名前を\r\n記憶しているんだそうだ",
+      "source_en": "Apparently, the leader has a special skill\r\n- he remembers the faces and names\r\nof everyone in his territory!",
+      "text": "Dieser Anführer hat ein gutes Gedächtnis.\r\nEr merkt sich den Namen und das Gesicht\r\nvon jedem in seinem Revier."
+    },
+    {
+      "key": "",
+      "read_index": "132",
+      "tag_source": "source_en",
+      "source_jp": "――――！",
+      "source_en": "—!",
+      "text": "…!"
+    },
+    {
+      "key": "",
+      "read_index": "133",
+      "tag_source": "source_en",
+      "source_jp": "さっき俺は、「挨拶をしたか？」と聞いた\r\n――それにお前は「当たり前だ」と答えた",
+      "source_en": "Earlier I asked you, \"Did you say hello?\"\r\n—to which you replied, \"Of course.\"",
+      "text": "Ich hab dich gefragt, ob du dich\r\nbei ihm vorgestellt hast. Du hast gesagt:\r\n„Ja, natürlich.“"
+    },
+    {
+      "key": "",
+      "read_index": "134",
+      "tag_source": "source_en",
+      "source_jp": "ならば、当然リーダーは\r\nお前のことを知っているはずだろうな？",
+      "source_en": "If so, of course the leader\r\nshould know about you, right?",
+      "text": "Dann muss euer Anführer dich doch kennen,\r\noder?"
+    },
+    {
+      "key": "",
+      "read_index": "135",
+      "tag_source": "source_en",
+      "source_jp": "だが、アイツははっきりと\r\n「<NPC 691>なんか知らない」と言っていた",
+      "source_en": "However, he clearly said\r\n\"I don't know anything about <NPC 691>\"",
+      "text": "Er hat mir aber klipp und klar gesagt:\r\n„Einen <NPC 691> kenne ich nicht.“"
+    },
+    {
+      "key": "",
+      "read_index": "136",
+      "tag_source": "source_en",
+      "source_jp": "そ、そんな――\r\nたまたま忘れていただけって可能性もあるだろ！",
+      "source_en": "W-well, that's just—\r\nIt's possible he just happened to forget!",
+      "text": "D-Das gibt's doch nicht!\r\nVielleicht hat er mich einfach vergessen!"
+    },
+    {
+      "key": "",
+      "read_index": "137",
+      "tag_source": "source_en",
+      "source_jp": "それはない――このリストを見ろ\r\nこれには、メガドの宿無したちが全員記されている",
+      "source_en": "That's not possible— \r\nLook at this list. \r\nIt includes everyone without a home in Megado.",
+      "text": "Das hat er nicht. Schau auf die Liste.\r\nDa steht jeder drin, der in Megado\r\nkein Dach überm Kopf hat."
+    },
+    {
+      "key": "",
+      "read_index": "138",
+      "tag_source": "source_en",
+      "source_jp": "なんだと――！？",
+      "source_en": "What...!?",
+      "text": "Was?!"
+    },
+    {
+      "key": "",
+      "read_index": "139",
+      "tag_source": "source_en",
+      "source_jp": "最近は、憲兵の取り締まりやらオークの襲撃やら\r\n物騒なことが増えているから――ということらしいが",
+      "source_en": "Lately, \r\nwith increased patrols by the Military Police and \r\nattacks by orcs, \r\nit seems there's been more unrest.",
+      "text": "Er meint, auf den Straßen werde es\r\ngefährlicher. Die Militärpolizei greift\r\ndurch und die Orks greifen an."
+    },
+    {
+      "key": "",
+      "read_index": "140",
+      "tag_source": "source_en",
+      "source_jp": "ご立派なことに、自警団ヅラして\r\n水面下でこんなモンを作成していた",
+      "source_en": "Impressive, \r\npretending to be a noble vigilante while secretly \r\nmaking something like this.",
+      "text": "Er spielt also Bürgerwehr und führt\r\nheimlich diese Liste."
+    },
+    {
+      "key": "",
+      "read_index": "141",
+      "tag_source": "source_en",
+      "source_jp": "当然、このリストにお前の名前はない\r\n――お前は一体何者だ？",
+      "source_en": "Of course, your name is not on this list\r\n—who the hell are you?",
+      "text": "Natürlich steht dein Name hier nicht.\r\nWer bist du also wirklich?"
+    },
+    {
+      "key": "",
+      "read_index": "142",
+      "tag_source": "source_en",
+      "source_jp": "く、くそぉ――",
+      "source_en": "Damn it, damn it...",
+      "text": "V-Verdammt …"
+    },
+    {
+      "key": "",
+      "read_index": "143",
+      "tag_source": "source_en",
+      "source_jp": "よし、言い逃れできないところまで追いつめたぞ\r\n別の《話題》も聞いてみるか",
+      "source_en": "Got you cornered with no way out now. \r\nLet's ask about another topic.",
+      "text": "Aus der Sache redet er sich nicht mehr\r\nraus. Sollen wir das Thema wechseln?"
+    },
+    {
+      "key": "",
+      "read_index": "144",
+      "tag_source": "source_en",
+      "source_jp": "この男――<NPC 691>の身元か\r\n結局分からず仕舞いだったな",
+      "source_en": "We still haven't figured out this man's identity—<NPC 691>.",
+      "text": "Wir wissen immer noch nicht, wer dieser\r\n<NPC 691> ist."
+    },
+    {
+      "key": "",
+      "read_index": "145",
+      "tag_source": "source_en",
+      "source_jp": "――ただのゴロツキだって",
+      "source_en": "—He says he's just a ruffian.",
+      "text": "Ich bin bloß ein Raufbold."
+    },
+    {
+      "key": "",
+      "read_index": "146",
+      "tag_source": "source_en",
+      "source_jp": "少なくともただのゴロツキではないことは判明した\r\n――この\"証言\"でな",
+      "source_en": "At least we've confirmed \r\nhe's not just a common thug—\r\nthanks to this \"testimony.\"",
+      "text": "Die Aussage zeigt, dass du mehr bist\r\nals ein gewöhnlicher Raufbold."
+    },
+    {
+      "key": "",
+      "read_index": "147",
+      "tag_source": "source_en",
+      "source_jp": "コイツから引き出せる情報はまだあるはずだ\r\n尋問を続けよう",
+      "source_en": "There must be more information we can extract from this guy.\r\nLet's keep interrogating him.",
+      "text": "Der weiß bestimmt noch mehr.\r\nVerhören wir ihn weiter."
+    },
+    {
+      "key": "",
+      "read_index": "148",
+      "tag_source": "source_en",
+      "source_jp": "さぁ、何について尋ねようか？",
+      "source_en": "Now, what shall I ask about?",
+      "text": "Wonach soll ich ihn fragen?"
+    },
+    {
+      "key": "",
+      "read_index": "149",
+      "tag_source": "source_en",
+      "source_jp": "Ａ、身元について",
+      "source_en": "A. About identity",
+      "text": "A. Sein Hintergrund"
+    },
+    {
+      "key": "",
+      "read_index": "150",
+      "tag_source": "source_en",
+      "source_jp": "Ｂ、尾行の目的",
+      "source_en": "B, Purpose of tailing",
+      "text": "B. Warum er uns gefolgt ist"
+    },
+    {
+      "key": "",
+      "read_index": "151",
+      "tag_source": "source_en",
+      "source_jp": "Ｃ、本当の正体",
+      "source_en": "C, True Identity",
+      "text": "C. Seine wahre Identität"
+    },
+    {
+      "key": "",
+      "read_index": "152",
+      "tag_source": "source_en",
+      "source_jp": "《証拠》を確認する",
+      "source_en": "Check the [evidence]",
+      "text": "Beweise ansehen"
+    },
+    {
+      "key": "",
+      "read_index": "153",
+      "tag_source": "source_en",
+      "source_jp": "――今日はやめる",
+      "source_en": "—I'm not doing this today.",
+      "text": "Heute aufhören"
+    },
+    {
+      "key": "",
+      "read_index": "154",
+      "tag_source": "source_en",
+      "source_jp": "ところで――\r\n尾行の目的はなんなんだ？",
+      "source_en": "By the way—\r\nwhat's the purpose of the tail?",
+      "text": "Sag mal, warum bist du uns gefolgt?"
+    },
+    {
+      "key": "",
+      "read_index": "155",
+      "tag_source": "source_en",
+      "source_jp": "尾行？\r\nハッ――もっと可愛いもんだろ",
+      "source_en": "Tailing?\r\nHah, that's cute.",
+      "text": "Gefolgt? Ha!\r\nDas klingt ja viel zu ernst."
+    },
+    {
+      "key": "",
+      "read_index": "156",
+      "tag_source": "source_en",
+      "source_jp": "ちょーっと――\r\n後をついて行っただけじゃねえか",
+      "source_en": "Tail? Ha! That's cute.",
+      "text": "Ich bin euch doch bloß ein bisschen\r\nhinterhergelaufen."
+    },
+    {
+      "key": "",
+      "read_index": "157",
+      "tag_source": "source_en",
+      "source_jp": "何の目的で？\r\n一目惚れでもしたってのか？",
+      "source_en": "For what purpose?\r\nLove at first sight?",
+      "text": "Und warum?\r\nLiebe auf den ersten Blick?"
+    },
+    {
+      "key": "",
+      "read_index": "158",
+      "tag_source": "source_en",
+      "source_jp": "ハッ、惜しいな",
+      "source_en": "Ha, so close!",
+      "text": "Ha! Fast."
+    },
+    {
+      "key": "",
+      "read_index": "159",
+      "tag_source": "source_en",
+      "source_jp": "そこで眺めてるヤツが、メガドを解放した\r\n張本人だってのは一目見て気付いた\r\nそして思ったのさ――相当懐も温かいはずだ、とね",
+      "source_en": "The person watching from that spot is clearly the \r\none who freed Megado. \r\nIt was obvious just by looking. \r\nI figured they must be quite wealthy.",
+      "text": "Ich hab gleich gesehen, dass der da\r\nMegado befreit hat. Da dachte ich:\r\nDer hat bestimmt einen vollen Geldbeutel."
+    },
+    {
+      "key": "",
+      "read_index": "160",
+      "tag_source": "source_en",
+      "source_jp": "なるほどな、そりゃ納得だ",
+      "source_en": "Okay, that makes sense.",
+      "text": "Na klar. Das leuchtet mir ein."
+    },
+    {
+      "key": "",
+      "read_index": "161",
+      "tag_source": "source_en",
+      "source_jp": "オーク軍を壊滅させた戦士を\r\n一介のゴロツキでしかないお前が追い剥ぎか",
+      "source_en": "Is someone as insignificant as you, \r\njust a common thug, \r\nreally going to rob the warrior who wiped \r\nout the Orc army?",
+      "text": "Du kleiner Raufbold wolltest den Kämpfer\r\nausrauben, der ein ganzes Orkheer\r\nvernichtet hat?"
+    },
+    {
+      "key": "",
+      "read_index": "162",
+      "tag_source": "source_en",
+      "source_jp": "お――俺達には失うモノなんて無いからな\r\n一攫千金を常に狙ってんだよ、文句あんのか？",
+      "source_en": "W-We've got nothing to lose, \r\nso we're always aiming for a big score. \r\nGot a problem with that?",
+      "text": "W-Wir haben nichts zu verlieren.\r\nWir halten immer nach schnellem Geld\r\nAusschau. Passt dir das etwa nicht?"
+    },
+    {
+      "key": "",
+      "read_index": "163",
+      "tag_source": "source_en",
+      "source_jp": "そうか――\r\n覚者とやり合って、勝てる勝算はあったんだな？",
+      "source_en": "I see—\r\nso you thought you had a chance of winning \r\nagainst the Arisen?",
+      "text": "Dann hast du dir wohl was ausgerechnet.\r\nDu dachtest, du hättest gegen den\r\nErweckten eine Chance?"
+    },
+    {
+      "key": "",
+      "read_index": "164",
+      "tag_source": "source_en",
+      "source_jp": "そんなのいちいち計算しねーよ\r\nひらめいて、体が勝手に動いちまった",
+      "source_en": "I don't calculate that every single time.\r\nI got inspired, and my body moved on its own.",
+      "text": "Ich rechne da nicht lange rum.\r\nMir kam die Idee und ich bin losgelaufen."
+    },
+    {
+      "key": "",
+      "read_index": "165",
+      "tag_source": "source_en",
+      "source_jp": "――なぁ\r\n頼むよ、ほんの出来心なんだよ、許してくれ",
+      "source_en": "Look, it was just a lapse in judgment. \r\nPlease, forgive me.",
+      "text": "Ach, komm. Es war eine dumme Idee.\r\nLass mich bitte gehen."
+    },
+    {
+      "key": "",
+      "read_index": "166",
+      "tag_source": "source_en",
+      "source_jp": "――だ、そうだ\r\nなんとかこの話を覆せる《証拠》はないものか――",
+      "source_en": "—So.\r\nIs there any way to counter this with \r\nsome evidence?",
+      "text": "Das behauptet er jedenfalls.\r\nHaben wir einen Beweis, der seine\r\nGeschichte widerlegt?"
+    },
+    {
+      "key": "",
+      "read_index": "169",
+      "tag_source": "source_en",
+      "source_jp": "――やめる",
+      "source_en": "—Stop",
+      "text": "Aufhören"
+    },
+    {
+      "key": "",
+      "read_index": "170",
+      "tag_source": "source_en",
+      "source_jp": "あの辺り――\r\nずいぶんと子供が多いようだな？",
+      "source_en": "In that area— \r\nIt looks like there are a lot of children, \r\ndoesn't it?",
+      "text": "Da in der Gegend leben ziemlich viele\r\nKinder, stimmt's?"
+    },
+    {
+      "key": "",
+      "read_index": "171",
+      "tag_source": "source_en",
+      "source_jp": "あ？　ああ――\r\nみんな戦争で親とはぐれたり、失ったりで\r\n身を寄せ合って暮らしてるのさ",
+      "source_en": "What? Oh— \r\nThey've lost their parents or been separated from \r\nthem because of the war, \r\nso they're sticking together.",
+      "text": "Hä? Ach ja. Die haben im Krieg ihre\r\nEltern verloren oder wurden von ihnen\r\ngetrennt. Jetzt halten sie zusammen."
+    },
+    {
+      "key": "",
+      "read_index": "172",
+      "tag_source": "source_en",
+      "source_jp": "お前が衝動的に、俺達を追い剥ぎしようと\r\n尾行したあの時も――傍に子供がいたみたいだな",
+      "source_en": "When you followed us impulsively to rob us, \r\nit seems there were children nearby as well.",
+      "text": "Als du uns spontan ausrauben wolltest\r\nund uns gefolgt bist, war wohl auch\r\nein Kind in der Nähe."
+    },
+    {
+      "key": "",
+      "read_index": "173",
+      "tag_source": "source_en",
+      "source_jp": "――！",
+      "source_en": "—！",
+      "text": "…!"
+    },
+    {
+      "key": "",
+      "read_index": "174",
+      "tag_source": "source_en",
+      "source_jp": "あの辺りは毎日彼らが見回りをしているそうだ\r\n――もちろん知っているな？",
+      "source_en": "Apparently, \r\nthey keep watch over that area every day—\r\nI'm sure you know that, right?",
+      "text": "Die Kinder gehen da jeden Tag auf\r\nPatrouille. Das wusstest du doch, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "175",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "—",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "176",
+      "tag_source": "source_en",
+      "source_jp": "その子は、お前の顔を見たことがあるそうだ\r\nしかも、何度も――な",
+      "source_en": "That kid has seen your face before.\r\nAnd more than once—yeah.",
+      "text": "Das Kind hat dich schon mal gesehen.\r\nSogar mehrmals."
+    },
+    {
+      "key": "",
+      "read_index": "177",
+      "tag_source": "source_en",
+      "source_jp": "その子の話によると、お前――\r\nコソコソしながらずいぶんと熱心に\r\n何かを書き付けていたそうじゃないか",
+      "source_en": "According to the boy, you—\r\nwere sneaking around and writing\r\nsomething down with a lot of enthusiasm!",
+      "text": "Es sagt, du hättest dich heimlich\r\nherumgedrückt und ganz eifrig\r\nirgendwas aufgeschrieben."
+    },
+    {
+      "key": "",
+      "read_index": "178",
+      "tag_source": "source_en",
+      "source_jp": "お前――\r\n「字も書けなきゃ宿も無い」んじゃなかったのか？",
+      "source_en": "You—\r\nI thought you said \"no writing skills, no home\"?",
+      "text": "Hattest du nicht gerade gesagt, du könntest\r\nnicht schreiben und hättest kein Zuhause?"
+    },
+    {
+      "key": "",
+      "read_index": "179",
+      "tag_source": "source_en",
+      "source_jp": "うぅ――――！",
+      "source_en": "Ugh—!",
+      "text": "Ugh …!"
+    },
+    {
+      "key": "",
+      "read_index": "180",
+      "tag_source": "source_en",
+      "source_jp": "あの日も、お前が物陰でせっせと\r\nメモしていた姿を目撃したそうだ",
+      "source_en": "That day, too, it seems that they saw you busily \r\ntaking notes in the shadows.",
+      "text": "Auch an diesem Tag hat es gesehen,\r\nwie du dich versteckt und dir\r\nfleißig Notizen gemacht hast."
+    },
+    {
+      "key": "",
+      "read_index": "181",
+      "tag_source": "source_en",
+      "source_jp": "ずいぶんと――\r\n\"用意周到な追い剥ぎ\" だな？",
+      "source_en": "Seems like you're a \"well-prepared mugger,\" huh?",
+      "text": "Für einen spontanen Überfall war das\r\nganz schön gut vorbereitet, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "182",
+      "tag_source": "source_en",
+      "source_jp": "―――――",
+      "source_en": "—",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "183",
+      "tag_source": "source_en",
+      "source_jp": "ここまで《証拠》は揃っているんだ\r\nいい加減に――――",
+      "source_en": "Evidence has been gathered up to this point. \r\nIt's about time to...",
+      "text": "Wir haben genug Beweise. Also hör endlich\r\nauf mit deinem …"
+    },
+    {
+      "key": "",
+      "read_index": "184",
+      "tag_source": "source_en",
+      "source_jp": "――――\r\n―――――ふははは！",
+      "source_en": "—\r\n—Huhahaha!",
+      "text": "…\r\nHahaha!"
+    },
+    {
+      "key": "",
+      "read_index": "185",
+      "tag_source": "source_en",
+      "source_jp": "なっ――！",
+      "source_en": "What—!",
+      "text": "Was zum …!"
+    },
+    {
+      "key": "",
+      "read_index": "186",
+      "tag_source": "source_en",
+      "source_jp": "それで勝ったつもりか？\r\nバカバカしい！",
+      "source_en": "And you think you've won?\r\nThat's ridiculous!",
+      "text": "Du glaubst, du hast gewonnen?\r\nWie lächerlich!"
+    },
+    {
+      "key": "",
+      "read_index": "187",
+      "tag_source": "source_en",
+      "source_jp": "《証拠》なんて物で追い詰めたつもりだろうが――\r\n憲兵の取り調べごっこはもう終わりだ！",
+      "source_en": "You thought you could corner me with this \r\n\"evidence,\" but— \r\nThe charade of the \r\nMilitary Police interrogation is finished!",
+      "text": "Du denkst, du hast mich mit deinen\r\nBeweisen in die Enge getrieben?\r\nDas Spielchen ist vorbei. Du bist nicht\r\nbei der Militärpolizei!"
+    },
+    {
+      "key": "",
+      "read_index": "188",
+      "tag_source": "source_en",
+      "source_jp": "俺がお前たちを尾行してメモしていたって？\r\nそれを子供が見ていたって？\r\n――それを確固たる《証拠》だと言い張るのか？",
+      "source_en": "I was following you guys and taking notes?\r\nA kid was watching it?\r\n— Are you arguing that's solid \"proof\"?",
+      "text": "Ich soll euch gefolgt sein und\r\nmitgeschrieben haben? Und ein Kind\r\nsoll mich gesehen haben? Das nennst\r\ndu einen stichhaltigen Beweis?"
+    },
+    {
+      "key": "",
+      "read_index": "189",
+      "tag_source": "source_en",
+      "source_jp": "子供がなんと言おうと、身体検査された時に\r\nそのメモが出てこなかった――",
+      "source_en": "Even if the child says otherwise, \r\nthat note wasn't found during the body check.",
+      "text": "Das Kind kann erzählen, was es will.\r\nAls ihr mich durchsucht habt,\r\nhabt ihr keine Notizen gefunden."
+    },
+    {
+      "key": "",
+      "read_index": "190",
+      "tag_source": "source_en",
+      "source_jp": "それこそが動かぬ事実だ\r\nそうだろう、覚者さんよぉ――",
+      "source_en": "That is the irrefutable truth. \r\nIsn't that so, Arisen...",
+      "text": "Das ist eine Tatsache, die du nicht\r\nwegreden kannst. Stimmt's, Erweckter?"
+    },
+    {
+      "key": "",
+      "read_index": "191",
+      "tag_source": "source_en",
+      "source_jp": "――やれやれ\r\n\"<NPC 691>が書いていたメモ\"――\r\nその現物を見せるまで一歩も譲らないつもりか",
+      "source_en": "—Well then. \r\nAre you set on not giving in until you see the \r\nactual note written by <NPC 691>?",
+      "text": "Tja. Solange wir ihm die Notizen von\r\n<NPC 691> nicht zeigen, rückt er wohl\r\nkeinen Schritt von seiner Geschichte ab."
+    },
+    {
+      "key": "",
+      "read_index": "192",
+      "tag_source": "source_en",
+      "source_jp": "覚者、この勝ち誇った腹立たしいツラに\r\nそのメモとやらを突きつけてやろう",
+      "source_en": "Arisen, let's shove that note into \r\nthis smug, infuriating face.",
+      "text": "Erweckter, leg ihm die Notizen vor.\r\nIch will sehen, wie ihm das Grinsen\r\nvergeht."
+    },
+    {
+      "key": "",
+      "read_index": "195",
+      "tag_source": "source_en",
+      "source_jp": "もどる",
+      "source_en": "Back",
+      "text": "Zurück"
+    },
+    {
+      "key": "",
+      "read_index": "196",
+      "tag_source": "source_en",
+      "source_jp": "――それで勝ったつもりか？",
+      "source_en": "—You think you've won with that?",
+      "text": "Du glaubst also, du hast gewonnen?"
+    },
+    {
+      "key": "",
+      "read_index": "197",
+      "tag_source": "source_en",
+      "source_jp": "――なに？",
+      "source_en": "—What?",
+      "text": "Hä?"
+    },
+    {
+      "key": "",
+      "read_index": "198",
+      "tag_source": "source_en",
+      "source_jp": "お前が言っているそのメモ――\r\nもしかして、この汚い紙束のことか？",
+      "source_en": "That note you're talking about—\r\nCould you possibly be talking about this \r\ndirty stack of papers?",
+      "text": "Die Notizen, von denen du redest …\r\nMeinst du dieses Bündel dreckiger Zettel?"
+    },
+    {
+      "key": "",
+      "read_index": "199",
+      "tag_source": "source_en",
+      "source_jp": "字が汚くて読みづらいが――どうやら\r\n覚者がとった行動が事細かに書かれているようだな",
+      "source_en": "The writing is sloppy and difficult to decipher, \r\nbut it appears to describe the Arisen's actions \r\nin meticulous detail.",
+      "text": "Die Schrift ist kaum zu entziffern.\r\nAber du hast wohl ganz genau notiert,\r\nwas der Erweckte alles getan hat."
+    },
+    {
+      "key": "",
+      "read_index": "200",
+      "tag_source": "source_en",
+      "source_jp": "い、いったい――",
+      "source_en": "What the hell...",
+      "text": "W-Wie …"
+    },
+    {
+      "key": "",
+      "read_index": "201",
+      "tag_source": "source_en",
+      "source_jp": "一体どこで手に入れたかって？",
+      "source_en": "Where the hell did you get it?",
+      "text": "Wie ich da rangekommen bin?"
+    },
+    {
+      "key": "",
+      "read_index": "202",
+      "tag_source": "source_en",
+      "source_jp": "上手く隠したつもりかもしれないが――\r\n子供ってのは、見つけちゃいけないものを\r\nうっかり掘り返す天才なのさ",
+      "source_en": "You may think you've hidden it well...\r\nKids are geniuses at accidentally digging\r\nup things they shouldn't find.",
+      "text": "Du dachtest wohl, du hättest sie gut\r\nversteckt. Aber Kinder graben mit\r\nVorliebe aus, was niemand finden soll."
+    },
+    {
+      "key": "",
+      "read_index": "203",
+      "tag_source": "source_en",
+      "source_jp": "くそ――くそ！！",
+      "source_en": "Damn—damn it!",
+      "text": "Verdammt! Verdammt!"
+    },
+    {
+      "key": "",
+      "read_index": "204",
+      "tag_source": "source_en",
+      "source_jp": "さて――こいつが俺達を尾行して\r\n行動を探っていたということは\r\n尾行メモの存在によって判明したな",
+      "source_en": "Well... we know that this guy was following us and \r\nprobing our activities because of the existence of\r\nthe tailing notes.",
+      "text": "Die Notizen beweisen, dass er uns gefolgt\r\nist und beobachtet hat."
+    },
+    {
+      "key": "",
+      "read_index": "205",
+      "tag_source": "source_en",
+      "source_jp": "だが、ただの熱狂的ファンというにはあまりに――\r\n内容が隙を突くことに特化しすぎている\r\nまるで――暗殺を狙っているかのようにな",
+      "source_en": "However, it's too focused on exploiting \r\nvulnerabilities to be merely that of an \r\nenthusiastic fan. \r\n\r\nIt's almost as if they're aiming for \r\nassassination.",
+      "text": "Ein begeisterter Bewunderer hätte sich\r\nkaum so viel Mühe gegeben, unsere\r\nSchwachstellen zu finden. Das sieht eher\r\nnach einem geplanten Mord aus."
+    },
+    {
+      "key": "",
+      "read_index": "206",
+      "tag_source": "source_en",
+      "source_jp": "やったな、新しい情報を入手したぞ\r\nやはり、この男の背後には\r\n大きな影が動いているようだ",
+      "source_en": "Well done, we've acquired new information. \r\nIt appears that a significant force is at work \r\nbehind this man.",
+      "text": "Gut gemacht. Wir haben etwas Neues\r\nerfahren. Hinter dem Kerl steckt wohl\r\njemand mit Einfluss."
+    },
+    {
+      "key": "",
+      "read_index": "207",
+      "tag_source": "source_en",
+      "source_jp": "俺はそれが――<NPC 681>だという確信がある\r\nだが、まだ証拠が弱い",
+      "source_en": "I'm reasonably sure it's <NPC 681>,\r\nbut the evidence is still weak.",
+      "text": "Es ist bestimmt <NPC 681>.\r\nAber dafür haben wir zu wenig Beweise."
+    },
+    {
+      "key": "",
+      "read_index": "208",
+      "tag_source": "source_en",
+      "source_jp": "――さぁ、尋問を続けよう\r\n必ずヤツの尻尾を掴んでやる！",
+      "source_en": "Let's resume the interrogation. \r\nWe're going to get to the bottom of this!",
+      "text": "Machen wir mit dem Verhör weiter.\r\nWir kriegen ihn noch zu fassen!"
+    },
+    {
+      "key": "",
+      "read_index": "209",
+      "tag_source": "source_en",
+      "source_jp": "<NPC 691>が書いたメモの発見によって\r\nやはり俺達を複数回に渡って尾行していたことが\r\n判明したな",
+      "source_en": "The memo written by <NPC 691> reveals that we \r\nwere tracked on several occasions.",
+      "text": "Die Notizen von <NPC 691> zeigen, dass\r\ner uns tatsächlich mehrmals gefolgt ist."
+    },
+    {
+      "key": "",
+      "read_index": "210",
+      "tag_source": "source_en",
+      "source_jp": "――――\r\n――――――",
+      "source_en": "——",
+      "text": "…\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "211",
+      "tag_source": "source_en",
+      "source_jp": "だがその動機――\r\nそしてこいつがただのゴロツキでないのなら\r\n一体何者か、それはまだ謎のままだ",
+      "source_en": "But the motive—\r\nand if this guy isn't just a thug,\r\nwho the hell is he? \r\n\r\nThat remains a mystery.",
+      "text": "Warum er uns gefolgt ist und wer er\r\nwirklich ist, wissen wir immer noch nicht.\r\nEin gewöhnlicher Raufbold ist er nicht."
+    },
+    {
+      "key": "",
+      "read_index": "212",
+      "tag_source": "source_en",
+      "source_jp": "初めての尋問にしては良い調子だぞ\r\nその調子で、さらなる情報を引き出すんだ",
+      "source_en": "This is a good start for a first interrogation. \r\nKeep this pace to get more information.",
+      "text": "Für dein erstes Verhör läuft das gut.\r\nMach weiter und entlock ihm noch mehr."
+    },
+    {
+      "key": "",
+      "read_index": "213",
+      "tag_source": "source_en",
+      "source_jp": "そろそろ、お前の正体を\r\n教えてくれてもいいんじゃないか？",
+      "source_en": "Isn't it about time \r\nyou tell me who you really are?",
+      "text": "Willst du uns langsam erzählen,\r\nwer du wirklich bist?"
+    },
+    {
+      "key": "",
+      "read_index": "214",
+      "tag_source": "source_en",
+      "source_jp": "だーかーら、何度も言っているだろ\r\n俺はメガド生まれメガド育ち、生粋の風来坊さ",
+      "source_en": "I keep saying it—I'm from Megado, born and raised. \r\nI'm a genuine drifter.",
+      "text": "Wie oft soll ich's noch sagen?\r\nIch bin in Megado geboren und\r\naufgewachsen. Ein Herumtreiber, sonst nichts."
+    },
+    {
+      "key": "",
+      "read_index": "215",
+      "tag_source": "source_en",
+      "source_jp": "全く――埒が明かないな",
+      "source_en": "Totally useless—no progress at all.",
+      "text": "So kommen wir nicht voran."
+    },
+    {
+      "key": "",
+      "read_index": "216",
+      "tag_source": "source_en",
+      "source_jp": "一体俺に何の恨みがあってそこまで言い張るんだ？\r\n本当の正体を現せ、なんて",
+      "source_en": "What grudge do you have against me to insist \r\nso much? \r\nJust reveal your true identity already.",
+      "text": "Was hast du eigentlich gegen mich,\r\ndass du so darauf bestehst, ich wär\r\nwer anders?"
+    },
+    {
+      "key": "",
+      "read_index": "217",
+      "tag_source": "source_en",
+      "source_jp": "大体、そこまで言うなら《証拠》が\r\nあるんだろうな？\r\n決定的な \"俺の正体を示す《証拠》\"が――",
+      "source_en": "If you're going to insist so much, \r\nthen you must have \"evidence,\" right? \r\nConcrete \"proof\" of my true identity...",
+      "text": "Wenn du so sicher bist, hast du doch\r\nbestimmt einen Beweis dafür, wer ich bin.\r\nEinen stichhaltigen."
+    },
+    {
+      "key": "",
+      "read_index": "218",
+      "tag_source": "source_en",
+      "source_jp": "それを見せない限り、俺はもう一言も喋らないぜ",
+      "source_en": "I'm not saying another word \r\nunless you show that to me.",
+      "text": "Sonst hörst du kein Wort mehr von mir."
+    },
+    {
+      "key": "",
+      "read_index": "219",
+      "tag_source": "source_en",
+      "source_jp": "やれやれ――縛られてるってのにずいぶん強気だな\r\n覚者、今持っている《証拠》をもう一度\r\nよく見直してみるんだ",
+      "source_en": "Good grief— \r\nEven though you're tied up, \r\nyou're quite confident. \r\n\r\nArisen, take another close look \r\nat the [evidence] you have.",
+      "text": "Ganz schön selbstsicher für einen,\r\nder gefesselt ist. Erweckter, sieh dir\r\ndie Beweise noch mal genau an."
+    },
+    {
+      "key": "",
+      "read_index": "220",
+      "tag_source": "source_en",
+      "source_jp": "その中に、コイツの正体を絞り込めそうな――\r\n例えば、<COL ff2600>\"共通点\"</COL>がある《証拠》は無いか？\r\n可能性でもいい、それらを<COL ff2600>連続で突きつけてやれ！</COL>",
+      "source_en": "Is there any evidence among those that could help \r\nnarrow down this guy's identity— \r\nfor example, any <COL ff2600>\"Commonalities\"</COL> \r\nthat could be significant? \r\n\r\nEven possibilities will do. \r\n<COL ff2600>Present them one after another!</COL>",
+      "text": "Fällt dir etwas auf, das auf seine\r\nIdentität hindeutet? Gibt es Beweise\r\nmit einer <COL ff2600>Gemeinsamkeit</COL>? Wenn du\r\neinen Verdacht hast, leg sie ihm\r\n<COL ff2600>direkt nacheinander vor</COL>!"
+    },
+    {
+      "key": "",
+      "read_index": "223",
+      "tag_source": "source_en",
+      "source_jp": "もどる",
+      "source_en": "Back",
+      "text": "Zurück"
+    },
+    {
+      "key": "",
+      "read_index": "224",
+      "tag_source": "source_en",
+      "source_jp": "なるほど、これだな\r\nそれから？",
+      "source_en": "Understood, this is it. \r\nWhat's next?",
+      "text": "Verstehe. Der hier. Und weiter?"
+    },
+    {
+      "key": "",
+      "read_index": "225",
+      "tag_source": "source_en",
+      "source_jp": "確かに、《薄汚れたメモの束》と\r\n《憲兵の警ら日誌》――\r\nこの二つには \"共通した書き方\" があるみたいだな",
+      "source_en": "Certainly, \"Bundle of Dirty Notes\" and\r\n\"Military Police Patrol Log\" —\r\nseem to have a \"common writing style\".",
+      "text": "Das „Bündel schmutziger Notizen“ und\r\ndas „Streifenbuch der Militärpolizei“.\r\nBeide sind nach demselben Muster\r\ngeschrieben."
+    },
+    {
+      "key": "",
+      "read_index": "226",
+      "tag_source": "source_en",
+      "source_jp": "この事実から考えられる、<NPC 691>の正体――\r\nそれは一体何だと言うんだ？",
+      "source_en": "From this fact, \r\nthe possible identity of <NPC 691>—\r\nwhat the heck would you say that is?",
+      "text": "Was verrät uns das darüber,\r\nwer <NPC 691> wirklich ist?"
+    },
+    {
+      "key": "",
+      "read_index": "227",
+      "tag_source": "source_en",
+      "source_jp": "解放軍兵士",
+      "source_en": "Liberation Army Soldier",
+      "text": "Soldat der Befreiungsarmee"
+    },
+    {
+      "key": "",
+      "read_index": "228",
+      "tag_source": "source_en",
+      "source_jp": "メガドのゴロツキ",
+      "source_en": "Megado Thug",
+      "text": "Raufbold aus Megado"
+    },
+    {
+      "key": "",
+      "read_index": "229",
+      "tag_source": "source_en",
+      "source_jp": "憲兵",
+      "source_en": "Military Police",
+      "text": "Militärpolizist"
+    },
+    {
+      "key": "",
+      "read_index": "230",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "—",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "231",
+      "tag_source": "source_en",
+      "source_jp": "――――――――",
+      "source_en": "—",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "232",
+      "tag_source": "source_en",
+      "source_jp": "――――――――\r\n――――",
+      "source_en": "——",
+      "text": "…\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "233",
+      "tag_source": "source_en",
+      "source_jp": "あああああ、くそ！！！",
+      "source_en": "Aaaaah, damn it!!!",
+      "text": "Ach, verdammt!"
+    },
+    {
+      "key": "",
+      "read_index": "234",
+      "tag_source": "source_en",
+      "source_jp": "ああそうだよ！\r\n潜入諜報任務中だったのに、ターゲットに\r\nあっさり捕えられちまった間抜けな憲兵さ！！",
+      "source_en": "Yeah, that's it! \r\nI was a fool of a Military Police officer who got \r\ncaught by the target during a covert mission!",
+      "text": "Ja, ich bin Militärpolizist! Ich sollte\r\nheimlich für uns spionieren und hab\r\nmich von meinen eigenen Zielpersonen\r\nschnappen lassen wie ein Anfänger!"
+    },
+    {
+      "key": "",
+      "read_index": "235",
+      "tag_source": "source_en",
+      "source_jp": "でかしたぞ、覚者\r\n大当たりだ！",
+      "source_en": "Good job, Arisen. You hit the jackpot!",
+      "text": "Gut gemacht, Erweckter.\r\nVolltreffer!"
+    },
+    {
+      "key": "",
+      "read_index": "236",
+      "tag_source": "source_en",
+      "source_jp": "やはり<NPC 681>から、俺達を尾行するよう\r\n命令を受けていたのか？",
+      "source_en": "So, you were indeed \r\nordered by <NPC 681> to follow us?",
+      "text": "Hat <NPC 681> dir also wirklich befohlen,\r\nuns zu folgen?"
+    },
+    {
+      "key": "",
+      "read_index": "237",
+      "tag_source": "source_en",
+      "source_jp": "さぁ――どうだかな\r\n俺は上官から命令を受けて動いているだけだ\r\n誰が元締めだかなんて、興味ねえよ",
+      "source_en": "It's not my concern.\r\nI'm just following the orders I was given.\r\nWho's actually in charge doesn't matter to me.",
+      "text": "Wer weiß. Ich tu nur, was mein\r\nVorgesetzter mir sagt. Wer darüber\r\ndie Fäden zieht, kümmert mich nicht."
+    },
+    {
+      "key": "",
+      "read_index": "238",
+      "tag_source": "source_en",
+      "source_jp": "それよりも、だ――\r\n本当にマズいのはお前らの方だぞ",
+      "source_en": "More importantly, though—\r\nYou're the ones who are really in trouble.",
+      "text": "Aber wisst ihr was?\r\nIhr seid es, die ein Problem haben."
+    },
+    {
+      "key": "",
+      "read_index": "239",
+      "tag_source": "source_en",
+      "source_jp": "――どういう意味だ？",
+      "source_en": "—What do you mean?",
+      "text": "Was soll das heißen?"
+    },
+    {
+      "key": "",
+      "read_index": "240",
+      "tag_source": "source_en",
+      "source_jp": "憲兵を捕まえて、監禁と尋問なんか――\r\nイタズラで済むような内容じゃないぜ",
+      "source_en": "Capturing a military police officer, \r\nlocking him up and interrogating him—\r\nThis isn't just some prank.",
+      "text": "Ihr habt einen Militärpolizisten gefangen,\r\neingesperrt und verhört. Das geht nicht\r\nmehr als dummer Streich durch."
+    },
+    {
+      "key": "",
+      "read_index": "241",
+      "tag_source": "source_en",
+      "source_jp": "ハッ、そんな脅しでいまさら怖がると思うのか？",
+      "source_en": "Ha, you think such threats will scare me now?",
+      "text": "Ha! Du glaubst, damit kannst du uns\r\njetzt noch Angst einjagen?"
+    },
+    {
+      "key": "",
+      "read_index": "242",
+      "tag_source": "source_en",
+      "source_jp": "いいや、それだけじゃない\r\nお前ら――侯爵様に楯突いているとかいう\r\nレジスタンスだろ？",
+      "source_en": "That's not the whole story.\r\nYou're—\r\nresistance members who are opposing \r\nthe Marquis, aren't you?",
+      "text": "Darum geht's nicht allein.\r\nIhr seid doch der Widerstand, der sich\r\ngegen den Markgrafen stellt, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "243",
+      "tag_source": "source_en",
+      "source_jp": "このメガドを護っているのは\r\n侯爵様や、俺たち憲兵隊――それが常識だ",
+      "source_en": "It's understood that the marquis and our \r\nmilitary police are the ones protecting Megado.",
+      "text": "Jeder weiß, dass der Markgraf und\r\nwir von der Militärpolizei Megado\r\nbeschützen."
+    },
+    {
+      "key": "",
+      "read_index": "244",
+      "tag_source": "source_en",
+      "source_jp": "もし口封じに俺を殺しでもしてみろ\r\n死体が上がれば犯人はお前たちだとすぐに分かる",
+      "source_en": "If you kill me to cover this up, it will be clear \r\nthat you're the ones responsible as soon as \r\nmy body is discovered.",
+      "text": "Bringt mich ruhig zum Schweigen.\r\nWenn meine Leiche auftaucht, weiß\r\njeder sofort, wer's war."
+    },
+    {
+      "key": "",
+      "read_index": "245",
+      "tag_source": "source_en",
+      "source_jp": "そうなれば、レジスタンスは市民の敵と化すだろう\r\nオーク騒ぎがやっと落ち着いた後での、すぐだ\r\n気の立った市民たちはどうすると思う？",
+      "source_en": "If that happens, the resistance will become the \r\nenemy of the people. \r\nIt will be right after the orc disturbances \r\nfinally settle down. \r\n\r\nWhat do you think the angry citizens will do?",
+      "text": "Dann ist der Widerstand für die Bürger\r\nder Feind. Der Aufruhr mit den Orks\r\nist gerade vorbei. Was tun die Leute\r\nwohl, so gereizt wie sie sind?"
+    },
+    {
+      "key": "",
+      "read_index": "246",
+      "tag_source": "source_en",
+      "source_jp": "――レジスタンス狩りが始まるだろうな\r\n無駄な血が流れることになるぜ、お前らのせいでな",
+      "source_en": "—The resistance hunt will start.\r\nThere will be a lot of unnecessary bloodshed, \r\nbecause of you guys.",
+      "text": "Die werden euch jagen.\r\nDann fließt unnötig Blut. Und schuld\r\ndaran seid ihr."
+    },
+    {
+      "key": "",
+      "read_index": "247",
+      "tag_source": "source_en",
+      "source_jp": "勝手なこと言いやがるぜ",
+      "source_en": "You're talking nonsense.",
+      "text": "Der hat gut reden."
+    },
+    {
+      "key": "",
+      "read_index": "248",
+      "tag_source": "source_en",
+      "source_jp": "だが怪我をしたのはこちらだけじゃない――\r\nコイツも、下手を打って俺たちに囚われているという\r\nボロを出してるんだ",
+      "source_en": "But it's not just us who are hurt—\r\nhe's also shown his weakness by getting \r\ncaptured by us.",
+      "text": "Aber wir haben hier nicht als Einzige\r\nein Problem. Er hat sich erwischen\r\nlassen und sitzt jetzt hier fest.\r\nDas muss er erst mal seinem Chef erklären."
+    },
+    {
+      "key": "",
+      "read_index": "249",
+      "tag_source": "source_en",
+      "source_jp": "さぁ、調子に乗っているその口に\r\n《証拠》をねじ込んでやれ",
+      "source_en": "Now, \r\nshove that evidence right into his cocky mouth.",
+      "text": "Leg diesem Großmaul einen Beweis vor."
+    },
+    {
+      "key": "",
+      "read_index": "250",
+      "tag_source": "source_en",
+      "source_jp": "自分の状況を思い出し――\r\n行く末に震え上がる、決定的な《証拠》をな！",
+      "source_en": "Think about your own situation —\r\nthe conclusive evidence that leaves you \r\nquaking about what's to come!",
+      "text": "Einen, der ihn an seine Lage erinnert\r\nund ihm Angst davor macht,\r\nwas ihm jetzt blüht."
+    },
+    {
+      "key": "",
+      "read_index": "253",
+      "tag_source": "source_en",
+      "source_jp": "もどる",
+      "source_en": "Back",
+      "text": "Zurück"
+    },
+    {
+      "key": "",
+      "read_index": "254",
+      "tag_source": "source_en",
+      "source_jp": "フン、なんだその汚い紙束は――\r\nそんなもんで許しを請おうってか？",
+      "source_en": "Hmph, what's with that pile of filthy papers? \r\nAre you trying to beg for mercy with that?",
+      "text": "Pah, was sollen die dreckigen Zettel?\r\nWillst du mich damit um Gnade bitten?"
+    },
+    {
+      "key": "",
+      "read_index": "255",
+      "tag_source": "source_en",
+      "source_jp": "これは、元は憲兵として活躍していた男が\r\n獄中で書いた手記だ",
+      "source_en": "This is a diary written by a former \r\nmilitary police officer during his time in prison.",
+      "text": "Das sind die Notizen eines ehemaligen\r\nMilitärpolizisten. Er hat sie im Kerker\r\ngeschrieben."
+    },
+    {
+      "key": "",
+      "read_index": "256",
+      "tag_source": "source_en",
+      "source_jp": "な――――――",
+      "source_en": "What—",
+      "text": "W-Was …"
+    },
+    {
+      "key": "",
+      "read_index": "257",
+      "tag_source": "source_en",
+      "source_jp": "そ、それがなんだってんだよ\r\n騎士だろうが憲兵だろうが全員が善人って訳じゃねえ",
+      "source_en": "Well, so what?\r\nWhether you're a knight or a \r\nmilitary police officer, \r\nnot all of us are good guys.",
+      "text": "Na und? Egal ob Ritter oder\r\nMilitärpolizist, es sind nicht alle\r\ngute Menschen."
+    },
+    {
+      "key": "",
+      "read_index": "258",
+      "tag_source": "source_en",
+      "source_jp": "――いいやこの男は善人だった\r\nただ少し、任務に失敗しちまったんだ",
+      "source_en": "No, this man was a good person. \r\nHe just failed a mission.",
+      "text": "Dieser Mann schon.\r\nEr hat sich bei einem Auftrag nur\r\neinen kleinen Fehler geleistet."
+    },
+    {
+      "key": "",
+      "read_index": "259",
+      "tag_source": "source_en",
+      "source_jp": "よく聞けよ、<NPC 691>\r\n手が使えないお前の為に読み上げてやる",
+      "source_en": "Listen carefully,<NPC 691>.\r\nI'll read it aloud for you \r\nsince your hands are bound.",
+      "text": "Hör gut zu, <NPC 691>. Du hast die Hände\r\nnicht frei, also lese ich dir das vor."
+    },
+    {
+      "key": "",
+      "read_index": "260",
+      "tag_source": "source_en",
+      "source_jp": "\"それからすぐ同僚の憲兵たちが家に押しかけてきた\r\n  昨日まで背中を預けた相手に縛り上げられるなんて\r\n  一体誰が予想できる？\"",
+      "source_en": "\"Soon after, my fellow military police officers \r\ncame barging into my home. \r\nWho could have predicted being bound by those \r\nI trusted just yesterday?\"",
+      "text": "„Kurz darauf stürmten meine Kollegen\r\nmein Haus. Wer hätte gedacht, dass mich\r\ndie Männer fesseln, denen ich gestern\r\nnoch mein Leben anvertraut habe?“"
+    },
+    {
+      "key": "",
+      "read_index": "261",
+      "tag_source": "source_en",
+      "source_jp": "\"獄中の暮らしは、外界から完全に断絶されていて\r\n  残してきた病気のお袋が心配だ\"",
+      "source_en": "\"In prison, there's a complete disconnection from \r\nthe outside, and I'm anxious about my sick \r\nmother whom I left behind.\"",
+      "text": "„Im Kerker höre ich nichts mehr von\r\ndraußen. Meine Mutter ist krank.\r\nIch mache mir Sorgen um sie.“"
+    },
+    {
+      "key": "",
+      "read_index": "262",
+      "tag_source": "source_en",
+      "source_jp": "\"ネド王子の安否は？　オーク軍はどうなった？\r\n  くそ、あんな小さなミス一つでこんな仕打ち！\r\n  もう許せない、俺は出るぞ\" ――",
+      "source_en": "\"What about Prince Nedo's safety? \r\nWhat happened to the Orc army? \r\nDamn it, \r\nto be treated like this over such a small mistake!\r\n I can't forgive this—I'm getting out of here!\"",
+      "text": "„Ist Prinz Nedo in Sicherheit? Was ist\r\naus dem Orkheer geworden? Verdammt,\r\nso eine Strafe für einen kleinen Fehler!\r\nIch ertrage es nicht mehr. Ich muss raus.“"
+    },
+    {
+      "key": "",
+      "read_index": "263",
+      "tag_source": "source_en",
+      "source_jp": "――\r\n――――",
+      "source_en": "——",
+      "text": "…\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "264",
+      "tag_source": "source_en",
+      "source_jp": "奴は脱獄した後、憲兵からの追跡に耐え切れず\r\nこの手記を俺たちに手渡してすぐ絶命した",
+      "source_en": "After he escaped from prison, \r\nhe couldn't withstand being chased by the \r\nmilitary police and died right after handing over \r\nthis note to us.",
+      "text": "Nach seiner Flucht hat ihn die\r\nMilitärpolizei gejagt. Er hat uns seine\r\nNotizen gegeben und ist kurz darauf\r\ngestorben."
+    },
+    {
+      "key": "",
+      "read_index": "265",
+      "tag_source": "source_en",
+      "source_jp": "さて――お前は今、任務に失敗して敵に捕らえられ\r\nあまつさえ秘匿情報も漏らしている",
+      "source_en": "Now then— \r\nyou've failed your mission, \r\nbeen captured by the enemy, \r\nand even leaked confidential information.",
+      "text": "Du hast deinen Auftrag vermasselt,\r\nbist dem Feind in die Hände gefallen\r\nund hast obendrein Geheimes verraten."
+    },
+    {
+      "key": "",
+      "read_index": "266",
+      "tag_source": "source_en",
+      "source_jp": "本当に許しを請うべきなのはどちらか――\r\nわかるな？",
+      "source_en": "You should understand which of us \r\nshould truly be asking for forgiveness.",
+      "text": "Wer von uns sollte jetzt wirklich\r\num Gnade bitten? Na?"
+    },
+    {
+      "key": "",
+      "read_index": "267",
+      "tag_source": "source_en",
+      "source_jp": "う、うう――――",
+      "source_en": "Ugh, uh...",
+      "text": "Ugh …"
+    },
+    {
+      "key": "",
+      "read_index": "268",
+      "tag_source": "source_en",
+      "source_jp": "そう落ち込むな\r\nお前にはひとつ、道がある",
+      "source_en": "Don't be so depressed.\r\nThere is a single path for you.",
+      "text": "Lass den Kopf nicht hängen.\r\nDu hast noch eine Wahl."
+    },
+    {
+      "key": "",
+      "read_index": "269",
+      "tag_source": "source_en",
+      "source_jp": "俺たちに協力し、知る情報を全て提供してくれ\r\nそうすれば身の安全か逃げ道か――\r\n望むものを与えてやる",
+      "source_en": "Help us and give us all the information you know\r\nand we'll give you either \r\npersonal safety or a way out—\r\nwhatever you want.",
+      "text": "Hilf uns und erzähl uns alles,\r\nwas du weißt. Wir können dich\r\nbeschützen oder dir zur Flucht verhelfen.\r\nWie du willst."
+    },
+    {
+      "key": "",
+      "read_index": "270",
+      "tag_source": "source_en",
+      "source_jp": "お、俺に憲兵隊と侯爵様を裏切って\r\nレジスタンスに入れって言うのか？",
+      "source_en": "Oh, you want me to betray \r\nthe Military Police and the Marquis\r\nand join the resistance?",
+      "text": "Ich soll die Militärpolizei und den\r\nMarkgrafen verraten und mich\r\neuch anschließen?"
+    },
+    {
+      "key": "",
+      "read_index": "271",
+      "tag_source": "source_en",
+      "source_jp": "おかしいとは思わないか？\r\nオークの脅威が去って、平和になったはずの街で\r\n今度は憲兵の横暴に脅かされている――",
+      "source_en": "Don't you think it's strange?\r\nA city that was supposed to be at peace after the \r\norc threat was over is now threatened by the \r\nbrutality of the military police...",
+      "text": "Findest du das nicht seltsam? Die Orks\r\nsind weg. Jetzt sollte Frieden herrschen.\r\nStattdessen stehen die Leute wieder\r\nunter der Knute, diesmal unter eurer."
+    },
+    {
+      "key": "",
+      "read_index": "272",
+      "tag_source": "source_en",
+      "source_jp": "――無理だ",
+      "source_en": "I—I can't.",
+      "text": "Ich kann nicht."
+    },
+    {
+      "key": "",
+      "read_index": "273",
+      "tag_source": "source_en",
+      "source_jp": "諸悪の根源である侯爵――\r\n<NPC 681>を打ち倒してこそ真の平和が訪れる\r\nそうは思わないか",
+      "source_en": "True peace will come only when the root of all evil, the Marquis—\r\n<NPC 681> is defeated.\r\nDon't you think so?",
+      "text": "Der Markgraf steckt hinter dem ganzen\r\nElend. Erst wenn <NPC 681> gestürzt ist,\r\nkann hier Frieden herrschen.\r\nSiehst du das nicht auch so?"
+    },
+    {
+      "key": "",
+      "read_index": "274",
+      "tag_source": "source_en",
+      "source_jp": "――何と言われようと無理なものは無理だ\r\n投獄だろうと処刑だろうと甘んじて受け入れる",
+      "source_en": "No matter what they say, the impossible is impossible.\r\nI'll accept whatever it is - be it prison or execution.",
+      "text": "Ich kann nicht, egal was du sagst.\r\nDann sollen sie mich eben einsperren\r\noder hinrichten."
+    },
+    {
+      "key": "",
+      "read_index": "275",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "—",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "276",
+      "tag_source": "source_en",
+      "source_jp": "くそ！\r\n一体何が、ヤツをここまで頑なにさせる！？",
+      "source_en": "Damn!\r\nWhat the hell is making him so stubborn?",
+      "text": "Verdammt! Warum ist er so stur?"
+    },
+    {
+      "key": "",
+      "read_index": "277",
+      "tag_source": "source_en",
+      "source_jp": "コイツは間もなく堕ちる――\r\nあと一押し、何か《証拠》は無いのか！",
+      "source_en": "This guy is going to give up shortly...\r\nOne more push, is there any more evidence we can use?",
+      "text": "Er ist fast so weit.\r\nHaben wir noch einen Beweis,\r\nder ihn endgültig überzeugt?"
+    },
+    {
+      "key": "",
+      "read_index": "280",
+      "tag_source": "source_en",
+      "source_jp": "もどる",
+      "source_en": "Back",
+      "text": "Zurück"
+    },
+    {
+      "key": "",
+      "read_index": "281",
+      "tag_source": "source_en",
+      "source_jp": "それは――！",
+      "source_en": "That's...!",
+      "text": "Das ist doch …!"
+    },
+    {
+      "key": "",
+      "read_index": "282",
+      "tag_source": "source_en",
+      "source_jp": "ある老人から預かったものだ\r\n彼は息子を亡くしたと話していた",
+      "source_en": "I got this from an old man;\r\nhe told me he lost his son.",
+      "text": "Ein alter Mann hat es mir gegeben.\r\nEr sagt, er habe seinen Sohn verloren."
+    },
+    {
+      "key": "",
+      "read_index": "283",
+      "tag_source": "source_en",
+      "source_jp": "男手一つで育てた息子を憲兵隊に送り出した後\r\n連絡が取れなくなったため、殉職したものと",
+      "source_en": "After sending out his son, who he raised himself, to the military police;\r\nhe lost contact and assumed his son was killed in the line of duty.",
+      "text": "Er hat ihn allein großgezogen. Seit sein\r\nSohn zur Militärpolizei gegangen ist,\r\nhat er nichts mehr von ihm gehört.\r\nEr glaubt, sein Sohn sei im Dienst gefallen."
+    },
+    {
+      "key": "",
+      "read_index": "284",
+      "tag_source": "source_en",
+      "source_jp": "お、親父―――",
+      "source_en": "Oh, Dad...",
+      "text": "V-Vater …"
+    },
+    {
+      "key": "",
+      "read_index": "285",
+      "tag_source": "source_en",
+      "source_jp": "ほう、やはりお前の親父さんか\r\nなぜ連絡してやらない？",
+      "source_en": "I knew it; he's your father.\r\nWhy didn't you contact him?",
+      "text": "Dein Vater also. Warum hast du dich\r\nnicht bei ihm gemeldet?"
+    },
+    {
+      "key": "",
+      "read_index": "286",
+      "tag_source": "source_en",
+      "source_jp": "家族と連絡を取れば、危険が及ぶからと――\r\n上官に忠告を受けて――",
+      "source_en": "My superiors told me not to contact my family \r\nbecause it might put them in danger...",
+      "text": "Mein Vorgesetzter hat mich gewarnt.\r\nWenn ich mich bei meiner Familie melde,\r\nbringe ich sie in Gefahr."
+    },
+    {
+      "key": "",
+      "read_index": "287",
+      "tag_source": "source_en",
+      "source_jp": "なるほど、そうやって反乱の芽を\r\n摘みやすい環境を作っている訳だな\r\n繋がりを絶たせておけば、切り捨てるのも容易――",
+      "source_en": "I see, that's how they make it easier to nip rebellion in the bud.\r\nIt's easier to eliminate them if you keep them disconnected from others.",
+      "text": "So ersticken sie jeden Widerstand im Keim.\r\nWer keine Verbindungen mehr hat,\r\nden kann man leichter fallen lassen."
+    },
+    {
+      "key": "",
+      "read_index": "288",
+      "tag_source": "source_en",
+      "source_jp": "<NPC 691>――頼む\r\n親父さん、そしてお前自身のために\r\nレジスタンスに協力してはくれないか？",
+      "source_en": "<NPC 691>—Please\r\nfor the sake of you and your father;\r\nWill you help the resistance?",
+      "text": "<NPC 691>, ich bitte dich. Hilf dem\r\nWiderstand. Tu es für deinen Vater\r\nund für dich selbst."
+    },
+    {
+      "key": "",
+      "read_index": "289",
+      "tag_source": "source_en",
+      "source_jp": "――――\r\n――――――",
+      "source_en": "——",
+      "text": "…\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "290",
+      "tag_source": "source_en",
+      "source_jp": "<NPC 691>！！",
+      "source_en": "<NPC 691>！！",
+      "text": "<NPC 691>!"
+    },
+    {
+      "key": "",
+      "read_index": "291",
+      "tag_source": "source_en",
+      "source_jp": "――――わかった、俺の負けだ\r\nあんたらに協力するよ",
+      "source_en": "... Okay, I give up.\r\nI'll tell you.",
+      "text": "Na gut, du hast gewonnen.\r\nIch helfe euch."
+    },
+    {
+      "key": "",
+      "read_index": "292",
+      "tag_source": "source_en",
+      "source_jp": "俺の知っていることを話せばいいんだな\r\n――と言っても俺は下っ端だから、あんたらが\r\n期待するような大したことは知らないと思うぜ",
+      "source_en": "I should just tell you what I know\r\n—but since I'm a \"bad guy\", don't expect too much!",
+      "text": "Ich soll euch alles sagen, was ich weiß?\r\nIch bin nur ein kleiner Handlanger.\r\nErwartet nicht zu viel."
+    },
+    {
+      "key": "",
+      "read_index": "293",
+      "tag_source": "source_en",
+      "source_jp": "あぁ、それで構わない！\r\nぜひ聞かせてくれ！",
+      "source_en": "Oh, that's fine!\r\nPlease let me hear it!",
+      "text": "Das reicht. Bitte, erzähl uns, was du weißt!"
+    },
+    {
+      "key": "",
+      "read_index": "294",
+      "tag_source": "source_en",
+      "source_jp": "覚者、よくやったな\r\n<NPC 691>は完全に落ちた――尋問成功だ！",
+      "source_en": "Well done, Arisen. \r\n<NPC 691> has fully broken down—\r\ninterrogation successful!",
+      "text": "Gut gemacht, Erweckter. <NPC 691>\r\nhat nachgegeben. Das Verhör war ein Erfolg!"
+    },
+    {
+      "key": "",
+      "read_index": "295",
+      "tag_source": "source_en",
+      "source_jp": "さぁ、コイツの持つ情報を全て聞き出そう\r\nこれで<NPC 681>のヤツに大きく近付けるぞ！",
+      "source_en": "Now, \r\nlet's find out all the information this guy has.\r\n\r\nWith this we'll get a lot closer to <NPC 681>!",
+      "text": "Jetzt hören wir uns an, was er alles weiß.\r\nDas bringt uns ein gutes Stück näher\r\nan <NPC 681> heran!"
+    },
+    {
+      "key": "",
+      "read_index": "296",
+      "tag_source": "source_en",
+      "source_jp": "さぁ、あとは持っている情報を全て聞き出すだけだ\r\n何から聞こうか？",
+      "source_en": "Next, we need to get all the details. \r\nWhat will you start with?",
+      "text": "Jetzt erzählt er uns alles, was er weiß.\r\nWomit fangen wir an?"
+    },
+    {
+      "key": "",
+      "read_index": "297",
+      "tag_source": "source_en",
+      "source_jp": "Ａ、ナヴィド侯爵とは",
+      "source_en": "A, Marquis Navid",
+      "text": "A. Markgraf Navid"
+    },
+    {
+      "key": "",
+      "read_index": "298",
+      "tag_source": "source_en",
+      "source_jp": "Ｂ、憲兵隊とは",
+      "source_en": "B. What is the Military Police?",
+      "text": "B. Die Militärpolizei"
+    },
+    {
+      "key": "",
+      "read_index": "299",
+      "tag_source": "source_en",
+      "source_jp": "Ｃ、レジスタンスとは",
+      "source_en": "C. What is the Resistance?",
+      "text": "C. Der Widerstand"
+    },
+    {
+      "key": "",
+      "read_index": "300",
+      "tag_source": "source_en",
+      "source_jp": "Ｄ、<NPC 691>の任務について",
+      "source_en": "D, About the duties of <NPC 691>",
+      "text": "D. Der Auftrag von <NPC 691>"
+    },
+    {
+      "key": "",
+      "read_index": "301",
+      "tag_source": "source_en",
+      "source_jp": "――今日はやめる",
+      "source_en": "—I'm not doing this today.",
+      "text": "Heute aufhören"
+    },
+    {
+      "key": "",
+      "read_index": "302",
+      "tag_source": "source_en",
+      "source_jp": "憲兵隊――についてか？\r\nそうだな、改めて説明すると難しいんだが――",
+      "source_en": "The Military Police?\r\nWell, again, it's hard to explain..",
+      "text": "Die Militärpolizei? Mal überlegen.\r\nGar nicht so leicht zu erklären."
+    },
+    {
+      "key": "",
+      "read_index": "303",
+      "tag_source": "source_en",
+      "source_jp": "侯爵家直属の兵隊だな\r\nオーク撤退後のメガドにおいて\r\n強権統治の実働隊として動いている",
+      "source_en": "It's a soldier directly under the Marquess's family, isn't it\r\nin Megado after the Orc retreat, and\r\nis operating as a working force for powerful rule",
+      "text": "Wir sind die Truppe des Markgrafen.\r\nSeit sich die Orks zurückgezogen haben,\r\nsetzen wir in Megado seine Befehle\r\nmit aller Härte durch."
+    },
+    {
+      "key": "",
+      "read_index": "304",
+      "tag_source": "source_en",
+      "source_jp": "あー、つまり――\r\n過激な治安維持部隊ってところだ",
+      "source_en": "Ah, I mean... it's a\r\nradical security maintenance force",
+      "text": "Na ja, wir sorgen für Ordnung.\r\nDabei gehen wir ziemlich weit."
+    },
+    {
+      "key": "",
+      "read_index": "305",
+      "tag_source": "source_en",
+      "source_jp": "正直言うと、市民はみんな憲兵に怯えてる\r\n反抗的な態度や怪しい行動は\r\n取締りの対象になるからな",
+      "source_en": "To be honest, all citizens are afraid of military police\r\nbecause any rebellious attitudes and suspicious behavior are subject to\r\nenforcement.",
+      "text": "Ehrlich gesagt haben alle Angst vor uns.\r\nWer widerspenstig wirkt oder sich\r\nverdächtig verhält, ist schnell dran."
+    },
+    {
+      "key": "",
+      "read_index": "306",
+      "tag_source": "source_en",
+      "source_jp": "そうと分かっていながら\r\nなぜ所属していたんだ？",
+      "source_en": "Knowing that,\r\nwhy were you a part of it?",
+      "text": "Wenn du das weißt, warum bist du\r\nüberhaupt eingetreten?"
+    },
+    {
+      "key": "",
+      "read_index": "307",
+      "tag_source": "source_en",
+      "source_jp": "実は――\r\n金が良いんだわ、これが",
+      "source_en": "As a matter of fact...\r\nThe pay is good - it really is.",
+      "text": "Um ehrlich zu sein, der Sold ist gut."
+    },
+    {
+      "key": "",
+      "read_index": "308",
+      "tag_source": "source_en",
+      "source_jp": "まぁ、稀に今回のような息の詰まる\r\n特別任務が与えられることもあるが――",
+      "source_en": "Well, in rare cases, you'll be given a breathtaking\r\nspecial mission like this one...",
+      "text": "Ab und zu kriegst du einen Sonderauftrag,\r\nbei dem dir ganz schön die Luft wegbleibt.\r\nSo wie diesmal."
+    },
+    {
+      "key": "",
+      "read_index": "309",
+      "tag_source": "source_en",
+      "source_jp": "良い給料で、市民に大きな顔できる上\r\nオークとも戦わなくて済む\r\n――最高の仕事だろ？",
+      "source_en": "A good salary, a big impression on the citizens\r\nand not having to fight against orcs\r\n— best job ever, right?",
+      "text": "Guter Sold, du darfst dich vor den\r\nBürgern aufspielen und musst nicht\r\ngegen Orks kämpfen. Was will man mehr?"
+    },
+    {
+      "key": "",
+      "read_index": "310",
+      "tag_source": "source_en",
+      "source_jp": "オークと戦わなくて済む――だと？",
+      "source_en": "You don't have to fight against orcs?",
+      "text": "Ihr müsst nicht gegen Orks kämpfen?"
+    },
+    {
+      "key": "",
+      "read_index": "311",
+      "tag_source": "source_en",
+      "source_jp": "\"オークとの戦闘は、王国兵士に任せておけ\r\n  憲兵隊は、人間の相手をするのが仕事\"\r\n――ってことらしい",
+      "source_en": "\"Leave the orc fighting to the soldiers of the kingdom.\r\nThe Military Police are supposed to deal with humans.\"\r\nThat's what they said.",
+      "text": "„Überlasst die Orks den königlichen\r\nSoldaten. Die Militärpolizei kümmert\r\nsich um die Menschen.“\r\nSo sagen sie jedenfalls."
+    },
+    {
+      "key": "",
+      "read_index": "312",
+      "tag_source": "source_en",
+      "source_jp": "――\r\n――――",
+      "source_en": "——",
+      "text": "…\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "313",
+      "tag_source": "source_en",
+      "source_jp": "ま、俺が知っているのはこれくらいかな――",
+      "source_en": "Well, I think that's all I know.",
+      "text": "Mehr weiß ich darüber nicht."
+    },
+    {
+      "key": "",
+      "read_index": "314",
+      "tag_source": "source_en",
+      "source_jp": "ナヴィド・クルト侯爵ねぇ――",
+      "source_en": "Kurt Navid, the Marquis, huh...",
+      "text": "Markgraf Navid Kurt, hm …"
+    },
+    {
+      "key": "",
+      "read_index": "315",
+      "tag_source": "source_en",
+      "source_jp": "一応憲兵隊の指揮権を持ってるって話だけど\r\n俺らみたいな下っ端じゃ\r\nそうそうお目にかかれないぜ",
+      "source_en": "He supposedly has command over \r\nthe military police, \r\nbut someone like us low-ranking folks won't get \r\nto see him very often.",
+      "text": "Es heißt, er befehligt die Militärpolizei.\r\nAber unsereins bekommt ihn kaum\r\nzu Gesicht."
+    },
+    {
+      "key": "",
+      "read_index": "316",
+      "tag_source": "source_en",
+      "source_jp": "むしろ覚者さん\r\nあんたの方が詳しいんじゃないのかい？",
+      "source_en": "In fact, aren't you more familiar with it, Arisen?",
+      "text": "Erweckter, weißt du da nicht mehr\r\nals ich?"
+    },
+    {
+      "key": "",
+      "read_index": "317",
+      "tag_source": "source_en",
+      "source_jp": "――コイツ、昼まで監視してやがった",
+      "source_en": "—This guy kept watch until midday.",
+      "text": "Der Kerl hat dich also auch tagsüber\r\nbeobachtet."
+    },
+    {
+      "key": "",
+      "read_index": "318",
+      "tag_source": "source_en",
+      "source_jp": "へへ――あぁ、そうそう！\r\n憲兵隊を創設したのは<NPC 681>様だったな",
+      "source_en": "Heh—oh, that's right! \r\n<NPC 681> was the one who \r\ncreated the Military Police.",
+      "text": "Hehe … Ach ja, <NPC 681> hat die\r\nMilitärpolizei gegründet."
+    },
+    {
+      "key": "",
+      "read_index": "319",
+      "tag_source": "source_en",
+      "source_jp": "先代侯爵が亡くなって、爵位を継いだ<NPC 681>様が\r\n他にもいろいろ整備したって話だな\r\n詳しくは忘れちまったけど――",
+      "source_en": "After the previous marquis passed away, \r\n<NPC 681> inherited the title and \r\napparently made various improvements. \r\n\r\nI don't remember the details, though—",
+      "text": "Als sein Vorgänger starb, erbte\r\n<NPC 681> den Titel. Er soll damals noch\r\neiniges andere eingerichtet haben.\r\nWas genau, hab ich vergessen."
+    },
+    {
+      "key": "",
+      "read_index": "320",
+      "tag_source": "source_en",
+      "source_jp": "まぁ、なんだかんだでメガドがここまで\r\n発展してきたのは、<NPC 681>様の功績も\r\n大きいって訳よ",
+      "source_en": "Ultimately, <NPC 681>'s accomplishments are \r\na major reason for how far Megado has come.",
+      "text": "Wie auch immer, dass Megado sich\r\nso gut entwickelt hat, verdankt die\r\nStadt zu einem großen Teil <NPC 681>."
+    },
+    {
+      "key": "",
+      "read_index": "321",
+      "tag_source": "source_en",
+      "source_jp": "――\r\n――――",
+      "source_en": "——",
+      "text": "…\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "322",
+      "tag_source": "source_en",
+      "source_jp": "おいおい、そんな怖い顔すんなって！\r\n俺が知っているのはこれくらいだな",
+      "source_en": "Hey hey, don't make such a scary face!\r\nThat's all I know.",
+      "text": "Schau mich nicht so finster an!\r\nMehr weiß ich wirklich nicht."
+    },
+    {
+      "key": "",
+      "read_index": "323",
+      "tag_source": "source_en",
+      "source_jp": "レジスタンスぅ？\r\nそうだなぁ――",
+      "source_en": "The Resistance?\r\nYeah, well...",
+      "text": "Der Widerstand? Tja …"
+    },
+    {
+      "key": "",
+      "read_index": "324",
+      "tag_source": "source_en",
+      "source_jp": "メフィスさん、あんたはバッチリ指名手配に\r\nなってるぜ\r\nだが――",
+      "source_en": "Mephis, you're on the wanted list for sure. But—",
+      "text": "Nach dir wird jedenfalls gefahndet,\r\nMephis. Aber …"
+    },
+    {
+      "key": "",
+      "read_index": "325",
+      "tag_source": "source_en",
+      "source_jp": "俺の知る限り、レジスタンスを大々的に\r\nどうこうするって話はまだ聞いてねえなあ",
+      "source_en": "As far as I know, I haven't heard any major \r\nplans to deal with the resistance yet.",
+      "text": "Ich hab noch nicht gehört, dass sie\r\nim großen Stil gegen den Widerstand\r\nvorgehen wollen."
+    },
+    {
+      "key": "",
+      "read_index": "326",
+      "tag_source": "source_en",
+      "source_jp": "まだ、そこまで危険視は\r\nされていないということか？",
+      "source_en": "So, the resistance isn't \r\nconsidered a major threat yet?",
+      "text": "Sie halten uns also noch für harmlos?"
+    },
+    {
+      "key": "",
+      "read_index": "327",
+      "tag_source": "source_en",
+      "source_jp": "だな\r\nまぁそもそも、レジスタンスについて\r\n侯爵側の持っている情報が少なすぎるってのもある",
+      "source_en": "Yes.\r\nWell, to begin with, there is too little \r\ninformation about the Resistance \r\non the Marquis's side.",
+      "text": "Ja. Die Leute des Markgrafen wissen\r\naber auch kaum etwas über euch."
+    },
+    {
+      "key": "",
+      "read_index": "328",
+      "tag_source": "source_en",
+      "source_jp": "――あるいは、全て筒抜けだからこそ\r\n軽んじられているのか――",
+      "source_en": "—Or maybe it's being downplayed precisely \r\nbecause everything is leaked?",
+      "text": "Oder sie wissen längst alles und nehmen\r\nuns gerade deshalb nicht ernst …"
+    },
+    {
+      "key": "",
+      "read_index": "329",
+      "tag_source": "source_en",
+      "source_jp": "いずれにせよ、侯爵様のご関心はレジスタンスより\r\n覚者さん――あんたにあるようだぜ",
+      "source_en": "In any case, the Marquis seems to be interested in\r\nthe Arisen rather than the Resistance—you",
+      "text": "Was auch immer, der Markgraf interessiert\r\nsich mehr für dich, Erweckter,\r\nals für den Widerstand."
+    },
+    {
+      "key": "",
+      "read_index": "330",
+      "tag_source": "source_en",
+      "source_jp": "結局、今回お前に与えられていた任務は何なんだ？",
+      "source_en": "After all, what was the mission you were \r\ngiven this time around?",
+      "text": "Wie lautete nun genau dein Auftrag?"
+    },
+    {
+      "key": "",
+      "read_index": "331",
+      "tag_source": "source_en",
+      "source_jp": "そりゃあもちろん、覚者さんの尾行・行動監視だ\r\nそれを逐一メモして、上官に提出する",
+      "source_en": "Well, of course, it's tracking and \r\nbehavior monitoring on the Arisen.\r\nWrite it down one by one and submit it.",
+      "text": "Ich sollte dem Erweckten folgen, jeden\r\nseiner Schritte notieren und meinem\r\nVorgesetzten Bericht erstatten."
+    },
+    {
+      "key": "",
+      "read_index": "332",
+      "tag_source": "source_en",
+      "source_jp": "一体指令は誰が出している？",
+      "source_en": "Who issued the directive?",
+      "text": "Wer erteilt euch die Befehle?"
+    },
+    {
+      "key": "",
+      "read_index": "333",
+      "tag_source": "source_en",
+      "source_jp": "直接の伝令は上官からだよ\r\nで、任務についての詳しい質問や詮索は\r\n許可されていない",
+      "source_en": "The orders are given by the superior officer. \r\nDetailed questions or probing about the \r\nmission are not allowed.",
+      "text": "Mein Vorgesetzter gibt sie an mich weiter.\r\nNach den Hintergründen dürfen wir\r\nnicht fragen."
+    },
+    {
+      "key": "",
+      "read_index": "334",
+      "tag_source": "source_en",
+      "source_jp": "だが噂では――指揮しているのは\r\n侯爵家の家令、<NPC 586>さんだとか",
+      "source_en": "But according to rumors, the one in command is \r\n<NPC 586>, \r\nthe steward of the marquis' household.",
+      "text": "Es heißt aber, dass <NPC 586> die\r\nBefehle gibt, der Verwalter im Haus\r\ndes Markgrafen."
+    },
+    {
+      "key": "",
+      "read_index": "335",
+      "tag_source": "source_en",
+      "source_jp": "<NPC 586>――か\r\n覚者、お前は顔を見たことがあるかもしれんな",
+      "source_en": "<NPC 586>... I see. \r\nArisen, you might recognize their face.",
+      "text": "<NPC 586> also. Erweckter, den hast du\r\nvielleicht schon mal gesehen."
+    },
+    {
+      "key": "",
+      "read_index": "336",
+      "tag_source": "source_en",
+      "source_jp": "まぁ、あくまで噂だぜ\r\n<NPC 586>さんが独断で指揮しているのか\r\nさらに上から命令を受けているのかは定かじゃない",
+      "source_en": "Well, it's just a rumor. \r\nI'm not sure if <NPC 586> is directing this \r\non his own or if he's taking orders from\r\nfurther up the chain.",
+      "text": "Es ist nur ein Gerücht. Ob <NPC 586>\r\ndas auf eigene Faust tut oder Befehle\r\nvon weiter oben hat, weiß ich nicht."
+    },
+    {
+      "key": "",
+      "read_index": "337",
+      "tag_source": "source_en",
+      "source_jp": "あぁ、分かっている",
+      "source_en": "Ah, I know.",
+      "text": "Ja, schon klar."
+    },
+    {
+      "key": "",
+      "read_index": "338",
+      "tag_source": "source_en",
+      "source_jp": "とにかくこれは有用な情報だぞ、覚者！\r\nこの先は<NPC 586>とかいう侯爵家の家令が\r\n鍵となりそうだな――",
+      "source_en": "In any case, this information is \r\nquite useful, Arisen! \r\nThe steward of the Marquis, \r\n<NPC 586>, \r\nseems to be the key moving forward.",
+      "text": "Das bringt uns weiter, Erweckter.\r\nDer Verwalter des Markgrafen,\r\ndieser <NPC 586>, ist unsere nächste Spur."
+    },
+    {
+      "key": "",
+      "read_index": "339",
+      "tag_source": "source_en",
+      "source_jp": "――これで、俺が知っていることは\r\n全て話したぞ",
+      "source_en": "—That's it.\r\nI've told you everything I know.",
+      "text": "Jetzt hab ich euch alles erzählt,\r\nwas ich weiß."
+    },
+    {
+      "key": "",
+      "read_index": "340",
+      "tag_source": "source_en",
+      "source_jp": "――覚者、次のターゲットは<NPC 586>だ\r\n次回<NPC 681>の屋敷へ行くときには\r\nそれとなく身辺を探ってくれ",
+      "source_en": "Arisen, the next target is <NPC 586>. \r\nWhen you head to \r\n<NPC 681>'s estate next time, \r\nsubtly investigate the surroundings.",
+      "text": "Jetzt nehmen wir uns <NPC 586> vor.\r\nWenn du das nächste Mal bei <NPC 681>\r\nbist, hör dich unauffällig nach ihm um."
+    },
+    {
+      "key": "",
+      "read_index": "341",
+      "tag_source": "source_en",
+      "source_jp": "なぁ、他に道も無いんだし\r\n最後までレジスタンスに付き合うからさぁ――",
+      "source_en": "Look, there's no turning back now, \r\nso I'll see this through with the Resistance.",
+      "text": "Ich hab keine andere Wahl. Ich bleib\r\nbis zum Schluss beim Widerstand.\r\nAlso …"
+    },
+    {
+      "key": "",
+      "read_index": "342",
+      "tag_source": "source_en",
+      "source_jp": "そろそろ解いてくれねえか？",
+      "source_en": "Isn't it about time you untied me?",
+      "text": "Könnt ihr mich langsam losbinden?"
+    },
+    {
+      "key": "",
+      "read_index": "343",
+      "tag_source": "source_en",
+      "source_jp": "――ヤツもこう言っていることだし\r\nそろそろこの尋問を終えようか",
+      "source_en": "—Given what he's said, \r\nwe should bring this interrogation to a close.",
+      "text": "Ihr habt ihn gehört. Dann machen wir\r\nSchluss mit dem Verhör."
+    },
+    {
+      "key": "",
+      "read_index": "344",
+      "tag_source": "source_en",
+      "source_jp": "フフ――正直、お前がここまでやるとは予想外だ\r\nよく頑張ったな、覚者",
+      "source_en": "Huh - honestly, \r\nI didn't expect you to make it this far.\r\nGood job, Arisen!",
+      "text": "Na, ehrlich gesagt, so viel hätte ich dir\r\ngar nicht zugetraut. Gut gemacht,\r\nErweckter."
+    },
+    {
+      "key": "",
+      "read_index": "345",
+      "tag_source": "source_en",
+      "source_jp": "<NPC 691>を落とせたのはお前の力だ\r\n次もよろしく頼むぞ、相棒――",
+      "source_en": "It was your skill that took down <NPC 691>. \r\nLet's work together again, partner.",
+      "text": "Du hast <NPC 691> zum Reden gebracht.\r\nBeim nächsten Mal zähle ich wieder\r\nauf dich, Partner."
+    },
+    {
+      "key": "",
+      "read_index": "346",
+      "tag_source": "source_en",
+      "source_jp": "おい！　\r\n自分がどういう状況か分かっているのか！？",
+      "source_en": "Hey! \r\nAre you aware of the trouble you're in right now!?",
+      "text": "He! Ist dir überhaupt klar,\r\nin welcher Lage du steckst?"
+    },
+    {
+      "key": "",
+      "read_index": "347",
+      "tag_source": "source_en",
+      "source_jp": "おい、急になんだよ！\r\nただのゴロツキだって言ってるだろ！",
+      "source_en": "Hey, what's going on!? \r\nI've already said, I'm just a lowlife!",
+      "text": "Was soll das plötzlich?\r\nIch hab doch gesagt, ich bin nur\r\nein Raufbold!"
+    },
+    {
+      "key": "",
+      "read_index": "348",
+      "tag_source": "source_en",
+      "source_jp": "そうか、ならばそれを証明できる\r\n人物はいるんだな？",
+      "source_en": "Well, then there's a\r\nperson who can prove it, right?",
+      "text": "Ach ja? Dann kennst du doch jemanden,\r\nder das bezeugen kann."
+    },
+    {
+      "key": "",
+      "read_index": "349",
+      "tag_source": "source_en",
+      "source_jp": "あ、あぁ――！\r\nもちろんだ！",
+      "source_en": "Oh, ah—!\r\nOf course!",
+      "text": "J-Ja! Natürlich!"
+    },
+    {
+      "key": "",
+      "read_index": "350",
+      "tag_source": "source_en",
+      "source_jp": "覚者、ゴロツキの身分を証明できるという\r\n人物を探してみよう\r\nあるいは――証明できないという証明でもいい",
+      "source_en": "Arisen, let's try to find someone who can vouch \r\nfor this thug's identity. \r\nOr perhaps, proof that they \r\ncan't back up his story will suffice.",
+      "text": "Erweckter, such jemanden, der bestätigen\r\nkann, dass er ein Raufbold ist.\r\nOder beweise, dass ihn keiner kennt."
+    },
+    {
+      "key": "",
+      "read_index": "351",
+      "tag_source": "source_en",
+      "source_jp": "おい、いい加減にしろ！\r\n一体どういうつもりで尾行した！？",
+      "source_en": "Hey, come on!\r\nWhat the hell were you thinking following me?",
+      "text": "Jetzt reicht's! Warum zum Teufel\r\nbist du uns gefolgt?"
+    },
+    {
+      "key": "",
+      "read_index": "352",
+      "tag_source": "source_en",
+      "source_jp": "わっ――なんだよ驚かすな\r\n衝動的な追い剥ぎだって言ってるだろ",
+      "source_en": "Hey—what's going on? \r\nI told you, \r\nI'm just a spur-of-the-moment bandit!",
+      "text": "Ah! Erschreck mich doch nicht so!\r\nIch wollte euch ausrauben.\r\nDas kam mir einfach so in den Sinn."
+    },
+    {
+      "key": "",
+      "read_index": "353",
+      "tag_source": "source_en",
+      "source_jp": "衝動的な、か――\r\nならば、衝動的じゃない《証拠》があれば\r\n認めるんだな？",
+      "source_en": "Impulsive, huh—\r\nSo if we have \"proof\" that it's not impulsive,\r\nyou'll admit it?",
+      "text": "Einfach so, ja? Wenn wir dir beweisen,\r\ndass es geplant war, gibst du es\r\ndann zu?"
+    },
+    {
+      "key": "",
+      "read_index": "354",
+      "tag_source": "source_en",
+      "source_jp": "ハッ、そんなもんある訳ないだろ",
+      "source_en": "Ha, there's no such thing.",
+      "text": "Ha! So einen Beweis habt ihr doch nicht."
+    },
+    {
+      "key": "",
+      "read_index": "355",
+      "tag_source": "source_en",
+      "source_jp": "奴が本当に尾行していたなら、付近の地形や\r\n俺たちの行動を事前調査していたはず\r\n――目撃者がいてもおかしくないな",
+      "source_en": "If he was really following us, \r\nhe would have surveyed the nearby terrain and\r\nour movements in advance.\r\n—I wouldn't be surprised if there were witnesses.",
+      "text": "Wenn er uns beschattet hat, hat er sich\r\nvorher bestimmt in der Gegend umgesehen\r\nund uns beobachtet. Vielleicht hat ihn\r\ndabei jemand gesehen."
+    },
+    {
+      "key": "",
+      "read_index": "356",
+      "tag_source": "source_en",
+      "source_jp": "俺達の尾行時につけていたメモを出してみろ\r\nだと――？",
+      "source_en": "You want me to hand over the notes I took \r\nwhile tailing you—huh?",
+      "text": "Du willst also die Notizen sehen,\r\ndie du bei deiner Beschattung gemacht hast?"
+    },
+    {
+      "key": "",
+      "read_index": "357",
+      "tag_source": "source_en",
+      "source_jp": "どこにあるかお前が一番よく知ってんだろうが！\r\n隠したんだろう？\r\n場所を言え！！",
+      "source_en": "You know best where it is!\r\nYou hid it, didn't you?\r\nTell me where it is!",
+      "text": "Du weißt doch genau, wo die sind!\r\nDu hast sie versteckt. Sag uns, wo!"
+    },
+    {
+      "key": "",
+      "read_index": "358",
+      "tag_source": "source_en",
+      "source_jp": "し、知らねえよ！\r\nそもそもあんな、何もない場所で隠しても\r\nすぐに見つかっちまうだろうが！",
+      "source_en": "I-I don't know! \r\nHiding something in a place like that, \r\nit'd be found right away!",
+      "text": "W-Weiß ich nicht! Da gibt's doch nichts,\r\nwo man was verstecken kann.\r\nDie hätte sofort jemand gefunden!"
+    },
+    {
+      "key": "",
+      "read_index": "359",
+      "tag_source": "source_en",
+      "source_jp": "――覚者、<NPC 691>は確保されるまで\r\n確実にそのメモを持っていたはずだ\r\n捕まる瞬間に捨てたか隠したか――",
+      "source_en": "Arisen, <NPC 691> must have had that note \r\nuntil they were captured. \r\nThey either threw it away or hid it at the \r\nmoment of their capture.",
+      "text": "<NPC 691> hatte die Notizen bestimmt\r\nbis zuletzt bei sich. Er muss sie\r\nweggeworfen oder versteckt haben,\r\nals wir ihn geschnappt haben."
+    },
+    {
+      "key": "",
+      "read_index": "360",
+      "tag_source": "source_en",
+      "source_jp": "いずれにせよ、現場から離れていないはずだ\r\n奴を捕まえたのは俺たちの集会所にほど近い路地――\r\n覚者、行ってみよう",
+      "source_en": "—In any case, it shouldn't be far from the scene. \r\nThe alley where we captured them is quite close \r\nto our meeting place. Let's head over, Arisen.",
+      "text": "Sie können nicht weit weg sein.\r\nWir haben ihn in einer Gasse nahe\r\nunserem Treffpunkt geschnappt.\r\nSehen wir uns dort um."
+    },
+    {
+      "key": "",
+      "read_index": "361",
+      "tag_source": "source_en",
+      "source_jp": "おい、いい加減時間稼ぎは止めろ！\r\n痛めつけられたいのか？",
+      "source_en": "Hey, come on, stop stalling!\r\nYou want to get hurt?",
+      "text": "He, hör auf, Zeit zu schinden!\r\nWillst du, dass es wehtut?"
+    },
+    {
+      "key": "",
+      "read_index": "362",
+      "tag_source": "source_en",
+      "source_jp": "な、何か他の《証拠》でもあるってのか！？\r\n不気味なメモ一つで、俺が何か企んでるなんて\r\nあんまりじゃねえか！",
+      "source_en": "—Do you have any other [evidence] \r\nto back this up?! \r\nIt's outrageous to think I'm planning something \r\nbased on just one strange note!",
+      "text": "H-Habt ihr überhaupt einen anderen\r\nBeweis? Nur weil die Notizen seltsam\r\nsind, soll ich etwas im Schilde führen?"
+    },
+    {
+      "key": "",
+      "read_index": "363",
+      "tag_source": "source_en",
+      "source_jp": "少し外で頭でも冷やしてきたらどうだ？\r\n冷静になって\r\n自分の馬鹿な行いを見つめなおして来いよ！",
+      "source_en": "—Why don't you go outside and cool \r\nyour head a bit? \r\nCalm down and take a good look \r\nat your foolish actions!",
+      "text": "Geh doch raus und kühl dir den Kopf ab.\r\nDann merkst du vielleicht, was du hier\r\nfür einen Unsinn treibst."
+    },
+    {
+      "key": "",
+      "read_index": "364",
+      "tag_source": "source_en",
+      "source_jp": "――コイツの言うことも一理ある\r\n覚者、一度諜報に出て、まだ行ってない場所や\r\n戦ってない敵と戦うのも良いかもしないぞ",
+      "source_en": "—There's some truth to what this guy is saying. \r\nArisen, it might be a good idea to go out on a \r\nreconnaissance mission, explore places you \r\nhaven't been to yet, \r\nand fight enemies you haven't faced.",
+      "text": "So unrecht hat er nicht, Erweckter.\r\nSchau dich beim Spähauftrag an Orten um,\r\ndie du noch nicht kennst. Leg dich auch\r\nmal mit den Leuten an, denen du ausweichst."
+    },
+    {
+      "key": "",
+      "read_index": "365",
+      "tag_source": "source_en",
+      "source_jp": "そして他の《証拠》を例のメモと\r\nじっくり見比べてみろ\r\n――自ずと答えは見えるはずだぜ",
+      "source_en": "Then, examine the other \r\nevidence closely against that memo. \r\n—The answer will come to light.",
+      "text": "Vergleich die anderen Beweise genau\r\nmit diesen Notizen. Dann kommst du\r\nbestimmt drauf."
+    },
+    {
+      "key": "",
+      "read_index": "366",
+      "tag_source": "source_en",
+      "source_jp": "憲兵めが、自分の状況をわかっているのか？\r\nその気になれば殺せるんだぞ！",
+      "source_en": "The military police—\r\nare they even aware of their predicament? \r\nI could end them whenever I choose!",
+      "text": "He, Militärpolizist! Ist dir klar,\r\nin welcher Lage du steckst?\r\nWir könnten dich jederzeit töten!"
+    },
+    {
+      "key": "",
+      "read_index": "367",
+      "tag_source": "source_en",
+      "source_jp": "フン――今さらそんな脅しが通じるか\r\n捕まった失態は、貴様らの逮捕で\r\n挽回してやるからな",
+      "source_en": "Hmph—\r\ndo you really think those threats will \r\nscare me now? \r\nI'll redeem myself for getting captured \r\nby taking you down!",
+      "text": "Pah! Mit der Drohung kommst du zu spät.\r\nWartet nur, bis ich euch festnehme.\r\nDann mach ich meinen Fehler wieder gut."
+    },
+    {
+      "key": "",
+      "read_index": "368",
+      "tag_source": "source_en",
+      "source_jp": "――あの無慈悲な侯爵が、こんな大失敗を\r\nその程度の手柄で許すと思うか？",
+      "source_en": "... Do you think that unforgiving marquis will \r\nlet a failure this big slide, just for a simple \r\naccomplishment like that?",
+      "text": "Meinst du, so ein kleiner Erfolg wiegt\r\ndeinen Fehler auf? Glaubst du wirklich,\r\ndass dein Markgraf dir verzeiht?"
+    },
+    {
+      "key": "",
+      "read_index": "369",
+      "tag_source": "source_en",
+      "source_jp": "――！",
+      "source_en": "—！",
+      "text": "…!"
+    },
+    {
+      "key": "",
+      "read_index": "370",
+      "tag_source": "source_en",
+      "source_jp": "覚者、憲兵は市民に対し権力を持つ代わりに\r\n非常に厳しく冷酷な戒律で縛られている\r\nコイツにはまだ、その実感が無いんだ――",
+      "source_en": "Arisen, \r\nthe military police hold power over the citizens,\r\nbut they're also bound by cruel and strict rules.\r\nThis guy hasn't realized that yet.",
+      "text": "Die Militärpolizei hat Macht über die\r\nBürger, steht dafür aber selbst unter\r\ngrausam strengen Regeln.\r\nEr weiß noch nicht, was ihm blüht."
+    },
+    {
+      "key": "",
+      "read_index": "371",
+      "tag_source": "source_en",
+      "source_jp": "その現実を知らしめるような《証拠》は無いか？\r\n昔はよく、メガドの裏路地で\r\n憲兵の悲惨な噂を聞いたもんだったが――",
+      "source_en": "Do we have any kind of proof that could open his \r\neyes to this reality? \r\nI recall hearing many dreadful tales about the \r\nmilitary police in the alleys of Megado...",
+      "text": "Gibt es einen Beweis dafür, was einem\r\nMilitärpolizisten dann blüht?\r\nFrüher hörte man in Megados Gassen\r\noft schlimme Geschichten darüber."
+    },
+    {
+      "key": "",
+      "read_index": "372",
+      "tag_source": "source_en",
+      "source_jp": "おい！\r\n憲兵たちのやり方に何とも思わないのか！？",
+      "source_en": "Hey!\r\nDo you really have no problem with the way \r\nthe military police operate!?",
+      "text": "He! Macht es dir überhaupt nichts aus,\r\nwie die Militärpolizei vorgeht?"
+    },
+    {
+      "key": "",
+      "read_index": "373",
+      "tag_source": "source_en",
+      "source_jp": "思わない――というより\r\n思いたくても、思ってはいけないんだ\r\n所属している限りはな",
+      "source_en": "It's not that I don't care—\r\nI'm not allowed to care, even if I wanted to.\r\nAs long as I'm one of them.",
+      "text": "Nein … Ich darf mir darüber keine\r\nGedanken machen, selbst wenn ich wollte.\r\nSolange ich dazugehöre, geht das nicht."
+    },
+    {
+      "key": "",
+      "read_index": "374",
+      "tag_source": "source_en",
+      "source_jp": "思ってしまえば、行動や見た目に滲み出る\r\n脱走兵なんて――\r\nそうなれば、手が及ぶのは俺だけでは済まない",
+      "source_en": "If you let yourself think about it, \r\nit seeps into your actions and appearance. \r\nOnce that happens, the repercussions won't be \r\nlimited to just me.",
+      "text": "Man würde es mir ansehen oder an meinem\r\nVerhalten merken. Wenn sie mich für\r\neinen Deserteur halten, holen sie\r\nnicht bloß mich."
+    },
+    {
+      "key": "",
+      "read_index": "375",
+      "tag_source": "source_en",
+      "source_jp": "ヤツは揺らいでいる――\r\n誰かを心配しているのか？",
+      "source_en": "He's wavering—\r\nmight he be anxious about someone?",
+      "text": "Jetzt wankt er. Hat er Angst um jemanden?"
+    },
+    {
+      "key": "",
+      "read_index": "376",
+      "tag_source": "source_en",
+      "source_jp": "覚者――メガドに思い当る人物はいないか？\r\n誰かは分からんが\r\nきっとその人物が鍵となるはずだ",
+      "source_en": "Arisen—does anyone in Megado come to mind? \r\nI'm not sure who, \r\nbut that person is likely the key.",
+      "text": "Fällt dir jemand in Megado ein,\r\nErweckter? Ich weiß nicht, wen er meint.\r\nAber diese Person bringt uns weiter."
+    }
+  ]
+}

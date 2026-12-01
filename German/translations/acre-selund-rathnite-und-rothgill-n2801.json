@@ -1,0 +1,118 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n2801.gmd",
+  "arc_path": "\\npc\\n2801.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "休みたいのか？　ああ、いいとも！\r\n<VAL PRICE_INN>だよ\r\nすまないな、色々と苦しくてさ――",
+      "source_en": "Do you want a break? Oh, that's fine with me!\r\n<VAL PRICE_INN>, you know.\r\nSorry, I've been going through\r\nvarious hardships...",
+      "text": "Du willst dich ausruhen? Klar. Macht\r\n<VAL PRICE_INN>. Tut mir leid, wir können's uns\r\ngerade nicht anders leisten …"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "皆疲れてるから\r\nあまり長くは休んでもらえないが――\r\nよかったら、少し休憩していくかい",
+      "source_en": "Everyone is tired, so you can't rest for too\r\nlong, but if you'd like, take a short break.",
+      "text": "Hier sind alle müde. Du kannst zwar nicht\r\nlange bleiben, aber für eine kurze Rast reicht\r\nes. Willst du dich ausruhen?"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "あんたも大変みたいだな――\r\n《弱化の治療》なら\r\n<VAL PRICE_WEAK>だけど、いいかい",
+      "source_en": "It seems like you're having a tough time too,\r\nhuh? If it's [Weakness\r\nTreatment,] it will cost <VAL PRICE_WEAK>\r\n. Is that alright?",
+      "text": "Dir geht's wohl auch nicht gut. Deine\r\nSchwäche zu behandeln kostet <VAL PRICE_WEAK>.\r\nEinverstanden?"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "弱化してないみたいだな\r\n――つらい気持ちは分かるぜ\r\n身体が重く沈んで、何にもしたくなくなる\r\nそんな時は素直に休んだ方がいい",
+      "source_en": "It seems like you haven't [Weakened,] huh?\r\n- I understand the pain you're feeling.\r\nWhen your body feels heavy and you don't feel\r\nlike doing anything, it's better to\r\nhonestly take a rest.",
+      "text": "Du bist wohl nicht geschwächt. Ich weiß, wie\r\nsich das anfühlt, wenn der Körper schwer ist\r\nund man zu nichts Lust hat. Ruh dich lieber\r\naus."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "調子はどうだ？\r\n良くはなくても、悪くなきゃいいんだが",
+      "source_en": "How are you feeling?\r\nIt doesn't have to be good, as long\r\nas it's not bad.",
+      "text": "Wie geht's dir? Gut wär mir lieber. Aber\r\nsolange es dir nicht schlecht geht, ist schon\r\nwas gewonnen."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "皆辛いのはわかるけど\r\n沈んでたって仕方ないからな",
+      "source_en": "I understand that everyone is suffering, but\r\nthere's no point in just staying down.",
+      "text": "Ich weiß, es geht gerade allen schlecht. Aber\r\nTrübsal blasen bringt uns auch nicht weiter."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "ほら、気持ちの持ち方ってところも\r\n絶対あるはずだから――\r\nせっかく生きてるんだ\r\n前を向くふりだけでもしないと",
+      "source_en": "See, there should be a way to change your\r\nperspective – you're still alive after all.\r\nYou have to at least pretend to look forward.",
+      "text": "Es kommt auch darauf an, wie man's nimmt.\r\nWir sind immerhin noch am Leben. Tun wir\r\nwenigstens so, als könnte es bergauf gehen."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "こうして命があること自体を喜ばないと――\r\nそう、昨日してた心配は杞憂だったってね",
+      "source_en": "To not rejoice in the very fact that we have\r\nlife... Yes, it turns out that the worry I had\r\nyesterday was needless.",
+      "text": "Wir sollten froh sein, dass wir noch leben.\r\nVielleicht waren unsere Sorgen von gestern ja\r\nganz umsonst."
+    }
+  ]
+}

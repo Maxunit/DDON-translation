@@ -1,0 +1,1214 @@
+{
+  "gmd_path": "ui\\00_message\\quest\\q10320300.gmd",
+  "arc_path": "\\quest\\q10320300.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_jp",
+      "source_jp": "お前には、これから夜のメガドで一緒に\r\n<COL ff2600>《諜報活動》</COL>へ出かけてもらう",
+      "source_en": "",
+      "text": "Du kommst jetzt mit mir nach Megado.\r\nIm Schutz der Nacht gehen wir auf einen\r\n<COL ff2600>Spähauftrag</COL>."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_jp",
+      "source_jp": "諜報とは――簡単に言えば\r\n尋問で使える<COL ff2600>《証拠》</COL>なんかの情報を入手するため\r\nメガドの街を探索するんだ",
+      "source_en": "",
+      "text": "Ein Spähauftrag ist im Grunde einfach.\r\nDu durchsuchst Megado nach Hinweisen,\r\netwa nach <COL ff2600>Beweisen</COL> für ein Verhör."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "時には人の欲しい物を納品したり\r\n邪魔な奴らを力で片付けたりする必要もあるだろう",
+      "source_en": "",
+      "text": "Manchmal musst du etwas für jemanden\r\nbesorgen. Und wer uns im Weg steht, muss\r\nsich vielleicht mit Gewalt überzeugen lassen."
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "ヤツを落とすための《証拠》は\r\nこの《諜報活動》でしか入手することができない\r\n――非常に重要な任務だ",
+      "source_en": "",
+      "text": "Beweise, die ihn zum Reden bringen,\r\nfinden wir nur bei diesen Spähaufträgen.\r\nDarum ist das hier so wichtig."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "今回は、俺が誘導する――\r\n《諜報活動》がどのような任務なのか\r\n説明する必要があるからな",
+      "source_en": "",
+      "text": "Diesmal führe ich dich herum und erkläre\r\ndir, wie so ein Spähauftrag abläuft."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "次回の諜報活動からは\r\n自由に探索してもらうつもりだ\r\n――覚えておいてくれ",
+      "source_en": "",
+      "text": "Beim nächsten Mal erkundest du die Stadt\r\nauf eigene Faust. Merk dir das."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "夜のメガドは、お前が知っているメガドより\r\nずっと危険だ――\r\n準備を怠るなよ",
+      "source_en": "",
+      "text": "Nachts ist Megado viel gefährlicher,\r\nals du es kennst. Bereite dich gut vor."
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "――俺の準備はいつでも万端だ\r\n出発する時に、また声をかけてくれ",
+      "source_en": "",
+      "text": "Ich bin jederzeit bereit. Sag Bescheid,\r\nwenn du aufbrechen willst."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "さぁ、準備ができたのなら\r\n《諜報活動》に出発するか？",
+      "source_en": "",
+      "text": "Wenn du bereit bist, brechen wir auf.\r\nSollen wir mit dem Spähauftrag beginnen?"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "どうした？　諜報活動を続けよう",
+      "source_en": "",
+      "text": "Was ist los? Lass uns weitermachen."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "おい覚者、夜のメガドには気をつけろ",
+      "source_en": "",
+      "text": "Pass auf, Erweckter. Nachts ist es\r\nin Megado gefährlich."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "夜のメガドは昼と違い、ナヴィドの息がかかった\r\n憲兵がウヨウヨいやがるからな\r\n見つかりでもしてみろ\r\n捕まえようと襲いかかってくるぞ",
+      "source_en": "",
+      "text": "Nachts wimmelt es hier von Männern\r\nder Militärpolizei, die für Navid arbeiten.\r\nWenn sie dich erwischen, gehen sie\r\nauf dich los und nehmen dich fest."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "それから、探索も慎重に行け\r\nうまく忍べば、路地裏なんかで\r\nコソコソしている奴らの危ない話を\r\n聞いたりできるかもしれんぞ",
+      "source_en": "",
+      "text": "Sei auch beim Suchen vorsichtig.\r\nWenn du dich leise genug bewegst, hörst\r\ndu in den Hintergassen vielleicht Dinge,\r\ndie niemand laut sagen würde."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "とにかく、昼間のメガドと違って\r\n何が起きるかわからないから――\r\n常に気を抜くなよ",
+      "source_en": "",
+      "text": "Anders als tagsüber weißt du hier nie,\r\nwas als Nächstes passiert.\r\nBleib immer auf der Hut."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "くそ、憲兵が見張ってやがる\r\n　　　　　今はこの先に行けないな――",
+      "source_en": "",
+      "text": "Verdammt, hier hält die Militärpolizei Wache.\r\nDa kommen wir noch nicht durch."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "憲兵だと――チッ、顔を見られるなよ",
+      "source_en": "",
+      "text": "Militärpolizei! Mist.\r\nLass dich bloß nicht sehen."
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "犬程度なら楽勝だな\r\n　　　　　さっさと追い払っちまおう",
+      "source_en": "",
+      "text": "Mit ein paar Hunden werden wir fertig.\r\nJagen wir sie weg."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "仕方ない、落し物を見つけてやろう",
+      "source_en": "",
+      "text": "Na schön, suchen wir, was er verloren hat."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_jp",
+      "source_jp": "あぁ、もう――\r\n<NPC 698>ったら人使いが荒いんだから",
+      "source_en": "",
+      "text": "Ach, diese <NPC 698> …\r\nVon uns verlangt sie wirklich alles."
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "メフィスゥ――\r\nあんたまだレジスタンスなんてモンを\r\nやってんのかと思ったら――\r\nまさか、 \"メガドの英雄\" を味方につけたのかい？",
+      "source_en": "",
+      "text": "Mephis … Ich dachte schon, du hängst\r\nimmer noch diesem Widerstand nach.\r\nAber du hast dir tatsächlich den Helden\r\nvon Megado ins Boot geholt?"
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_jp",
+      "source_jp": "英雄サン、あんたもお人よしだねェ――\r\nま、あんたがそっち側につくってんなら\r\n<NPC 681>を倒すなんて絵空事も\r\n俄然現実味を帯びてくるってもんさね",
+      "source_en": "",
+      "text": "Du bist schon ein Gutherz, großer Held.\r\nAber wenn du auf ihrer Seite stehst, klingt\r\nes plötzlich gar nicht mehr so abwegig,\r\n<NPC 681> zu stürzen."
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "ところで、顔を見せに来たって訳じゃないんだろ\r\n――仕事の話かい？",
+      "source_en": "",
+      "text": "Du bist doch nicht bloß zum Plaudern hier.\r\nGeht's ums Geschäft?"
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "――――",
+      "source_en": "",
+      "text": "…"
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_jp",
+      "source_jp": "――――\r\n――ふぅん、なるほどね\r\n<NPC 691>とかいうゴロツキの素性が知りたいと",
+      "source_en": "",
+      "text": "…\r\nAha. Du willst also wissen, wer dieser\r\nRaufbold namens <NPC 691> ist."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_jp",
+      "source_jp": "ゴロツキどもに詳しい奴なら知ってるよ\r\nこの辺を締めてるそいつなら、<NPC 691>とやらに\r\n心当たりがあるかもしれないねェ",
+      "source_en": "",
+      "text": "Ich kenne jemanden, der hier alle\r\nRaufbolde kennt. Der hat hier das Sagen.\r\nVielleicht sagt ihm der Name <NPC 691> was."
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "あたしの情報は高くつくよ――と言いたいところだが\r\n今回は覚者さんに免じてサービスしたげるよ\r\n簡単なお使いさえ済ませてくれればいい",
+      "source_en": "",
+      "text": "Normalerweise kosten meine Auskünfte.\r\nDem Erweckten zuliebe mache ich\r\neine Ausnahme. Erledig mir einfach\r\neinen Botengang."
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_jp",
+      "source_jp": "あんたの地図に３ヵ所、印をつけておいた\r\n<COL ff2600>３つのうち、好きなものを１つ選んで\r\nこなしてきてもらいたい</COL>",
+      "source_en": "",
+      "text": "Ich habe drei Stellen auf deiner Karte markiert.\r\n<COL ff2600>Such dir einen der drei Aufträge aus\r\nund erledige ihn.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "それぞれの場所にあたしの助手がいるから\r\nそいつらから詳しい話を聞くんだね\r\n――それじゃ、頼んだよ",
+      "source_en": "",
+      "text": "An jeder Stelle wartet einer meiner Helfer.\r\nDie sagen dir, was zu tun ist.\r\nDann zähl ich auf dich."
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "その女はジョウホウヤと呼ばれていて\r\n　　　　　情報を集めるプロだ――挨拶して損は無い",
+      "source_en": "",
+      "text": "Sie ist die Informantin. Sie sammelt\r\nberuflich Informationen. Es kann nicht\r\nschaden, sich ihr vorzustellen."
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "まずは恩を売っておくとしようか――",
+      "source_en": "",
+      "text": "Sorgen wir erst mal dafür,\r\ndass sie uns etwas schuldet."
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "新しい《証拠》を入手したぞ！\r\n　　　　　ジョウホウヤに一応礼をしに行こう",
+      "source_en": "",
+      "text": "Wir haben einen neuen Beweis!\r\nBedanken wir uns bei der Informantin."
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_jp",
+      "source_jp": "<NPC 691>とか言うゴロツキの正体が\r\n知りたいんだろう？\r\nだったら、あたしに声をかけたのは正解だったね\r\n覚者さん、あんたに免じてサービスしとくよ",
+      "source_en": "",
+      "text": "Du willst wissen, wer der Raufbold\r\nnamens <NPC 691> ist, oder?\r\nDann bist du bei mir richtig.\r\nDir zuliebe mache ich eine Ausnahme."
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_jp",
+      "source_jp": "あんたの地図に３ヵ所、印をつけておいた\r\n<COL ff2600>３つのうち、好きなものを１つ選んで\r\nこなしてきてもらいたい</COL>",
+      "source_en": "",
+      "text": "Ich habe drei Stellen auf deiner Karte markiert.\r\n<COL ff2600>Such dir einen der drei Aufträge aus\r\nund erledige ihn.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "それぞれの場所にあたしの助手がいるから\r\nそいつらから詳しい話を聞くんだね\r\n簡単なお使いだが――引き換えに情報を渡すよ",
+      "source_en": "",
+      "text": "An jeder Stelle wartet einer meiner Helfer.\r\nDie sagen dir, was zu tun ist.\r\nEin kleiner Botengang gegen eine Auskunft."
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "頼みたいことは３つある――\r\nだけど、そのうちの１つを選んで\r\nこなしてきてくれればいいからね",
+      "source_en": "",
+      "text": "Ich hätte drei Aufträge für dich.\r\nSuch dir einen davon aus und erledige ihn."
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "あんたの地図に３ヵ所印をつけておいた――\r\nそれぞれの場所に助手を派遣してるから\r\n詳しくは彼らに聞くんだよ",
+      "source_en": "",
+      "text": "Die drei Stellen sind auf deiner Karte markiert.\r\nMeine Helfer warten dort.\r\nDie sagen dir, was zu tun ist."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "働かざる者食うべからず――\r\n情報が欲しけりゃ\r\nちゃっちゃと終わらせてきな",
+      "source_en": "",
+      "text": "Wer nicht arbeitet, soll auch nicht essen.\r\nWenn du etwas wissen willst,\r\ndann beeil dich."
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "１つ終わったらあたしに報告しにきなよ",
+      "source_en": "",
+      "text": "Komm wieder zu mir, sobald du\r\neinen Auftrag erledigt hast."
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "やってきてくれたようだね\r\nじゃ、約束だ",
+      "source_en": "",
+      "text": "Du scheinst fertig zu sein.\r\nAlso gut, versprochen ist versprochen."
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_jp",
+      "source_jp": "確か、捕まえた<NPC 691>って不審者の\r\n正体が知りたいんだったね――\r\nそれなら、この先の細い路地にいつもいる\r\n<NPC 693>に聞いてみるといい",
+      "source_en": "",
+      "text": "Du willst wissen, wer der Kerl ist,\r\nden ihr gefangen habt, dieser <NPC 691>.\r\nWeiter vorn in der engen Gasse steht einer,\r\nder dir helfen könnte: <NPC 693>."
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "そいつはなんでも、メガドの\r\n夜の住民の顔を全員覚えているって噂だ\r\n――真偽は定かじゃないがね",
+      "source_en": "",
+      "text": "Er soll jeden kennen, der nachts\r\nin Megado unterwegs ist.\r\nSo heißt es jedenfalls."
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "しかも、人柄もしっかりしてて\r\n\"夜のメガドの顔役になる\" とか大口叩いてんだとさ\r\n――なんでゴロツキなんてやってんのかね？",
+      "source_en": "",
+      "text": "Er hat Rückgrat und tönt, eines Tages\r\nwerde er die ganze Nachtseite von Megado\r\nanführen. Weshalb er sich wohl trotzdem\r\nmit Raufbolden abgibt?"
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_jp",
+      "source_jp": "とにかく、その<NPC 693>に\r\n会ってみるといいよ",
+      "source_en": "",
+      "text": "Sprich ihn einfach an. Auf der Straße\r\nkennt man ihn als <NPC 693>."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_jp",
+      "source_jp": "なぁに――\r\nあら、<NPC 698>からの紹介なの？",
+      "source_en": "",
+      "text": "Was gibt's? Ach, <NPC 698>\r\nschickt dich?"
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "手伝ってくれるなら助かるわ\r\nちょうど困っていたところなの――",
+      "source_en": "",
+      "text": "Wenn du mir hilfst, wär das wunderbar.\r\nIch stecke gerade fest."
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "この先にある広場に用事があるんだけどね\r\n憲兵がたむろしていて困っていたのよ\r\nいついなくなるかも分からないし――",
+      "source_en": "",
+      "text": "Ich muss auf den Platz da vorn.\r\nDa lungert aber die Militärpolizei herum.\r\nKeine Ahnung, wann die endlich abziehen."
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_jp",
+      "source_jp": "ね、あなた、追い払ってきてくれない？\r\n――いいじゃないの、どうせ<NPC 698>から\r\n対価はもらうんでしょう？\r\nあたしはここで待っているから、お願いね",
+      "source_en": "",
+      "text": "Kannst du sie vertreiben? Ach, komm schon,\r\n<NPC 698> gibt dir doch was dafür.\r\nIch warte hier. Bitte!"
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "この先にある広場に用事があるんだけどね\r\n憲兵がたむろしていて困っていたのよ\r\nいついなくなるかも分からないし――",
+      "source_en": "",
+      "text": "Ich muss auf den Platz da vorn.\r\nDa lungert aber die Militärpolizei herum.\r\nKeine Ahnung, wann die endlich abziehen."
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "ね、あなた、追い払ってきてくれない？",
+      "source_en": "",
+      "text": "Kannst du sie vertreiben?"
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_jp",
+      "source_jp": "どうせ<NPC 698>に言われて来たんでしょ\r\n――あたしの手伝いが嫌なら\r\n他を当たったらどう？",
+      "source_en": "",
+      "text": "<NPC 698> hat dich doch hergeschickt.\r\nWenn du mir nicht helfen willst,\r\nfrag bei den anderen nach."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "――あれ？\r\nあんたの顔、どこかで見たことあるんだよなぁ\r\nもしかして有名人？",
+      "source_en": "",
+      "text": "Komisch. Ich hab dein Gesicht\r\nirgendwo schon mal gesehen.\r\nBist du berühmt oder so?"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "あ、そうそう、ところで見てたぜ！\r\nあんたがジョウホウヤと話してるところ\r\nどうせ、仕事の手伝いをさせられてんだろ？",
+      "source_en": "",
+      "text": "Ach ja, ich hab gesehen, wie du mit der\r\nInformantin geredet hast!\r\nDie hat dir bestimmt Arbeit aufgehalst."
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "ちょうど良かった、あんたみたいな\r\n戦士の手を借りたかったんだよ！\r\nオレ、この先の井戸に用があるんだけど\r\n気色の悪い野犬がたむろしてて困ってんだ",
+      "source_en": "",
+      "text": "Du kommst wie gerufen. Einen Kämpfer\r\nwie dich kann ich gerade gebrauchen!\r\nIch muss zum Brunnen da vorn, aber da\r\nlungern unheimliche Streuner herum."
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "なぁ、ちょっくら行って\r\n追い払ってきてくれないか？",
+      "source_en": "",
+      "text": "Komm, geh doch kurz rüber\r\nund jag die Köter weg."
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "ちょうど良かった、あんたみたいな\r\n戦士の手を借りたかったんだよ！",
+      "source_en": "",
+      "text": "Du kommst wie gerufen. Einen Kämpfer\r\nwie dich kann ich gerade gebrauchen!"
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "オレ、この先の井戸に用があるんだけど\r\n気色の悪い野犬がたむろしてて困ってんだ",
+      "source_en": "",
+      "text": "Ich muss zum Brunnen da vorn, aber da\r\nlungern unheimliche Streuner herum."
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "オレを手伝うために来てくれたんだろ？\r\nなぁ、ちょっくら行って\r\n追い払ってきてくれないか？",
+      "source_en": "",
+      "text": "Du bist doch hier, um mir zu helfen, oder?\r\nKomm, geh doch kurz rüber\r\nund jag die Köter weg."
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "まぁ、無理にとは言わないけど――\r\n他の奴らを手伝うことにしても\r\nオレは恨んだりしねえよ",
+      "source_en": "",
+      "text": "Ich zwing dich zu nichts.\r\nWenn du lieber den anderen hilfst,\r\nnehm ich dir das nicht übel."
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "――どうしよう\r\nどうしよう、どうしよう――",
+      "source_en": "",
+      "text": "O nein … Was mach ich denn jetzt?\r\nWas mach ich nur?"
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_jp",
+      "source_jp": "<NPC 698>から採ってくるのを\r\nおねがいされた大切なお花を\r\nどこかに落としちゃった――",
+      "source_en": "",
+      "text": "<NPC 698> hat mich gebeten,\r\neine besondere Blume zu pflücken.\r\nIch hab sie irgendwo verloren …"
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "――さがすのお手伝いしてくれるの！？\r\nありがとう！",
+      "source_en": "",
+      "text": "Du hilfst mir suchen? Danke!"
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "あのね、キラキラしててとってもキレイだから\r\nきっとすぐ見つけられるとおもうよ",
+      "source_en": "",
+      "text": "Sie glitzert und ist wunderschön.\r\nDu findest sie bestimmt ganz schnell!"
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_jp",
+      "source_jp": "<NPC 698>から採ってくるのを\r\nおねがいされた大切なお花を\r\nどこかに落としちゃった――",
+      "source_en": "",
+      "text": "<NPC 698> hat mich gebeten,\r\neine besondere Blume zu pflücken.\r\nIch hab sie irgendwo verloren …"
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "あのね、キラキラしててとってもキレイだから\r\nきっとすぐ見つけられるとおもうよ",
+      "source_en": "",
+      "text": "Sie glitzert und ist wunderschön.\r\nDu findest sie bestimmt ganz schnell!"
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "あ、でももしお手伝いがいやになっちゃったら\r\n他のところに行ってもだいじょうぶだからね",
+      "source_en": "",
+      "text": "Wenn du mir doch nicht helfen willst,\r\nist es auch in Ordnung, wenn du\r\nzu jemand anderem gehst."
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "わぁ――本当に見つけてきてくれたんだね\r\nありがとう！",
+      "source_en": "",
+      "text": "Du hast sie wirklich gefunden!\r\nVielen Dank!"
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "これ、僕たちみんなで\r\nがんばって探したものだったから\r\n失くすとみんな悲しんじゃうところだったよ",
+      "source_en": "",
+      "text": "Wir haben alle zusammen danach gesucht.\r\nAlle wären traurig gewesen,\r\nwenn ich sie verloren hätte."
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "あのね、本当はないしょなんだけど――\r\nジョウホウヤって前はお医者さんだったんだって\r\nこのお花が、お薬になるのかなぁ？",
+      "source_en": "",
+      "text": "Das ist eigentlich ein Geheimnis, aber\r\ndie Informantin war wohl mal Ärztin.\r\nOb man aus der Blume Medizin machen kann?"
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "あーん助かったわ、ありがとね！\r\nねぇ、ジョウホウヤのところに戻るの？",
+      "source_en": "",
+      "text": "Da bin ich aber froh, danke dir!\r\nGehst du zurück zur Informantin?"
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_jp",
+      "source_jp": "ここだけの話、<NPC 698>には\r\n気を付けた方が良いわよ\r\n昔は王国軍の精鋭諜報員だったとか――\r\nなんてウワサよ、ウ・ワ・サ！",
+      "source_en": "",
+      "text": "Unter uns, vor <NPC 698> solltest du\r\ndich in Acht nehmen. Sie war früher\r\nSpionin im Dienst der Krone.\r\nSagt man. Ein Gerücht, mehr nicht!"
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "ここだけの話、ジョウホウヤって\r\nなかなか太っ腹なのよね――",
+      "source_en": "",
+      "text": "Unter uns, die Informantin\r\nist ziemlich großzügig …"
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "でも、だからってずっと使いっ走りで\r\n終わる気はさらさらないの\r\nあたし――メガドでビッグになってみせるわ",
+      "source_en": "",
+      "text": "Aber ich will ihr nicht ewig die Botengänge\r\nmachen. Eines Tages werde ich\r\nes in Megado zu was bringen!"
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "そういえば、あんたのこと思い出したよ！\r\nよそから来て、メガドを取り返したっていう\r\n覚者さんだろ？\r\nすげぇ、握手してくれないか？",
+      "source_en": "",
+      "text": "Jetzt weiß ich wieder, wer du bist!\r\nDer Erweckte von auswärts,\r\nder Megado zurückerobert hat!\r\nGroßartig! Kannst du mir die Hand geben?"
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "――あぁ、そうだった\r\n野犬どもを追い払って来てくれたのか？\r\nありがとな、これでジョウホウヤに\r\nどやされずに済むぜ",
+      "source_en": "",
+      "text": "Ach ja! Du hast die Köter verjagt?\r\nDanke. So bleibt mir die Standpauke\r\nder Informantin erspart."
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_jp",
+      "source_jp": "お返しって訳じゃないんだけどよ――\r\n<NPC 698>は昔、正体を知る者は必ず消す\r\n凄腕暗殺者だったって噂だぜ",
+      "source_en": "",
+      "text": "Nur so, weil du mir geholfen hast …\r\n<NPC 698> war angeblich mal\r\neine begnadete Meuchelmörderin.\r\nWer sie erkannt hat, musste dran glauben."
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "まー、酒飲みながら聞いた話だから\r\nホントか嘘か、夢か幻か――よくわかんねえけどな",
+      "source_en": "",
+      "text": "Hab ich beim Trinken aufgeschnappt.\r\nKeine Ahnung, ob's stimmt oder ich\r\nes nur geträumt hab."
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "井戸にどんな用かって？",
+      "source_en": "",
+      "text": "Was ich am Brunnen will?"
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "おいおい――\r\nそれはいくら覚者さんでも言えねえよ\r\nけど、永遠に葬りたいもんがあれば\r\nオレに言いな",
+      "source_en": "",
+      "text": "Ach, komm. Das sag ich nicht mal dir,\r\nErweckter. Aber wenn du mal etwas\r\nfür immer loswerden willst, sag Bescheid."
+    },
+    {
+      "key": "",
+      "read_index": "80",
+      "tag_source": "source_jp",
+      "source_jp": "――ふぁぁ\r\nねむいけど、がんばったら\r\n<NPC 698>がほめてくれるかなぁ",
+      "source_en": "",
+      "text": "Gähn … Ich bin müde.\r\nAber wenn ich mir Mühe gebe, lobt mich\r\n<NPC 698> vielleicht."
+    },
+    {
+      "key": "",
+      "read_index": "81",
+      "tag_source": "source_jp",
+      "source_jp": "こんなものか――さぁ、<NPC 698>に報告しよう",
+      "source_en": "",
+      "text": "Das müsste reichen. Berichten wir\r\nder <NPC 698> davon."
+    },
+    {
+      "key": "",
+      "read_index": "82",
+      "tag_source": "source_en",
+      "source_jp": "片付けたぞ、さっきの男に報告しよう",
+      "source_en": "",
+      "text": "Die sind weg. Sag dem Mann Bescheid."
+    },
+    {
+      "key": "",
+      "read_index": "83",
+      "tag_source": "source_en",
+      "source_jp": "片付けたか、さっきの女に報告しよう",
+      "source_en": "",
+      "text": "Die sind weg. Sag der Frau Bescheid."
+    },
+    {
+      "key": "",
+      "read_index": "84",
+      "tag_source": "source_en",
+      "source_jp": "これか？　さぁ、さっきの子供に報告だ",
+      "source_en": "",
+      "text": "Ist sie das? Dann lass uns dem Kind\r\nBescheid sagen."
+    },
+    {
+      "key": "",
+      "read_index": "85",
+      "tag_source": "source_en",
+      "source_jp": "ゴロツキか――あまり期待はできないが\r\n　　　　　会いに行ってみるか",
+      "source_en": "",
+      "text": "Ein Raufbold also. Ich erwarte nicht viel.\r\nAber versuchen wir's."
+    },
+    {
+      "key": "",
+      "read_index": "86",
+      "tag_source": "source_en",
+      "source_jp": "その男がジョウホウヤの言っていた人物か\r\n　　　　　覚者、話しかけてみよう",
+      "source_en": "",
+      "text": "Das ist wohl der Mann, den die Informantin\r\ngemeint hat. Sprich ihn an, Erweckter."
+    },
+    {
+      "key": "",
+      "read_index": "87",
+      "tag_source": "source_en",
+      "source_jp": "誰かのヒソヒソ話が聞こえるぞ\r\n　　　　　物陰に隠れて聞いてみよう",
+      "source_en": "",
+      "text": "Da tuschelt jemand. Verstecken wir uns\r\nund hören zu."
+    },
+    {
+      "key": "",
+      "read_index": "88",
+      "tag_source": "source_en",
+      "source_jp": "あの男に、詳しく話を聞いてみるか",
+      "source_en": "",
+      "text": "Fragen wir den Mann, was er weiß."
+    },
+    {
+      "key": "",
+      "read_index": "89",
+      "tag_source": "source_en",
+      "source_jp": "お前、見ない顔だな？",
+      "source_en": "",
+      "text": "Dich hab ich hier noch nie gesehen."
+    },
+    {
+      "key": "",
+      "read_index": "90",
+      "tag_source": "source_en",
+      "source_jp": "は、はい、最近メガドに流れ着きまして",
+      "source_en": "",
+      "text": "J-Ja, ich bin erst vor Kurzem\r\nin Megado gelandet."
+    },
+    {
+      "key": "",
+      "read_index": "91",
+      "tag_source": "source_en",
+      "source_jp": "だったら、ここに名前と住所を書いてくれ",
+      "source_en": "",
+      "text": "Dann schreib hier deinen Namen\r\nund deine Adresse hin."
+    },
+    {
+      "key": "",
+      "read_index": "92",
+      "tag_source": "source_en",
+      "source_jp": "え？　は、はい――",
+      "source_en": "",
+      "text": "Wie? J-Ja, gut …"
+    },
+    {
+      "key": "",
+      "read_index": "93",
+      "tag_source": "source_en",
+      "source_jp": "新入りには連絡先を書いてもらってる",
+      "source_en": "",
+      "text": "Alle Neuen tragen ein,\r\nwo sie zu finden sind."
+    },
+    {
+      "key": "",
+      "read_index": "94",
+      "tag_source": "source_en",
+      "source_jp": "――これでいいですか？\r\n　　　　　それじゃ、失礼します",
+      "source_en": "",
+      "text": "Geht das so?\r\nDann verabschiede ich mich."
+    },
+    {
+      "key": "",
+      "read_index": "95",
+      "tag_source": "source_en",
+      "source_jp": "誰か立ち聞きしてるのか！？",
+      "source_en": "",
+      "text": "Horcht uns da jemand aus?"
+    },
+    {
+      "key": "",
+      "read_index": "96",
+      "tag_source": "source_en",
+      "source_jp": "――気のせいか",
+      "source_en": "",
+      "text": "Wohl nur Einbildung."
+    },
+    {
+      "key": "",
+      "read_index": "97",
+      "tag_source": "source_en",
+      "source_jp": "誰だか知らんが、ジロジロ見るな\r\n用があるならまた後でにしてくれ",
+      "source_en": "",
+      "text": "Keine Ahnung, wer du bist. Hör auf zu\r\nglotzen. Wenn du was willst, komm später."
+    },
+    {
+      "key": "",
+      "read_index": "98",
+      "tag_source": "source_en",
+      "source_jp": "おい、なんだてめえ\r\nジロジロ見てんじゃねーぞ！",
+      "source_en": "",
+      "text": "Hey, was willst du hier?\r\nGlotz nicht so!"
+    },
+    {
+      "key": "",
+      "read_index": "99",
+      "tag_source": "source_en",
+      "source_jp": "あ？　なんだてめえ\r\n――ん？",
+      "source_en": "",
+      "text": "Hä? Was willst du?\r\nMoment mal …"
+    },
+    {
+      "key": "",
+      "read_index": "100",
+      "tag_source": "source_en",
+      "source_jp": "あれ――よく見たらあんた、メガドを解放した\r\n英雄って話の覚者さんじゃないか！？\r\n俺、メガドを愛してるからさ――\r\nあんたのこと尊敬してるんだよ！",
+      "source_en": "",
+      "text": "Jetzt seh ich's! Du bist doch der Erweckte,\r\nder Megado befreit hat! Ich liebe diese\r\nStadt und hab großen Respekt vor dir!"
+    },
+    {
+      "key": "",
+      "read_index": "101",
+      "tag_source": "source_en",
+      "source_jp": "いやぁそうなら最初から言ってくれよ！\r\n暗いからさ、顔がよく見えないんだよ\r\nところで、何か用かい？",
+      "source_en": "",
+      "text": "Warum sagst du das nicht gleich?\r\nIm Dunkeln erkenne ich kaum Gesichter.\r\nAlso, was kann ich für dich tun?"
+    },
+    {
+      "key": "",
+      "read_index": "102",
+      "tag_source": "source_jp",
+      "source_jp": "――<NPC 691>？\r\n聞いたことねえ名前だな\r\nうん、絶対この辺りの奴じゃねえ\r\n俺は一度聞いた名は絶対に忘れねえんだ",
+      "source_en": "",
+      "text": "<NPC 691>? Nie gehört. Der ist bestimmt\r\nnicht von hier. Einen Namen, den ich\r\neinmal gehört hab, vergesse ich nie."
+    },
+    {
+      "key": "",
+      "read_index": "103",
+      "tag_source": "source_jp",
+      "source_jp": "それにほら、この名簿を見てくれ！\r\nこの辺りのやつらの名前と住所が書いてあるんだが\r\n<NPC 691>なんて名前絶対に載ってないはずだ",
+      "source_en": "",
+      "text": "Schau auf die Liste hier. Da stehen\r\nNamen und Adressen von allen hier.\r\n<NPC 691> steht bestimmt nicht drauf."
+    },
+    {
+      "key": "",
+      "read_index": "104",
+      "tag_source": "source_en",
+      "source_jp": "――最近あちこち憲兵だらけで物騒だろ\r\n夜の住民は消えても気付かれにくいから\r\n名簿でも作って自警しておかないとな",
+      "source_en": "",
+      "text": "In letzter Zeit ist alles voller Militärpolizei.\r\nWenn nachts einer verschwindet, merkt\r\ndas kaum jemand. Darum führen wir\r\ndiese Liste und passen aufeinander auf."
+    },
+    {
+      "key": "",
+      "read_index": "105",
+      "tag_source": "source_en",
+      "source_jp": "でも覚者さんが必要だってんなら\r\nこれ、貸してやるよ！",
+      "source_en": "",
+      "text": "Wenn du sie brauchst, Erweckter,\r\nleih ich sie dir!"
+    },
+    {
+      "key": "",
+      "read_index": "106",
+      "tag_source": "source_en",
+      "source_jp": "わざわざ礼をしにきたのかい？\r\n律儀だねェ、これがあたしの商売なんだから\r\n気にしないでいいのさ――",
+      "source_en": "",
+      "text": "Du bist extra zurückgekommen, um dich\r\nzu bedanken? Das ist anständig von dir.\r\nAber Auskünfte sind nun mal mein Geschäft."
+    },
+    {
+      "key": "",
+      "read_index": "107",
+      "tag_source": "source_en",
+      "source_jp": "それよりも、カレンちゃんには挨拶したかい？\r\nこの子はしっかり者な上、あたしらみたいのにも\r\n声をかけてくれる優しい子なのさ",
+      "source_en": "",
+      "text": "Hast du Karen schon begrüßt?\r\nDas Mädchen hat Grips und ist so nett,\r\ndass es sogar mit Leuten wie uns redet."
+    },
+    {
+      "key": "",
+      "read_index": "108",
+      "tag_source": "source_en",
+      "source_jp": "それに――覚者さん、あんたらと\r\n気が合うかもしれないねェ",
+      "source_en": "",
+      "text": "Ich könnte mir vorstellen,\r\ndass ihr euch gut versteht, Erweckter."
+    },
+    {
+      "key": "",
+      "read_index": "109",
+      "tag_source": "source_en",
+      "source_jp": "あなたどこかで――あ！\r\nメガドを解放してくれた覚者さん\r\nそれに、メフィスさんも一緒じゃない！",
+      "source_en": "",
+      "text": "Du kommst mir bekannt vor … Ah!\r\nDu hast Megado befreit!\r\nUnd Mephis ist auch bei dir!"
+    },
+    {
+      "key": "",
+      "read_index": "110",
+      "tag_source": "source_jp",
+      "source_jp": "こんな時間にどうしたの？\r\n――あぁ、私はよく仕事終わりにこうして\r\n<NPC 698>さんの話を聞きに来るの\r\n本当は危ないから止めた方がいいんだけど",
+      "source_en": "",
+      "text": "Was treibt euch um diese Zeit hierher?\r\nIch komme nach der Arbeit oft zur\r\n<NPC 698>, um ihr zuzuhören.\r\nEigentlich ist das zu gefährlich …"
+    },
+    {
+      "key": "",
+      "read_index": "111",
+      "tag_source": "source_en",
+      "source_jp": "だって、憲兵さんに怪しまれると\r\n色々面倒でしょう？",
+      "source_en": "",
+      "text": "Es gibt nur Ärger, wenn die\r\nMilitärpolizei Verdacht schöpft."
+    },
+    {
+      "key": "",
+      "read_index": "112",
+      "tag_source": "source_en",
+      "source_jp": "自由な市民を守るはずの人たちなのに\r\n逆に自由を縛られるのって、なんか変――\r\nそれを指示してる侯爵様もね",
+      "source_en": "",
+      "text": "Sie soll die freien Bürger beschützen,\r\naber dann schränkt sie unsere Freiheit ein.\r\nDas ist doch seltsam. Und der Markgraf,\r\nder ihnen die Befehle gibt, auch."
+    },
+    {
+      "key": "",
+      "read_index": "113",
+      "tag_source": "source_en",
+      "source_jp": "――あ！\r\n引き止めちゃってごめんなさい\r\nそれじゃ、気を付けてね",
+      "source_en": "",
+      "text": "Ach! Ich wollte dich nicht aufhalten.\r\nPass auf dich auf, ja?"
+    },
+    {
+      "key": "",
+      "read_index": "114",
+      "tag_source": "source_en",
+      "source_jp": "あの――さっきの話は内緒にしてね\r\n憲兵さんに伝わると、捕まっちゃうし――",
+      "source_en": "",
+      "text": "Behalt bitte für dich, was ich vorhin\r\ngesagt hab. Wenn die Militärpolizei\r\ndavon erfährt, nehmen sie mich fest."
+    },
+    {
+      "key": "",
+      "read_index": "115",
+      "tag_source": "source_en",
+      "source_jp": "ところで、何か用？",
+      "source_en": "",
+      "text": "Wolltest du eigentlich etwas von mir?"
+    },
+    {
+      "key": "",
+      "read_index": "116",
+      "tag_source": "source_en",
+      "source_jp": "レジスタンスに協力してほしい",
+      "source_en": "I want you to cooperate with the resistance",
+      "text": "Sie um Hilfe für den Widerstand bitten"
+    },
+    {
+      "key": "",
+      "read_index": "117",
+      "tag_source": "source_en",
+      "source_jp": "なんでもない",
+      "source_en": "Nothing",
+      "text": "Nichts sagen"
+    },
+    {
+      "key": "",
+      "read_index": "118",
+      "tag_source": "source_en",
+      "source_jp": "えっ――れじすたんす？",
+      "source_en": "",
+      "text": "Wie? Widerstand?"
+    },
+    {
+      "key": "",
+      "read_index": "119",
+      "tag_source": "source_en",
+      "source_jp": "ええっ――侯爵様を？",
+      "source_en": "",
+      "text": "Was? Gegen den Markgrafen?"
+    },
+    {
+      "key": "",
+      "read_index": "120",
+      "tag_source": "source_en",
+      "source_jp": "えええっ――あなたたちだけで！？",
+      "source_en": "",
+      "text": "W-Was? Ihr ganz allein?"
+    },
+    {
+      "key": "",
+      "read_index": "121",
+      "tag_source": "source_en",
+      "source_jp": "だけど――そんな大それた活動\r\n私に務まるかしら？\r\n私なんて、ただの酒場の店員だし――",
+      "source_en": "",
+      "text": "Ob ich so einer großen Sache überhaupt\r\ngewachsen bin? Ich arbeite doch nur\r\nin der Taverne …"
+    },
+    {
+      "key": "",
+      "read_index": "122",
+      "tag_source": "source_en",
+      "source_jp": "でも、今の状況を変える可能性があるなら\r\n――うん、そうね\r\n私にできることは、手伝いたい",
+      "source_en": "",
+      "text": "Aber wenn wir etwas ändern können …\r\nJa. Ich will helfen, wo ich kann."
+    },
+    {
+      "key": "",
+      "read_index": "123",
+      "tag_source": "source_en",
+      "source_jp": "決めたわ\r\n私、あなたたちの仲間になる！",
+      "source_en": "",
+      "text": "Ich hab mich entschieden.\r\nIch schließe mich euch an!"
+    },
+    {
+      "key": "",
+      "read_index": "124",
+      "tag_source": "source_en",
+      "source_jp": "できることは、掃除や洗濯、料理\r\nあとは――みんなを励ますことくらいだけど\r\nこれから、よろしくね！",
+      "source_en": "",
+      "text": "Ich kann putzen, waschen, kochen\r\nund euch ein bisschen Mut machen.\r\nIch freu mich, dass ich dabei bin!"
+    },
+    {
+      "key": "",
+      "read_index": "125",
+      "tag_source": "source_en",
+      "source_jp": "なんだか大変そうね――\r\n私にできることならなんでも言って",
+      "source_en": "",
+      "text": "Das klingt nach einer Menge Arbeit.\r\nSag Bescheid, wenn ich etwas tun kann."
+    },
+    {
+      "key": "",
+      "read_index": "126",
+      "tag_source": "source_en",
+      "source_jp": "大丈夫、憲兵には\r\n気付かれないようにするから！\r\nこう見えて、結構口は堅いのよ",
+      "source_en": "",
+      "text": "Keine Sorge. Die Militärpolizei\r\nwird nichts merken.\r\nIch kann ein Geheimnis für mich behalten."
+    },
+    {
+      "key": "",
+      "read_index": "127",
+      "tag_source": "source_en",
+      "source_jp": "オークから解放されたのに、今度は\r\n人間に自由を縛られるなんて――\r\nそれを変えるためなら、私協力するわ",
+      "source_en": "",
+      "text": "Erst haben uns die Orks unterdrückt,\r\nund jetzt nehmen uns Menschen\r\ndie Freiheit. Wenn ihr das ändern wollt,\r\ndann bin ich dabei."
+    },
+    {
+      "key": "",
+      "read_index": "128",
+      "tag_source": "source_en",
+      "source_jp": "大丈夫、憲兵には\r\n気付かれないようにするから！\r\nこう見えて、結構口は堅いのよ",
+      "source_en": "",
+      "text": "Keine Sorge. Die Militärpolizei\r\nwird nichts merken.\r\nIch kann ein Geheimnis für mich behalten."
+    },
+    {
+      "key": "",
+      "read_index": "129",
+      "tag_source": "source_en",
+      "source_jp": "覚者、少しいいか――\r\n話がある",
+      "source_en": "",
+      "text": "Hast du kurz Zeit, Erweckter?\r\nIch muss mit dir reden."
+    },
+    {
+      "key": "",
+      "read_index": "130",
+      "tag_source": "source_en",
+      "source_jp": "覚者――レジスタンスは人手が足りない\r\n今のところ、セムと俺たちしか残っていないんだ\r\nこれでは市民に紛れ情報を集めることすらできない",
+      "source_en": "",
+      "text": "Uns fehlen Leute im Widerstand. Es sind\r\nnur noch Shem und wir übrig. So können\r\nwir uns kaum unters Volk mischen\r\nund Informationen sammeln."
+    },
+    {
+      "key": "",
+      "read_index": "131",
+      "tag_source": "source_en",
+      "source_jp": "つまり、だ――同じ志を持つ仲間は\r\n喉から手が出るほど欲しいんだ\r\n――何が言いたいか、わかるか？",
+      "source_en": "",
+      "text": "Wir brauchen dringend Leute,\r\ndie dasselbe wollen wie wir.\r\nVerstehst du, worauf ich hinauswill?"
+    },
+    {
+      "key": "",
+      "read_index": "132",
+      "tag_source": "source_jp",
+      "source_jp": "この<NPC 3264>とかいう女――\r\n戦闘能力は無いが、人当たりも良く顔が広そうだ\r\n仲間に誘ってみて損は無いぞ",
+      "source_en": "",
+      "text": "Diese <NPC 3264> kann zwar nicht kämpfen,\r\naber sie ist freundlich und kennt wohl\r\nviele Leute. Frag sie, ob sie mitmacht."
+    },
+    {
+      "key": "",
+      "read_index": "133",
+      "tag_source": "source_en",
+      "source_jp": "覚者さん、渡したリスト――\r\n役に立ててくれよな！",
+      "source_en": "",
+      "text": "Erweckter, ich hoffe, die Liste hilft dir!"
+    },
+    {
+      "key": "",
+      "read_index": "134",
+      "tag_source": "source_en",
+      "source_jp": "まだ何かあるのかい？",
+      "source_en": "",
+      "text": "Was gibt's noch?"
+    },
+    {
+      "key": "",
+      "read_index": "135",
+      "tag_source": "source_en",
+      "source_jp": "あぁ――それじゃこれも何かの縁だ\r\n良いことを教えてやろう",
+      "source_en": "",
+      "text": "Ach, wo wir uns schon über den Weg\r\ngelaufen sind, geb ich dir einen Rat."
+    },
+    {
+      "key": "",
+      "read_index": "136",
+      "tag_source": "source_en",
+      "source_jp": "あたしはメフィスと同じ施設の出なんだけどね\r\n――メフィスのヤツには気をつけな",
+      "source_en": "",
+      "text": "Mephis und ich kommen aus demselben Heim.\r\nNimm dich vor ihm in Acht."
+    },
+    {
+      "key": "",
+      "read_index": "137",
+      "tag_source": "source_en",
+      "source_jp": "アイツは相当根に持つタイプだ――\r\nうっかり恨みを買わないようにね！",
+      "source_en": "",
+      "text": "Der ist unheimlich nachtragend.\r\nLeg dich bloß nicht aus Versehen mit ihm an!"
+    },
+    {
+      "key": "",
+      "read_index": "138",
+      "tag_source": "source_en",
+      "source_jp": "尋問に使えそうな《証拠》は入手したな\r\n新しい証拠は、できるだけ早いうちに\r\nそれがどのようなものか確認しておくと良いぞ",
+      "source_en": "",
+      "text": "Wir haben einen Beweis fürs Verhör.\r\nSieh dir neue Beweise möglichst bald\r\ngenau an, damit du weißt, was du\r\nin der Hand hast."
+    },
+    {
+      "key": "",
+      "read_index": "139",
+      "tag_source": "source_jp",
+      "source_jp": "それと、次回からは舵取りを任せることになるが\r\n<COL ff2600>任務を終了する時は、俺に言ってくれ</COL>",
+      "source_en": "",
+      "text": "Das nächste Mal führst du uns.\r\n<COL ff2600>Sag mir Bescheid, wenn du den\r\nAuftrag beenden willst.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "140",
+      "tag_source": "source_en",
+      "source_jp": "俺たちは一蓮托生だ――\r\nくれぐれも、覚者の力でどこかへ飛んだりは\r\nしないでくれよ",
+      "source_en": "",
+      "text": "Wir stecken da zusammen drin.\r\nAlso verschwinde bloß nicht einfach\r\nmit deiner Kraft als Erweckter."
+    },
+    {
+      "key": "",
+      "read_index": "141",
+      "tag_source": "source_en",
+      "source_jp": "さて、それじゃあそろそろ\r\n集会所に戻るとしようか――",
+      "source_en": "",
+      "text": "Na dann. Sollen wir langsam zurück\r\nzu unserem Treffpunkt?"
+    },
+    {
+      "key": "",
+      "read_index": "142",
+      "tag_source": "source_en",
+      "source_jp": "もう戻る",
+      "source_en": "Return now",
+      "text": "Jetzt zurückkehren"
+    },
+    {
+      "key": "",
+      "read_index": "143",
+      "tag_source": "source_en",
+      "source_jp": "まだ戻らない",
+      "source_en": "Don't return yet",
+      "text": "Noch bleiben"
+    },
+    {
+      "key": "",
+      "read_index": "144",
+      "tag_source": "source_en",
+      "source_jp": "新しい《証拠》を入手したぞ！\r\nジョウホウヤに一応礼をしに行こう",
+      "source_en": "",
+      "text": "Wir haben einen neuen Beweis!\r\nBedanken wir uns bei der Informantin."
+    },
+    {
+      "key": "",
+      "read_index": "145",
+      "tag_source": "source_jp",
+      "source_jp": "これで条件は満たした――\r\n　　　　　<NPC 698>のところに戻ろう",
+      "source_en": "",
+      "text": "Das reicht. Kehren wir zurück\r\nzur <NPC 698>."
+    },
+    {
+      "key": "",
+      "read_index": "146",
+      "tag_source": "source_en",
+      "source_jp": "覚者、少しいいか？　話がある――",
+      "source_en": "",
+      "text": "Hast du kurz Zeit, Erweckter?\r\nIch muss mit dir reden."
+    },
+    {
+      "key": "",
+      "read_index": "147",
+      "tag_source": "source_en",
+      "source_jp": "よし、これで《諜報活動》がどういうものか\r\n大方は分かってもらえたか？",
+      "source_en": "",
+      "text": "Hast du jetzt ungefähr verstanden,\r\nwie ein Spähauftrag abläuft?"
+    },
+    {
+      "key": "",
+      "read_index": "148",
+      "tag_source": "source_en",
+      "source_jp": "《諜報活動》は、一日にしてならず――\r\n《尋問》や《潜入調査》もあわせて\r\n繰り返しながら進めていくものだ\r\n徐々に慣れて行けばいい",
+      "source_en": "",
+      "text": "So ein Spähauftrag reicht selten aus.\r\nMal verhören wir jemanden, mal ermitteln\r\nwir verdeckt, mal spähen wir wieder.\r\nMit der Zeit gewöhnst du dich daran."
+    },
+    {
+      "key": "",
+      "read_index": "149",
+      "tag_source": "source_en",
+      "source_jp": "――協力、感謝する\r\nまた明日からもよろしく頼む",
+      "source_en": "",
+      "text": "Danke für deine Hilfe.\r\nAuch morgen zähle ich auf dich."
+    },
+    {
+      "key": "",
+      "read_index": "150",
+      "tag_source": "source_en",
+      "source_jp": "あら、こんばんは\r\nあなたもジョウホウヤさんのお知り合い？",
+      "source_en": "",
+      "text": "Guten Abend. Kennst du\r\ndie Informantin auch?"
+    }
+  ]
+}

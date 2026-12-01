@@ -1,0 +1,652 @@
+{
+  "gmd_path": "ui\\00_message\\quest\\q10300400.gmd",
+  "arc_path": "\\quest\\q10300400.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "ねぇ！\r\n盗賊さんのアジトへ運ぶ食料\r\n準備できたから行きたいな！",
+      "source_en": "Hey!\r\nThe food for transport to the bandit hideout\r\nis ready, I'd like to come with!",
+      "text": "Hey! Die Vorräte fürs Banditenversteck\r\nsind gepackt. Können wir los?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "うんうん！\r\nその言葉待ってたよ！",
+      "source_en": "Yeah yeah!\r\nI was waiting for those words!",
+      "text": "Ja, genau das wollte ich hören!"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "今にも飛び出しちゃうほどの勢いだから\r\n準備できたら声かけてね！",
+      "source_en": "It's practically bursting,\r\nso tell me when you're ready!",
+      "text": "Ich kann's kaum erwarten! Sag mir\r\nBescheid, sobald du bereit bist."
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "今回は無事に運べてよかったね！\r\n食料！",
+      "source_en": "The food!\r\nI'm glad you were able to \r\ntransport it safely this time!",
+      "text": "Gut, dass wir die Vorräte diesmal\r\nheil abliefern konnten!"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "育ち盛りの盗賊さんたち――\r\nまだまだ食料必要みたいだし\r\nまた手伝ってね！",
+      "source_en": "Those young bandits—\r\nThey need plenty of food still, so\r\ncould you help me out again?",
+      "text": "Die jungen Diebe sind noch im\r\nWachstum und brauchen ordentlich\r\nzu essen. Hilfst du mir wieder?"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "いやー\r\nほんといつもすまねぇ！",
+      "source_en": "Ah...\r\nI really appreciate it, as always!",
+      "text": "Ach, wir machen Euch solche Umstände!"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "あっしら日陰者の盗賊に――\r\nここまでしてくれるお方は\r\n他にはいねぇでさぁ！",
+      "source_en": "For bandits like us, outcasts—\r\nain't nobody else who'd go this far!",
+      "text": "Für unsereins, einen Dieb, macht\r\nsonst niemand so einen Aufwand!"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "<NPC 580>の姐さんに\r\nあっしのこの感謝の気持ち\r\n腹いっぱい伝えておいてくだせぇ！",
+      "source_en": "Please tell Miss <NPC 580>\r\nhow grateful I am for this,\r\nwith all my heart!",
+      "text": "Richtet <NPC 580> bitte meinen Dank\r\naus. Von Herzen, hört Ihr?"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "お！\r\nいつでも行けるって顔してるね！",
+      "source_en": "Hey!\r\nYou've got that \"ready when you are\" look!",
+      "text": "Oh! Du siehst aus, als könnte\r\nes gleich losgehen!"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "よーし行くよ！\r\n行先はどうする？",
+      "source_en": "Alright, let's go!\r\nWhere should we head to?",
+      "text": "Dann nichts wie los!\r\nWelchen Weg nehmen wir?"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "静かな街道（ふつう）",
+      "source_en": "Quiet street (Normal)",
+      "text": "Ruhige Landstraße (normal)"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "厳重な関所（難しい）",
+      "source_en": "Strict checkpoint (Hard)",
+      "text": "Bewachter Grenzposten (schwer)"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "道沿いに行けば\r\nやばい魔物――いないよね？",
+      "source_en": "If we go along the road,\r\nthere won't be any dangerous enemies, right?",
+      "text": "Wenn wir auf der Straße bleiben,\r\nkommen doch keine besonders üblen\r\nMonster, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "やばくない魔物――\r\nなんているのかな？",
+      "source_en": "Is there even a monster that isn't dangerous...?",
+      "text": "Gibt es überhaupt Monster,\r\ndie nicht übel sind?"
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "盗賊さんのとこに行くには\r\n関所超えないとね",
+      "source_en": "To go to the bandits place,\r\nwe have to get past the checkpoint.",
+      "text": "Zu den Dieben kommen wir nur\r\nam Grenzposten vorbei."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "砦からも離れたとこにあるし\r\n人通りも少ないから\r\n注意して行かないとね！",
+      "source_en": "It's far from the fort too,\r\nand there are few people around,\r\nso we'll have to be wary!",
+      "text": "Der ist weit weg von der Festung.\r\nDa kommt kaum jemand vorbei.\r\nWir müssen gut aufpassen!"
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "まぁーこんなもんかなー\r\nよし！次だね",
+      "source_en": "Yeah, that's about it...\r\nAlright! What's next?",
+      "text": "Das war's hier wohl. Weiter geht's!"
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "ふぅー\r\nなんとか盗賊さんとこまでたどり着いたねー",
+      "source_en": "Whew...\r\nWe finally made it to the bandit's place.",
+      "text": "Puh! Wir haben's bis zum\r\nBanditenversteck geschafft!"
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "運んできた食料は渡しておくから\r\n\"あっしさん\"に一声かけてきてね！",
+      "source_en": "I've left the supplies here for you.\r\nPlease inform Ser Ash of our arrival.",
+      "text": "Ich lade die Vorräte ab. Sag du\r\nbitte Herrn Unsereins Bescheid!",
+      "alternate_sources": [
+        {
+          "source_jp": "\"運んできた食料は渡しておくから\r\n\"あっしさん\"に一声かけてきてね！\"",
+          "source_en": "I've left the supplies here for you.\r\nPlease inform Ser Ash of our arrival."
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "ティネス砦に帰りましょう（仮）",
+      "source_en": "Let's return to Fort Thines (Temp)",
+      "text": "Zur Festung Thines zurückkehren (vorläufig)"
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "林に行きます（仮）",
+      "source_en": "I'm going to the forest (tentative)",
+      "text": "Zum Wäldchen gehen (vorläufig)"
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "風車に行きます（仮）",
+      "source_en": "I'm going to the windmill (tentative)",
+      "text": "Zur Windmühle gehen (vorläufig)"
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "盗賊団のアジトに行きます（仮）",
+      "source_en": "I'm going to the bandit group's hideout (tentative)",
+      "text": "Zum Banditenversteck gehen (vorläufig)"
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "林に行きます（仮）",
+      "source_en": "unused",
+      "text": "Zum Wäldchen gehen (vorläufig)"
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "何が好き？（仮）",
+      "source_en": "What do you like? (Tentative)",
+      "text": "Was isst du gern? (vorläufig)"
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "牛（仮）",
+      "source_en": "Ox (tentative)",
+      "text": "Rind (vorläufig)"
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "豚（仮）",
+      "source_en": "Pig (tentative)",
+      "text": "Schwein (vorläufig)"
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "鶏（仮）",
+      "source_en": "Chicken (tentative)",
+      "text": "Huhn (vorläufig)"
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "美味しいよねー（仮）",
+      "source_en": "It's delicious (tentative)",
+      "text": "Lecker, stimmt's? (vorläufig)"
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "え、そうなの？（仮）",
+      "source_en": "Eh, is that so? (tentative)",
+      "text": "Ach, wirklich? (vorläufig)"
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "気が合うね！わたしも！（仮）",
+      "source_en": "I feel good about it! Me too! (tentative)",
+      "text": "Ich auch! Du hast Geschmack! (vorläufig)"
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "食料よ！\r\n食料の気配がするわ！",
+      "source_en": "Food!\r\nThere's a sign of food!",
+      "text": "Essen! Ich spüre, dass hier irgendwo\r\nwas zu essen ist!"
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "しっ！――聴こえる！\r\n食料が――\r\nアタシに語りかけてる！",
+      "source_en": "Shh! ...I can hear it!\r\nThe food...\r\nIt's speaking to me!",
+      "text": "Psst! Hörst du's?\r\nDas Essen spricht zu mir!"
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "（冷たい瓦礫の下だ――）",
+      "source_en": "(Beneath the cold rubble...)",
+      "text": "(Unter den kalten Trümmern …)"
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "（身もすくむ崖際だ――）",
+      "source_en": "(At the cliff's edge...)",
+      "text": "(Am Rand des furchterregenden Abgrunds …)"
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "（燃え盛る炎の中だ――）",
+      "source_en": "(In the roaring flames...)",
+      "text": "(In den lodernden Flammen …)"
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "瓦礫よ！\r\nあの瓦礫の下よ！",
+      "source_en": "The rubble! Under that rubble!",
+      "text": "Die Trümmer!\r\nDa drunter ist es!"
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "（ガラガラガラガラ！！）",
+      "source_en": "*rattle rattle!!*",
+      "text": "(Rumpel, polter, schepper!)"
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "おっ！",
+      "source_en": "Whoa!",
+      "text": "Oh!"
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "少しだけだけど\r\n食べられそうなものあったよ！",
+      "source_en": "I found a few things that \r\nlooked edible, though!",
+      "text": "Ein bisschen Essbares war dabei!"
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "崖際よ！\r\n落っこちたら一巻の終わり――\r\nそんなとこに食料はあるのよ！",
+      "source_en": "The cliff edge!\r\nOne wrong step and it's over—\r\nbut you can find food in places like that!",
+      "text": "Am Abgrund! Ein falscher Schritt\r\nund es ist vorbei. Genau da\r\nliegt bestimmt was zu essen!"
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "（ザク）",
+      "source_en": "(rustle)",
+      "text": "(Scharr!)"
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "（ザクザク......）",
+      "source_en": "(crunch...)",
+      "text": "(Scharr, scharr …)"
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "（ザクザク......ザク）",
+      "source_en": "*crunch... crunch...*",
+      "text": "(Scharr, scharr … scharr!)"
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "（ザクザク......ザクザク......）",
+      "source_en": "*crunch......crunch......*",
+      "text": "(Scharr, scharr … scharr, scharr …)"
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "（ザクザク......ザクザク......ザク......）",
+      "source_en": "*crunch...crunch...crunch...*",
+      "text": "(Scharr, scharr … scharr …\r\nscharr …)"
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "（ザクザク......ザクザク......ザク......ザク...）",
+      "source_en": "*crunch......crunch......crunch......crunch...*",
+      "text": "(Scharr, scharr … scharr …\r\nscharr … scharr …)"
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "うーん――",
+      "source_en": "Hmm...",
+      "text": "Hm …"
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "ここだと思ったのになぁ――\r\n確かに聴こえたんだよ？声！",
+      "source_en": "I thought this was the place...\r\nI could've sworn I heard a voice.",
+      "text": "Ich war sicher, dass es hier ist.\r\nIch hab's doch gehört!"
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "よぉぉぉぉおし！\r\n燃えて来たよ！",
+      "source_en": "Whoa, whoa!\r\nFire!",
+      "text": "Na also! Jetzt bin ich Feuer und Flamme!"
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "（メラメラメラメラ！！）",
+      "source_en": "*fire roaring*",
+      "text": "(Loder, knister, zisch!)"
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "おおおおおお！\r\nこれは――！\r\nアツアツの食料発見！",
+      "source_en": "Whoa!\r\nLook at this!\r\nWe've found piping hot food!",
+      "text": "Oh! Na, sieh einer an!\r\nEssen, noch ganz heiß!"
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "ねぇ――\r\nこれって――ゴブリンたちのものかな？",
+      "source_en": "Hey...\r\nDo you think this belongs to the goblins?",
+      "text": "Sag mal, gehört das alles\r\nden Goblins?"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "\"ナワバリ\"ってやつ？\r\nこのあたりにもいるんだねー",
+      "source_en": "They're protecting their territory.\r\nSo, goblins are here too.",
+      "text": "Ist das hier ihr Revier?\r\nDann gibt's auch hier welche.",
+      "alternate_sources": [
+        {
+          "source_jp": "\"ナワバリ\"ってやつ？このあたりにもいるんだねー",
+          "source_en": "They're protecting their territory.\r\nSo, goblins are here too."
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "そう言えばあの子――\r\nいっつも腹ペコのゴブリンの子\r\nまたどこかで倒れてないといいけど",
+      "source_en": "Speaking of which...\r\nThe goblin kid who's always starving.\r\nI hope they haven't collapsed somewhere again.",
+      "text": "Ach ja, der kleine Goblin,\r\nder immer Hunger hat … Hoffentlich\r\nliegt er nicht schon wieder irgendwo\r\nganz entkräftet herum."
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "もしかしたら――\r\nこの近くにいるかもしれないし\r\nちょっと探してみたいな",
+      "source_en": "They might be nearby.\r\nLet's search for 'em.",
+      "text": "Vielleicht ist er hier in der Nähe.\r\nIch würde gern nach ihm suchen."
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "え――\r\nそれらしい形跡は見つかったけど\r\nあの子はいなかった？",
+      "source_en": "Eh...\r\nFound some signs, but\r\nthat kid wasn't there?",
+      "text": "Du hast Spuren gefunden,\r\naber von ihm war nichts zu sehen?"
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "――そっか\r\nちょっとだけ食料見つかっただけで\r\nこっちにも誰もいなかったよ",
+      "source_en": "I see...\r\nI found a little bit of food,\r\nbut there's no one over here either.",
+      "text": "Ach so … Ich hab auch niemanden\r\ngesehen. Nur ein bisschen Essbares\r\nhab ich gefunden."
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "まぁ――きっとまたどこかで\r\n会えるよね？",
+      "source_en": "Well...\r\nWe'll run into them again sometime, right?",
+      "text": "Wir sehen ihn bestimmt\r\nirgendwo wieder, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "う～ん　食べられそうなものは...",
+      "source_en": "Hmmm... something edible...",
+      "text": "Hm, was davon kann man wohl essen?"
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "何かないかなぁ？",
+      "source_en": "I wonder if there's anything?",
+      "text": "Ob sich hier was findet?"
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "ねぇ！",
+      "source_en": "Hey!",
+      "text": "He!"
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "えぇ！？",
+      "source_en": "Eh!?",
+      "text": "Was?!"
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "こっち来ないでってば！",
+      "source_en": "Don't come over here!",
+      "text": "Bleib weg von mir!"
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "これは食べられそうだね！",
+      "source_en": "This looks edible!",
+      "text": "Das hier sieht essbar aus!"
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "あ！見て見て！\r\nこんなとこにもブタさん！",
+      "source_en": "Ah! Look, look!\r\nThere's a pig here, too!",
+      "text": "Sieh mal, hier gibt's auch Schweine!"
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "そうねー\r\n\"まずまずの食べごろ\"ってところね！",
+      "source_en": "Hmm...\r\n\"Just about ripe for eating,\" I'd say!",
+      "text": "Hm, die sind so langsam im\r\nrichtigen Alter für einen Braten!",
+      "alternate_sources": [
+        {
+          "source_jp": "そうねー\r\n\"まずまずの食べごろ\"ってところね！",
+          "source_en": "Hmm...\r\n\"Just about ripe for eating,\" I'd say!"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "ん？\r\nこの形――この湿り気――\r\nこれは――",
+      "source_en": "Hmm?\r\nThe shape... the moisture...\r\nThis is...",
+      "text": "Hm? Diese Form und diese\r\nfeuchte Schnauze … Das heißt …"
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "\"ブタの鼻占い\"によると\r\n運勢は最高ね！\r\n行くっきゃないよ！例の場所！",
+      "source_en": "'Pig Snout Fortune' says we're lucky right now!\r\nLet's go to that place!",
+      "text": "Mein Schweinerüssel-Orakel sagt:\r\nWir haben heute riesiges Glück!\r\nAuf zu unserem Fundort!",
+      "alternate_sources": [
+        {
+          "source_jp": "\"ブタの鼻占い\"によると運勢は最高ね！行くっきゃないよ！例の場所！",
+          "source_en": "'Pig Snout Fortune' says we're lucky right now!\r\nLet's go to that place!"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "※できれば選択肢実装したい",
+      "source_en": "※If possible, I would like to implement options",
+      "text": "Hinweis: Wenn möglich, Auswahl einbauen."
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "なんか――\r\nすっごくたくさんいるね\r\nでっかいネズミ――",
+      "source_en": "Look at that...\r\nThere are so many of them.\r\nBig rats...",
+      "text": "Mann, sind das viele dicke Ratten …"
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "いつか――\r\nこの子たちを食べないといけない日が\r\nやって来ないといいけど――",
+      "source_en": "I hope the day never comes when\r\nI have to eat these...",
+      "text": "Hoffentlich kommt nie der Tag,\r\nan dem wir die essen müssen …"
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "なんか――ちょっと疲れちゃったな\r\nあんまり食料とれなかったけど\r\nそろそろ帰ろっか",
+      "source_en": "I'm kinda tired...\r\nWe didn't get much food,\r\nso let's head back.",
+      "text": "Ich bin langsam müde. Wir haben\r\nnicht viel gefunden, aber wollen\r\nwir für heute zurück?"
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "魔物とも結構やりあって来たせいか\r\n食料落とす量減った気がしない？",
+      "source_en": "We're fighting more monsters.\r\nMaybe that's why they're\r\ndropping less food.",
+      "text": "Findest du nicht auch, dass wir\r\nnach all den Kämpfen weniger\r\nVorräte verlieren?"
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "もしかして――腕力ついた？\r\nそれとも気合い？\r\nさすがに強そうなの相手だと無理だけどね！",
+      "source_en": "Could it be that our strength has\r\nimproved? Or maybe it's just\r\nour fighting spirit? Still, against\r\nreally tough foes, it's a different story.",
+      "text": "Ob ich kräftiger geworden bin?\r\nOder geb ich mir nur mehr Mühe?\r\nBei richtig starken Monstern\r\nnützt das natürlich nichts."
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "もう！このへんゴツいのばっか！\r\n揃いも揃って\r\nマズそうな顔してるし！",
+      "source_en": "Ugh, they're all so tough around here!\r\nAnd to make matters worse,\r\nthey all look unappetizing too!",
+      "text": "Mensch, hier sind alle groß und grob!\r\nUnd keiner von denen sieht auch nur\r\nein bisschen lecker aus!"
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "ここ――\"あっしさん\"から聞いた\r\n特別な場所なんだー\r\nたくさん食料見つかるかも！",
+      "source_en": "This place... I heard from\r\n'Mr. Ash' that it's special.\r\nWe might find a lot of food here.",
+      "text": "Herr Unsereins hat mir von dieser\r\nbesonderen Stelle erzählt.\r\nHier finden wir bestimmt viel Essbares!",
+      "alternate_sources": [
+        {
+          "source_jp": "ここ――\"あっしさん\"から聞いた特別な場所なんだーたくさん食料見つかるかも！",
+          "source_en": "This place... I heard from\r\n'Mr. Ash' that it's special.\r\nWe might find a lot of food here."
+        }
+      ]
+    }
+  ]
+}

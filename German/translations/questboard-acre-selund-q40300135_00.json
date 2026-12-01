@@ -1,0 +1,22 @@
+{
+  "gmd_path": "ui\\00_message\\quest_info\\q40300135_00.gmd",
+  "arc_path": "\\quest\\q40300135.arc",
+  "entries": [
+    {
+      "key": "q40300135_00_664",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "他言無用、納品依頼",
+      "source_en": "Keep This Delivery Request a Secret",
+      "text": "Eine Lieferung unter uns"
+    },
+    {
+      "key": "q40300135_00_664",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "以下の物を探している\r\n訳は聞かないでくれ\r\n品物：<LQIM>\r\n個数：<LQVA>つ",
+      "source_en": "I'm looking for the following.\r\nDon't ask me why.\r\nItem:<LQIM>\r\nAmount:<LQVA>",
+      "text": "Gesucht: <LQIM>. Menge: <LQVA>\r\nStück. Bitte fragt nicht, wofür, und behaltet es\r\nfür euch."
+    }
+  ]
+}

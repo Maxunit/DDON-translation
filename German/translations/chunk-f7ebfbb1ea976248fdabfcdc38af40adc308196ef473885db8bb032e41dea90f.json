@@ -24,7 +24,7 @@
       "tag_source": "source_en",
       "source_jp": "メール <VAL>件分の黄金石 直接入手",
       "source_en": "<VAL> Golden Gemstones directly obtained.",
-      "text": "<VAL> Goldsteine direkt erhalten."
+      "text": "Goldsteine aus <VAL> Nachrichten\r\ndirekt erhalten."
     },
     {
       "key": "ana_mitem_get_opt_lpawnticket",
@@ -72,7 +72,7 @@
       "tag_source": "source_en",
       "source_jp": "新たなリーダーに任命されました。出撃確認画面に入り直して下さい",
       "source_en": "The party has a new leader. Please re-enter with\r\nthe party confirmation screen.",
-      "text": "Die Gruppe hat eine neue Leitung.\r\nMelde dich im Bestätigungsfenster der Gruppe erneut an."
+      "text": "Du bist die neue Gruppenleitung.\r\nÖffne die Aufbruchsbestätigung erneut."
     },
     {
       "key": "ana_no_contents_party_dissolution",
@@ -176,7 +176,7 @@
       "tag_source": "source_en",
       "source_jp": "すでに転移の力を失っている",
       "source_en": "It has already lost its power of transference.",
-      "text": "Die Übertragungskraft ist bereits erloschen."
+      "text": "Die Kraft zur Teleportation ist bereits erloschen."
     },
     {
       "key": "ana_ordeal_conf_start",
@@ -224,7 +224,7 @@
       "tag_source": "source_en",
       "source_jp": "ポーンに戦技の提案を受け\r\nシークレットアビリティを獲得！",
       "source_en": "You received a proposal for an\r\naugment from your pawn.\r\nGained Secret Augment!",
-      "text": "Dein Vasall hat dir eine\r\nBegabung vorgeschlagen.\r\nDu hast eine geheime Begabung erhalten!"
+      "text": "Dein Vasall hat dir eine Kampftechnik\r\nvorgeschlagen. Du hast eine geheime\r\nBegabung erhalten!"
     },
     {
       "key": "ana_partner_pawn_rwmsg_edit",
@@ -328,7 +328,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET>をパーティーに誘えませんでした",
       "source_en": "Could not invite \r\n<NAME TARGET> to the party.",
-      "text": "\r\n<NAME TARGET> konnte nicht in die Gruppe eingeladen werden."
+      "text": "<NAME TARGET>\r\nkonnte nicht in die Gruppe eingeladen werden."
     },
     {
       "key": "ana_party_invite_q",
@@ -344,7 +344,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET>のパーティーに参加できませんでした",
       "source_en": "<NAME TARGET> \r\ncould not join the party.",
-      "text": "<NAME TARGET>\r\nkonnte der Gruppe nicht beitreten."
+      "text": "Du konntest der Gruppe von\r\n<NAME TARGET> nicht beitreten."
     },
     {
       "key": "ana_party_join_in",
@@ -440,7 +440,7 @@
       "tag_source": "source_en",
       "source_jp": "すでに同じメンバーがパーティーにいます",
       "source_en": "There are already members in the party.",
-      "text": "Es sind bereits Mitglieder in der Gruppe."
+      "text": "Dieses Mitglied ist bereits in der Gruppe."
     },
     {
       "key": "ana_party_no_mainpawn",
@@ -464,7 +464,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME PAWN>をパーティーに入れられませんでした",
       "source_en": "Could not put \r\n<NAME PAWN> into the party.",
-      "text": "\r\n<NAME PAWN> konnte nicht in die Gruppe aufgenommen werden."
+      "text": "<NAME PAWN>\r\nkonnte nicht in die Gruppe aufgenommen werden."
     },
     {
       "key": "ana_party_pawn_invite_q",
@@ -480,7 +480,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME PAWN>をパーティーから外しました",
       "source_en": "Removed \r\n<NAME PAWN> from the party.",
-      "text": "\r\n<NAME PAWN> wurde aus der Gruppe entfernt."
+      "text": "<NAME PAWN>\r\nwurde aus der Gruppe entfernt."
     }
   ],
   "schema_version": 1,

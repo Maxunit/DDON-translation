@@ -1,0 +1,150 @@
+{
+  "gmd_path": "ui\\00_message\\pawn\\clan\\ppm004.gmd",
+  "arc_path": "\\clankyoten.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "主、スポット探索は\r\nクランショップから≪ポーン遠征隊≫を\r\n購入する必要がある",
+      "source_en": "Master, you must purchase [Pawn Expedition]\r\nfrom the Clan Store to explore that spot.",
+      "text": "Mein Herr, schaltet im Clan-Shop die\r\nVasallenexpeditionen frei. Dann können wir zur\r\nErkundung aufbrechen."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "我が主――ポーンがいまだクラフト中にて\r\nポーン遠征隊の探索には参加できない",
+      "source_en": "Master, Pawns occupied with crafting tasks\r\ncannot participate in the Pawn Expedition.",
+      "text": "Mein Herr, Vasallen mit laufendem\r\nHandwerksauftrag können an keiner\r\nExpedition teilnehmen."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "本日の探索目的地を知らされたい",
+      "source_en": "I would like to be informed\r\nof today's search destination.",
+      "text": "Gebt das heutige Erkundungsziel an."
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "主よ、本日は既にスポット探索派遣済みの様子\r\n探索には参加できない",
+      "source_en": "Master, I have already been\r\ndispatched to a spot search today.\r\nI am unable join the search.",
+      "text": "Mein Herr, ich war heute bereits auf\r\nErkundung. Eine weitere Teilnahme ist nicht\r\nmöglich."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "では、出発する",
+      "source_en": "Now then, I shall depart.",
+      "text": "Dann breche ich auf."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "所持品に<VAL>個分の空きが無い様子――\r\nこのままでは遠征成果をお渡しできない",
+      "source_en": "I require <VAL> free slots in your possession.\r\nMost regrettably, I can't give you the results\r\nof the expedition at this time.",
+      "text": "Die Tasche braucht <VAL> freie Plätze. Sonst\r\nkann ich Euch die Funde nicht übergeben."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_jp",
+      "source_jp": "《<VAL SPOT>》へ探索に向かい\r\n<VAL EMNAME><VAL>体等の\r\n討伐に成功した――",
+      "source_en": "We went to <VAL SPOT> to search\r\nfor <VAL><VAL EMNAME>. \r\nThe subjugation was successful...",
+      "text": "Erkundet:\r\n„<VAL SPOT>“.\r\nBesiegte Gegner:\r\n<VAL EMNAME> ×<VAL>."
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_jp",
+      "source_jp": "《<VAL SPOT>》へ探索に向かい\r\n生息していた<VAL EMNAME>\r\n<VAL>体等の討伐を行った――\r\n負傷は軽微",
+      "source_en": "I went to <VAL SPOT> to investigate\r\nand killed <VAL><VAL EMNAME>\r\nthat were living there.\r\nInjuries sustained were minor.",
+      "text": "In „<VAL SPOT>“\r\nhabe ich diese Gegner besiegt:\r\n<VAL EMNAME> ×<VAL>.\r\nNur leichte Verletzungen."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "《<VAL SPOT>》の探索からただ今帰還\r\n<VAL EMNAME><VAL>体等の\r\n討伐に成功した――他にご命令は？",
+      "source_en": "We have just returned from\r\nsearching <VAL SPOT> for <VAL EMNAME>\r\nand have successfully taken down <VAL> enemies—\r\nAny other orders, ser?",
+      "text": "In „<VAL SPOT>“\r\nwar die Jagd erfolgreich:\r\n<VAL EMNAME> ×<VAL>.\r\nWeitere Befehle?"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "我が主――《<VAL SPOT>》の探索中\r\n宝物を発見し、入手した\r\n――お受け取りを",
+      "source_en": "My Master explored <VAL SPOT>,\r\nfound and obtained treasure—\r\nPlease accept it.",
+      "text": "Mein Herr, ich war in\r\n„<VAL SPOT>“.\r\nDort habe ich einen Schatz gefunden und\r\nmitgebracht. Nehmt ihn entgegen."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "《<VAL SPOT>》探索任務完了\r\n探索成果として、宝物を入手した",
+      "source_en": "[<VAL SPOT>] search mission completed.\r\nObtained treasure as a result of exploration.",
+      "text": "Erkundung abgeschlossen.\r\n„<VAL SPOT>“.\r\nEin Schatz wurde sichergestellt."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "我が主、《<VAL SPOT>》の\r\n探索任務が完了し、宝物を入手\r\n――軽微な消耗はあるが\r\n任務遂行には問題無し",
+      "source_en": "Master, [<VAL SPOT>] 's\r\nsearch mission is completed,\r\nand the following treasure is obtained—\r\nPhysical status: minor wear and tear,\r\nbut no problems in carrying out the mission.",
+      "text": "Mein Herr, die Erkundung ist abgeschlossen.\r\n„<VAL SPOT>“.\r\nEin Schatz wurde sichergestellt.\r\nLeichte Erschöpfung, weiterhin einsatzfähig."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "――我が主、さらにご報告が\r\n《<VAL SPOT>》に異変あり\r\nクランメンバーとの共同探索をお勧めする",
+      "source_en": "Master, I have more to report.\r\nThere is an anomaly found\r\nin [<VAL SPOT>];\r\nI recommend a joint search with clan members.",
+      "text": "Weitere Meldung, mein Herr.\r\nIn „<VAL SPOT>“\r\nstimmt etwas nicht.\r\nIch empfehle, mit dem Clan nachzusehen."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "遠征成果取り忘れには、ご注意を",
+      "source_en": "Be careful not to forget to take the expedition\r\nresults!",
+      "text": "Denkt daran, die Expeditionsfunde abzuholen."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "――ご用件は？",
+      "source_en": "Need something, ser?",
+      "text": "Was gibt es?"
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "本日も、円滑なる使命達成を",
+      "source_en": "A smooth mission completion today as well!",
+      "text": "Viel Erfolg bei Eurer heutigen Mission."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "――覚者の同志殿に力が劣らぬよう\r\nポーンに可能な最大限の努力は行う所存",
+      "source_en": "I will do my best to be as powerful\r\nas my Arisen comrade.",
+      "text": "Ich werde alles tun, um Euren Mitstreitern\r\nunter den Erweckten in nichts nachzustehen."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "壁の凹凸、謎めいた梁――\r\n未発見の部屋の存在は、否定できない\r\n――主よ、探索の継続を勧める",
+      "source_en": "Uneven walls, enigmatic beams—\r\nThe existence of undiscovered rooms is undeniable.\r\nLord, I encourage you to continue your search!",
+      "text": "Vorsprünge an den Wänden, ungewöhnliche\r\nBalken. Ich halte verborgene Räume für\r\nmöglich. Sucht weiter, mein Herr."
+    }
+  ]
+}

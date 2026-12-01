@@ -8,7 +8,7 @@
       "tag_source": "source_en",
       "source_jp": "そのエリアに遠征する権利を購入していません",
       "source_en": "You haven't bought the right to explore that Area.",
-      "text": "Du hast die Expedition für dieses Gebiet noch nicht freigeschaltet."
+      "text": "Du hast die Expeditionsberechtigung\r\nfür dieses Gebiet noch nicht gekauft."
     },
     {
       "key": "area_list_header2",
@@ -64,7 +64,7 @@
       "tag_source": "source_en",
       "source_jp": "ポーン遠征隊に派遣するため\r\nパーティーを離脱しますがよろしいですか？\r\n<COL AA1414>※パーティーからメインポーンがいなくなると\r\n　サポートポーンも自動的に離脱します</COL>",
       "source_en": "I will depart from the party in order to dispatch\r\nthe Pawn Expedition Corps.\r\nIs that acceptable?\r\n<COL AA1414>*If the main pawn is no longer in the\r\nparty,\r\nsupport pawns will automatically withdraw as\r\nwell.</COL>",
-      "text": "Dein Partnervasall verlässt die Gruppe,\r\num auf Expedition zu gehen.\r\nFortfahren?\r\n<COL AA1414>Verlässt der Hauptvasall die Gruppe,\r\nverlassen auch die Hilfsvasallen\r\nautomatisch\r\ndie Gruppe.</COL>"
+      "text": "Für die Expedition wird die Gruppe\r\nverlassen. Fortfahren?\r\n<COL AA1414>Verlässt der Hauptvasall die Gruppe,\r\nverlassen sie auch die Hilfsvasallen.</COL>"
     },
     {
       "key": "sally_need_partner_notice",
@@ -128,7 +128,7 @@
       "tag_source": "source_en",
       "source_jp": "<COL ffdc78>黄金石<VAL>個</COL>を消費して\r\n直ちに派遣できるようにしますか？\r\n（所持数：<VAL>）",
       "source_en": "<COL ffdc78>Would you like to\r\nconsume <VAL></COL> Golden Gemstones to be able to\r\ndispatch immediately?\r\n(Number in possession: <VAL>)",
-      "text": "<COL ffdc78>Möchtest du\r\n<VAL></COL> Goldsteine einsetzen,\r\num sofort eine Expedition zu starten?\r\n(Im Besitz: <VAL>)"
+      "text": "<COL ffdc78>Möchtest du <VAL></COL> Goldsteine\r\neinsetzen, um sofort wieder eine\r\nExpedition entsenden zu können?\r\n(Im Besitz: <VAL>)"
     },
     {
       "key": "sally_recover_cost_notice",
@@ -144,7 +144,7 @@
       "tag_source": "source_en",
       "source_jp": "ポーン遠征隊が帰還しています\r\n<COL ffdc78>パートナーポーンから報酬を確認してください</COL>",
       "source_en": "The Pawn Expedition Corps has returned.\r\n<COL ffdc78>Please check the rewards from your\r\nPartner Pawn.</COL>",
-      "text": "Dein Partnervasall ist zurück.\r\n<COL ffdc78>Sprich mit ihm, um deine\r\nBelohnungen abzuholen.</COL>"
+      "text": "Die Vasallenexpedition ist zurück.\r\n<COL ffdc78>Sprich mit deinem Partnervasallen,\r\num die Belohnungen einzusehen.</COL>"
     },
     {
       "key": "sally_state_not_enough_cost_notice",
@@ -152,7 +152,7 @@
       "tag_source": "source_en",
       "source_jp": "ポーン遠征隊を派遣していません\r\n再度、ポーン遠征隊を派遣するには\r\n次回のリセット時間までお待ちいただくか\r\n黄金石を使用することで直ちに派遣できます\r\nパートナーポーンを訪ねてみてください\r\n(リセット時間はプレイマニュアルをご覧ください)",
       "source_en": "We have not dispatched a Pawn Expedition Corps.\r\nTo dispatch the Pawn Expedition Corps again,\r\nplease wait until the next reset time or you can\r\nimmediately dispatch it by using Golden Gemstones.\r\nPlease visit the Partner Pawn.\r\n(Please refer to the play manual for reset times)",
-      "text": "Die Vasallenexpedition ist derzeit nicht verfügbar.\r\nFür eine weitere Expedition\r\nwarte auf die nächste Zurücksetzung\r\noder setze Goldsteine ein.\r\nSprich dazu mit deinem Partnervasallen.\r\n(Die Zeiten stehen im Spielhandbuch.)"
+      "text": "Es läuft keine Vasallenexpedition.\r\nFür eine weitere Expedition\r\nwarte auf die nächste Zurücksetzung\r\noder setze Goldsteine ein.\r\nSprich dazu mit deinem Partnervasallen.\r\n(Die Zeiten stehen im Spielhandbuch.)"
     },
     {
       "key": "sally_state_not_have_expedition",
@@ -192,7 +192,7 @@
       "tag_source": "source_en",
       "source_jp": "ポーン遠征隊の派遣を中止しました\r\n次回、クラン拠点へ訪れた時に帰還します",
       "source_en": "We have canceled the dispatch of the Pawn\r\nExpedition Corps.\r\nThey will return when we next visit the Clan Hall.",
-      "text": "Die Vasallenexpedition wurde\r\nabgebrochen.\r\nDein Partnervasall kehrt beim nächsten Besuch im Clan-Stützpunkt zurück."
+      "text": "Die Vasallenexpedition wurde abgebrochen.\r\nBeim nächsten Besuch im Clan-Stützpunkt\r\nkehren die Vasallen zurück."
     },
     {
       "key": "sally_use_gp",

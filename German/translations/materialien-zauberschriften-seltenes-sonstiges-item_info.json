@@ -1,0 +1,1342 @@
+{
+  "gmd_path": "ui\\00_message\\common\\item_info.gmd",
+  "arc_path": "\\ui\\item_info.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "570",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n暗い所で青白く発光する特殊な虫",
+      "source_en": "A special insect that emits a pale light in dark\r\nplaces.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEines jener seltenen Insekten, die im Dunkeln\r\nbläulich weiß leuchten."
+    },
+    {
+      "key": "",
+      "read_index": "610",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n亡者魔術師が手にするぼろぼろの魔道書",
+      "source_en": "Tattered grimoire\r\nheld by a necromancer.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nZerfleddertes Buch eines Untotenmagiers."
+    },
+    {
+      "key": "",
+      "read_index": "643",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n幽姫が手にする黒革張りの魔道書",
+      "source_en": "A black leather-bound\r\ngrimoire held by the Ghost Princess.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nZauberbuch einer Geisterkaiserin\r\nmit einem Einband aus schwarzem Leder."
+    },
+    {
+      "key": "",
+      "read_index": "827",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n何も記載されていないスクロール",
+      "source_en": "Scroll with nothing written on it.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nEine unbeschriebene Schriftrolle."
+    },
+    {
+      "key": "",
+      "read_index": "828",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n力の印が付与されたスクロール",
+      "source_en": "Scrolls imbued with the mark of power.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit dem Zeichen der Kraft."
+    },
+    {
+      "key": "",
+      "read_index": "829",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n護の印が付与されたスクロール",
+      "source_en": "Scroll with a Protective Seal.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit dem Zeichen des Schutzes."
+    },
+    {
+      "key": "",
+      "read_index": "830",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n魔力の印が付与されたスクロール",
+      "source_en": "Scrolls imbued with Magick seals.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit dem Zeichen der Magie."
+    },
+    {
+      "key": "",
+      "read_index": "831",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n魔護の印が付与されたスクロール",
+      "source_en": "Scrolls imbued with the mark of Demon Safeguard.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit dem Zeichen des Magieschutzes."
+    },
+    {
+      "key": "",
+      "read_index": "832",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n剛力の印が付与されたスクロール",
+      "source_en": "Scroll with the mark of Herculean Strength.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit dem Zeichen der Stärke."
+    },
+    {
+      "key": "",
+      "read_index": "833",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n守護の印が付与されたスクロール",
+      "source_en": "Scrolls imbued with the mark of magick protection.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit dem Zeichen der Abwehr."
+    },
+    {
+      "key": "",
+      "read_index": "834",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n魔道力の印が付与されたスクロール",
+      "source_en": "Scrolls imbued with the mark of magickal power.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit dem Zeichen der höheren Magie."
+    },
+    {
+      "key": "",
+      "read_index": "835",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n魔加護の印が付与されたスクロール",
+      "source_en": "Scrolls imbued with the mark of Divine Protection.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit dem Zeichen der Magieabwehr."
+    },
+    {
+      "key": "",
+      "read_index": "836",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n火の印が付与されたスクロール",
+      "source_en": "Scrolls imbued with the mark of Fire.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit dem Zeichen des Feuers."
+    },
+    {
+      "key": "",
+      "read_index": "837",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n氷の印が付与されたスクロール",
+      "source_en": "Scrolls imbued with the mark of ice.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit dem Zeichen des Eises."
+    },
+    {
+      "key": "",
+      "read_index": "838",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n雷の印が付与されたスクロール",
+      "source_en": "Scrolls imbued with the mark of Lightning.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit dem Zeichen des Blitzes."
+    },
+    {
+      "key": "",
+      "read_index": "839",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n聖の印が付与されたスクロール",
+      "source_en": "Scrolls imbued with the mark of Holy.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit einem heiligen Zeichen."
+    },
+    {
+      "key": "",
+      "read_index": "840",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n闇の印が付与されたスクロール",
+      "source_en": "Scrolls imbued with the mark of Dark.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit dem Zeichen der Dunkelheit."
+    },
+    {
+      "key": "",
+      "read_index": "841",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n水辺でよくみられる貝殻",
+      "source_en": "Shells commonly found near water.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEine Schale, wie man sie oft am Ufer findet."
+    },
+    {
+      "key": "",
+      "read_index": "842",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nやや珍しい五段層が美しい巻き貝",
+      "source_en": "Slightly rare\r\nspiral shell with beautiful five-layered patterns.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEtwas seltenere Meeresschnecke mit\r\nfünf hübschen Windungen."
+    },
+    {
+      "key": "",
+      "read_index": "843",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n大きな波型の美しい二枚貝",
+      "source_en": "Beautiful shell with a large wave-like shape.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEine große, schön gewellte Muschelschale."
+    },
+    {
+      "key": "",
+      "read_index": "844",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nホブゴブリンが持っていた短剣",
+      "source_en": "A dagger that the Hobgoblin was carrying.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDiesen Dolch trug ein Hobgoblin."
+    },
+    {
+      "key": "",
+      "read_index": "845",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n上級オークが使う粗い意匠付き金具",
+      "source_en": "Rough Ornamented Fittings Used by High-level Orcs.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nGrober Metallbeschlag mit einem Ornament,\r\nwie ihn ranghohe Orks verwenden."
+    },
+    {
+      "key": "",
+      "read_index": "846",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n冥府の騎士が身に付けた紋章付き金具",
+      "source_en": "Gold fittings with a crest worn by the Knight of\r\nthe Netherworld.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin Metallabzeichen mit Wappen. Es gehörte\r\neinem Ritter der Unterwelt."
+    },
+    {
+      "key": "",
+      "read_index": "847",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nリビングアーマーの鎧留め具",
+      "source_en": "Armor Fastener\r\nfor Living Armor.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDer Verschluss einer Belebten Rüstung."
+    },
+    {
+      "key": "",
+      "read_index": "848",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nメルゴダの民が身に付ける指輪。希少品",
+      "source_en": "Ring worn by the\r\npeople of Mergoda. A rare item.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin seltener Ring, wie ihn das Volk\r\nvon Melgoda trägt."
+    },
+    {
+      "key": "",
+      "read_index": "849",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n骨の剛剣士が纏持つ大剣の一部",
+      "source_en": "A part of the\r\ngreatsword wielded by the fortified swordsman of\r\nbone.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nBruchstück vom Großschwert eines\r\nSkelettkriegers."
+    },
+    {
+      "key": "",
+      "read_index": "850",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n錬魔に刺さっていた欠けた金属杭",
+      "source_en": "A chipped metal\r\nstake embedded in a spell.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nBeschädigter Metallpflock, der einst\r\nin einem Alchemiemonster steckte."
+    },
+    {
+      "key": "",
+      "read_index": "851",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n不思議な意匠の施された金属杭",
+      "source_en": "Metal stake with\r\nintricate design.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin Metallpflock mit seltsamen Verzierungen."
+    },
+    {
+      "key": "",
+      "read_index": "852",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n錬魔に刺さっていた制御用の金属杭",
+      "source_en": "A control metal stake that was embedded in a\r\nspell.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nMit diesem Metallpflock hielt man das\r\nAlchemiemonster unter Kontrolle,\r\nin dem er steckte."
+    },
+    {
+      "key": "",
+      "read_index": "853",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n巨人族が纏う分厚い装甲具の金片",
+      "source_en": "Gold shards from\r\nthe thick armor worn by Giants.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin Stück aus dem dicken Metallpanzer\r\neines Riesen."
+    },
+    {
+      "key": "",
+      "read_index": "854",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n巨人兵から剥離した汚れた板金",
+      "source_en": "Dirty Sheet\r\nMetal Stripped from a Giant Soldier.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEine schmutzige Metallplatte, die sich\r\nvon einem Riesensoldaten gelöst hat."
+    },
+    {
+      "key": "",
+      "read_index": "855",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n巨人兵から剥離した幾何学模様の板金",
+      "source_en": "Geometric-patterned sheet metal stripped from a\r\nGiant Soldier.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nMetallplatte mit geometrischem Muster.\r\nSie hat sich von einem Riesensoldaten gelöst."
+    },
+    {
+      "key": "",
+      "read_index": "856",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n巨人兵の体表を覆う美しくも頑健な装甲板",
+      "source_en": "Beautiful and\r\ndurable armor plates that cover the surface of the\r\nGiant's body.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nSchöne, widerstandsfähige Platte aus dem\r\nKörperpanzer eines Riesensoldaten."
+    },
+    {
+      "key": "",
+      "read_index": "857",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n黄金竜の体に固定されていた高度な術楔",
+      "source_en": "Limited availability crafting material:\r\nAn advanced magickal wedge that was fixed to the\r\nbody of the Golden Dragon.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin meisterhaft gefertigter Zauberkeil, der\r\nim Körper des Golddrachen befestigt war."
+    },
+    {
+      "key": "",
+      "read_index": "858",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n錬金術師が薬の調合に使用する媒体",
+      "source_en": "Alchemized\r\nmedium used by alchemists for concocting potions.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nAlchemisten verwenden dieses Mittel\r\nzum Ansetzen von Arzneien."
+    },
+    {
+      "key": "",
+      "read_index": "859",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nゴブリンボマー（ＬＶ．25～）が調合した火薬",
+      "source_en": "Explosives concocted by Goblin Bombers (LV. 25～).",
+      "text": "Handwerksmaterial (Sonstiges)\r\nSchießpulver von einem Goblinbomber\r\nab St. 25."
+    },
+    {
+      "key": "",
+      "read_index": "1047",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n強力な魔力の印が付与されたスクロール",
+      "source_en": "Scrolls with powerful magickal seals.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit einem mächtigen Zauberzeichen."
+    },
+    {
+      "key": "",
+      "read_index": "1048",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n禍々しく不気味な質感の翼膜",
+      "source_en": "Limited availability crafting material:\r\nWing membranes with a spooky and eerie texture.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEine Flügelhaut, die sich unheimlich anfühlt."
+    },
+    {
+      "key": "",
+      "read_index": "1049",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n幾人もの血を吸った革製のベルト",
+      "source_en": "Limited availability crafting material:\r\nA leather belt that has absorbed the blood of\r\nmany.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin Ledergürtel, der das Blut vieler Menschen\r\naufgesogen hat."
+    },
+    {
+      "key": "",
+      "read_index": "1056",
+      "tag_source": "source_en",
+      "source_jp": "特定の場所でのみ入手できるクラフト用素材\r\n瘴気に晒され濁った竜力が結晶化したもの",
+      "source_en": "Crafting Material that can only be obtained in\r\nspecific locations.\r\nIt is a crystallization of Dragon Force that has\r\nbeen tainted by exposure to miasma.",
+      "text": "Ortsgebundenes Handwerksmaterial\r\nDrachenkraft, die im Pestdunst trüb wurde\r\nund zu einem Kristall erstarrte."
+    },
+    {
+      "key": "",
+      "read_index": "1057",
+      "tag_source": "source_en",
+      "source_jp": "特定の場所でのみ入手できるクラフト用素材\r\n祭祀場に渦巻く古い竜力が結晶化したもの",
+      "source_en": "Crafting Material that can only be obtained in\r\nspecific locations.\r\nIt is a crystallization of Dragon Force that\r\nswirls in the Ritual Hall.",
+      "text": "Ortsgebundenes Handwerksmaterial\r\nUralte Drachenkraft, die an einem Kultort\r\nwirbelte und dann kristallisierte."
+    },
+    {
+      "key": "",
+      "read_index": "1058",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n大地の力が宿るガラス質の欠片",
+      "source_en": "Limited availability crafting material:\r\nGlass-like shards imbued with the power of the\r\nearth.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin Glassplitter, in dem die Kraft der Erde ruht."
+    },
+    {
+      "key": "",
+      "read_index": "1059",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n大地の力が宿る大樹からできた琥珀",
+      "source_en": "Limited availability crafting material:\r\nAn amber made from the power of the earth\r\ndwelling within a mighty tree.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nBernstein aus einem mächtigen Baum,\r\nin dem die Kraft der Erde ruht."
+    },
+    {
+      "key": "",
+      "read_index": "1060",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n大地の力が凝縮された多角の水晶",
+      "source_en": "Limited availability crafting material:\r\nA multi-faceted crystal that condenses the power\r\nof the earth.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin vielkantiger Quarz, in dem sich\r\ndie Kraft der Erde verdichtet hat."
+    },
+    {
+      "key": "",
+      "read_index": "1061",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n秩序の乱れを誘発する妖しき雫",
+      "source_en": "Limited availability crafting material:\r\nMysterious droplets that induce a disturbance of\r\norder.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin sonderbarer Tropfen,\r\nder die Ordnung ins Wanken bringt."
+    },
+    {
+      "key": "",
+      "read_index": "1062",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n秩序の乱れを誘発する妖しき水",
+      "source_en": "Limited availability crafting material:\r\nMysterious water that induces disorder in the\r\norder.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin unheimliches Wasser,\r\ndas die Ordnung ins Wanken bringt."
+    },
+    {
+      "key": "",
+      "read_index": "1063",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n秩序の乱れを誘発する妖しき氷塊",
+      "source_en": "Limited availability crafting material:\r\nMysterious ice chunks that induce a disturbance\r\nof order.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin unheimlicher Eisblock,\r\nder die Ordnung ins Wanken bringt."
+    },
+    {
+      "key": "",
+      "read_index": "1064",
+      "tag_source": "source_en",
+      "source_jp": "特定の場所でのみ入手できるクラフト用素材\r\n大樹の生命力を含む竜力が結晶化したもの",
+      "source_en": "Crafting Material that can only be obtained in\r\nspecific locations.\r\nIt is a crystallization of Dragon Force that\r\ncontains the vitality of the great tree.",
+      "text": "Ortsgebundenes Handwerksmaterial\r\nKristallisierte Drachenkraft, durchdrungen\r\nvon der Lebenskraft eines mächtigen Baumes."
+    },
+    {
+      "key": "",
+      "read_index": "1065",
+      "tag_source": "source_en",
+      "source_jp": "特定の場所でのみ入手できるクラフト用素材\r\n黄金の輝きを放つ竜力が結晶化したもの",
+      "source_en": "Crafting Material that can only be obtained in\r\nspecific locations.\r\nCrystallized Dragon Force that radiates a golden\r\nglow.",
+      "text": "Ortsgebundenes Handwerksmaterial\r\nGoldglänzende Drachenkraft in Kristallform."
+    },
+    {
+      "key": "",
+      "read_index": "1066",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n真珠のように輝く乳白色の希少な貝",
+      "source_en": "A rare shell that shines like a pearl with a\r\nmilky white color.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEine seltene, milchweiße Muschel,\r\ndie glänzt wie eine Perle."
+    },
+    {
+      "key": "",
+      "read_index": "1108",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n広く使われている伝統的な火薬",
+      "source_en": "Traditionally used gunpowder widely used for\r\ncrafting.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nHerkömmliches, weitverbreitetes Schießpulver."
+    },
+    {
+      "key": "",
+      "read_index": "1140",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n何らかのスペルが書き込まれた切れ端",
+      "source_en": "Scrap written with some kind of spell.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin Fetzen, auf dem ein Zauberspruch steht."
+    },
+    {
+      "key": "",
+      "read_index": "1141",
+      "tag_source": "source_en",
+      "source_jp": "魔導書系のクラフト用素材\r\n見慣れぬ印が付与されたスクロール",
+      "source_en": "Scroll with an unfamiliar seal.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit einem fremden Zeichen."
+    },
+    {
+      "key": "",
+      "read_index": "1148",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n墓場に散らばる怨嗟のこもった小石",
+      "source_en": "Gravel scattered\r\nin the graveyard, filled with lamentation.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nKies vom Friedhof, in dem tiefer Groll steckt."
+    },
+    {
+      "key": "",
+      "read_index": "1149",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n罪人に使われていた重い石枷",
+      "source_en": "Heavy iron shackles that were used by criminals.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nSchwere Steinfesseln, mit denen man früher\r\nGefangene fesselte."
+    },
+    {
+      "key": "",
+      "read_index": "1156",
+      "tag_source": "source_en",
+      "source_jp": "特定の場所でのみ入手できるクラフト用素材\r\n天空に広がる竜力が結晶化したもの",
+      "source_en": "Crafting Material that can only be obtained in\r\nspecific locations.\r\nIt is a crystallization of the Dragon Force that\r\nspreads in the sky,.",
+      "text": "Ortsgebundenes Handwerksmaterial\r\nDrachenkraft, die sich über den Himmel\r\nverteilte und kristallisierte."
+    },
+    {
+      "key": "",
+      "read_index": "1157",
+      "tag_source": "source_en",
+      "source_jp": "入手機会の限られたクラフト素材\r\nハリのある竜髭",
+      "source_en": "Limited availability crafting material\r\nDragon Beard with a firm texture.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nSteifes Barthaar eines Drachen."
+    },
+    {
+      "key": "",
+      "read_index": "1158",
+      "tag_source": "source_en",
+      "source_jp": "入手機会の限られたクラフト素材\r\n特に長くハリのある竜髭",
+      "source_en": "Limited availability crafting material\r\nEspecially long and sturdy Dragon Beard material.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nSehr langes, steifes Barthaar eines Drachen."
+    },
+    {
+      "key": "",
+      "read_index": "1159",
+      "tag_source": "source_en",
+      "source_jp": "入手機会の限られたクラフト素材\r\n強い竜力に満ちた長い竜髭",
+      "source_en": "Limited availability crafting material\r\nLong Dragon Beard filled with powerful Dragon\r\nForce.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nLanges Barthaar voller Drachenkraft."
+    },
+    {
+      "key": "",
+      "read_index": "1163",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n暗いところを好む、糸を吐くイモムシ",
+      "source_en": "A caterpillar that prefers dark places and spits\r\nout string.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEine Fäden spinnende Raupe, die sich am\r\nliebsten im Dunkeln aufhält."
+    },
+    {
+      "key": "",
+      "read_index": "1164",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nホラアナカイコの繭から作った強度のある糸",
+      "source_en": "Strong thread made from the cocoon of the Cave\r\nSilkworm.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nReißfester Faden aus dem Kokon\r\neines Höhlenseidenspinners."
+    },
+    {
+      "key": "",
+      "read_index": "1168",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n生命力を濃縮したかのように輝く樹脂",
+      "source_en": "A resin that shines as if it has been enriched\r\nwith vitality.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDieses Harz glänzt, als wäre die Lebenskraft\r\ndes Baumes darin gebündelt."
+    },
+    {
+      "key": "",
+      "read_index": "1170",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n苔から作ったきめの細かい紙",
+      "source_en": "Fine paper made from moss.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nFeines, gleichmäßiges Papier aus Moos."
+    },
+    {
+      "key": "",
+      "read_index": "1180",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n覗きこむと視界が屈折して映る石",
+      "source_en": "Limited availability crafting material:\r\nA stone that, when looked into, refracts the\r\nfield of view.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nBlickt man durch diesen Stein,\r\nerscheint das Bild mehrfach gebrochen."
+    },
+    {
+      "key": "",
+      "read_index": "1181",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n様々な幻像が映ると伝えられる輝く石",
+      "source_en": "Limited availability crafting material:\r\nA shining stone said to reflect various illusions.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nIn diesem glänzenden Stein sollen sich\r\nallerlei Trugbilder zeigen."
+    },
+    {
+      "key": "",
+      "read_index": "1182",
+      "tag_source": "source_en",
+      "source_jp": "特定の場所でのみ入手できるクラフト用素材\r\n強大な淀みの中で渦巻く竜力が結晶化したもの ",
+      "source_en": "Crafting Material that can only be obtained in\r\nspecific locations.\r\nIt is a crystallization of Dragon Force that\r\nswirls within powerful stagnation.",
+      "text": "Ortsgebundenes Handwerksmaterial\r\nDrachenkraft, die in einem gewaltigen\r\nStrudel wirbelte und kristallisierte."
+    },
+    {
+      "key": "",
+      "read_index": "1183",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n破滅へと誘う妖しき滴",
+      "source_en": "Limited availability crafting material:\r\nMysterious droplets that lead to destruction.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin rätselhafter Tropfen,\r\nder ins Verderben lockt."
+    },
+    {
+      "key": "",
+      "read_index": "1184",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n破滅へと誘う妖しき水",
+      "source_en": "Limited availability crafting material:\r\nMysterious water that entices towards destruction.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin rätselhaftes Wasser,\r\ndas ins Verderben lockt."
+    },
+    {
+      "key": "",
+      "read_index": "1185",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n破滅へと誘う妖しき氷塊 ",
+      "source_en": "Limited availability crafting material:\r\nMysterious ice chunks that lead to destruction.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin rätselhafter Eisblock,\r\nder ins Verderben lockt."
+    },
+    {
+      "key": "",
+      "read_index": "1395",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n何らかの文字列が刻み込まれた\r\n古い陶器の欠片",
+      "source_en": "A fragment of\r\nold pottery with some kind of inscription engraved\r\non it.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nAlte Tonscherbe mit eingeritzten Schriftzeichen."
+    },
+    {
+      "key": "",
+      "read_index": "1396",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n陶器で出来た古い呪具",
+      "source_en": "An old charm made of pottery.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin altes Zauberamulett aus gebranntem Ton."
+    },
+    {
+      "key": "",
+      "read_index": "1401",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n何らかの用途に合わせて成型された鉄の小片",
+      "source_en": "Small pieces of\r\niron molded for various purposes.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nKleines Stück Eisen, das für einen\r\nunbekannten Zweck geformt wurde."
+    },
+    {
+      "key": "",
+      "read_index": "1402",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n栄誉ある古将の墓に共に埋葬された鎖帷子",
+      "source_en": "Chain Hauberk\r\nburied together in the tomb of a renowned ancient\r\ngeneral.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDieses Kettenhemd lag im Grab eines einst\r\nhochgeehrten Feldherrn."
+    },
+    {
+      "key": "",
+      "read_index": "1405",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n遺跡内に散らばる何らかの像の破片",
+      "source_en": "Fragments of\r\nsome kind of statue scattered throughout the\r\nruins.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin Bruchstück einer Statue, wie sie in\r\nden Ruinen verstreut liegen."
+    },
+    {
+      "key": "",
+      "read_index": "1406",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n遺跡内に安置されていた聖なる女神像",
+      "source_en": "Holy Statue of\r\nthe Sacred Goddess, which was enshrined within the\r\nruins.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nHeilige Göttinnenstatue, die einst in\r\nden Ruinen aufgestellt war."
+    },
+    {
+      "key": "",
+      "read_index": "1408",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n侵食魔の犠牲となった獣の死骸",
+      "source_en": "The carcass of a\r\nbeast that fell victim to the Corruption's\r\ninfection.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDie Überreste eines Tiers, das einem\r\nbefallenen Dämon zum Opfer fiel."
+    },
+    {
+      "key": "",
+      "read_index": "1411",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n何らかの生物から剥がれ落ちたらしき\r\n甲羅の一部",
+      "source_en": "Some part of a\r\nshell that seems to have fallen off from some kind\r\nof creature.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDieses Panzerstück hat sich scheinbar\r\nvon einem Lebewesen gelöst."
+    },
+    {
+      "key": "",
+      "read_index": "1412",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n何らかの古代生物が遺したと思しき\r\n巨大な甲羅の一部",
+      "source_en": "A part of a giant shell that appears to have been\r\nleft behind by some ancient creature.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nTeil eines gewaltigen Panzers, den wohl\r\nein urzeitliches Lebewesen hinterließ."
+    },
+    {
+      "key": "",
+      "read_index": "1413",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nフィンダムの文字が記された\r\n古い書物の切れ端",
+      "source_en": "A fragment of an old book with the words of\r\nPhindym inscribed on it.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nFetzen eines alten Buchs, beschrieben\r\nmit Zeichen aus Phindym."
+    },
+    {
+      "key": "",
+      "read_index": "1414",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n何らかの祈りの加護を受けた\r\n非常に古い書物",
+      "source_en": "An extremely old book that has received the\r\nblessings of some kind of divine protection.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin uraltes Buch, das wohl durch\r\nein Gebet gesegnet wurde."
+    },
+    {
+      "key": "",
+      "read_index": "1416",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nタラスクの甲羅を薄く剥ぐことで得られる\r\n透明感のある黄色い装飾材料",
+      "source_en": "Thinly peeled\r\nfrom the shell of a Tarasque, this yellow\r\ndecorative material has a translucent quality.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDurchscheinendes, gelbes Schmuckmaterial.\r\nMan schneidet es in dünnen Schichten\r\nvom Panzer einer Tarasque ab."
+    },
+    {
+      "key": "",
+      "read_index": "1422",
+      "tag_source": "source_en",
+      "source_jp": "特定の場所でのみ入手できるクラフト用素材\r\n古代樹に満ちる竜力が結晶化したもの",
+      "source_en": "Crafting Material that can only be obtained in\r\nspecific locations.\r\nIt is a crystallization of Dragon Force that\r\nfills the ancient trees.",
+      "text": "Ortsgebundenes Handwerksmaterial\r\nKristallisierte Drachenkraft,\r\nvon der ein uralter Baum erfüllt war."
+    },
+    {
+      "key": "",
+      "read_index": "1423",
+      "tag_source": "source_en",
+      "source_jp": "入手機会の限られたクラフト素材\r\n伝説と語られる騎士について\r\n記された当時の書簡",
+      "source_en": "Limited availability crafting material:\r\nA letter from the time that records the legendary\r\nknight.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin Brief aus der Zeit eines Ritters,\r\nvon dem heute Legenden erzählen."
+    },
+    {
+      "key": "",
+      "read_index": "1424",
+      "tag_source": "source_en",
+      "source_jp": "入手機会の限られたクラフト素材\r\n伝説と語られる騎士について\r\n記された当時の書物",
+      "source_en": "Limited availability crafting material:\r\nBook about the knight who is spoken of as a\r\nlegend in the ancient manuscripts.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin Buch aus der Zeit eines Ritters,\r\nvon dem heute Legenden erzählen."
+    },
+    {
+      "key": "",
+      "read_index": "1425",
+      "tag_source": "source_en",
+      "source_jp": "入手機会の限られたクラフト素材\r\n伝説と語られる古騎士の手によって\r\n詳細に記された厚い書物",
+      "source_en": "Limited availability crafting material:\r\nA thick book meticulously recorded by the hands\r\nof legendary knights.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin dicker Band mit genauen Aufzeichnungen\r\nvon der Hand eines sagenhaften Ritters."
+    },
+    {
+      "key": "",
+      "read_index": "1440",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n幻の印が付与されたスクロール",
+      "source_en": "Scrolls imbued with the mark of illusion.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit dem Zeichen des Trugbilds."
+    },
+    {
+      "key": "",
+      "read_index": "1452",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nとても分厚い貝殻の欠片",
+      "source_en": "Very thick\r\npieces of shell.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nStück einer besonders dicken Muschelschale."
+    },
+    {
+      "key": "",
+      "read_index": "1453",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n巨大な二枚貝の化石",
+      "source_en": "Giant Fossilized Shell.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nFossil einer gewaltigen zweischaligen Muschel."
+    },
+    {
+      "key": "",
+      "read_index": "1462",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n侵食の影響を受けて変形した木の実",
+      "source_en": "Wooden seeds deformed by the influence of\r\ncorruption.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEine Nuss, die der Befall verformt hat."
+    },
+    {
+      "key": "",
+      "read_index": "1463",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n侵食の影響を受けた木の実から発芽した\r\n歪な色形の双葉",
+      "source_en": "A pair of misshapen leaves with distorted colors\r\nthat sprouted from a corrupted seed.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nAus einer befallenen Nuss gekeimt.\r\nIhre ersten Blätter sind verfärbt und verformt."
+    },
+    {
+      "key": "",
+      "read_index": "1466",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nピクシー族の尊敬を集める小さな冠",
+      "source_en": "A small crown that gathers the respect of the\r\nPixie tribe.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEine kleine Krone, die bei Pixies\r\nin hohem Ansehen steht."
+    },
+    {
+      "key": "",
+      "read_index": "1470",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nフィンダム独特の薄青い樹液が\r\n結晶化した小さな粒",
+      "source_en": "Small crystallized grains of Fionn's unique pale\r\nblue sap, used for crafting.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nKleine Kristalle aus dem hellblauen Baumsaft,\r\nder für Phindym typisch ist."
+    },
+    {
+      "key": "",
+      "read_index": "1474",
+      "tag_source": "source_en",
+      "source_jp": "特定の場所でのみ入手できるクラフト用素材\r\n大海の潮力を含む竜力が結晶化したもの",
+      "source_en": "Crafting Material that can only be obtained in\r\nspecific locations.\r\nCrystallized Dragon Force, including the power of\r\nthe great sea tides.",
+      "text": "Ortsgebundenes Handwerksmaterial\r\nKristallisierte Drachenkraft, durchdrungen\r\nvon der Macht der Meeresgezeiten."
+    },
+    {
+      "key": "",
+      "read_index": "1475",
+      "tag_source": "source_en",
+      "source_jp": "入手機会の限られたクラフト素材\r\n淡い水色に輝く半透明の宝石",
+      "source_en": "Limited availability crafting material:\r\nA translucent gem that shines in a faint shade of\r\nlight blue.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin durchscheinender Edelstein\r\nmit hellblauem Schimmer."
+    },
+    {
+      "key": "",
+      "read_index": "1476",
+      "tag_source": "source_en",
+      "source_jp": "入手機会の限られたクラフト素材\r\n美しいグラデーションを魅せる青い宝石",
+      "source_en": "Limited availability crafting material:\r\nA blue gem that showcases a beautiful gradient.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin Edelstein mit sanften Übergängen\r\nin vielen Blautönen."
+    },
+    {
+      "key": "",
+      "read_index": "1477",
+      "tag_source": "source_en",
+      "source_jp": "入手機会の限られたクラフト素材\r\n見る角度によって七色の光を宿す青い宝石",
+      "source_en": "Limited availability crafting material: A blue\r\ngem that radiates seven colors of light depending\r\non the viewing angle.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin blauer Edelstein. Je nach Blickwinkel\r\nleuchtet er in allen Regenbogenfarben."
+    },
+    {
+      "key": "",
+      "read_index": "1484",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n影の印が付与されたスクロール",
+      "source_en": "Scrolls imbued with the mark of Shadows.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nSchriftrolle mit dem Zeichen des Schattens."
+    },
+    {
+      "key": "",
+      "read_index": "1492",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n主人と心を通わせた戦徒から\r\n贈られる特殊な物質",
+      "source_en": "A special substance gifted by Myrmidons who have\r\nformed a deep bond with their master.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin besonderer Stoff, den dir ein Gefolgsmann\r\nschenkt, wenn er sich dir verbunden fühlt."
+    },
+    {
+      "key": "",
+      "read_index": "1494",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nひどく錆びた大きな鉄の塊\r\n目利きによる鑑定でしか中身を見ぬくことはできない",
+      "source_en": "Severely rusted\r\nlarge iron lump.\r\nIts contents can only be revealed through\r\nappraisal by an expert eye.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin großer, stark verrosteter Eisenklumpen.\r\nWas darin steckt, kann nur ein Gutachter sagen."
+    },
+    {
+      "key": "",
+      "read_index": "1759",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nフィンダム大陸のあちらこちらで見つかる\r\n不思議な火種",
+      "source_en": "Strange Ember found scattered throughout Phindym.\r\nMysterious sparks of fire.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin rätselhafter Funke, wie er an vielen\r\nOrten in Phindym zu finden ist."
+    },
+    {
+      "key": "",
+      "read_index": "1766",
+      "tag_source": "source_en",
+      "source_jp": "入手機会の限られたクラフト用素材\r\n得体の知れない漆黒の思念体",
+      "source_en": "Limited availability crafting material\r\nMysterious jet-black Arisen being of unknown\r\norigin.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEine pechschwarze Gedankengestalt\r\nunbekannter Herkunft."
+    },
+    {
+      "key": "",
+      "read_index": "1794",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n力あるドワーフオークであることを\r\nたたえる魔軍の印",
+      "source_en": "The symbol of the Demon Army which celebrates a\r\npowerful Dwarf Orc.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDas Abzeichen der Dämonenarmee ehrt\r\neinen Zwergork für seine Stärke."
+    },
+    {
+      "key": "",
+      "read_index": "1796",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nグリムゴブリンが持っていた黒く鋭い破片",
+      "source_en": "A black, sharp shard that the Grim Goblin was\r\ncarrying.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nScharfer schwarzer Splitter, den\r\nein Grimmgoblin bei sich trug."
+    },
+    {
+      "key": "",
+      "read_index": "1797",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n討伐したイービルアイから摘出した\r\n邪気を帯びて輝く組織",
+      "source_en": "Organ that glows with a tainted and radiant\r\nenergy extracted from a defeated Evil Eye.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDiese Linse stammt von einem erlegten Bösen\r\nAuge. Sie leuchtet vor unheilvoller Kraft."
+    },
+    {
+      "key": "",
+      "read_index": "1801",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nゴブリンシャーマンが祈祷に使う細い杖",
+      "source_en": "A thin staff used by Goblin Shamans for prayers.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDünner Stab für die Gebetsrituale\r\neines Goblinschamanen."
+    },
+    {
+      "key": "",
+      "read_index": "1802",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nグレーターゴブリンが持っていた、血に汚れた壺",
+      "source_en": "A blood-stained jar that the Greater Goblin was\r\ncarrying.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin blutbeflecktes Gefäß, das ein Großgoblin\r\nbei sich trug."
+    },
+    {
+      "key": "",
+      "read_index": "1807",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n家に帰ろうと土を掻き、すり減った亡者の爪",
+      "source_en": "Scratched the ground and obtained the worn-out\r\nclaws of a deceased.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDiesen Nagel rieb sich ein Untoter ab,\r\nals er in der Erde nach dem Heimweg grub."
+    },
+    {
+      "key": "",
+      "read_index": "1808",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【竜族】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Dragonkin Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen fügen Drachenartigen mehr Schaden zu."
+    },
+    {
+      "key": "",
+      "read_index": "1809",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n激しい戦いによって砕けた戦甲の残片",
+      "source_en": "Fragments of\r\nbattle armor shattered in fierce battles.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nTeil einer Kampfrüstung, die in einem\r\nheftigen Gefecht zerbrach."
+    },
+    {
+      "key": "",
+      "read_index": "1811",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n強力なウィッチ（ＬＶ．80～）による\r\n呪いの言葉がしたためられた、魔力を帯びた手紙",
+      "source_en": "A letter imbued with magick, on which cursed words\r\nwritten by a powerful Witch (LV. 80 and above) are\r\ninscribed.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nEin Brief voller Magie und Flüche.\r\nVerfasst von einer mächtigen Hexe (ab St. 80)."
+    },
+    {
+      "key": "",
+      "read_index": "1820",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n竜の頭が描かれたタイル片",
+      "source_en": "Tile fragment\r\nwith a dragon's head depicted.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nFliesenstück mit der Abbildung\r\neines Drachenkopfs."
+    },
+    {
+      "key": "",
+      "read_index": "1821",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n竜の尾が描かれたタイル片",
+      "source_en": "Tile fragment with a dragon's tail depicted.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nFliesenstück mit der Abbildung\r\neines Drachenschwanzes."
+    },
+    {
+      "key": "",
+      "read_index": "1824",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n星空の印が付与されたスクロール",
+      "source_en": "Scrolls imbued with the mark of the Starry Sky.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nEine Schriftrolle mit dem Zeichen\r\ndes Sternenhimmels."
+    },
+    {
+      "key": "",
+      "read_index": "1826",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に吹き飛ばし力を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Knockdown Power] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nErhöht die Wucht einer Waffe."
+    },
+    {
+      "key": "",
+      "read_index": "1827",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器にチャンス攻力を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Chance Attack] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nErhöht die Chancenkraft einer Waffe."
+    },
+    {
+      "key": "",
+      "read_index": "1828",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に気絶攻力を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Stun Power] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nErhöht die Betäubungskraft einer Waffe."
+    },
+    {
+      "key": "",
+      "read_index": "1829",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【獣】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Beast Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen fügen Bestien mehr Schaden zu."
+    },
+    {
+      "key": "",
+      "read_index": "1830",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【亜人】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Demi-human Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen fügen Halbmenschen mehr Schaden zu."
+    },
+    {
+      "key": "",
+      "read_index": "1831",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【鬼人】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Ogrekin Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen fügen Ogerartigen mehr Schaden zu."
+    },
+    {
+      "key": "",
+      "read_index": "1832",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【骸骨】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Skeleton Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen fügen Skeletten mehr Schaden zu."
+    },
+    {
+      "key": "",
+      "read_index": "1833",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【腐死】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Undead Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen fügen Untoten mehr Schaden zu."
+    },
+    {
+      "key": "",
+      "read_index": "1834",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【巨人】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Giants Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen fügen Riesen mehr Schaden zu."
+    },
+    {
+      "key": "",
+      "read_index": "1835",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n乾いて固形になった物体\r\n何らかの実験に用いられていた形跡がある",
+      "source_en": "Solidified objects that have dried up.\r\nShowing traces of being used in some kind of\r\nexperiment.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEine eingetrocknete, feste Probe.\r\nSie wurde wohl bei einem Versuch verwendet."
+    },
+    {
+      "key": "",
+      "read_index": "1836",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n何らかの実験用に加工された魔物の肉片",
+      "source_en": "Pieces of\r\nmonster meat that have been processed for some\r\nkind of experimentation.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin Stück Monsterfleisch, das für\r\neinen Versuch aufbereitet wurde."
+    },
+    {
+      "key": "",
+      "read_index": "1837",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n群れで肉を食い荒らす肉食性の巻貝",
+      "source_en": "Carnivorous\r\nShellfish that devours meat in packs.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDiese Schnecke fällt in Gruppen\r\nüber Fleisch her."
+    },
+    {
+      "key": "",
+      "read_index": "1838",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n肉の中で育ち、殻が血の色に染まった巻貝",
+      "source_en": "A seashell that\r\ngrows within the flesh, its shell dyed the color\r\nof blood.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDie Schnecke wuchs in Fleisch heran.\r\nIhr Gehäuse ist deshalb blutrot."
+    },
+    {
+      "key": "",
+      "read_index": "1839",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n繊細な彫刻が施された美術品",
+      "source_en": "Artwork with\r\ndelicate carvings.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin Kunstwerk mit einer feinen Gravur."
+    },
+    {
+      "key": "",
+      "read_index": "1840",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nアッカー王家の家紋と火竜の姿が\r\n沈み彫りで繊細に刻まれた美術品",
+      "source_en": "An exquisite artwork where the crest of the Acre\r\nroyal family and the figure of a Fire Dragon are\r\nintricately engraved in sunk relief.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nFeines Kunstwerk. Das Wappen des\r\nKönigshauses Acre und das Bildnis\r\ndes Feuerdrachen sind darin vertieft graviert."
+    },
+    {
+      "key": "",
+      "read_index": "1880",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n魔軍が使役する魔物に\r\n装備させている特殊な鎧",
+      "source_en": "Special armor worn by the monsters commanded by\r\nthe Demon Army.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEine besondere Rüstung für die Monster,\r\ndie der Dämonenarmee dienen."
+    },
+    {
+      "key": "",
+      "read_index": "1906",
+      "tag_source": "source_en",
+      "source_jp": "鑑定交換用でもあり、クラフト用素材でもある\r\n芯なる樹の内部を巡っていた明るい青色に輝く雫\r\n特定の場所でのみ入手できる",
+      "source_en": "Item suitable for both appraisal exchange and a\r\nCrafting Material:\r\nA bright blue drop that shines within the core of\r\nthe tree.\r\nCan only be obtained in certain locations.",
+      "text": "Für Begutachtung und Handwerk\r\nEin hellblau leuchtender Tropfen,\r\nder einst durch den Kernbaum floss.\r\nNur an bestimmten Orten erhältlich."
+    },
+    {
+      "key": "",
+      "read_index": "1994",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【魔族】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Fiend Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen fügen Dämonen mehr Schaden zu."
+    },
+    {
+      "key": "",
+      "read_index": "1995",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n巨大な節足動物が脱皮により脱ぎ捨てた抜け殻の一部",
+      "source_en": "A part of the\r\nexoskeleton discarded by a giant arthropod during\r\nmolting.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin riesiges Gliedertier hat diesen\r\nPanzerrest bei der Häutung abgestreift."
+    },
+    {
+      "key": "",
+      "read_index": "1996",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n巨大なサソリ尾の形を留めた抜け殻",
+      "source_en": "Shed exoskeleton\r\nin the shape of a giant scorpion tail.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nIn dieser leeren Hülle ist die Form\r\neines riesigen Skorpionschwanzes erhalten."
+    },
+    {
+      "key": "",
+      "read_index": "2004",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n自我が強く残る魔物に対して用いられる\r\n支配力を強化した戦甲",
+      "source_en": "Used against strong-willed enemies.\r\nWar Ready armor strengthened with enhanced\r\ndominance.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDie verstärkte Kampfrüstung beherrscht\r\nselbst Monster mit ausgeprägtem Eigenwillen."
+    },
+    {
+      "key": "",
+      "read_index": "2009",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n倒木の中で育つ大きなイモムシ",
+      "source_en": "A large caterpillar that grows inside fallen trees.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEine große Raupe, die in umgestürzten Bäumen\r\nheranwächst."
+    },
+    {
+      "key": "",
+      "read_index": "2015",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n何が書いてあったのかもわからない護符の切れ端",
+      "source_en": "A fragment of a\r\ntalisman where you can't even tell what was\r\nwritten on it.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin Amulettfetzen, dessen Aufschrift\r\nsich nicht mehr entziffern lässt."
+    },
+    {
+      "key": "",
+      "read_index": "2020",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nさらなる改良が施された新型の戦甲",
+      "source_en": "A new and improved version of war-ready armor.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEine weiter verbesserte Kampfrüstung\r\nder neuesten Bauart."
+    },
+    {
+      "key": "",
+      "read_index": "2021",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n衝撃を緩和する弾性に富んだ資材",
+      "source_en": "Resilient materials that provide cushioning\r\nagainst impact.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nElastisches Material, das Stöße dämpft."
+    },
+    {
+      "key": "",
+      "read_index": "2023",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n強い力に満ち、冷め固まることなく\r\n熾り続けるマグマ",
+      "source_en": "A magma that is filled with immense power, never\r\ncooling and continuously glowing.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDieses von Kraft erfüllte Magma glüht\r\nunablässig, ohne abzukühlen oder zu erstarren."
+    },
+    {
+      "key": "",
+      "read_index": "2025",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n陸上に生息する甲殻類\r\n甘味のある身は食用に向く",
+      "source_en": "Crustaceans that\r\ninhabit the land.\r\nTheir sweet meat is suitable for consumption.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin an Land lebendes Krustentier.\r\nSein süßliches Fleisch ist essbar."
+    },
+    {
+      "key": "",
+      "read_index": "2026",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nごくまれにケイブシュリンプが\r\n抱いた状態で見つかる卵",
+      "source_en": "Occasionally, Cave Shrimp eggs are found in the\r\nrare state of being incubated.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDiese Eier findet man sehr selten an\r\neiner Höhlengarnele, die sie bei sich trägt."
+    },
+    {
+      "key": "",
+      "read_index": "2028",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n毒素を抜き、浄化する作用を持った結晶",
+      "source_en": "A crystal with the ability to remove toxins and\r\npurify.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEin Kristall, der entgiftet und reinigt."
+    },
+    {
+      "key": "",
+      "read_index": "2029",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n王家を讃える言葉が読み取れるスクロール",
+      "source_en": "Scroll with words praising the royal family.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nIn dieser Schriftrolle stehen Worte\r\nzu Ehren des Königshauses."
+    },
+    {
+      "key": "",
+      "read_index": "2030",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n王家のために編まれた術が記されている魔道書",
+      "source_en": "A spellbook that\r\ncontains magick woven for the royal family.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nEin Zauberbuch über magische Künste,\r\ndie für das Königshaus entwickelt wurden."
+    },
+    {
+      "key": "",
+      "read_index": "2031",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n圧縮されパルスを放つ闇の力",
+      "source_en": "Dark power\r\ncompressed and released in pulses.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nVerdichtete, pulsierende Kraft der Finsternis."
+    },
+    {
+      "key": "",
+      "read_index": "2040",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【霊体】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Spirit Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen fügen Geistern mehr Schaden zu."
+    },
+    {
+      "key": "",
+      "read_index": "2041",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【呪詛】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Cursed Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen fügen Verfluchten mehr Schaden zu."
+    },
+    {
+      "key": "",
+      "read_index": "2042",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【錬金】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Alchemy Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen fügen alchemistischen Gegnern\r\nmehr Schaden zu."
+    },
+    {
+      "key": "",
+      "read_index": "2043",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【侵食】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Corrupted Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen fügen Verderbten mehr Schaden zu."
+    },
+    {
+      "key": "",
+      "read_index": "2054",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n思念を残した小さな火",
+      "source_en": "Small Fire that Retains Thoughts.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEine kleine Flamme, in der noch\r\nein Gedanke nachhallt."
+    },
+    {
+      "key": "",
+      "read_index": "2056",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n表面が炭化したバーンドエントの枝\r\n内側は赤く熾ったままになっている",
+      "source_en": "Burned Ent Branch\r\nThe surface is charred, while the inside remains\r\nglowing red.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nAst eines Verkohlten Ents. Die Oberfläche\r\nist schwarz, doch das Innere glüht noch rot."
+    },
+    {
+      "key": "",
+      "read_index": "2059",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n咆えるような音を立てて燃え続ける炎",
+      "source_en": "Flames that continue to burn with a roaring sound.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEine Flamme, die mit lautem Tosen\r\nunaufhörlich weiterbrennt."
+    },
+    {
+      "key": "",
+      "read_index": "2063",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\nアッカーシェランで多用されているレンガ\r\n古いものは独特の製法で作られていた時期の\r\nものであり、特に強度が高い",
+      "source_en": "Bricks that are widely used in Acre Selund.\r\nOld ones were made using a unique method and are\r\nparticularly strong.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nIn Acre Selund baut man oft mit diesen Ziegeln.\r\nAlte Ziegel davon sind durch ihr besonderes\r\nBrennverfahren außergewöhnlich fest."
+    },
+    {
+      "key": "",
+      "read_index": "2066",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n火竜への信仰を胸に訪れた者に対して\r\n配られていた護符\r\n王家の紋章が描かれている",
+      "source_en": "A charm that was distributed to those who visited\r\nwith the faith in the Fire Dragon, bearing the\r\nroyal coat of arms.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nEin Amulett mit dem königlichen Wappen.\r\nMan schenkte es Pilgern, die aus Verehrung\r\nfür den Feuerdrachen zum Tempel kamen."
+    },
+    {
+      "key": "",
+      "read_index": "2070",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n炎を宿す高熱の竜の鱗",
+      "source_en": "Limited availability crafting material:\r\nDragon scales imbued with the intense heat of\r\nfire.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nDie heiße Schuppe eines Drachen,\r\nin der Flammen wohnen."
+    },
+    {
+      "key": "",
+      "read_index": "2079",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【戦甲】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [War Ready Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen verursachen mehr Schaden\r\ngegen Kampfrüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "2080",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【軟体】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Formless Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen fügen formlosen Gegnern\r\nmehr Schaden zu."
+    },
+    {
+      "key": "",
+      "read_index": "2081",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【有翼】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Winged Beasts Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen fügen geflügelten Gegnern\r\nmehr Schaden zu."
+    },
+    {
+      "key": "",
+      "read_index": "2082",
+      "tag_source": "source_en",
+      "source_jp": "追加ステータスを付加するクラフト用素材\r\n特別な材質で作られた錬石\r\n武器に対敵特効【造魔】を付加する",
+      "source_en": "Crafting Material for adding additional stats to\r\nweapons.\r\nA refined stone made from a special material.\r\nAdds [Magickal Constructs Slayer] to weapons.",
+      "text": "Handwerksmaterial für Zusatzwerte\r\nEin Stein aus einem besonderen Werkstoff.\r\nWaffen fügen magischen Konstrukten\r\nmehr Schaden zu."
+    },
+    {
+      "key": "",
+      "read_index": "2118",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\nねじれた王冠のようにも見える\r\n炎そのものの色をした角",
+      "source_en": "Limited availability crafting material:\r\nA horn that looks like a twisted crown, colored\r\nlike the very essence of fire.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nEin Horn in der Farbe lodernden Feuers.\r\nEs sieht aus wie eine verdrehte Krone."
+    },
+    {
+      "key": "",
+      "read_index": "2126",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n利用された数多の罪人の魂が\r\n己を解き放った者へ遺した魔力の塊",
+      "source_en": "Limited availability crafting material:\r\nA concentrated mass of magickal power left by the\r\nsouls of numerous sinners who have been set free\r\nand bestowed upon those who have unleashed\r\nthemselves.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nDie gebündelte Magie zahlloser Sünderseelen.\r\nSie hinterließen sie dem, der sie aus ihrer\r\nKnechtschaft befreite."
+    },
+    {
+      "key": "",
+      "read_index": "2130",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n深緑色に輝く宝石と王族の紋章が印象的なコイン\r\n記念品として作られたもので貨幣としては使われない",
+      "source_en": "Limited availability crafting material:\r\nA coin with a striking deep green color and the\r\nimpressive coat of arms of the royal family.\r\nIt is made as a commemorative item and is not\r\nused as currency.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nPrunkmünze mit einem tiefgrünen Edelstein\r\nund dem königlichen Wappen. Sie wurde\r\nals Andenken geprägt und gilt nicht als Geld."
+    },
+    {
+      "key": "",
+      "read_index": "2134",
+      "tag_source": "source_en",
+      "source_jp": "入手機会が限られたクラフト用素材\r\n鮮紅色に輝く宝石と王族の紋章が印象的なコイン\r\n記念品として作られたもので貨幣としては使われない",
+      "source_en": "Limited availability crafting material:\r\nA coin with a striking deep green color and the\r\nimpressive coat of arms of the royal family.\r\nIt is made as a commemorative item and is not\r\nused as currency.",
+      "text": "Selten erhältliches Handwerksmaterial\r\nPrunkmünze mit einem feuerroten Edelstein\r\nund dem königlichen Wappen. Sie wurde\r\nals Andenken geprägt und gilt nicht als Geld."
+    },
+    {
+      "key": "",
+      "read_index": "3749",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n僧侶や貴族によって管理されている書物の一部\r\nレスタニアの歴史が詳細に記載されている",
+      "source_en": "Materials for crafting magickal grimoires.\r\nPart of the books that are managed by priests and\r\nnoblemen.\r\nDetailed accounts of Lestania's history.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nAuszug aus einer Chronik, die Geistliche und\r\nAdlige hüten. Sie schildert die Geschichte\r\nLestanias in allen Einzelheiten."
+    },
+    {
+      "key": "",
+      "read_index": "3798",
+      "tag_source": "source_en",
+      "source_jp": "魔道書系のクラフト用素材\r\n戦士の理性を奪うための魔印が\r\n記された呪符",
+      "source_en": "An amulet inscribed with a magickal seal designed\r\nto steal the rationality of soldiers.",
+      "text": "Handwerksmaterial (Zauberschriften)\r\nEin Amulett mit einem Zauberzeichen,\r\ndas Krieger um ihren Verstand bringen soll."
+    },
+    {
+      "key": "",
+      "read_index": "3800",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n非常に凝った細工を施された銀の鎖\r\n異国から渡ったとも、人の手による作ではないとも\r\nいわれている",
+      "source_en": "A silver chain adorned with intricate\r\ncraftsmanship, said to have come from a foreign\r\nland or to be the work of non-human hands.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nEine aufwendig gearbeitete Silberkette.\r\nMan sagt, sie stamme aus einem fernen Land\r\noder sei von keiner Menschenhand gefertigt."
+    },
+    {
+      "key": "",
+      "read_index": "3801",
+      "tag_source": "source_en",
+      "source_jp": "雑多なクラフト用素材\r\n強力な消化液で骨を吸収し\r\n自らの外殻として構成する虫\r\n消化液、外殻ともに素材として有用",
+      "source_en": "Insects that absorb bones with powerful digestive\r\nfluid and use them to form their own exoskeleton.\r\nBoth the digestive fluid and the exoskeleton are\r\nuseful as materials.",
+      "text": "Handwerksmaterial (Sonstiges)\r\nDas Insekt löst Knochen mit seinen\r\nVerdauungssäften auf und baut daraus\r\nseinen Panzer. Beides taugt als Material."
+    }
+  ]
+}

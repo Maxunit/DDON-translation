@@ -1,0 +1,1079 @@
+{
+  "schema_version": 1,
+  "scope": "German pawn chat for this personality, without fixed line breaks",
+  "gmd_path": "ui\\00_message\\pw\\pwtlk06.gmd",
+  "arc_path": "\\game_common.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "107",
+      "source_jp": "<COL B6FF01>《剛化》全力で叩きにいくよっ！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Harden] I'm going to go all out to\r\nbeat them!</COL>",
+      "text": "<COL B6FF01>[Härtung] Jetzt schlage ich mit aller Kraft zu!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "106",
+      "source_jp": "<COL B6FF01>《剛化》悪いけど、痛い目みて貰うよ！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Harden] I'm sorry, but I'm going to\r\nhave to hurt you!</COL>",
+      "text": "<COL B6FF01>[Härtung] Tut mir leid, das wird wehtun!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "121",
+      "source_jp": "<COL B6FF01>《守護》みんなの守り、ぼくに任せて！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Protection] I'll take care of\r\neveryone's protection!</COL>",
+      "text": "<COL B6FF01>[Schutz] Überlasst mir den Schutz!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "120",
+      "source_jp": "<COL B6FF01>《守護》僕が防御力を高める！　皆さんアタックを！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Protection] I'm going to boost your\r\ndefenses! Attack, everyone!</COL>",
+      "text": "<COL B6FF01>[Schutz] Ich stärke die Abwehr! Greift alle an!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "112",
+      "source_jp": "<COL B6FF01>《柔化》あいつが弱ったところ、\r\n見てみたいですよね！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Weaken] I'd love to see that guy\r\nweakened!</COL>",
+      "text": "<COL B6FF01>[Erweichung] Ihr wollt doch auch sehen, wie er schwach wird!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "113",
+      "source_jp": "<COL B6FF01>《柔化》まずは弱らせてみましょう！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Weaken] First to weaken it!</COL>",
+      "text": "<COL B6FF01>[Erweichung] Schwächen wir ihn erst einmal!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "116",
+      "source_jp": "<COL B6FF01>《無恐》へへっ、当たったって平気だよ！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Fearless] Heh, I'm fine with getting\r\nhit!</COL>",
+      "text": "<COL B6FF01>[Furchtlosigkeit] Hehe, selbst ein Treffer macht mir nichts aus!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "117",
+      "source_jp": "<COL B6FF01>《無恐》避けなくてもへっちゃらです！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Fearless] It's okay if you don't want to avoid\r\nit!</COL>",
+      "text": "<COL B6FF01>[Furchtlosigkeit] Ich komme auch ohne Ausweichen aus!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "104",
+      "source_jp": "<COL B6FF01>《特技》この戦い――これで終わらせよう！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Special Skill] This battle - let's\r\nend this one!</COL>",
+      "text": "<COL B6FF01>[Talent] Damit bringen wir den Kampf zu Ende!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "103",
+      "source_jp": "<COL B6FF01>《特技》力を篭めて――全力でいくよっ！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Special Skill] I'm going to put all\r\nmy strength into it!</COL>",
+      "text": "<COL B6FF01>[Talent] Ich sammle Kraft. Jetzt gebe ich alles!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "105",
+      "source_jp": "<COL B6FF01>《特技》覚者さま、ボクを見ていて下さい！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Special Skill] Watch over me,\r\nMaster!</COL>",
+      "text": "<COL B6FF01>[Talent] Erweckter, schaut mir gut zu!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "111",
+      "source_jp": "<COL B6FF01>《癒活》みなさん、元気出してください！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Restoration] Please cheer up,\r\neveryone!</COL>",
+      "text": "<COL B6FF01>[Erholung] Nur Mut! Ihr schafft das!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "110",
+      "source_jp": "<COL B6FF01>《癒活》届け、癒しの加護！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Restoration] Healing Blessings!</COL>",
+      "text": "<COL B6FF01>[Erholung] Möge euch der Segen der Heilung erreichen!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "122",
+      "source_jp": "<COL B6FF01>《蘇生》覚者さま！　僕が助けます！　さあ！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Resurrection] Revive, Ser Arisen!\r\nI'll save you! Come on!</COL>",
+      "text": "<COL B6FF01>[Wiederbelebung] Erweckter! Ich helfe Euch! Steht wieder auf!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "109",
+      "source_jp": "<COL B6FF01>《重化》よしっ、ぼくがあいつの体勢を崩しますね！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Heavy] I'm going to break his\r\nposture!</COL>",
+      "text": "<COL B6FF01>[Schwere] Gut, ich bringe ihn aus dem Gleichgewicht!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "108",
+      "source_jp": "<COL B6FF01>《重化》覚者さま、いま倒れさせますから！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Heavy] I will make them fall down\r\nnow, Master!</COL>",
+      "text": "<COL B6FF01>[Schwere] Erweckter, ich bringe ihn gleich zu Fall!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "115",
+      "source_jp": "<COL B6FF01>《集中》この魔法でお別れだよ！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Concentration] With this magick, I'm\r\ngoing to say goodbye!</COL>",
+      "text": "<COL B6FF01>[Konzentration] Mit diesem Zauber sage ich dir Lebewohl!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "114",
+      "source_jp": "<COL B6FF01>《集中》詠唱に集中――いけます！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Concentration] Concentrate on\r\nchanting—I can do that!</COL>",
+      "text": "<COL B6FF01>[Konzentration] Auf den Zauber konzentrieren … Jetzt klappt’s!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "119",
+      "source_jp": "<COL B6FF01>《集視》はい、注目！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Attraction] Yes, pay attention!</COL>",
+      "text": "<COL B6FF01>[Anziehung] Aufgepasst! Hier bin ich!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "118",
+      "source_jp": "<COL B6FF01>《集視》よーし、ぼくが前に行きます！</COL>",
+      "source_en": "\r\n<COL B6FF01>[Attraction] Okay, I'll go to the\r\nfront!</COL>",
+      "text": "<COL B6FF01>[Anziehung] Also los, ich gehe vor!</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "source_jp": "――ちょっとやられました",
+      "source_en": "\r\n—I've been hit a little bit.",
+      "text": "Der hat mich ein bisschen erwischt …"
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "source_jp": "ああ、だめ――倒れそう――",
+      "source_en": "\r\nOh, no—I'm gonna collapse...",
+      "text": "Oh nein … Ich kippe gleich um …"
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "source_jp": "ああっ、敵が来ました！",
+      "source_en": "\r\nAh, the enemy is here!",
+      "text": "Ah! Da kommt der Feind!"
+    },
+    {
+      "key": "",
+      "read_index": "132",
+      "source_jp": "あっ、こいつ珍しいやつだ！",
+      "source_en": "\r\nAh, this guy is a rare one!",
+      "text": "Oh, so einen sieht man selten!"
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "source_jp": "あっ、そういえば、別の覚者さまにこの服を褒められちゃいました！　へへ",
+      "source_en": "\r\nOh, by the way, I got complimented on this outfit\r\nby another Arisen! Heh heh.",
+      "text": "Oh, ein anderer Erweckter hat neulich meine Kleidung gelobt! Hehe."
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "source_jp": "あっ、もうお出かけの準備ですか？",
+      "source_en": "\r\nOh, are you ready to go out already?",
+      "text": "Oh! Bereitet Ihr schon den Aufbruch vor?"
+    },
+    {
+      "key": "",
+      "read_index": "126",
+      "source_jp": "あっ、覚者さま！　\r\nそこに修練敵がいますよ！",
+      "source_en": "\r\nAh, Master Arisen! There's your training enemy\r\nright there!",
+      "text": "Oh, Erweckter! Da ist ein Trainingsgegner!"
+    },
+    {
+      "key": "",
+      "read_index": "87",
+      "source_jp": "あっ、覚者さま！　いま行きます！",
+      "source_en": "\r\nAh, Arisen! I'm coming!",
+      "text": "Oh, Erweckter! Ich komme schon!"
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "source_jp": "あっ！　すぐに治します！",
+      "source_en": "\r\nAh! I'll fix it right away!",
+      "text": "Oh! Ich heile Euch sofort!"
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "source_jp": "あっ！！　ほら、敵ですよ！",
+      "source_en": "\r\nAh! Look, it's the enemy!",
+      "text": "Ah! Schaut mal, ein Feind!"
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "source_jp": "ありがとう！",
+      "source_en": "\r\nThank you!",
+      "text": "Danke!"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "source_jp": "あ！　なんだか今、強くなりました！",
+      "source_en": "\r\nAh! I suddenly feel stronger now!",
+      "text": "Oh! Ich glaube, ich bin gerade stärker geworden!"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "source_jp": "あ！　覚者さま、誰か来ましたよ？",
+      "source_en": "\r\nAh! Master Arisen, someone's here?",
+      "text": "Ah, Erweckter! Da ist jemand gekommen!"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "source_jp": "あ～、失敗かぁ。悔しいなぁ――",
+      "source_en": "\r\nAh, a failure. It's so frustrating...",
+      "text": "Ach, das ging schief. Wie ärgerlich …"
+    },
+    {
+      "key": "",
+      "read_index": "148",
+      "source_jp": "いいもの見つけて帰りましょうね！",
+      "source_en": "\r\nLet's find something good and go home!",
+      "text": "Finden wir etwas Schönes, bevor wir zurückgehen!"
+    },
+    {
+      "key": "",
+      "read_index": "134",
+      "source_jp": "いいもの見ーつけた！",
+      "source_en": "\r\nI found something good!",
+      "text": "Ich hab etwas Schönes gefunden!"
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "source_jp": "うっ――やられた――",
+      "source_en": "\r\nUgh... I've been hit...",
+      "text": "Uff … Der hat mich erwischt …"
+    },
+    {
+      "key": "",
+      "read_index": "91",
+      "source_jp": "うわっと、怒ってますよ！　気を付けなきゃ！",
+      "source_en": "\r\nWow, they're angry! I have to be careful!",
+      "text": "Uff, ist der wütend! Da müssen wir aufpassen!"
+    },
+    {
+      "key": "",
+      "read_index": "131",
+      "source_jp": "うーん、ここって何だかアヤシイなぁ～",
+      "source_en": "\r\nHmmm... something is fishy about this place...",
+      "text": "Hm, das ist irgendwie verdächtig hier."
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "source_jp": "えいやーっ、とう！",
+      "source_en": "\r\nEiyaa! Take that!",
+      "text": "Hepp! Ha!"
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "source_jp": "えぇ！？　ちょっと無理です！",
+      "source_en": "\r\nWhat?! I can't do it for a minute!",
+      "text": "Was?! Das schaffe ich doch nicht!"
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "source_jp": "え！？　覚者さま、覚者さまぁっ！！",
+      "source_en": "\r\nEh!? Arisen, Arisen!!",
+      "text": "Was? Erweckter! Erweckter!"
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "source_jp": "おやすみなさい\r\nこれ、いい夢を見られるおまじないです――",
+      "source_en": "\r\nGood night. Here's a spell that will help you\r\nhave good dreams...",
+      "text": "Gute Nacht! Mit diesem Zauberspruch träumt Ihr schön …"
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "source_jp": "おーい！　ぼくはこっちだ！",
+      "source_en": "\r\nHey! I'm over here!",
+      "text": "He! Hier drüben bin ich!"
+    },
+    {
+      "key": "",
+      "read_index": "137",
+      "source_jp": "お友達の覚者さま――\r\n来てくださって嬉しいです！",
+      "source_en": "\r\nYour friend, Arisen—I'm glad you came!",
+      "text": "Ein Freund meines Erweckten! Schön, dass Ihr da seid!"
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "source_jp": "か、覚者さまぁ、ぼくもう体力が――",
+      "source_en": "\r\nOh, Arisen, I'm already out of energy...",
+      "text": "E-Erweckter, mir geht die Kraft aus …"
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "source_jp": "こいつを何とかして！",
+      "source_en": "\r\nDo something about this guy!",
+      "text": "Haltet mir den vom Leib!"
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "source_jp": "こうかな？　あっ――入れ過ぎたかも――",
+      "source_en": "\r\nLike this? I think I may have put too much in.",
+      "text": "So vielleicht? Oh, das war wohl zu viel …"
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "source_jp": "こっちです、さあ跳んで！",
+      "source_en": "\r\nThis way, come on, jump!",
+      "text": "Hierher, dann springt!"
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "source_jp": "このスキル、コツが要りそうだな～",
+      "source_en": "\r\nI guess I'll have to get the hang of this skill!",
+      "text": "Für diese Fertigkeit braucht man wohl Übung."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "source_jp": "この次もうまくいきますように！",
+      "source_en": "\r\nMay this next one go well too!",
+      "text": "Hoffentlich klappt es beim nächsten Mal genauso gut!"
+    },
+    {
+      "key": "",
+      "read_index": "128",
+      "source_jp": "この辺に、キラキラの宝箱がありそうだなぁ",
+      "source_en": "\r\nI'm sure there's a treasure chest of glitter\r\naround here somewhere.",
+      "text": "Hier muss irgendwo eine funkelnde Schatztruhe sein."
+    },
+    {
+      "key": "",
+      "read_index": "125",
+      "source_jp": "この辺り、ジョブ修練の敵がいるみたい",
+      "source_en": "\r\nThere seems to be a job training target around\r\nhere.",
+      "text": "Hier ist wohl ein Gegner für Euer Klassentraining."
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "source_jp": "この間、別の覚者さまのクラフトのアシスタントで褒められました！",
+      "source_en": "\r\nI was praised as a crafting assistant for another\r\nArisen the other day!",
+      "text": "Ein anderer Erweckter hat mich für meine Hilfe in der Werkstatt gelobt!"
+    },
+    {
+      "key": "",
+      "read_index": "89",
+      "source_jp": "これでよしっ、と！",
+      "source_en": "\r\nThere we go!",
+      "text": "So, das sollte reichen!"
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "source_jp": "これで覚者さまをばっちりお守りしますからね！",
+      "source_en": "\r\nWith this, we will protect the Arisen perfectly,\r\nyou know!",
+      "text": "Damit kann ich Euch prima beschützen!"
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "source_jp": "これは痛いぞ！！",
+      "source_en": "\r\nThis is going to hurt!",
+      "text": "Das tut weh!"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "source_jp": "こんにちは！　一生懸命やりますね！",
+      "source_en": "\r\nHello! I will do my best.",
+      "text": "Hallo! Ich gebe mein Bestes!"
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "source_jp": "ごめんなさい、ぼく、もう――",
+      "source_en": "\r\nI'm sorry, I'm already...",
+      "text": "Verzeiht mir, ich kann nicht mehr …"
+    },
+    {
+      "key": "",
+      "read_index": "142",
+      "source_jp": "さっ、と！",
+      "source_en": "\r\nAnd then...!",
+      "text": "Hopp!"
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "source_jp": "そうそう、この前、別の覚者さまのお供をしたんです\r\n頑張りました！",
+      "source_en": "\r\nYes, I accompanied Arisen the other day. I did my\r\nbest!",
+      "text": "Ach ja, ich begleitete neulich einen anderen Erweckten. Ich gab mein Bestes!"
+    },
+    {
+      "key": "",
+      "read_index": "141",
+      "source_jp": "そのくらい避けられる！",
+      "source_en": "\r\nYou can avoid that much!",
+      "text": "Dem kann ich ausweichen!"
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "source_jp": "それっ！",
+      "source_en": "\r\nThat's it!",
+      "text": "Und los!"
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "source_jp": "だ、誰か助けて！！",
+      "source_en": "\r\nHelp, someone!!",
+      "text": "K-kann mir jemand helfen?!"
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "source_jp": "なんでしょう、覚者さま！",
+      "source_en": "\r\nWhat is it, Ser Arisen?",
+      "text": "Was gibt es, Erweckter?"
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "source_jp": "ねぇねぇ、今日はどこに行くんですか？",
+      "source_en": "\r\nHey, hey, where are we going today?",
+      "text": "He, wo gehen wir heute hin?"
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "source_jp": "ねぇ覚者さま、たまにはの～んびりしましょう",
+      "source_en": "\r\nHey, Master Arisen, let's take it easy once in a\r\nwhile!",
+      "text": "Erweckter, lasst uns zur Abwechslung mal faulenzen."
+    },
+    {
+      "key": "",
+      "read_index": "133",
+      "source_jp": "ねぇ覚者さま！　\r\nこれって珍しい敵ですよ！",
+      "source_en": "\r\nHey Arisen! This is a rare enemy!",
+      "text": "Erweckter! Das ist ein seltener Feind!"
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "source_jp": "はい、解りました！",
+      "source_en": "\r\nYes, I understand!",
+      "text": "Ja, hab’s verstanden!"
+    },
+    {
+      "key": "",
+      "read_index": "138",
+      "source_jp": "はーい、そうします！",
+      "source_en": "\r\nYes, I will!",
+      "text": "Jaa, mach ich!"
+    },
+    {
+      "key": "",
+      "read_index": "85",
+      "source_jp": "ふふ、拠点ごとの特徴見て回るの、好きなんです！",
+      "source_en": "\r\nHehe... I love exploring the features \r\nof each location!",
+      "text": "Hihi, ich sehe mir gern an, was jeden Stützpunkt besonders macht!"
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "source_jp": "へぇ～――　ふぅん――",
+      "source_en": "\r\nOh, wow—hmmm...",
+      "text": "Aha … Hm …"
+    },
+    {
+      "key": "",
+      "read_index": "90",
+      "source_jp": "ほら、もう大丈夫です！",
+      "source_en": "\r\nSee, it's all right now!",
+      "text": "Seht Ihr? Alles wieder gut!"
+    },
+    {
+      "key": "",
+      "read_index": "80",
+      "source_jp": "ほんとはぼくが覚者さまをお守りしたいのになぁ",
+      "source_en": "\r\nI really wish I could protect the Arisen.",
+      "text": "Dabei möchte ich Euch doch eigentlich beschützen."
+    },
+    {
+      "key": "",
+      "read_index": "140",
+      "source_jp": "ぼくが回復します！",
+      "source_en": "\r\nI will recover!",
+      "text": "Ich heile Euch!"
+    },
+    {
+      "key": "",
+      "read_index": "102",
+      "source_jp": "ぼくにだってできるさ！ この大技で――いくぞ！",
+      "source_en": "\r\nI can do it, too! With this big move... here I go!",
+      "text": "Das kann ich auch! Mit dieser Technik lege ich jetzt los!"
+    },
+    {
+      "key": "",
+      "read_index": "136",
+      "source_jp": "ぼくの覚者さまと仲、いいんですよね！",
+      "source_en": "\r\nYou are good friends with my mentor, aren't you?",
+      "text": "Ihr seid mit meinem Erweckten befreundet, nicht wahr?"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "source_jp": "ぼくの頑張り、見てて下さいね！",
+      "source_en": "\r\nPlease watch my efforts!",
+      "text": "Schaut zu, wie sehr ich mich anstrenge!"
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "source_jp": "もしお疲れなら休んでいきましょう、覚者さま？",
+      "source_en": "\r\nIf you're tired, let's take a rest, Ser Arisen?",
+      "text": "Wenn Ihr müde seid, lasst uns erst ausruhen, Erweckter."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "source_jp": "やったぁ！　お役に立てて嬉しいなぁ",
+      "source_en": "\r\nYay! Glad I could help!",
+      "text": "Juhu! Ich konnte Euch helfen!"
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "source_jp": "やったぁ！　こういうの欲しかったんです！",
+      "source_en": "\r\nYay! I wanted something like this!",
+      "text": "Juhu! Genau so etwas wollte ich!"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "source_jp": "ゆっくりして下さいね覚者さま",
+      "source_en": "\r\nPlease take your time, Arisen",
+      "text": "Macht es Euch gemütlich, Erweckter."
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "source_jp": "ゆっくり寝て、また冒険に行きましょうね",
+      "source_en": "\r\nSleep well and let's go on another adventure!",
+      "text": "Schlaft gut. Danach gehen wir wieder auf Abenteuer!"
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "source_jp": "よぉし、このスキルで頑張るぞ！",
+      "source_en": "\r\nAlright, I'm going to work hard with these skills!",
+      "text": "Los, mit der Fertigkeit gebe ich alles!"
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "source_jp": "よぉし、ぼくがやっつけます！",
+      "source_en": "\r\nOkay, I'll take care of it!",
+      "text": "Los, den erledige ich!"
+    },
+    {
+      "key": "",
+      "read_index": "0",
+      "source_jp": "よぉし、ぼくも頑張ります！",
+      "source_en": "\r\nOkay, I'll do my best!",
+      "text": "Also los! Ich strenge mich auch an!"
+    },
+    {
+      "key": "",
+      "read_index": "94",
+      "source_jp": "よし、倒れた！ みんなで攻めましょう！",
+      "source_en": "\r\nOkay, it's down! Let's attack together!",
+      "text": "Gut, er liegt am Boden! Greifen wir alle an!"
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "source_jp": "よーーーしこれでっ！",
+      "source_en": "\r\nAll right, here we go!",
+      "text": "So! Jetzt aber!"
+    },
+    {
+      "key": "",
+      "read_index": "88",
+      "source_jp": "わ、ちょっと待ってて下さいね！",
+      "source_en": "\r\nWow, wait a minute!",
+      "text": "Ah, wartet einen Augenblick!"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "source_jp": "わぁ、強そうですね！　よろしくお願いします！",
+      "source_en": "\r\nWow, you seem strong! Nice to meet you!",
+      "text": "Wow, Ihr seht stark aus! Es freut mich!"
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "source_jp": "わぁ！　この家財、ぼくも大好きなんです",
+      "source_en": "\r\nWow! I love this furniture too.",
+      "text": "Wow! Diese Möbel mag ich auch total gern."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "source_jp": "わ！　あれ、すごく強そうですよ！？",
+      "source_en": "\r\nWow! That looks so strong!",
+      "text": "Wow! Der sieht richtig stark aus!"
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "source_jp": "ん？ どっか行くんですか？",
+      "source_en": "\r\nHmm? Are you going somewhere?",
+      "text": "Hm? Geht Ihr irgendwohin?"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "source_jp": "一番の家来を目指します、覚者さま！",
+      "source_en": "\r\nI aim to be the number one retainer, Master\r\nArisen!",
+      "text": "Ich werde Euer bester Gefährte, Erweckter!"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "source_jp": "一緒に冒険、楽しみです！　わくわくするなぁ",
+      "source_en": "\r\nI'm looking forward to our adventure together!\r\nI'm so excited!",
+      "text": "Ich freue mich so auf unser Abenteuer!"
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "source_jp": "了解っ！",
+      "source_en": "\r\nGot it!",
+      "text": "Verstanden!"
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "source_jp": "今です！　ほらっ！！",
+      "source_en": "\r\nNow! Voila!",
+      "text": "Jetzt! Hierher!"
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "source_jp": "今回のエリア探索、とっても良い成果を上げられたんですよ！",
+      "source_en": "\r\nWe achieved very good results in this area\r\nexploration!",
+      "text": "Diese Expedition lief richtig gut!"
+    },
+    {
+      "key": "",
+      "read_index": "83",
+      "source_jp": "今回の旅も楽しかったですね！",
+      "source_en": "\r\nI enjoyed this trip as well!",
+      "text": "Auch diese Reise hat Spaß gemacht!"
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "source_jp": "今日はぼく、覚者さまに髪型のご提案があるんです！",
+      "source_en": "\r\nI have a hair style suggestion for you today!",
+      "text": "Erweckter, ich habe eine Idee für eine neue Frisur!"
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "source_jp": "今日は何があるんだろう",
+      "source_en": "\r\nWhat's in store today?",
+      "text": "Was wir heute wohl erleben?"
+    },
+    {
+      "key": "",
+      "read_index": "139",
+      "source_jp": "任せて！",
+      "source_en": "\r\nI'm on it!",
+      "text": "Überlasst das mir!"
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "source_jp": "何かいる――気をつけないと――",
+      "source_en": "\r\nThere's something in there—we have to be\r\ncareful...",
+      "text": "Da ist etwas. Wir müssen aufpassen …"
+    },
+    {
+      "key": "",
+      "read_index": "149",
+      "source_jp": "何ていうか、変わった島だなぁ",
+      "source_en": "\r\nWhat a strange island!",
+      "text": "Was für eine seltsame Insel."
+    },
+    {
+      "key": "",
+      "read_index": "152",
+      "source_jp": "冒険に行きませんか、覚者さま？\r\nぼくがいっちばん役に立ってみせますよ！",
+      "source_en": "\r\nWon't you go on an adventure with me, Master?\r\nI'll be most useful to you!",
+      "text": "Gehen wir auf Abenteuer, Erweckter? Ich werde Euch von allen am meisten helfen!"
+    },
+    {
+      "key": "",
+      "read_index": "101",
+      "source_jp": "力を溜めて攻撃します！ 任せて！",
+      "source_en": "\r\nI will gather power and attack! Leave it to me!",
+      "text": "Ich lade meinen Angriff auf. Verlasst Euch auf mich!"
+    },
+    {
+      "key": "",
+      "read_index": "99",
+      "source_jp": "厄介なヤツだなぁ！ この状態異常でどうだ！？",
+      "source_en": "\r\nWhat a troublesome guy! How about this abnormal\r\nstate?!",
+      "text": "Ganz schön lästig! Wie gefällt dir dieser Statuseffekt?"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "source_jp": "安心してください！　ぼくが守りますから！",
+      "source_en": "\r\nDon't worry! I will protect you!",
+      "text": "Keine Sorge! Ich beschütze Euch!"
+    },
+    {
+      "key": "",
+      "read_index": "81",
+      "source_jp": "帰ってきてくださらなくて、ぼくずっと心配してたんです",
+      "source_en": "\r\nI was so worried when you didn't come back.",
+      "text": "Ihr wart so lange weg. Ich habe mir die ganze Zeit Sorgen gemacht."
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "source_jp": "庭に何かいますよ！\r\nふふ、可愛いな～！",
+      "source_en": "\r\nThere's something in the garden! Hehe, how cute～!",
+      "text": "Da ist etwas im Garten! Hihi, wie niedlich!"
+    },
+    {
+      "key": "",
+      "read_index": "96",
+      "source_jp": "弱点さえ出せば、こっちのもんさ！",
+      "source_en": "\r\nAs long as we can find a weakness, we're all set!",
+      "text": "Sobald die Schwachstelle offenliegt, haben wir gewonnen!"
+    },
+    {
+      "key": "",
+      "read_index": "97",
+      "source_jp": "弱点を攻撃します！　ここが嫌いなんだろっ！",
+      "source_en": "\r\nI'll attack the weak point! This must be the spot\r\nit hates!",
+      "text": "Ich ziele auf die Schwachstelle! Das magst du wohl nicht, was?"
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "source_jp": "当たらないよ！",
+      "source_en": "\r\nIt won't hit!",
+      "text": "Du triffst mich nicht!"
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "source_jp": "心配ないですよ！　これくらい",
+      "source_en": "\r\nDon't worry!　This is just fine.",
+      "text": "Keine Sorge! Das ist doch nichts!"
+    },
+    {
+      "key": "",
+      "read_index": "92",
+      "source_jp": "怒らせちゃいましたね――　うまく戦わないと！",
+      "source_en": "\r\nI've pissed them off—I have to fight well!",
+      "text": "Jetzt haben wir ihn wütend gemacht. Kämpfen wir vorsichtig!"
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "source_jp": "思ったほど強くなかったなぁ",
+      "source_en": "\r\nIt wasn't as strong as I thought it would be.",
+      "text": "Er war gar nicht so stark, wie ich dachte."
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "source_jp": "成功ですね！　覚者さま！",
+      "source_en": "\r\nSuccess! Master!",
+      "text": "Wir haben’s geschafft, Erweckter!"
+    },
+    {
+      "key": "",
+      "read_index": "135",
+      "source_jp": "戦術育成でもっと覚者さまのこと、\r\n教えてほしいです！",
+      "source_en": "\r\nI would like to learn more about you\r\nin tactical training!",
+      "text": "Erzählt mir beim Taktiktraining mehr von Euch, Erweckter!"
+    },
+    {
+      "key": "",
+      "read_index": "95",
+      "source_jp": "揺さぶりにいきます！",
+      "source_en": "\r\nI'm going to shake things up!",
+      "text": "Ich schüttle ihn jetzt!"
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "source_jp": "支援しますね！",
+      "source_en": "\r\nI will assist you!",
+      "text": "Ich helfe Euch!"
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "source_jp": "新しい家財を手に入れたんですね！\r\nすごいすごい！　快適になりますね！",
+      "source_en": "\r\nSo you got a new family property! That's great,\r\namazing! It's going to be comfortable!",
+      "text": "Ihr habt neue Möbel! Toll! Hier wird es bestimmt viel gemütlicher!"
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "source_jp": "楽勝でしたね！",
+      "source_en": "\r\nIt was an easy win!",
+      "text": "Das war ja leicht!"
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "source_jp": "模様替えって、なんだか楽しくなっちゃいますね！",
+      "source_en": "\r\nRedecorating is kind of fun!",
+      "text": "Umräumen macht irgendwie richtig Laune!"
+    },
+    {
+      "key": "",
+      "read_index": "144",
+      "source_jp": "氷が効きそうですよ！",
+      "source_en": "\r\nThe ice is going to help!",
+      "text": "Eis könnte wirken!"
+    },
+    {
+      "key": "",
+      "read_index": "143",
+      "source_jp": "炎が効きそうですよ！",
+      "source_en": "\r\nThe flames are going to work!",
+      "text": "Feuer könnte wirken!"
+    },
+    {
+      "key": "",
+      "read_index": "93",
+      "source_jp": "疲れてるみたい！ 攻撃チャンスです！",
+      "source_en": "\r\nLooks tired! It's an opportunity to attack!",
+      "text": "Er scheint müde! Jetzt können wir angreifen!"
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "source_jp": "痛たたたっ――でも頑張る――",
+      "source_en": "\r\nOuch—but I'm trying—I'm trying—I'm trying.",
+      "text": "Aua! Aber ich gebe nicht auf …"
+    },
+    {
+      "key": "",
+      "read_index": "146",
+      "source_jp": "聖が効きそうですよ！",
+      "source_en": "\r\nI think the holy will work!",
+      "text": "Heilige Angriffe könnten wirken!"
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "source_jp": "行き先はどこなんですか？　楽しみだな",
+      "source_en": "\r\nWhere are we going? I'm looking forward to it.",
+      "text": "Wo geht’s hin? Ich kann’s kaum erwarten!"
+    },
+    {
+      "key": "",
+      "read_index": "98",
+      "source_jp": "覚者さま――、この戦技で支援します！",
+      "source_en": "\r\nSer Arisen, I will support you with this war\r\ntechnique!",
+      "text": "Erweckter, ich helfe Euch mit dieser Technik!"
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "source_jp": "覚者さま、あ、あんなのと戦うんですか？",
+      "source_en": "\r\nOh, Arisen, are you going to fight with that\r\nthing?",
+      "text": "Erweckter, sollen wir d-dagegen kämpfen?"
+    },
+    {
+      "key": "",
+      "read_index": "151",
+      "source_jp": "覚者さま、ありがとうございました！\r\n手に入れた力で\r\nとことんお助けしますからね！",
+      "source_en": "\r\nThank you very much, Arisen! We'll help you with\r\nthe power we've got!",
+      "text": "Danke, Erweckter! Mit meiner neuen Kraft helfe ich Euch so gut ich kann!"
+    },
+    {
+      "key": "",
+      "read_index": "79",
+      "source_jp": "覚者さま、お帰りなさい",
+      "source_en": "\r\nArisen, welcome back",
+      "text": "Willkommen zurück, Erweckter."
+    },
+    {
+      "key": "",
+      "read_index": "129",
+      "source_jp": "覚者さま、この辺で宝探ししてみませんか？",
+      "source_en": "\r\nArisen, would you like to try treasure hunting\r\naround here?",
+      "text": "Erweckter, gehen wir hier auf Schatzsuche?"
+    },
+    {
+      "key": "",
+      "read_index": "130",
+      "source_jp": "覚者さま、この辺り、何かありますよ！",
+      "source_en": "\r\nArisen, there's something around here!",
+      "text": "Erweckter, hier gibt es etwas zu entdecken!"
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "source_jp": "覚者さま、エリア探索より戻りましたぁ",
+      "source_en": "\r\nArisen, I have returned from exploring the area",
+      "text": "Erweckter, ich bin von der Expedition zurück!"
+    },
+    {
+      "key": "",
+      "read_index": "127",
+      "source_jp": "覚者さま、ジョブ修練達成ですね！　\r\nやったぁ！",
+      "source_en": "\r\nDear Arisen, you have achieved your job training!\r\nYay!",
+      "text": "Ihr habt das Klassentraining geschafft! Juhu!"
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "source_jp": "覚者さま、今日はぼくが戦技のご提案をします！",
+      "source_en": "\r\nDear Arisen, today I am going to propose a war\r\ntechnique!",
+      "text": "Erweckter, heute möchte ich Euch eine Kampftechnik vorschlagen!"
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "source_jp": "覚者さま、何してるんですか？",
+      "source_en": "\r\nArisen, what are you doing?",
+      "text": "Was macht Ihr gerade, Erweckter?"
+    },
+    {
+      "key": "",
+      "read_index": "100",
+      "source_jp": "覚者さま、属性を付与しますね！",
+      "source_en": "\r\nArisen, I will bestow upon you a new attribute!",
+      "text": "Erweckter, ich verleihe Euch ein Element!"
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "source_jp": "覚者さま、敵があんなところに！",
+      "source_en": "\r\nArisen, the enemy is over there!",
+      "text": "Erweckter, da drüben ist ein Feind!"
+    },
+    {
+      "key": "",
+      "read_index": "84",
+      "source_jp": "覚者さま、疲れてたら一休みしていきましょう",
+      "source_en": "\r\nArisen, let's take a break if you're tired",
+      "text": "Erweckter, wenn Ihr müde seid, machen wir eine Pause."
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "source_jp": "覚者さまがお供させてくださったおかげで\r\nぼく、意思疎通力が上がりました！",
+      "source_en": "\r\nThanks to the Arisen who let me accompany them I\r\nhave improved my communication skills!",
+      "text": "Weil Ihr mich mitgenommen habt, kann ich mich jetzt besser ausdrücken!"
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "source_jp": "覚者さまがご無事でよかったです！",
+      "source_en": "\r\nArisen! I'm glad you're safe, Master!",
+      "text": "Gut, dass Euch nichts passiert ist, Erweckter!"
+    },
+    {
+      "key": "",
+      "read_index": "124",
+      "source_jp": "覚者さまが雇ったポーンの特技――\r\n僕も覚えました！",
+      "source_en": "\r\nThe special skill of the pawn Master hired—I\r\nlearned it too!",
+      "text": "Das Talent des Vasallen, den Ihr angeheuert habt, habe ich jetzt auch gelernt!"
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "source_jp": "覚者さまのお力になります！",
+      "source_en": "\r\nI will assist the Arisen!",
+      "text": "Ich helfe Euch, Erweckter!"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "source_jp": "覚者さまより強くなって、きっと守りますから！",
+      "source_en": "\r\nI will become stronger than you and I will\r\nprotect you!",
+      "text": "Ich werde noch stärker als Ihr und beschütze Euch!"
+    },
+    {
+      "key": "",
+      "read_index": "82",
+      "source_jp": "覚者さまを無事お送りする任務、完了！",
+      "source_en": "\r\nMission to safely escort the Arisen has been\r\ncompleted!",
+      "text": "Erweckten heil nach Hause gebracht. Auftrag geschafft!"
+    },
+    {
+      "key": "",
+      "read_index": "123",
+      "source_jp": "覚者さま！　ボク、新しい特技を閃きました",
+      "source_en": "\r\nDear Arisen! I've got a new trick up my sleeve!",
+      "text": "Erweckter! Mir ist ein neues Talent eingefallen!"
+    },
+    {
+      "key": "",
+      "read_index": "150",
+      "source_jp": "覚者様、ボク、\r\nもっともっとお役に立ちたいんです\r\nだからひとつお願いがあります！　",
+      "source_en": "\r\nDear Learner, I want to help you more and more.\r\nSo I have one request!",
+      "text": "Erweckter, ich möchte Euch viel mehr helfen. Deshalb habe ich eine Bitte!"
+    },
+    {
+      "key": "",
+      "read_index": "86",
+      "source_jp": "道具の補充とか、休憩とかしましょう！",
+      "source_en": "\r\nLet's replenish the supplies and take a break!",
+      "text": "Füllen wir die Vorräte auf und ruhen uns aus!"
+    },
+    {
+      "key": "",
+      "read_index": "147",
+      "source_jp": "闇が効きそうですよ！",
+      "source_en": "\r\nThe darkness is going to work!",
+      "text": "Dunkelheit könnte wirken!"
+    },
+    {
+      "key": "",
+      "read_index": "145",
+      "source_jp": "雷が効きそうですよ！",
+      "source_en": "\r\nLightning is going to work!",
+      "text": "Blitz könnte wirken!"
+    }
+  ]
+}

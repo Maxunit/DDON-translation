@@ -69,10 +69,10 @@
     {
       "key": "job_emblem_crest_confirm_normal",
       "read_index": "31",
-      "tag_source": "source_en",
+      "tag_source": "source_jp",
       "source_jp": "ジュエリーを破壊して選択したスロットに\r\nクレストを通常継承しますか？\r\nジュエリー：<VAL>\r\n継承成功率：<VAL>％\r\n継承失敗時：<COL AA1414>失敗するとジュエリーを失います</COL>\r\n以下のいずれかのクレストが継承されます",
       "source_en": "Destroy jewelry to inherit crest\r\ninto selected slot?\r\nJewelry: <VAL>\r\nSuccess Rate: <VAL>%\r\nFailure: <COL ffdc78>Jewelry will be destroyed.</COL>\r\nInherits one of these crests:",
-      "text": "Schmuck opfern und ein Siegel\r\nin die gewählte Fassung übertragen?\r\nSchmuckstück: <VAL>\r\nErfolgschance: <VAL> %\r\nBei Fehlschlag: <COL ffdc78>Das Schmuckstück geht verloren.</COL>\r\nEines dieser Siegel wird übertragen:"
+      "text": "Schmuck opfern und ein Siegel\r\nin die gewählte Fassung übertragen?\r\nSchmuckstück: <VAL>\r\nErfolgschance: <VAL> %\r\nBei Fehlschlag: <COL AA1414>Das Schmuckstück geht verloren.</COL>\r\nEines dieser Siegel wird übertragen:"
     },
     {
       "key": "job_emblem_crest_confirm_retry",

@@ -1,0 +1,846 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\ability_info.gmd",
+  "arc_path": "\\ui\\uGUIJobMaster.arc",
+  "entries": [
+    {
+      "key": "ABILITY_INFO_111",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "しがみつき時にダメージを受けても\r\n体勢を崩されにくくなる\r\n<COL ffdc78>LV UP毎により体勢を崩されにくくなる</COL>",
+      "source_en": "Makes it harder for an enemy to throw\r\nyou off whilst you're clinging to it.\r\n<COL ffdc78>LV UP: Further decreases likelihood\r\nof stagger.</COL>",
+      "text": "Treffer bringen dich beim Festklammern\r\nseltener aus dem Gleichgewicht.\r\n<COL ffdc78>Je Stufe standhafter.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_159",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "瀕死状態中に回復魔法を受けたとき\r\n体力回復速度が上昇する\r\n<COL ffdc78>LV UP毎に回復速度がより上昇</COL>",
+      "source_en": "Increases Stamina recovery speed when affected\r\nby Healing and Stamina recovery spells\r\nwhile at Death's Door below 20% Health.\r\n<COL ffdc78>LV UP: Further increases recovery speed.</COL>",
+      "text": "Bei kritischen LP wirkt Heilmagie bei dir\r\nschneller.\r\n<COL ffdc78>Je Stufe schnellere Heilung.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_231",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "トゲや鍾乳石などの危険物との接触時に\r\n受けるダメージ量が軽減される\r\n<COL ffdc78>LV UP毎にダメージさらに軽減</COL>",
+      "source_en": "Reduces damage from hazards such as spikes\r\nor stalactites.\r\n<COL ffdc78>LV UP: Further reduces damage\r\ntaken.</COL>",
+      "text": "Stacheln, Tropfsteine und ähnliche Gefahren\r\nrichten bei Berührung weniger Schaden an.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_405",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "通常状態でのスピリットゲージの減少速度が低下する\r\n<COL ffdc78>LV UP毎により減少速度がさらに低下</COL>",
+      "source_en": "Slows the drain of the Spirit Gauge in normal\r\nmode.\r\n<COL ffdc78>LV UP: Further slows the drain.</COL>",
+      "text": "Ohne aktive Verstärkung leert sich deine\r\nGeisterkraftleiste langsamer.\r\n<COL ffdc78>Je Stufe leert sie sich langsamer.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_116",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "回避行動時にダメージを受けても\r\n体勢を崩されにくくなる\r\n<COL ffdc78>LV UP毎により体勢を崩されにくくなる</COL>",
+      "source_en": "Decreases likelihood of being\r\nstaggered while rolling.\r\n<COL ffdc78>LV UP: Further decreases\r\nlikelihood.</COL>",
+      "text": "Treffer bringen dich beim Ausweichen\r\nseltener aus dem Gleichgewicht.\r\n<COL ffdc78>Je Stufe standhafter.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_142",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "フローティング中のスタミナ消費量が軽減される\r\n<COL ffdc78>LV UP毎にスタミナ消費がさらに減少</COL>",
+      "source_en": "Decreases Stamina consumption for Levitate.\r\n<COL ffdc78>LV UP: Further decreases Stamina consumption.</COL>",
+      "text": "„Schweben“ kostet weniger Ausdauer.\r\n<COL ffdc78>Je Stufe geringere Ausdauerkosten.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_166",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "瀕死状態中に生命力が増加し、\r\n体力の治癒上限値が下がりにくくなる\r\n<COL ffdc78>LV UP毎に生命治癒力がより増加</COL>",
+      "source_en": "While below 20% Health at Death's Door,\r\nHealth ↑ and Recovery Limit ↑.\r\n<COL ffdc78>LV UP: Further increases health recovery.</COL>",
+      "text": "Bei kritischen LP steigt dein Heilvermögen.\r\nDeine Heilgrenze fällt weniger stark.\r\n<COL ffdc78>Je Stufe mehr Heilvermögen.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_191",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "体力が一定量以上のとき\r\n耐久力が上昇し、体勢を崩されにくくなる\r\n<COL ffdc78>LV UP毎に耐久力がより増加</COL>",
+      "source_en": "Endurance ↑ while above 80% Health.\r\n<COL ffdc78>LV UP: Further increases Endurance.</COL>",
+      "text": "Solange du genug LP hast, steigt deine\r\nStandfestigkeit. Du gerätst bei Treffern\r\nseltener ins Wanken.\r\n<COL ffdc78>Je Stufe mehr Standfestigkeit.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_206",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "攻撃時に、より敵の注目を集めるようになる\r\n<COL ffdc78>LV UP毎に敵からの注目度がより増加</COL>",
+      "source_en": "Increases threat generation when attacking.\r\n<COL ffdc78>LV UP: Further increases threat\r\ngeneration.</COL>",
+      "text": "Deine Angriffe ziehen mehr Aufmerksamkeit\r\nvon Gegnern auf dich.\r\n<COL ffdc78>Je Stufe mehr Aufmerksamkeit.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_232",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "鉱泉に浸かったときの\r\n効能持続時間が延長される\r\n<COL ffdc78>LV UP毎に効果持続時間がより延長</COL>",
+      "source_en": "Increases the effect length of mineral\r\nspring baths.\r\n<COL ffdc78>LV UP: Further increases effect\r\nlength.</COL>",
+      "text": "Die Wirkung von Mineralquellen hält nach\r\ndem Baden länger an.\r\n<COL ffdc78>Je Stufe längere Dauer.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_415",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "アイテムを採取した際に体力が回復する\r\n（敵からのドロップアイテムと宝箱は除く）\r\n<COL ffdc78>LV UP毎に回復量がより増加</COL>",
+      "source_en": "Health recovers when collecting items\r\n(Item drops from enemies and treasure chests are\r\nexcluded)\r\n<COL ffdc78>LV UP: Recovered amount\r\nincreases.</COL>",
+      "text": "Beim Sammeln erhältst du LP zurück.\r\nBeute von Gegnern und Truhen zählt nicht.\r\n<COL ffdc78>Je Stufe mehr Heilung.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_109",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "揺さぶりによるスタミナ消費量が軽減される\r\n<COL ffdc78>LV UP毎にスタミナ消費がさらに減少</COL>",
+      "source_en": "Decreases Stamina consumed by the \"Shake\" action.\r\n<COL ffdc78>LV UP: Further decreases Stamina\r\nconsumption.</COL>",
+      "text": "Rütteln kostet weniger Ausdauer.\r\n<COL ffdc78>Je Stufe geringere Ausdauerkosten.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_137",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "瀕死状態中の魔力が増加する\r\n<COL ffdc78>LV UP毎に魔力がより増加</COL>",
+      "source_en": "Amplifies your MGK up to +55\r\nwhile standing at Death's Door, below 15% HP.\r\n<COL ffdc78>LV UP: Further increases MGK.</COL>",
+      "text": "Bei kritischen LP steigt deine Magie.\r\n<COL ffdc78>Je Stufe mehr Magie.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_154",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "回復効果を持つ助真の矢の飛距離が\r\n延長される\r\n<COL ffdc78>LV UP毎に飛距離がより延長</COL>",
+      "source_en": "Extends the flight distance of True Aid Arrow.\r\n<COL ffdc78>LV UP: Further extends flight\r\ndistance.</COL>",
+      "text": "Dein heilender Hilfspfeil fliegt weiter.\r\n<COL ffdc78>Je Stufe höhere Reichweite.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_214",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "瀕死状態中のスタミナ回復速度が上昇する\r\n<COL ffdc78>LV UP毎にスタミナ回復速度がより上昇</COL>",
+      "source_en": "Stamina Recovery ↑ while standing\r\nat Death's Door below 20% Health.\r\n<COL ffdc78>LV UP: Further increases Stamina recovery.</COL>",
+      "text": "Bei kritischen LP erholt sich deine Ausdauer\r\nschneller.\r\n<COL ffdc78>Je Stufe schnellere Erholung.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_236",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "各種投擲アイテムを投げつけたときに\r\n与えるダメージ量が増加する\r\n<COL ffdc78>LV UP毎にダメージがより増加</COL>",
+      "source_en": "Increases the damage of thrown items.\r\n<COL ffdc78>LV UP: Further increases damage.</COL>",
+      "text": "Geworfene Gegenstände verursachen\r\nmehr Schaden.\r\n<COL ffdc78>Je Stufe mehr Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_418",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "タッチアクションで\r\n状態異常を回復したパーティメンバーの\r\nスタミナを一定時間上昇させる\r\n<COL ffdc78>LV UP毎に効果時間がより上昇</COL>",
+      "source_en": "After using the Touch action\r\nto assist a party member out of a status\r\nabnormality.\r\nTheir maximum stamina is increased for a certain\r\nperiod of time.\r\n<COL ffdc78>LV UP: Increases duration\r\nfurther.</COL>",
+      "text": "Heilst du durch Berührung einen Zustand\r\nbei einem Gruppenmitglied, steigt kurz\r\nseine Ausdauer.\r\n<COL ffdc78>Je Stufe längere Dauer.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_192",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "瀕死状態中に\r\n耐久力が上昇し、体勢を崩されにくくなる\r\n<COL ffdc78>LV UP毎に耐久力がより増加</COL>",
+      "source_en": "Endurance ↑ while below 20% Health.\r\nStanding at Death's Door, you become\r\nmore difficult to stagger.\r\n<COL ffdc78>LV UP: Further increases Endurance.</COL>",
+      "text": "Bei kritischen LP steigt deine Standfestigkeit.\r\nTreffer bringen dich seltener ins Wanken.\r\n<COL ffdc78>Je Stufe mehr Standfestigkeit.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_218",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "スタミナ切れ時の無防備時間が短縮される\r\n<COL ffdc78>LV UP毎に無防備時間さらに短縮</COL>",
+      "source_en": "Decreases the time in which you are\r\ndefenseless after your stamina is depleted.\r\n<COL ffdc78>LV UP: Further decreases defenseless\r\nduration.</COL>",
+      "text": "Wenn dir die Ausdauer ausgeht, bist du\r\nkürzer ohne Deckung.\r\n<COL ffdc78>Je Stufe kürzere Erholungszeit.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_228",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "マップ上のアイテム採取ポイント\r\n表示範囲が拡大する",
+      "source_en": "Increases the range at which gathering points\r\nwill display on the map.",
+      "text": "Die Karte zeigt Sammelstellen in einem\r\ngrößeren Umkreis an."
+    },
+    {
+      "key": "ABILITY_INFO_406",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "スカー・ムーヴの旋回速度が上昇する\r\n<COL ffdc78>LV UP毎に速度がより上昇</COL>",
+      "source_en": "Increases swirling speed of Scáth Move.\r\n<COL ffdc78>LV UP: Further increases action speed.</COL>",
+      "text": "„Schattenschritt“ lässt dich schneller drehen.\r\n<COL ffdc78>Je Stufe schnellere Drehung.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_123",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "連係投げによるジャンプ高度が上昇する\r\n<COL ffdc78>LV UP毎に高度がより上昇</COL>",
+      "source_en": "Increases jump height when assisted\r\nby another person.\r\n<COL ffdc78>LV UP: Increases jump height\r\nfurther.</COL>",
+      "text": "Wenn Verbündete dich hochwerfen,\r\ngewinnst du mehr Höhe.\r\n<COL ffdc78>Je Stufe größere Sprunghöhe.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_177",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "瀕死状態でリベンジゲージがたまりやすくなる\r\n<COL ffdc78>LV UP毎にゲージ蓄積量がより増加</COL>",
+      "source_en": "Revenge gained ↑ while below 15% HP\r\nstanding at Death's Door.\r\n<COL ffdc78>LV UP: Gauge fills even faster.</COL>",
+      "text": "Bei kritischen LP füllt sich deine\r\nRacheleiste schneller.\r\n<COL ffdc78>Je Stufe füllt sich die Leiste stärker.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_404",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "瀕死状態中、攻撃時のスピリットゲージの蓄積量が増加\r\n<COL ffdc78>LV UP毎にゲージ蓄積量がより増加</COL>",
+      "source_en": "Spirit gained ↑ while below 15% HP at Death's Door.\r\n<COL ffdc78>LV UP: Further increases gains.</COL>",
+      "text": "Bei kritischen LP füllen deine Angriffe\r\ndie Geisterkraftleiste stärker.\r\n<COL ffdc78>Je Stufe füllt sich die Leiste stärker.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_124",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "巨人系の敵から受けるダメージ量が減少する\r\n<COL ffdc78>LV UP毎にダメージさらに軽減</COL>",
+      "source_en": "Take up to 25% reduced damage from Giant enemies.\r\n<COL ffdc78>LV UP: Further decreases damage taken.</COL>",
+      "text": "Riesen fügen dir weniger Schaden zu.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_184",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "瀕死状態中に\r\n気絶攻力が上昇し、敵を気絶させやすくなる\r\n<COL ffdc78>LV UP毎に気絶攻力がより増加</COL>",
+      "source_en": "Stun Power ↑ while below 20% Health\r\nin a state of near-death.\r\n<COL ffdc78>LV UP: Further inreases Stun Power.</COL>",
+      "text": "Bei kritischen LP steigt deine\r\nBetäubungskraft. Du betäubst Gegner leichter.\r\n<COL ffdc78>Je Stufe mehr Betäubungskraft.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_208",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "攻撃をヒットさせても敵から注目されにくくなる\r\n<COL ffdc78>LV UP毎に敵からの注目度さらに軽減</COL>",
+      "source_en": "Decreases your threat generation even\r\nwhen attacking enemies.\r\n<COL ffdc78>LV UP: Further decreases threat\r\ngeneration.</COL>",
+      "text": "Deine Treffer ziehen weniger Aufmerksamkeit\r\nvon Gegnern auf dich.\r\n<COL ffdc78>Je Stufe weniger Aufmerksamkeit.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_237",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "一定時間、特殊効果が付与されるアイテムの\r\n効果持続時間が延長される\r\n<COL ffdc78>LV UP毎に効果持続時間がより延長</COL>",
+      "source_en": "Increases the effect duration of\r\neffects granted by items.\r\n<COL ffdc78>LV UP: Further extends duration.</COL>",
+      "text": "Vorübergehende Effekte von Gegenständen\r\nhalten länger an.\r\n<COL ffdc78>Je Stufe längere Dauer.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_411",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "アイテムを採取した際に\r\nスピリットゲージの蓄積量が上昇する\r\n（敵からのドロップアイテムと宝箱は除く）\r\n<COL ffdc78>LV UP毎にゲージ蓄積量がより増加</COL>",
+      "source_en": "Gain a portion of Spirit when gathering items.\r\n(Excluding items from enemies and treasure chests)\r\n<COL ffdc78>LV UP: Further increases gained amount.</COL>",
+      "text": "Beim Sammeln füllt sich die Geisterkraftleiste\r\nstärker. Beute von Gegnern und Truhen\r\nzählt nicht.\r\n<COL ffdc78>Je Stufe füllt sich die Leiste stärker.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_106",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "しがみつき時、耐えるアクション中の\r\nスタミナ消費量が軽減される\r\n<COL ffdc78>LV UP毎にスタミナ消費がさらに減少</COL>",
+      "source_en": "Decreases Stamina consumption when resisting\r\nan enemy's attempt to shake you off.\r\n<COL ffdc78>LV UP: Decreases Stamina consumption\r\nfurther.</COL>",
+      "text": "Beim Festklammern kostet „Festhalten“\r\nweniger Ausdauer.\r\n<COL ffdc78>Je Stufe geringere Ausdauerkosten.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_161",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "瀕死状態中にダメージを受けた際\r\nまたは瀕死状態になるダメージを受けた際の\r\n治癒上限値が低下しにくくなる\r\n<COL ffdc78>LV UP毎に治癒上限値をさらに維持</COL>",
+      "source_en": "When receiving damage at Death's Door,\r\nor taking damage that puts you below 20% Health,\r\nthe upper HP limit is less likely to decrease.\r\n<COL ffdc78>LV UP: Further maintains HP limit.</COL>",
+      "text": "Treffer, die dich in den kritischen Bereich\r\nbringen oder dich dort treffen, senken\r\ndeine Heilgrenze weniger stark.\r\n<COL ffdc78>Je Stufe bleibt mehr davon erhalten.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_188",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "瀕死状態中にチャンス攻力が上昇し\r\n怒り状態の強敵をダウンさせやすくなる\r\n<COL ffdc78>LV UP毎にチャンス攻力がより増加</COL>",
+      "source_en": "Up to +30 Chance Attack while under 15% Health\r\nat Death's Door to down enraged enemies with ease.\r\n<COL ffdc78>LV UP: Further increases Chance Attack.</COL>",
+      "text": "Bei kritischen LP steigt deine Chancenkraft.\r\nStarke Gegner in Rage stürzen leichter.\r\n<COL ffdc78>Je Stufe mehr Chancenkraft.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_219",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "敵にとどめを刺したとき\r\nスタミナが大きく回復する\r\n<COL ffdc78>LV UP毎にスタミナ回復量がより増加</COL>",
+      "source_en": "Greatly recovers your stamina when you land\r\nthe finishing blow on an enemy.\r\n<COL ffdc78>LV UP: Further increases stamina\r\nrecovered.</COL>",
+      "text": "Dein Todesstoß gegen einen Gegner\r\nstellt viel Ausdauer wieder her.\r\n<COL ffdc78>Je Stufe mehr Ausdauer.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_240",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "新月時に筋力と魔力が増加する\r\n<COL ffdc78>LV UP毎に筋力/魔力がより増加</COL>",
+      "source_en": "Magick and Strength ↑ during a New Moon.\r\n<COL ffdc78>LV UP: Further increases Strength/Magick attributes.</COL>",
+      "text": "Bei Neumond steigen Stärke und Magie.\r\n<COL ffdc78>Je Stufe mehr Stärke und Magie.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_417",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "タッチアクションで\r\n状態異常を回復したパーティメンバーの\r\n物理防御力と魔法防御力を一定時間上昇させる\r\n<COL ffdc78>LV UP毎に効果時間がより上昇</COL>",
+      "source_en": "After using the Touch action\r\nto assist a party member out of a status\r\nabnormality.\r\nTheir Physical and Magick defense is increased\r\nfor a period of time.\r\n<COL ffdc78>LV UP: Increases effect\r\nduration.</COL>",
+      "text": "Heilst du durch Berührung einen Zustand\r\nbei einem Gruppenmitglied, steigt kurz\r\nseine physische und magische Verteidigung.\r\n<COL ffdc78>Je Stufe längere Dauer.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_241",
+      "read_index": "92",
+      "tag_source": "source_en",
+      "source_jp": "新月時に物理防御力と魔法防御力が増加する\r\n<COL ffdc78>LV UP毎に物理/魔法防御力がより増加</COL>",
+      "source_en": "Increases your Physical and Magick defense\r\nduring a new moon.\r\n<COL ffdc78>LV UP: Further increases\r\ndefenses.</COL>",
+      "text": "Bei Neumond steigen deine physische\r\nund magische Verteidigung.\r\n<COL ffdc78>Je Stufe höhere Verteidigung.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_148",
+      "read_index": "100",
+      "tag_source": "source_en",
+      "source_jp": "呪詛系の敵に与えるダメージ量が増加する\r\n<COL ffdc78>LV UP毎にダメージがより増加</COL>",
+      "source_en": "Deal up to 15% increased damage to Cursed enemies.\r\n<COL ffdc78>LV UP: Further increases damage dealt.</COL>",
+      "text": "Du fügst Verfluchten mehr Schaden zu.\r\n<COL ffdc78>Je Stufe mehr Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_185",
+      "read_index": "102",
+      "tag_source": "source_en",
+      "source_jp": "スタミナが一定量以上のとき\r\n気絶攻力が上昇し、敵を気絶させやすくなる\r\n<COL ffdc78>LV UP毎に気絶攻力がより増加</COL>",
+      "source_en": "Stun Power ↑ while above 80% Stamina.\r\n<COL ffdc78>LV UP: Further increases Stun Power.</COL>",
+      "text": "Solange du genug Ausdauer hast, steigt deine\r\nBetäubungskraft. Du betäubst Gegner leichter.\r\n<COL ffdc78>Je Stufe mehr Betäubungskraft.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_211",
+      "read_index": "103",
+      "tag_source": "source_en",
+      "source_jp": "敵からの注目度が時間経過で\r\n下がりにくくなる\r\n<COL ffdc78>LV UP毎に敵からの注目度をさらに維持</COL>",
+      "source_en": "Reduces loss of enemy attention from over time.\r\n<COL ffdc78>LV UP: Further reduces loss of enemy\r\nattention.</COL>",
+      "text": "Gegner verlieren dich mit der Zeit\r\nlangsamer aus dem Blick.\r\n<COL ffdc78>Je Stufe länger im Blick.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_244",
+      "read_index": "104",
+      "tag_source": "source_en",
+      "source_jp": "雨天時に筋力と魔力が増加する\r\n<COL ffdc78>LV UP毎に筋力/魔力がより増加</COL>",
+      "source_en": "Magick and Strength ↑ during rainy weather.\r\n<COL ffdc78>LV UP: Further increases\r\nSTR/MGK attributes.</COL>",
+      "text": "Bei Regen steigen deine Stärke und Magie.\r\n<COL ffdc78>Je Stufe mehr Stärke und Magie.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_408",
+      "read_index": "105",
+      "tag_source": "source_en",
+      "source_jp": "ブーストを発動すると、スタミナが回復する\r\n<COL ffdc78>LV UP毎にスタミナ回復量がより増加</COL>",
+      "source_en": "Stamina recovers while a boost is active.\r\n<COL ffdc78>LV UP: Increases amount of Stamina recovered.</COL>",
+      "text": "Wenn du eine Verstärkung aktivierst,\r\ngewinnst du Ausdauer zurück.\r\n<COL ffdc78>Je Stufe mehr Ausdauer.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_145",
+      "read_index": "112",
+      "tag_source": "source_en",
+      "source_jp": "魔族系の敵から受けるダメージ量が減少する\r\n<COL ffdc78>LV UP毎にダメージさらに軽減</COL>",
+      "source_en": "Take up to 25% reduced damage from Fiend enemies.\r\n<COL ffdc78>LV UP: Further decreases damage taken.</COL>",
+      "text": "Dämonen fügen dir weniger Schaden zu.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_175",
+      "read_index": "113",
+      "tag_source": "source_en",
+      "source_jp": "造魔系の敵に与えるダメージ量が増加する\r\n<COL ffdc78>LV UP毎にダメージがより増加</COL>",
+      "source_en": "Deal up to 15% increased damage to\r\nMagickal Construct type enemies.\r\n<COL ffdc78>LV UP: Further increases damage dealt.</COL>",
+      "text": "Du fügst magischen Konstrukten\r\nmehr Schaden zu.\r\n<COL ffdc78>Je Stufe mehr Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_222",
+      "read_index": "115",
+      "tag_source": "source_en",
+      "source_jp": "錬金系の敵から受けるダメージ量が減少する\r\n<COL ffdc78>LV UP毎にダメージさらに軽減</COL>",
+      "source_en": "Take up to 25% decreased damage\r\nfrom Alchemized enemies.\r\n<COL ffdc78>LV UP: Decreases damage further.</COL>",
+      "text": "Alchemistische Gegner fügen dir\r\nweniger Schaden zu.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_245",
+      "read_index": "116",
+      "tag_source": "source_en",
+      "source_jp": "雨天時に物理防御力と魔法防御力が増加する\r\n<COL ffdc78>LV UP毎に物理/魔法防御力がより増加</COL>",
+      "source_en": "Increases your Physical and Magick defense\r\nduring rainy weather.\r\n<COL ffdc78>LV UP: Further increases\r\ndefenses.</COL>",
+      "text": "Bei Regen steigen deine physische\r\nund magische Verteidigung.\r\n<COL ffdc78>Je Stufe höhere Verteidigung.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_121",
+      "read_index": "123",
+      "tag_source": "source_en",
+      "source_jp": "空中でのスタミナ消費量が軽減される\r\n<COL ffdc78>LV UP毎にスタミナ消費がさらに減少</COL>",
+      "source_en": "Decreases Stamina consumption while in the air\r\nby up to 25%.\r\n<COL ffdc78>LV UP: Further decreases Stamina consumption.</COL>",
+      "text": "In der Luft verbrauchst du weniger Ausdauer.\r\n<COL ffdc78>Je Stufe geringere Ausdauerkosten.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_147",
+      "read_index": "124",
+      "tag_source": "source_en",
+      "source_jp": "呪詛系の敵から受けるダメージ量が減少する\r\n<COL ffdc78>LV UP毎にダメージさらに軽減</COL>",
+      "source_en": "Take up to 25% reduced damage from Cursed enemies.\r\n<COL ffdc78>LV UP: Further decreases damage taken.</COL>",
+      "text": "Verfluchte fügen dir weniger Schaden zu.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_189",
+      "read_index": "126",
+      "tag_source": "source_en",
+      "source_jp": "スタミナが一定量以上のときチャンス攻力が上昇し\r\n怒り状態の強敵をダウンさせやすくなる\r\n<COL ffdc78>LV UP毎にチャンス攻力がより増加</COL>",
+      "source_en": "Up to +15 Chance Attack while above 80% Stamina,\r\nmaking it easier to down enraged enemies.\r\n<COL ffdc78>LV UP: Further increases Chance Attack.</COL>",
+      "text": "Solange du genug Ausdauer hast, steigt\r\ndeine Chancenkraft. Starke Gegner in Rage\r\ngehen leichter zu Boden.\r\n<COL ffdc78>Je Stufe mehr Chancenkraft.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_207",
+      "read_index": "127",
+      "tag_source": "source_en",
+      "source_jp": "回復行動を行うと\r\nより敵から注目を集めるようになる\r\n<COL ffdc78>LV UP毎に敵からの注目度がより増加</COL>",
+      "source_en": "Increases the threat generation of healing\r\nactions.\r\n<COL ffdc78>LV UP: Further increases threat\r\ngeneration.</COL>",
+      "text": "Wenn du heilst, ziehst du mehr\r\nAufmerksamkeit von Gegnern auf dich.\r\n<COL ffdc78>Je Stufe mehr Aufmerksamkeit.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_229",
+      "read_index": "128",
+      "tag_source": "source_en",
+      "source_jp": "採掘や伐採に使用するアイテムが\r\n壊れにくくなる\r\n<COL ffdc78>LV UP毎に壊れにくさがより上昇</COL>",
+      "source_en": "Decreases the chance of gathering items\r\nbreaking on use.\r\n<COL ffdc78>LV UP: Further decreases break\r\nchance.</COL>",
+      "text": "Deine Werkzeuge halten beim Bergbau\r\nund beim Holzfällen länger.\r\n<COL ffdc78>Je Stufe geringere Bruchgefahr.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_172",
+      "read_index": "137",
+      "tag_source": "source_en",
+      "source_jp": "霊体系の敵から受けるダメージ量が減少する\r\n<COL ffdc78>LV UP毎にダメージさらに軽減</COL>",
+      "source_en": "Take up to 25% reduced damage\r\nfrom Spirit-type enemies.\r\n<COL ffdc78>LV UP: Further decreases damage taken.</COL>",
+      "text": "Geister fügen dir weniger Schaden zu.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_193",
+      "read_index": "138",
+      "tag_source": "source_en",
+      "source_jp": "スタミナが一定量以上のとき\r\n耐久力が上昇し、体勢を崩されにくくなる\r\n<COL ffdc78>LV UP毎に耐久力がより増加</COL>",
+      "source_en": "Endurance ↑ while above 80% Stamina.\r\n<COL ffdc78>LV UP: Further increases Endurance.</COL>",
+      "text": "Solange du genug Ausdauer hast, steigt\r\ndeine Standfestigkeit. Treffer bringen\r\ndich seltener ins Wanken.\r\n<COL ffdc78>Je Stufe mehr Standfestigkeit.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_216",
+      "read_index": "139",
+      "tag_source": "source_en",
+      "source_jp": "瀕死状態中、カスタムスキル使用時の\r\nスタミナ消費量が軽減される\r\n<COL ffdc78>LV UP毎にスタミナ消費がさらに減少</COL>",
+      "source_en": "Reduces Stamina cost of skills while\r\nstanding at Death's Door, below 20% Health.\r\n<COL ffdc78>LV UP: Further decreases Stamina consumed.</COL>",
+      "text": "Bei kritischen LP kosten Spezialfertigkeiten\r\nweniger Ausdauer.\r\n<COL ffdc78>Je Stufe geringere Ausdauerkosten.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_230",
+      "read_index": "140",
+      "tag_source": "source_en",
+      "source_jp": "水辺や毒沼などの侵入時に\r\n移動速度が低下しにくくなる\r\n<COL ffdc78>LV UP毎に移動速度をさらに維持</COL>",
+      "source_en": "Lowers the movement speed penalty when in\r\nwater or poison pools.\r\n<COL ffdc78>LV UP: Further decreases movement\r\npenalty.</COL>",
+      "text": "Wasser, Giftsümpfe und ähnlicher Untergrund\r\nbremsen dich weniger.\r\n<COL ffdc78>Je Stufe bleibst du schneller.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_174",
+      "read_index": "149",
+      "tag_source": "source_en",
+      "source_jp": "造魔系の敵から受けるダメージ量が減少する\r\n<COL ffdc78>LV UP毎にダメージさらに軽減</COL>",
+      "source_en": "Take up to 25% reduced damage from\r\nMagickal Construct enemies.\r\n<COL ffdc78>LV UP: Further decreases damage taken.</COL>",
+      "text": "Magische Konstrukte fügen dir\r\nweniger Schaden zu.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_199",
+      "read_index": "150",
+      "tag_source": "source_en",
+      "source_jp": "獣系の敵から受けるダメージ量が減少する\r\n<COL ffdc78>LV UP毎にダメージさらに軽減</COL>",
+      "source_en": "Take up to 25% reduced damage\r\nfrom Beast-type enemies.\r\n<COL ffdc78>LV UP: Further decreases damage taken.</COL>",
+      "text": "Bestien fügen dir weniger Schaden zu.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_223",
+      "read_index": "151",
+      "tag_source": "source_en",
+      "source_jp": "錬金系の敵に与えるダメージ量が増加する\r\n<COL ffdc78>LV UP毎にダメージがより増加</COL>",
+      "source_en": "Deal up to 15% increased damage\r\nto Alchemized enemies.\r\n<COL ffdc78>LV UP: Further increases damage.</COL>",
+      "text": "Du fügst alchemistischen Gegnern\r\nmehr Schaden zu.\r\n<COL ffdc78>Je Stufe mehr Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_233",
+      "read_index": "152",
+      "tag_source": "source_en",
+      "source_jp": "高所からの落下ダメージが軽減される\r\n<COL ffdc78>LV UP毎にダメージさらに軽減</COL>",
+      "source_en": "Decreases fall damage taken when falling from\r\nhigh places.\r\n<COL ffdc78>LV UP: Decreases damage further.</COL>",
+      "text": "Du erleidest weniger Fallschaden.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_112",
+      "read_index": "159",
+      "tag_source": "source_en",
+      "source_jp": "敵のふりはらい攻撃を受けた際の\r\nスタミナ消費量が軽減される\r\n<COL ffdc78>LV UP毎にスタミナ消費がさらに減少</COL>",
+      "source_en": "Reduces stamina drain from enemies trying to\r\nshake you off.\r\n<COL ffdc78>LV UP: Further decreases stamina\r\ndrain.</COL>",
+      "text": "Wenn ein Gegner dich abzuschütteln versucht\r\nund dabei trifft, verlierst du weniger Ausdauer.\r\n<COL ffdc78>Je Stufe geringere Ausdauerkosten.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_242",
+      "read_index": "164",
+      "tag_source": "source_en",
+      "source_jp": "満月時に筋力と魔力が増加する\r\n<COL ffdc78>LV UP毎に筋力/魔力がより増加</COL>",
+      "source_en": "Magick and Strength ↑ during a Full Moon.\r\n<COL ffdc78>LV UP: Further increases\r\nSTR/MGK attributes.</COL>",
+      "text": "Bei Vollmond steigen deine Stärke und Magie.\r\n<COL ffdc78>Je Stufe mehr Stärke und Magie.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_433",
+      "read_index": "165",
+      "tag_source": "source_en",
+      "source_jp": "パーティーメンバーを助け起こすと\r\n自身の物理攻撃力が一定時間増加する\r\n<COL ffdc78>LV UP毎に効果持続時間がより延長</COL>",
+      "source_en": "When rescuing an incapacitated party member\r\nboth you and the member will receive increased\r\nPhysical Attack\r\npower for a period of time.\r\n<COL ffdc78>LV UP: Increases effect duration\r\nfurther.</COL>",
+      "text": "Hilfst du einem Gruppenmitglied auf,\r\nsteigt kurz dein physischer Angriff.\r\n<COL ffdc78>Je Stufe längere Dauer.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_119",
+      "read_index": "171",
+      "tag_source": "source_en",
+      "source_jp": "空中で受けたダメージ量が軽減される\r\n<COL ffdc78>LV UP毎にダメージさらに軽減</COL>",
+      "source_en": "Decreases the damage you take while airborne.\r\n<COL ffdc78>LV UP: Further decreases damage\r\ntaken.</COL>",
+      "text": "In der Luft erleidest du weniger Schaden.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_138",
+      "read_index": "172",
+      "tag_source": "source_en",
+      "source_jp": "スタミナが一定量以上のとき\r\n魔力が増加する\r\n<COL ffdc78>LV UP毎に魔力がより増加</COL>",
+      "source_en": "Up to +35 MGK while above 80% Stamina.\r\n<COL ffdc78>LV UP: Further increases MGK.</COL>",
+      "text": "Solange du genug Ausdauer hast,\r\nsteigt deine Magie.\r\n<COL ffdc78>Je Stufe mehr Magie.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_209",
+      "read_index": "175",
+      "tag_source": "source_en",
+      "source_jp": "回復行動を行っても敵から注目されにくくなる\r\n<COL ffdc78>LV UP毎に敵からの注目度さらに軽減</COL>",
+      "source_en": "Decreases the threat generation of healing\r\nactions.\r\n<COL ffdc78>LV UP: Further decreases threat\r\ngeneration.</COL>",
+      "text": "Wenn du heilst, ziehst du weniger\r\nAufmerksamkeit von Gegnern auf dich.\r\n<COL ffdc78>Je Stufe weniger Aufmerksamkeit.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_243",
+      "read_index": "176",
+      "tag_source": "source_en",
+      "source_jp": "満月時に物理防御力と魔法防御力が増加する\r\n<COL ffdc78>LV UP毎に物理/魔法防御力がより増加</COL>",
+      "source_en": "Increases Physical and Magick defense\r\nduring full moons.\r\n<COL ffdc78>LV UP: Further increases\r\ndefenses.</COL>",
+      "text": "Bei Vollmond steigen deine physische\r\nund magische Verteidigung.\r\n<COL ffdc78>Je Stufe höhere Verteidigung.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_422",
+      "read_index": "177",
+      "tag_source": "source_en",
+      "source_jp": "エンチャントを受けた際に\r\nエンチャントと同属性の攻撃による\r\nダメージ量が軽減される\r\n<COL ffdc78>LV UP毎によりダメージさらに軽減</COL>",
+      "source_en": "While enchanted, damage received by an attack\r\nof the same element will be decreased.\r\n<COL ffdc78>LV UP: Further decreases damage taken.</COL>",
+      "text": "Mit einer Verzauberung erleidest du weniger\r\nSchaden durch Angriffe ihres Elements.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_122",
+      "read_index": "183",
+      "tag_source": "source_en",
+      "source_jp": "ダッシュジャンプの着地時に\r\n体勢を崩しにくくなる\r\n<COL ffdc78>LV UP毎により崩しにくくなる</COL>",
+      "source_en": "Decreases the chance of staggering\r\nfrom running jumps.\r\n<COL ffdc78>LV UP: Further decreases stagger chance.</COL>",
+      "text": "Bei der Landung nach einem Sprung aus dem\r\nSprint gerätst du seltener ins Wanken.\r\n<COL ffdc78>Je Stufe standhafter.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_143",
+      "read_index": "184",
+      "tag_source": "source_en",
+      "source_jp": "フローティングの効果持続時間が延長される\r\n<COL ffdc78>LV UP毎に持続時間がより延長</COL>",
+      "source_en": "Increases the duration of levitation.\r\n<COL ffdc78>LV UP: Further increases\r\nduration.</COL>",
+      "text": "„Schweben“ hält länger an.\r\n<COL ffdc78>Je Stufe längere Dauer.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_212",
+      "read_index": "187",
+      "tag_source": "source_en",
+      "source_jp": "敵からの注目度が時間経過で\r\n下がりやすくなる\r\n<COL ffdc78>LV UP毎に敵からの注目度さらに減少</COL>",
+      "source_en": "Increases loss of enemy attention from time\r\nelapsing.\r\n<COL ffdc78>LV UP: Further increases loss of\r\nenemy attention.</COL>",
+      "text": "Gegner verlieren dich mit der Zeit\r\nschneller aus dem Blick.\r\n<COL ffdc78>Je Stufe schneller aus dem Blick.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_226",
+      "read_index": "188",
+      "tag_source": "source_en",
+      "source_jp": "マップ上の宝箱ポイント表示範囲が拡大する",
+      "source_en": "Increases the range in which treasure will\r\nappear on your map.",
+      "text": "Die Karte zeigt Schatztruhen in einem\r\ngrößeren Umkreis an."
+    },
+    {
+      "key": "ABILITY_INFO_423",
+      "read_index": "189",
+      "tag_source": "source_en",
+      "source_jp": "助け起こし中、耐久力が上昇する\r\n<COL ffdc78>LV UP毎に耐久力がより上昇</COL>",
+      "source_en": "Endurance ↑ when reviving a party member.\r\n<COL ffdc78>LV UP: Further increases Endurance.</COL>",
+      "text": "Deine Standfestigkeit steigt, während du\r\neinem Gruppenmitglied aufhilfst.\r\n<COL ffdc78>Je Stufe mehr Standfestigkeit.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_105",
+      "read_index": "195",
+      "tag_source": "source_en",
+      "source_jp": "しがみつき攻撃時の\r\nスタミナ消費量が軽減される\r\n<COL ffdc78>LV UP毎にスタミナ消費がさらに減少</COL>",
+      "source_en": "Decreases Stamina consumption\r\nwhile grabbing onto enemies.\r\n<COL ffdc78>LV UP: Further decreases Stamina consumption.</COL>",
+      "text": "Angriffe beim Festklammern kosten\r\nweniger Ausdauer.\r\n<COL ffdc78>Je Stufe geringere Ausdauerkosten.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_149",
+      "read_index": "196",
+      "tag_source": "source_en",
+      "source_jp": "人間系の敵から受けるダメージ量が減少する\r\n<COL ffdc78>LV UP毎にダメージさらに軽減</COL>",
+      "source_en": "Take up to 25% reduced damage\r\nfrom Human enemies.\r\n<COL ffdc78>LV UP: Further decreases damage taken.</COL>",
+      "text": "Menschen fügen dir weniger Schaden zu.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_210",
+      "read_index": "199",
+      "tag_source": "source_en",
+      "source_jp": "しがみつき時に敵から注目されにくくなる\r\n<COL ffdc78>LV UP毎に敵からの注目度さらに軽減</COL>",
+      "source_en": "Decreases threat generation while grabbing onto\r\nenemies.\r\n<COL ffdc78>LV UP: Further decreases threat\r\ngeneration.</COL>",
+      "text": "Beim Festklammern ziehst du weniger\r\nAufmerksamkeit von Gegnern auf dich.\r\n<COL ffdc78>Je Stufe weniger Aufmerksamkeit.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_227",
+      "read_index": "200",
+      "tag_source": "source_en",
+      "source_jp": "体力が一定以下の状態で体力が０になる\r\nダメージを受けた時、１度だけ体力１で踏み止まる\r\n宿での休憩やログアウトにより効果は回復する\r\n<COL ffdc78>LV UP毎に発動体力条件がより緩和</COL>",
+      "source_en": "Allows you to survive an attack with 1 HP\r\nremaining when struck by an attack that would\r\nkill you while below a certain amount of health.\r\nEffect resets on logging out or resting at\r\nan inn.\r\n<COL ffdc78>LV UP: Increases health threshold for\r\neffect to trigger.</COL>",
+      "text": "Bei niedrigen LP überstehst du einen\r\ntödlichen Treffer einmal mit 1 LP.\r\nEine Rast im Gasthaus oder Abmelden\r\nmacht den Effekt erneut verfügbar.\r\n<COL ffdc78>Je Stufe greift der Schutz bei mehr LP.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_424",
+      "read_index": "201",
+      "tag_source": "source_en",
+      "source_jp": "助け起こしたパーティーメンバーの\r\n最大スタミナが一定時間増加する\r\n<COL ffdc78>LV UP毎に効果持続時間がより延長</COL>",
+      "source_en": "Party members you revive will have increased\r\nmaximum stamina for a period of time.\r\n<COL ffdc78>LV UP: Increases effect duration\r\nfurther.</COL>",
+      "text": "Hilfst du einem Gruppenmitglied auf,\r\nsteigt kurz seine maximale Ausdauer.\r\n<COL ffdc78>Je Stufe längere Dauer.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_217",
+      "read_index": "211",
+      "tag_source": "source_en",
+      "source_jp": "しがみつき時にスタミナの回復速度が上昇する\r\n<COL ffdc78>LV UP毎にスタミナ回復速度がより上昇</COL>",
+      "source_en": "Increases stamina recovery while grabbing onto\r\nenemies.\r\n<COL ffdc78>LV UP: Further increases stamina\r\nrecovery.</COL>",
+      "text": "Beim Festklammern erholt sich\r\ndeine Ausdauer schneller.\r\n<COL ffdc78>Je Stufe schnellere Erholung.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_238",
+      "read_index": "212",
+      "tag_source": "source_en",
+      "source_jp": "夜間に最大体力が増加する\r\n<COL ffdc78>LV UP毎に最大体力がより増加</COL>",
+      "source_en": "Increases your maximum health at night.\r\n<COL ffdc78>LV UP: Further increases maximum\r\nhealth.</COL>",
+      "text": "Nachts steigen deine maximalen LP.\r\n<COL ffdc78>Je Stufe mehr maximale LP.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_427",
+      "read_index": "213",
+      "tag_source": "source_en",
+      "source_jp": "侵食系の敵から受けるダメージ量が減少する\r\n<COL ffdc78>LV UP毎にダメージさらに軽減</COL>",
+      "source_en": "Take up to 25% reduced damage from Infected enemies.\r\n<COL ffdc78>LV UP: Further decreases damage taken.</COL>",
+      "text": "Befallene fügen dir weniger Schaden zu.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_163",
+      "read_index": "221",
+      "tag_source": "source_en",
+      "source_jp": "瀕死状態中に体力が自動回復する\r\nただしダメージを受けると一定時間、効果は中断する\r\n<COL ffdc78>LV UP毎に回復力がより上昇</COL>",
+      "source_en": "Recover Health while at Death's Door, below 15% HP.\r\nTaking damage briefly cancels the effect.\r\n<COL ffdc78>LV UP: Further increases Health recovered.</COL>",
+      "text": "Bei kritischen LP regenerierst du LP.\r\nErleidest du Schaden, setzt die Heilung\r\nkurz aus.\r\n<COL ffdc78>Je Stufe mehr Heilung.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_195",
+      "read_index": "222",
+      "tag_source": "source_en",
+      "source_jp": "溜め動作中に受けるダメージ量が軽減される\r\n<COL ffdc78>LV UP毎にダメージさらに軽減</COL>",
+      "source_en": "Take up to 30% reduced damage while charging attacks.\r\n<COL ffdc78>LV UP: Further reduces damage taken.</COL>",
+      "text": "Beim Aufladen erleidest du weniger Schaden.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_239",
+      "read_index": "224",
+      "tag_source": "source_en",
+      "source_jp": "夜間に最大スタミナが増加する\r\n<COL ffdc78>LV UP毎に最大スタミナがより増加</COL>",
+      "source_en": "Increases your maximum stamina at night.\r\n<COL ffdc78>LV UP: Further increases maximum\r\nstamina.</COL>",
+      "text": "Nachts steigt deine maximale Ausdauer.\r\n<COL ffdc78>Je Stufe mehr maximale Ausdauer.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_412",
+      "read_index": "225",
+      "tag_source": "source_en",
+      "source_jp": "触芽の封印時間が延長する\r\n<COL ffdc78>LV UP毎により封印時間がより延長</COL>",
+      "source_en": "Prolongs the duration that infected sprouts are\r\nsealed.\r\n<COL ffdc78>LV UP: Increases duration of sealing\r\nfurther.</COL>",
+      "text": "Stillgelegte Ranken bleiben länger inaktiv.\r\n<COL ffdc78>Je Stufe längere Dauer.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_196",
+      "read_index": "234",
+      "tag_source": "source_en",
+      "source_jp": "溜め動作中に攻撃を受けても\r\n体勢を崩されにくくなる\r\n<COL ffdc78>LV UP毎により体勢を崩されにくくなる</COL>",
+      "source_en": "Endurance ↑ while charging attacks.\r\n<COL ffdc78>LV UP: Further reduces chance of being staggered.</COL>",
+      "text": "Treffer bringen dich beim Aufladen seltener\r\naus dem Gleichgewicht.\r\n<COL ffdc78>Je Stufe standhafter.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_234",
+      "read_index": "236",
+      "tag_source": "source_en",
+      "source_jp": "安全に降下できる落差距離が延長され\r\n高所落下ダメージを受けにくくなる\r\n<COL ffdc78>LV UP毎に安全落差がより延長</COL>",
+      "source_en": "Increases the height from which you can\r\nsafely fall.\r\n<COL ffdc78>LV UP: Further increases safe fall\r\nheight.</COL>",
+      "text": "Du kannst aus größerer Höhe fallen,\r\nohne Fallschaden zu erleiden.\r\n<COL ffdc78>Je Stufe größere sichere Fallhöhe.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_425",
+      "read_index": "237",
+      "tag_source": "source_en",
+      "source_jp": "侵食状態異常にかかりにくくなる\r\n<COL ffdc78>LV UP毎に状態異常値さらに軽減</COL>",
+      "source_en": "Gain up to +25 'Corruption' resistance.\r\n<COL ffdc78>LV UP: Further increases resistance.</COL>",
+      "text": "Du bist widerstandsfähiger gegen Befall.\r\n<COL ffdc78>Je Stufe stärkerer Schutz.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_115",
+      "read_index": "243",
+      "tag_source": "source_en",
+      "source_jp": "回避行動時に受けるダメージ量が軽減される\r\n<COL ffdc78>LV UP毎にダメージさらに軽減</COL>",
+      "source_en": "Reduces damage taken while\r\nperforming evasive actions.\r\n<COL ffdc78>LV UP: Further reduces damage taken.</COL>",
+      "text": "Du erleidest beim Ausweichen\r\nweniger Schaden.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_144",
+      "read_index": "244",
+      "tag_source": "source_en",
+      "source_jp": "魔攻低下の状態異常への耐性が増加する\r\n<COL ffdc78>LV UP毎に耐性がより増加</COL>",
+      "source_en": "Increases resistance to Magick\r\nAttack Down.\r\n<COL ffdc78>LV UP: Further increases\r\nresistance.</COL>",
+      "text": "Du bist widerstandsfähiger gegen\r\ngesenkten magischen Angriff.\r\n<COL ffdc78>Je Stufe stärkerer Schutz.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_164",
+      "read_index": "245",
+      "tag_source": "source_en",
+      "source_jp": "敵にとどめを刺したとき\r\n体力が回復する\r\n<COL ffdc78>LV UP毎に回復力がより上昇</COL>",
+      "source_en": "Recovers health when you deal the finishing\r\nblow to an enemy.\r\n<COL ffdc78>LV UP: Further increases health\r\nrecovered.</COL>",
+      "text": "Dein Todesstoß gegen einen Gegner\r\nstellt LP wieder her.\r\n<COL ffdc78>Je Stufe mehr Heilung.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_197",
+      "read_index": "246",
+      "tag_source": "source_en",
+      "source_jp": "風圧の影響を受けなくなる",
+      "source_en": "You are unaffected by wind pressure.",
+      "text": "Winddruck hat keine Wirkung auf dich."
+    },
+    {
+      "key": "ABILITY_INFO_246",
+      "read_index": "248",
+      "tag_source": "source_en",
+      "source_jp": "男性へのプレゼント譲渡時に\r\n好感度がより上昇する",
+      "source_en": "When giving gifts to men, their favorability will\r\nincrease even more.",
+      "text": "Wenn du Männern etwas schenkst,\r\nsteigt ihre Zuneigung stärker."
+    },
+    {
+      "key": "ABILITY_INFO_426",
+      "read_index": "249",
+      "tag_source": "source_en",
+      "source_jp": "侵食核に与えるダメージ量が増加する\r\n<COL ffdc78>LV UP毎にダメージがより増加</COL>",
+      "source_en": "Gain up to +35 STR/MGK when attacking\r\nan Infected enemy's growths.\r\n<COL ffdc78>LV UP: Further increases damage dealt.</COL>",
+      "text": "Du fügst Befallskernen mehr Schaden zu.\r\n<COL ffdc78>Je Stufe mehr Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_224",
+      "read_index": "259",
+      "tag_source": "source_en",
+      "source_jp": "竜族系の敵から受けるダメージ量が減少する\r\n<COL ffdc78>LV UP毎にダメージさらに軽減</COL>",
+      "source_en": "Take up to 25% reduced damage\r\nfrom Dragonkin.\r\n<COL ffdc78>LV UP: Further reduces damage taken.</COL>",
+      "text": "Drachenartige fügen dir weniger Schaden zu.\r\n<COL ffdc78>Je Stufe sinkt der erlittene Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_247",
+      "read_index": "260",
+      "tag_source": "source_en",
+      "source_jp": "女性へのプレゼント譲渡時に\r\n好感度がより上昇する",
+      "source_en": "When giving gifts to women, their favorability\r\nwill increase even more.",
+      "text": "Wenn du Frauen etwas schenkst,\r\nsteigt ihre Zuneigung stärker."
+    },
+    {
+      "key": "ABILITY_INFO_179",
+      "read_index": "269",
+      "tag_source": "source_en",
+      "source_jp": "リベンジゲージの減少速度が遅くなる\r\n<COL ffdc78>LV UP毎に減少速度がさらに軽減</COL>",
+      "source_en": "Slows rate at which your revenge gauge depletes.\r\n<COL ffdc78>LV UP: Further slows depletion.</COL>",
+      "text": "Deine Racheleiste leert sich langsamer.\r\n<COL ffdc78>Je Stufe leert sie sich langsamer.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_248",
+      "read_index": "271",
+      "tag_source": "source_en",
+      "source_jp": "毒の状態異常への耐性が増加する\r\n<COL ffdc78>LV UP毎に耐性がより増加</COL>",
+      "source_en": "Increases resistance to Poison.\r\n<COL ffdc78>LV UP: Further increases\r\nresistance.</COL>",
+      "text": "Deine Giftresistenz steigt.\r\n<COL ffdc78>Je Stufe stärkerer Schutz.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_420",
+      "read_index": "272",
+      "tag_source": "source_en",
+      "source_jp": "エンチャントを受けた際に\r\n同属性の状態異常にかかっている敵に対して\r\nダメージ量が上昇する\r\n<COL ffdc78>LV UP毎にダメージ量がより増加</COL>",
+      "source_en": "While attacking an enemy afflicted by the same element\r\nas your current enchantment, gain up to +45 STR/MGK.\r\n<COL ffdc78>LV UP: Further increases damage dealt.</COL>",
+      "text": "Mit einer Verzauberung fügst du Gegnern\r\nmehr Schaden zu, wenn sie unter einem\r\nZustand desselben Elements leiden.\r\n<COL ffdc78>Je Stufe mehr Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_155",
+      "read_index": "280",
+      "tag_source": "source_en",
+      "source_jp": "魔矢の追従性能が向上し\r\nより精密に対象を追尾するようになる\r\n<COL ffdc78>LV UP毎に追従性能がより上昇</COL>",
+      "source_en": "Increases the tracking power on magick arrows and\r\nallows them to more accurately follow targets.\r\n<COL ffdc78>LV UP: Further increases tracking\r\npower.</COL>",
+      "text": "Deine Magiepfeile verfolgen ihr Ziel genauer.\r\n<COL ffdc78>Je Stufe genauere Verfolgung.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_249",
+      "read_index": "283",
+      "tag_source": "source_en",
+      "source_jp": "遅延の状態異常への耐性が増加する\r\n<COL ffdc78>LV UP毎に耐性がより増加</COL>",
+      "source_en": "Increases resistance to Slow.\r\n<COL ffdc78>LV UP: Further increases\r\nresistance.</COL>",
+      "text": "Du bist widerstandsfähiger gegen\r\nVerlangsamung.\r\n<COL ffdc78>Je Stufe stärkerer Schutz.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_114",
+      "read_index": "290",
+      "tag_source": "source_en",
+      "source_jp": "回避行動時のすり抜け成功時間が延長される\r\n<COL ffdc78>LV UP毎にすり抜け時間がより延長</COL>",
+      "source_en": "Increases the invincibility time\r\nfor evasion skills.\r\n<COL ffdc78>LV UP: Further increases invincibility time.</COL>",
+      "text": "Beim Ausweichen bleibst du länger\r\nvor Treffern geschützt.\r\n<COL ffdc78>Je Stufe größeres Zeitfenster.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_150",
+      "read_index": "291",
+      "tag_source": "source_en",
+      "source_jp": "人間系の敵に与えるダメージ量が増加する\r\n<COL ffdc78>LV UP毎にダメージがより増加</COL>",
+      "source_en": "Deal up to 15% increased damage\r\nto Human enemies.\r\n<COL ffdc78>LV UP: Further increases damage dealt.</COL>",
+      "text": "Du fügst Menschen mehr Schaden zu.\r\n<COL ffdc78>Je Stufe mehr Schaden.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_158",
+      "read_index": "292",
+      "tag_source": "source_en",
+      "source_jp": "回復魔法を受けたときの\r\n体力回復速度が上昇する\r\n<COL ffdc78>LV UP毎に回復速度がより上昇</COL>",
+      "source_en": "Increases Stamina recovery speed\r\nwhen affected by Healing magick.\r\n<COL ffdc78>LV UP: Further increases recovery speed.</COL>",
+      "text": "Wenn du Heilmagie empfängst,\r\nregenerierst du LP schneller.\r\n<COL ffdc78>Je Stufe schnellere Heilung.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_198",
+      "read_index": "293",
+      "tag_source": "source_en",
+      "source_jp": "地震の影響を受けなくなる",
+      "source_en": "You are unaffected by tremors.",
+      "text": "Erdstöße haben keine Wirkung auf dich."
+    },
+    {
+      "key": "ABILITY_INFO_250",
+      "read_index": "295",
+      "tag_source": "source_en",
+      "source_jp": "睡眠の状態異常への耐性が増加する\r\n<COL ffdc78>LV UP毎に耐性がより増加</COL>",
+      "source_en": "Increases resistance to Sleep.\r\n<COL ffdc78>LV UP: Further increases\r\nresistance.</COL>",
+      "text": "Deine Schlafresistenz steigt.\r\n<COL ffdc78>Je Stufe stärkerer Schutz.</COL>"
+    },
+    {
+      "key": "ABILITY_INFO_251",
+      "read_index": "299",
+      "tag_source": "source_en",
+      "source_jp": "気絶の状態異常への耐性が増加する\r\n<COL ffdc78>LV UP毎に耐性がより増加</COL>",
+      "source_en": "Increases resistance to Stun.\r\n<COL ffdc78>LV UP: Further increases\r\nresistance.</COL>",
+      "text": "Du bist widerstandsfähiger gegen Betäubung.\r\n<COL ffdc78>Je Stufe stärkerer Schutz.</COL>"
+    }
+  ]
+}

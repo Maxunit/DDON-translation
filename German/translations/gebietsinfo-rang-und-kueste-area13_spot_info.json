@@ -1,0 +1,126 @@
+{
+  "gmd_path": "ui\\00_message\\master\\area13_spot_info.gmd",
+  "arc_path": "\\ui\\uGUIAreaMaster.arc",
+  "entries": [
+    {
+      "key": "SPOT_INFO_",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "《群像の岩屋》近くの広場\r\n高所から流れ落ちる雄大な滝を見ることが\r\nできる。ただし、日光を避ける傾向にある\r\nはずの侵食魔や菌胞がその勢力を日向にまで\r\n拡げている、侵食の勢いが強い場所でもある",
+      "source_en": "Nearby the Statuary Hollow, there is a plaza\r\nwhere you can witness the majestic waterfall\r\ncascading down from a high place. However, the\r\ncorruption and infected fungi, which are supposed\r\nto avoid direct sunlight, have extended their\r\ninfluence even to the sunny areas. It is a place\r\nwhere the force of corruption is strong.",
+      "text": "Vom Platz nahe der Statuengrotte sieht man\r\neinen mächtigen Wasserfall. Der Befall ist hier\r\nso weit fortgeschritten, dass sich befallene\r\nMonster und Pilzgeflechte bis ins Sonnenlicht\r\nausbreiten, das sie sonst meiden."
+    },
+    {
+      "key": "SPOT_INFO_",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "肉食の魔物が獲物を貯蓄しているらしく\r\nおびただしい数の死肉が散乱している\r\n死肉の臭いが新たなる魔物を呼ぶため\r\nそれを漁る魔物は増加の一路を辿って\r\nいるようだ",
+      "source_en": "It appears that the carnivorous monsters are\r\nstoring their prey.\r\nAn enormous amount of dead flesh is scattered\r\naround.\r\nThe smell of the dead flesh is attracting new\r\nmonsters, and the monsters that are scavenging for\r\nit seem to be increasing.",
+      "text": "Fleischfressende Monster scheinen hier ihre\r\nBeute zu lagern. Überall liegen Kadaver\r\nverstreut. Ihr Geruch lockt immer mehr\r\nAasfresser an."
+    },
+    {
+      "key": "SPOT_INFO_",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "《聖遺の塔》付近にある広場\r\n海から吹き込む風が周囲を囲む崖面に\r\n当たることで複雑な気流を生み出している\r\n気流に誘い込まれてか、風を好んでか\r\n有翼の魔物の姿がよく確認される",
+      "source_en": "Plaza near the Sage Tower Ruins\r\nThe wind blowing in from the sea creates complex\r\nair currents as it hits the surrounding cliffs.\r\nWinged Beasts are often seen in this area,\r\nseemingly drawn by these air currents or perhaps\r\nattracted to the wind.",
+      "text": "Dieser Platz liegt nahe den Ruinen des Turms\r\nder Weisen. Der Seewind trifft auf die\r\numstehenden Klippen und verwirbelt sich.\r\nHier werden oft geflügelte Monster gesichtet.\r\nVielleicht folgen sie den Luftströmungen oder\r\nwerden von ihnen hierhergetrieben."
+    },
+    {
+      "key": "SPOT_INFO_",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "<COL ffdc78>【財宝】の扉あり</COL>\r\n南部の海岸沿いの小道の先に発見された地下通路\r\n内部の気温は地上と比べて数度低めである\r\n単なる通路ではなく、遺跡のような造りになっており\r\n崩れた人工物からは文化の一端が垣間見える",
+      "source_en": "<COL ffdc78>[Treasure Door]</COL>\r\nAn underground passage was discovered at the end\r\nof a small path along the southern coast.\r\nThe temperature inside is a few degrees lower\r\ncompared to the surface.\r\nIt is not just a simple passage but is\r\nconstructed like a ruin, and glimpses of a culture\r\ncan be seen from the collapsed artifacts.",
+      "text": "<COL ffdc78>[Schatztür vorhanden]</COL>\r\nAm Ende eines schmalen Pfads an der\r\nSüdküste wurde ein unterirdischer Gang\r\nentdeckt. Drinnen ist es einige Grad kühler als\r\nan der Oberfläche. Der Gang gleicht einer\r\nRuine. Die Trümmer verraten einiges über die\r\nKultur seiner Erbauer."
+    },
+    {
+      "key": "SPOT_INFO_",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "魔赤島東部の海岸沿いに発見された洞窟\r\n入口付近を調査した斥候隊により、微動だにしない\r\n多数の人影を見たという報告が寄せられている\r\n恐らく何らかの魔物による犠牲者の姿かと思われる\r\nため、軽率に足を踏み入れることは禁じられている",
+      "source_en": "Cave discovered along the coast in the eastern\r\npart of Bloodbane Isle\r\nReports have been received from the scouting\r\nparty who investigated the entrance area, saying\r\nthat they saw numerous figures that didn't move\r\neven a bit.\r\nIt is likely that these are the victims of some\r\nkind of enemy.\r\nTherefore, it is forbidden to step inside without\r\ncaution.",
+      "text": "Eine Höhle an der Ostküste der Blutfluchinsel.\r\nDie Späher sahen nahe dem Eingang viele\r\nreglose Gestalten. Vermutlich sind es Opfer\r\neines Monsters. Unbedachtes Betreten ist\r\nuntersagt."
+    },
+    {
+      "key": "SPOT_INFO_",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "魔赤島南部にある洞窟\r\n斥候隊により、侵食ゴアサイクロプスがここを\r\nねぐらとしていることが判明している\r\n残飯を狙ってか別種の魔物も多数棲みついているため\r\n一定以上の戦力を持つ者のみが調査を許される",
+      "source_en": "Located in the southern part of Bloodbane Isle,\r\nthere is a cave that has been discovered by the\r\nscouts.\r\nIt has been confirmed that the Infected\r\nGorecyclops have made this place their lair.\r\nDue to the presence of various other creatures,\r\npossibly attracted by the leftovers, only those\r\nwith a certain level of strength are allowed to\r\nconduct investigations.",
+      "text": "In dieser Höhle im Süden der Blutfluchinsel\r\nhat ein Befallener Gorezyklop sein Lager, wie\r\ndie Späher herausfanden. Auch viele andere\r\nMonster haben sich hier eingenistet, wohl\r\nwegen der Beutereste. Nur kampferprobte\r\nErkundungstrupps dürfen die Höhle betreten."
+    },
+    {
+      "key": "SPOT_INFO_",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "魔赤島の自然洞窟\r\n地盤が一部落ち窪んだようになっており\r\n天井部分から青空が見える箇所もある\r\n陽光が差し込む様は幻想的で美しい光景だが\r\n内部は侵食魔が跋扈し、多数の菌胞も確認されている",
+      "source_en": "The natural caves of Bloodbane Isle have\r\npartially sunken and concave terrain, with some\r\nareas where the ceiling reveals the blue sky.\r\nThe sunlight shining through creates a\r\nfantastical and beautiful scene, but the interior\r\nis infested with corruption, with numerous fungal\r\nspores confirmed as well.",
+      "text": "Eine natürliche Höhle auf der Blutfluchinsel.\r\nDer Boden ist stellenweise abgesackt, und\r\ndurch Öffnungen in der Decke sieht man den\r\nHimmel. Das einfallende Licht ist ein schöner\r\nAnblick. Drinnen wuchert jedoch das\r\nPilzgeflecht, und befallene Monster streifen\r\numher."
+    },
+    {
+      "key": "SPOT_INFO_",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "魔赤島中央部の海岸を辿った先に入口が発見された\r\n地下施設。内部では水のせせらぎが絶えず響き\r\n神聖さを感じさせる造りになっていることから\r\n聖堂であると判断された。彫刻などの人工物が多数\r\n残されており、異郷の文化を感じることができる",
+      "source_en": "An entrance was discovered at the coast in the\r\ncentral part of Bloodbane Isle.\r\nInside the underground facility, the sound of\r\nflowing water constantly echoes, giving a sense of\r\nholiness.\r\nIt was determined to be a sanctuary due to its\r\nconstruction.\r\nMany artificial objects, such as sculptures, have\r\nbeen left behind, allowing one to experience a\r\nforeign culture.",
+      "text": "An der Küste im Zentrum der Blutfluchinsel\r\nwurde der Zugang zu einer unterirdischen\r\nAnlage entdeckt. Darin plätschert ständig\r\nWasser. Die feierliche Bauweise deutet auf\r\neinen unterirdischen Sakralbau hin. Viele\r\nerhaltene Schnitzereien und andere Werke\r\nzeugen von einer fremden Kultur."
+    },
+    {
+      "key": "SPOT_INFO_",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "魔赤島に唯一存在する塔《聖遺の塔》の傍にある\r\n枯れ井戸。長らく人の手が入らなかったようで\r\n井戸蓋が錆び付いており、中々内部の様子を\r\n探ることができなかった",
+      "source_en": "Next to the Tower of the Holy Relics, the only\r\ntower that exists on Bloodbane Isle, there is a\r\ndried-up well. It seems that no one has touched it\r\nfor a long time, as the well cover is rusted and\r\nit is difficult to examine the interior.",
+      "text": "Neben den Ruinen des Turms der Weisen,\r\ndem einzigen Turm der Insel, liegt ein\r\nversiegter Brunnen. Lange scheint ihn\r\nniemand angerührt zu haben. Der Deckel war\r\nfestgerostet, sodass man den Brunnen lange\r\nkaum untersuchen konnte."
+    },
+    {
+      "key": "SPOT_INFO_",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "<COL ffdc78>【竜力】の扉あり</COL>\r\n《侵食魔の巣窟》のさらに奥に存在する空間\r\n侵食魔は日光を避ける傾向にあることが判明\r\nしているため、光の届かない内部にはさらに\r\n侵食の進んだ魔物が潜んでいる可能性がある",
+      "source_en": "<COL ffdc78>[Dragon Force Door]</COL>\r\nA space that exists further inside the Infected\r\nDen.\r\nIt has been determined that the Infected\r\ncreatures tend to avoid sunlight.\r\nTherefore, there is a possibility that further\r\ninside the area where light does not reach, there\r\nare more infected enemies lurking.",
+      "text": "<COL ffdc78>[Tür mit Drachenkraft vorhanden]</COL>\r\nTiefer im Nest der Befallenen liegt dieser\r\nlichtlose Abschnitt. Befallene Monster meiden\r\nerwiesenermaßen das Sonnenlicht. Im Dunkeln\r\nkönnten daher Monster lauern, deren Befall\r\nnoch weiter fortgeschritten ist."
+    },
+    {
+      "key": "SPOT_INFO_",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "<COL ffdc78>【竜力】の扉あり</COL>\r\n魔赤島の絶崖側と山頂側を繋ぐ橋の付近にある坑道\r\n橋から見える滝の裏側に、ひっそりと隠れるように\r\n存在していたため、発見と初期調査が遅れた",
+      "source_en": "<COL ffdc78>[Dragon Force Door]</COL>\r\nThere is a tunnel near the bridge that connects\r\nthe cliff side and the summit side of Bloodbane\r\nIsle.\r\nIt was hidden quietly on the back of the\r\nwaterfall visible from the bridge, which caused\r\nthe discovery and initial investigation to be\r\ndelayed.",
+      "text": "<COL ffdc78>[Tür mit Drachenkraft vorhanden]</COL>\r\nDieser Stollen liegt an der Brücke zwischen\r\nden Klippen und dem Gipfel der Blutfluchinsel.\r\nEr verbirgt sich hinter dem Wasserfall, den\r\nman von der Brücke aus sieht. Deshalb wurde\r\ner erst spät entdeckt und untersucht."
+    },
+    {
+      "key": "SPOT_INFO_",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "《異邦の岬》の一部から崖下に降りた先に発見\r\nされた洞窟。内部からは激しい水音が響き\r\n通常の洞窟と比べてはるかに大量の水を湛えた\r\n洞窟であることが確認されている",
+      "source_en": "Discovered at the bottom of the cliff after\r\ndescending from a part of the [Foreign Cape,] a\r\ncave where intense water sounds resonate inside\r\nhas been confirmed to hold a significantly larger\r\namount of water compared to a typical cave.",
+      "text": "Unterhalb einer Klippe am Kap der Fremden\r\nwurde diese Höhle entdeckt. Aus dem Inneren\r\ndröhnt das Wasser. Die Höhle führt\r\nerwiesenermaßen weit mehr Wasser als\r\ngewöhnliche Höhlen."
+    },
+    {
+      "key": "SPOT_INFO_",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "魔赤島・絶崖側の西端に見つかった洞窟\r\n入口付近にも大きく成長した菌胞が張り付き\r\n内部の侵食が激しく進んでいることが一目見て\r\nわかるほどになっている。危機に対処可能な\r\n実力を持つと認められた者のみが調査を許される",
+      "source_en": "Cave found on the western edge of Bloodbane Isle\r\nPrecipice, known for its intense corruption and\r\ninfected fungal growth covering the entrance. Only\r\nthose recognized as having the ability to handle\r\nthe crisis are permitted to investigate it.",
+      "text": "Eine Höhle am Westrand der Klippen der\r\nBlutfluchinsel. Schon am Eingang hängen\r\nmächtige Pilzgeflechte. Der Befall im Inneren\r\nmuss weit fortgeschritten sein. Nur wer sich\r\nder Gefahr gewachsen gezeigt hat, darf die\r\nHöhle erkunden."
+    },
+    {
+      "key": "SPOT_INFO_",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "<COL ffdc78>【竜力】の扉あり</COL>\r\n魔赤島・絶崖側に発見された小聖堂\r\n入口の扉は開閉されるごとに施錠される仕組みと\r\nなっており、特殊な鍵を用いることでしか\r\n開くことができない",
+      "source_en": "<COL ffdc78>[Dragon Force Door]</COL>\r\nA small chapel discovered on the Bloodbane Isle -\r\nCliffside.\r\nThe entrance door is equipped with a locking\r\nmechanism that locks every time it is opened and\r\nclosed, and can only be opened by using a special\r\nkey.",
+      "text": "<COL ffdc78>[Tür mit Drachenkraft vorhanden]</COL>\r\nDiese kleine Kapelle wurde an den Klippen der\r\nBlutfluchinsel entdeckt. Die Tür verriegelt sich\r\nnach jedem Öffnen und Schließen erneut. Sie\r\nlässt sich nur mit einem besonderen Schlüssel\r\nöffnen."
+    },
+    {
+      "key": "SPOT_INFO_",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "魔赤島中央部にそびえる海を臨む小塔\r\n外壁の様子から、かなり古くも丁寧に手入れをされ\r\nてきたことがうかがえる。用途は不明だが、すぐ傍に\r\n井戸があることから塔内部あるいはその地下にも水が\r\n流れている可能性がある",
+      "source_en": "A small tower overlooks the sea towering in the\r\ncentral part of Bloodbane Isle.\r\nFrom the appearance of the outer wall, it can be\r\ninferred that it has been quite old but carefully\r\nmaintained.\r\nThe purpose is unknown, but there is a well\r\nnearby, suggesting that there may be water inside\r\nthe tower or underground.",
+      "text": "Dieser kleine Turm mitten auf der\r\nBlutfluchinsel blickt aufs Meer hinaus. Die\r\nAußenmauern sind alt, wurden aber offenbar\r\ngut instand gehalten. Wozu der Turm diente,\r\nweiß niemand. Der Brunnen daneben lässt\r\nvermuten, dass im Turm oder darunter Wasser\r\nfließt."
+    }
+  ]
+}

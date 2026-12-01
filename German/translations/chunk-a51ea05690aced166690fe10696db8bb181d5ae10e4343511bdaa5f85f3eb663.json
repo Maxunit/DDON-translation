@@ -112,7 +112,7 @@
       "tag_source": "source_en",
       "source_jp": "敵の防御を破り、プレイヤーの攻撃力が強化された",
       "source_en": "Break through their defense to enhance your\r\noffensive power.",
-      "text": "Durchbrich die Verteidigung der Gegner,\r\num deinen Angriff zu verstärken."
+      "text": "Gegnerische Verteidigung durchbrochen. Angriffskraft der Spieler erhöht."
     },
     {
       "key": "syslog_entryboard_cancel",
@@ -216,7 +216,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET>のフレンド申請を断りました",
       "source_en": "The friend request from \r\n<NAME TARGET> was declined.",
-      "text": "Die Freundschaftsanfrage von\r\n<NAME TARGET> wurde abgelehnt."
+      "text": "Freundschaftsanfrage von <NAME TARGET> abgelehnt."
     },
     {
       "key": "syslog_friend_ok",
@@ -232,7 +232,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET>にフレンド申請をしました",
       "source_en": "You sent \r\n<NAME TARGET> a friend request.",
-      "text": "Du hast\r\n<NAME TARGET> eine Freundschaftsanfrage geschickt."
+      "text": "Freundschaftsanfrage an <NAME TARGET> gesendet."
     },
     {
       "key": "syslog_friend_requested",
@@ -240,7 +240,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET>からフレンド申請されました",
       "source_en": "<NAME TARGET> \r\nhas sent you a friend request.",
-      "text": "<NAME TARGET>\r\n hat dir eine Freundschaftsanfrage geschickt."
+      "text": "Freundschaftsanfrage von <NAME TARGET> erhalten."
     },
     {
       "key": "syslog_g_possession_max",
@@ -280,7 +280,7 @@
       "tag_source": "source_en",
       "source_jp": "チケット<VAL>枚を消費して、ロットを<VAL>連続でまわしました",
       "source_en": "Spending <VAL> Tickets, you\r\ndrew <VAL> lots in succession.",
-      "text": "Für <VAL> Tickets hast du\r\n<VAL> Lose in Folge gezogen."
+      "text": "Für <VAL> Tickets <VAL> Lose in Folge gezogen."
     },
     {
       "key": "syslog_gacha_msg_drawn_by_free",
@@ -296,7 +296,7 @@
       "tag_source": "source_en",
       "source_jp": "黄金石<VAL>個を消費して、ロットを<VAL>連続でまわしました",
       "source_en": "Spending <VAL> Golden Gemstones, you\r\ndrew <VAL> lots in succession.",
-      "text": "Für <VAL> Goldsteine hast du\r\n<VAL> Lose in Folge gezogen."
+      "text": "Für <VAL> Goldsteine <VAL> Lose in Folge gezogen."
     },
     {
       "key": "syslog_gdm_get",
@@ -464,7 +464,7 @@
       "tag_source": "source_en",
       "source_jp": "「<NAME SKILL> <VAL LV>」へのレベルアップが可能になりました",
       "source_en": "\"<NAME SKILL> <VAL LV>\" can now be learned.",
-      "text": "„<NAME SKILL> <VAL LV>“ kann jetzt erlernt werden."
+      "text": "Aufwertung auf „<NAME SKILL> <VAL LV>“ möglich."
     },
     {
       "key": "syslog_jp_possession_max",

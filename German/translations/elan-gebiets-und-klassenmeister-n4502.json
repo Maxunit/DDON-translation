@@ -1,0 +1,438 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n4502.gmd",
+  "arc_path": "\\npc\\n4502.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "精神を集中し、狙い穿つ\r\n元素と精の声に耳を傾けていれば\r\n魔矢はおのずと的を射る",
+      "source_en": "Focus your mind and aim true.\r\nListen to the voices of elements and spirits, the\r\nmagick arrow will naturally hit its target.",
+      "text": "Konzentrier dich und ziele. Wenn du auf die\r\nElemente und die Stimmen der Geister hörst,\r\nfindet der magische Pfeil sein Ziel von selbst."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "狩人の弓とは違う\r\nエルフの弓は霊を放つ弓よ",
+      "source_en": "The Elven bow is different from the Hunter's bow.\r\nThe Elven bow is a bow that unleashes spirits.",
+      "text": "Ein Elfenbogen funktioniert anders als der\r\nBogen eines Jägers. Mit ihm verschießt du\r\nGeisterkraft."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "失われたエルフの民\r\nその記憶と技術――",
+      "source_en": "The lost elven people, their\r\nmemories and techniques—",
+      "text": "Das Elfenvolk ist verschwunden. Was von ihm\r\nbleibt, sind seine Erinnerungen und seine\r\nKunst …"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "私達兄妹は、それを残し\r\nレスタニアに留めることを目指しているの",
+      "source_en": "My brother and I are determined to preserve this\r\nhistory and ensure that these precious artifacts\r\nremain within the borders of Lestania.",
+      "text": "Mein Bruder und ich wollen beides bewahren,\r\ndamit es in Lestania fortbesteht."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "この森を訪れた君が、その一役と\r\nなってくれるなら、喜んで力を貸すわ",
+      "source_en": "If you, who have visited this forest, are willing\r\nto lend a hand, I would gladly\r\noffer my assistance.",
+      "text": "Wenn du uns dabei helfen willst, unterstütze\r\nich dich gern."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "今日は少し森が騒がしいようね",
+      "source_en": "Looks like the woods are a little noisy today.",
+      "text": "Heute ist der Wald ein bisschen unruhig."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "疲れてるんなら泊ってってもいいわよ\r\n<VAL PRICE_INN>出してもらうけどいい？\r\nあっ、足元見てるんじゃないよ\r\n研究出費も馬鹿にならなくてね",
+      "source_en": "If you're tired, you can stay overnight.\r\nCan I charge you <VAL PRICE_INN>?\r\nOh, I'm not just looking out for myself. Research\r\nexpenses are no joke, you know.",
+      "text": "Wenn du müde bist, bleib über Nacht. Das\r\nkostet <VAL PRICE_INN>. Ich will dich nicht\r\nausnehmen, aber die Forschung ist teuer."
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "でも君、《弱化》ではなさそうだね\r\n心配しすぎなんじゃない？",
+      "source_en": "But you don't seem to be [Weakened,] huh?\r\nAren't you worrying too much?",
+      "text": "Du wirkst gar nicht geschwächt. Vielleicht\r\nmachst du dir zu viele Sorgen?"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "ロンドジ―ルから君のことは聞いたわ\r\nこの森のこと、かなり詳しくなったみたいね",
+      "source_en": "I heard about you from Rondejeel.\r\nSounds like you've learned quite a\r\nbit about these woods.",
+      "text": "Rondejeel hat mir von dir erzählt. Du kennst\r\ndich in diesem Wald inzwischen wohl ziemlich\r\ngut aus."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "紹介が遅れたけど、私はリングディール\r\nこの地で《エレメントアーチャー》\r\nについて研究しているの\r\nどう？　君も学んでみない？",
+      "source_en": "Although I'm a bit late in introducing myself, I\r\nam Ringdeel, a researcher studying the Element\r\nArcher in this land.\r\nWhat do you think? Would you\r\nlike to learn as well?",
+      "text": "Ich habe mich noch gar nicht vorgestellt. Ich\r\nheiße Ringdeel und erforsche hier die Kunst\r\nder Elementarschützen. Na, willst du sie auch\r\nlernen?"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "《エレメントアーチャー》はもともと\r\nエルフ族の技なの\r\n私みたいに、修行を積めば\r\nエルフじゃなくても使えるから心配しないで",
+      "source_en": "\"Element Archer\" is originally a\r\ntechnique of the Elven race.\r\nEven if you're not an elf, you can still use it\r\nif you train like me, so don't worry.",
+      "text": "Ursprünglich ist das eine Kunst der Elfen. Aber\r\nmit Übung können auch andere sie erlernen.\r\nIch bin der beste Beweis."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "魔道弓と魔矢は、普通の弓矢とは違うわ\r\n自身の生命力を力とし、放つ――",
+      "source_en": "The Magick Bow and bolts are different from\r\nnormal bows and arrows.\r\nThey harness one's own life force and fly forth—",
+      "text": "Ein Magiebogen ist kein gewöhnlicher Bogen.\r\nEr verschießt Pfeile, die du mit deiner eigenen\r\nLebenskraft formst."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "念じることで魔矢は、敵を穿つ刃にも\r\n仲間を守る輝きにもなる\r\nどれほど敵が多く、護るべき者がいようとも――",
+      "source_en": "By focusing your thoughts, magick arrows can\r\nbecome blades that pierce through enemies, or\r\nradiance that protects allies. No matter how many\r\nenemies there are or how many you must protect—",
+      "text": "Je nachdem, worauf du dich konzentrierst,\r\nkann dein Pfeil Feinde durchdringen oder\r\nGefährten schützen. Ganz gleich, wie viele es\r\nsind."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "もしその気があるなら課題に挑戦してみて\r\n君なら体得できるんじゃないかな",
+      "source_en": "If you're willing to put in the effort, why not\r\ngive the challenge a try?\r\nI believe you have the potential to master it.",
+      "text": "Wenn du es versuchen willst, stell dich meiner\r\nPrüfung. Ich glaube, du kannst es lernen."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "ふぅ――あら人間？",
+      "source_en": "Phew... Oh, a human?",
+      "text": "Puh … Oh, ein Mensch?"
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "私の弓はエルフの弓術師\r\n《エレメントアーチャ―》のものよ",
+      "source_en": "My bow is that of an elven archer, an \"Element\r\nArcher\" to be precise.",
+      "text": "Dieser Bogen gehört zur Kunst der\r\nElementarschützen, der Bogenschützen der\r\nElfen."
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "魔道弓という特殊な弓で、鉄矢ではなく\r\n霊的な魔矢を放つの\r\nそして敵の身体ではなく、そうね\r\n霊を捉えて狙いを定める――ってとこかしら",
+      "source_en": "Instead of iron arrows, this specialized bow,\r\nknown as the 'Magick Bow,' fires\r\nspiritual magick arrows.\r\nAnd instead of targeting the enemy's physical\r\nbody, it aims for their spirit.",
+      "text": "Ein Magiebogen verschießt magische Pfeile\r\naus Geisterkraft. Du zielst damit auf den Geist\r\ndes Gegners, nicht auf seinen Körper. So\r\nungefähr."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "うーん、言葉で説明しにくいけれど\r\nやってみれば自然に解ると思うわ",
+      "source_en": "Hmm, it's difficult to explain in words, but I\r\nthink you'll understand naturally once you try it.",
+      "text": "Das lässt sich schwer erklären. Wenn du es\r\nausprobierst, merkst du schon, wie es geht."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "あと、魔矢で射るのは敵だけじゃないのよ\r\n霊的な矢だからね。味方を思う念を込めれば\r\n活力を上げてあげることもできるわ",
+      "source_en": "Oh, and the magick arrows aren't just\r\nfor attacking enemies.\r\nSince they're spiritual arrows, you can imbue\r\nthem with thoughts of healing and support to\r\nrevitalize your allies.",
+      "text": "Magische Pfeile sind nicht nur für Feinde da.\r\nWenn du dich beim Schuss auf einen\r\nGefährten konzentrierst, kannst du ihm Kraft\r\ngeben."
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "精と霊による攻撃と支援\r\n誇り高いエルフが残した弓術\r\n君にも、もっと知ってほしいわ",
+      "source_en": "Attacks and support using spirit and soul, proud\r\narchery techniques left behind by the noble elves.\r\nI want you to know more about them.",
+      "text": "Mit der Kraft von Natur und Geistern angreifen\r\nund helfen. Diese Kunst haben uns die stolzen\r\nElfen hinterlassen. Ich möchte sie dir zeigen."
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "君がこの森のため、力を貸してくれるならね",
+      "source_en": "Only if you are willing to help us for the\r\nsake of this forest.",
+      "text": "Vorausgesetzt, du hilfst diesem Wald."
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "君、だいぶこの森に慣れてきたみたいね\r\n課題は合格よ\r\nそろそろ君にもエルフの弓――\r\n魔道弓を持ってもらおうかな",
+      "source_en": "You seem to have gotten quite\r\naccustomed to this forest.\r\nYou've passed the challenge.\r\nI think it's time for you to have an\r\nelven bow— a magick bow.",
+      "text": "Du hast dich im Wald gut eingelebt und die\r\nPrüfung bestanden. Jetzt wird es Zeit, dass du\r\nden Elfenbogen in die Hand nimmst, den\r\nMagiebogen."
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "エルフの弓師は《エレメントアーチャ―》\r\nと呼ばれていたの\r\n生命力を矢として放つ\r\nハンターのとは異なる弓術よ",
+      "source_en": "Elven archers were known as 'Element Archers.'\r\nTheir archery differed from that of hunters, as\r\nthey fired life force as their arrows.",
+      "text": "Die Bogenschützen der Elfen hießen\r\nElementarschützen. Sie verschießen\r\nLebenskraft als Pfeile. Ganz anders als die\r\nJäger."
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "君が私と一緒に、エレメントアーチャ―として\r\nエルフが遺した神秘の技を探求して\r\nくれるなら、私も心強いわ",
+      "source_en": "If you join me as an Elemental Archer, and seek\r\nout the mysterious techniques left behind by the\r\nelves, I'll feel much more confident.",
+      "text": "Es wäre mir eine große Hilfe, wenn du mit mir\r\nals Elementarschütze die geheimen Künste der\r\nElfen erforschst."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "彼らの技、私達で取り戻しましょう",
+      "source_en": "Let's reclaim their techniques together.",
+      "text": "Wir bringen diese Kunst gemeinsam zurück."
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "《エレメントアーチャ―》の魔矢はね\r\n狙いを定めて、より長く獲物を見据えるほどに\r\n強さが増すの",
+      "source_en": "The magick arrows of the Elemental Archer, you\r\nsee, grow stronger the longer you aim\r\nand focus on your prey.",
+      "text": "Je länger du ein Ziel im Blick behältst, desto\r\nstärker wird der magische Pfeil eines\r\nElementarschützen."
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "《魔眼の集中》――私は、そう呼んでいるの\r\n集中力が矢の霊的強度に比例するみたい",
+      "source_en": "I call it \"Concentration of the Magick Eye.\" It\r\nseems that the intensity of the arrow's spiritual\r\nstrength is proportional to the concentration.",
+      "text": "Ich nenne das „Konzentration des magischen\r\nBlicks“. Je besser du dich konzentrierst,\r\ndesto mehr Geisterkraft hat der Pfeil."
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "魔矢の調子はどう？\r\n聞くまでもなく、上達してるようね",
+      "source_en": "How are your magick arrows performing?\r\nIt's apparent that you've elevated\r\nyour archery prowess.",
+      "text": "Wie läuft es mit den magischen Pfeilen?\r\nEigentlich brauche ich gar nicht zu fragen. Du\r\nbist schon besser geworden."
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "そうだ、少し前、新しい技を発見したの\r\nちょっと難しいから置いてたんだけど\r\n今なら君にもできると思うわよ\r\n試してみて",
+      "source_en": "Indeed, I recently discovered a new technique.\r\nI've been putting it aside since it's a bit\r\ntricky, but I believe you're ready for it now.\r\nGive it a try.",
+      "text": "Ich hab vor einiger Zeit eine neue Technik\r\nentdeckt. Sie war mir zu schwierig, aber ich\r\nglaub, du kannst sie jetzt lernen. Versuch's\r\nmal."
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "うん、さすがね！\r\n目で見て解るくらい君の霊力\r\n強くなってるわ",
+      "source_en": "Hmm, as expected!\r\nYour spiritual power has definitely grown\r\nstronger, to the point where I can see\r\nit with my own eyes.",
+      "text": "Sehr gut! Deine Geisterkraft ist so viel stärker\r\ngeworden, dass ich es mit bloßem Auge sehen\r\nkann."
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "エルフの中でも一握りの者しか\r\n扱えなかったという、《エレメントアーチャ―》\r\nの極意――",
+      "source_en": "Among the elves, only a handful of individuals\r\nwere able to wield the secret techniques of\r\nthe \"Element Archer.\"",
+      "text": "Nur wenige Elfen sollen das Geheimnis der\r\nElementarschützen wirklich gemeistert haben\r\n…"
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "私もまだ安定して扱えないんだけど\r\n君ならできるかも\r\nこの技、試してみない？\r\n先を越されるのは悔しいけど",
+      "source_en": "I'm still working on perfecting my own execution,\r\nbut I'm confident you could pull it off.\r\nCare to give this technique a try?\r\nIt would be a shame to be outdone, though.",
+      "text": "Mir gelingt die Technik noch nicht jedes Mal.\r\nVielleicht schaffst du es. Willst du sie\r\nversuchen? Ärgerlich wär's schon, wenn du\r\nmich überholst."
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "ロンドジールから君のことは聞いたわ\r\n魔道弓のことを詳しく学びたいんだってね",
+      "source_en": "I heard about you from Rondejeel.\r\nYou said you wanted to learn more about\r\nthe Magick Bow, right?",
+      "text": "Rondejeel hat mir von dir erzählt. Du möchtest\r\nalso mehr über den Magiebogen lernen."
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "紹介が遅れたけど、私はリングディール\r\nこの地で《エレメントアーチャー》\r\nについて研究しているの",
+      "source_en": "Although I'm a bit late in introducing myself, I\r\nam Ringdeel, a researcher studying the Element\r\nArcher in this land.\r\nWhat do you think? Would you\r\nlike to learn as well?",
+      "text": "Ich habe mich noch gar nicht vorgestellt. Ich\r\nheiße Ringdeel und erforsche hier die Kunst\r\nder Elementarschützen."
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "《エレメントアーチャー》はもともと\r\nエルフ族の技なの\r\n君や私みたいに、素質のある人が修行を積めば\r\nエルフじゃなくても使えるんだけどね",
+      "source_en": "\"Element Archery\" was\r\noriginally an elven technique.\r\nWith training and the right aptitude, individuals\r\nlike you and me can wield it,\r\neven if we're not elves.",
+      "text": "Die Kunst stammt von den Elfen. Aber auch\r\nwer kein Elf ist, kann sie mit Talent und Übung\r\nerlernen. So wie du und ich."
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "魔道弓と魔矢は、普通の弓矢とは違うわ\r\n自身の生命力を力とし、放つ――",
+      "source_en": "The Magick Bow and bolts are different from\r\nnormal bows and arrows.\r\nThey harness one's own life force and fly forth—",
+      "text": "Ein Magiebogen ist kein gewöhnlicher Bogen.\r\nEr verschießt Pfeile, die du mit deiner eigenen\r\nLebenskraft formst."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "念じることで魔矢は、敵を穿つ刃にも\r\n仲間を守る輝きにもなる\r\nどれほど敵が多く、護るべき者がいようとも――",
+      "source_en": "By focusing your thoughts, magick arrows can\r\nbecome blades that pierce through enemies, or\r\nradiance that protects allies. No matter how many\r\nenemies there are or how many you must protect—",
+      "text": "Je nachdem, worauf du dich konzentrierst,\r\nkann dein Pfeil Feinde durchdringen oder\r\nGefährten schützen. Ganz gleich, wie viele es\r\nsind."
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "君が私と一緒に、エレメントアーチャーとして\r\nエルフが遺した神秘の技を探求して\r\nくれるなら、私も心強いわ",
+      "source_en": "If you join me as an Element Archer, and seek out\r\nthe mysterious techniques left behind by the\r\nelves, I'll feel much more confident.",
+      "text": "Es wäre mir eine große Hilfe, wenn du mit mir\r\nals Elementarschütze die geheimen Künste der\r\nElfen erforschst."
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "練習や課題はあるけど――\r\nこれから一緒にがんばっていこうね",
+      "source_en": "There may be practice and assignments, but...\r\nlet's do our best together from now on, okay?",
+      "text": "Es gibt Übungen und Prüfungen zu bestehen.\r\nDie kriegen wir gemeinsam hin."
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "どう？　魔道弓の調子は\r\n最初は自分でさぐりつつ\r\n手になじむまで試してみてね",
+      "source_en": "How's the Magick Bow feeling?\r\nAt first, experiment on your own a bit and try it\r\nout until you get used to it.",
+      "text": "Wie kommst du mit dem Magiebogen zurecht?\r\nProbier am Anfang einfach aus, was geht, bis\r\ner dir gut in der Hand liegt."
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "《エレメントアーチャ―》として\r\nジョブレベルが１８になったらさ\r\n難しい技にも挑戦したらいいよ",
+      "source_en": "Once you Lv. 18 Element Archer, you should start\r\ntrying out more challenging techniques.",
+      "text": "Wenn du als Elementarschütze Klassenstufe\r\n18 erreicht hast, kannst du dich an\r\nschwierigeren Techniken versuchen."
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "でも君は覚者だし、神殿の訓練官にも\r\nエレメントアーチャ―としてより難しい\r\n戦技を学ぶなら、私からになるっていう\r\n確認はとっておいてね",
+      "source_en": "But you're the Arisen, and you train at the\r\ntemple.\r\nAs an elemental archer, it's more difficult.\r\nIf you want to learn the more difficult skills,\r\nyou'll have to start with me.\r\nJust make sure you get confirmation first.",
+      "text": "Frag vorher deinen Ausbilder im Tempel. Er\r\nsoll dir bestätigen, dass du die schwierigeren\r\nKampftechniken bei mir lernen kannst."
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "その時がきたら、一緒にがんばりましょう",
+      "source_en": "When the time comes, let's do our best together.",
+      "text": "Wenn es so weit ist, üben wir gemeinsam\r\nweiter."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "あ、泊ってく？\r\n森の探索って大変だし、休みたい時は\r\nいつでも言ってね",
+      "source_en": "Ah, do you want to stay overnight?\r\nExploring the forest is tough, so whenever you\r\nwant to take a break, just let me know.",
+      "text": "Ach, willst du über Nacht bleiben? Den Wald\r\nzu erkunden ist anstrengend. Sag Bescheid,\r\nwenn du dich ausruhen möchtest."
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》？　多分できると思うけど\r\n<VAL PRICE_WEAK>くらいは出してもらう\r\nことになるわ、それでもいい？",
+      "source_en": "[Weakness Treatment]? I think I can probably do\r\nit, but I'll have to get <VAL PRICE_WEAK> or so out of you.\r\nIs that okay with you?",
+      "text": "Du willst deine Schwäche behandeln lassen?\r\nDas kann ich wohl tun. Es kostet <VAL PRICE_WEAK>.\r\nEinverstanden?"
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "もうかなり魔道弓が馴染んで\r\nきたんじゃない？\r\nさまになってきてるわ",
+      "source_en": "I think you're getting pretty comfortable with\r\nyour Magick Bow by now.\r\nIt's starting to look natural on you.",
+      "text": "Der Magiebogen liegt dir inzwischen richtig\r\ngut in der Hand, was? Du machst schon eine\r\ngute Figur."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "レベル的には私と一緒に難度の高い術を\r\n練習していけそうだけど\r\n君は覚者だしね",
+      "source_en": "In terms of level, it seems like we can practice\r\ndifficult techniques together.\r\nYou are an Arisen, after all.",
+      "text": "Deine Stufe reicht für schwierigere Techniken.\r\nAber du bist ja Erweckter …"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "一応、その前に神殿の訓練官には\r\n話を通しておいてね\r\nそれから本格的にエルフの戦闘術を\r\n磨いていきましょう",
+      "source_en": "For now, please inform the\r\ntemple trainer beforehand.\r\nThen, let's polish our elven combat\r\ntechniques in earnest.",
+      "text": "Sprich darum erst mit deinem Ausbilder im\r\nTempel. Danach vertiefen wir gemeinsam die\r\nKampfkunst der Elfen."
+    }
+  ]
+}

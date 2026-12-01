@@ -16,7 +16,7 @@
       "tag_source": "source_en",
       "source_jp": "アイテムポストの空きが不足しているため、トレジャーズロットをまわすことができません",
       "source_en": "Cannot draw from the Treasure Lot because the\r\nItem Post is full.",
-      "text": "Deine Gegenstandspost ist voll.\r\nDu kannst keine Lose ziehen."
+      "text": "In deiner Gegenstandspost ist nicht genug Platz.\r\nDu kannst keine Lose ziehen."
     },
     {
       "key": "gacha_msg_ana_ng_gs_lack",
@@ -56,7 +56,7 @@
       "tag_source": "source_en",
       "source_jp": "いいものは出たかしら？\r\n獲得したアイテムはアイテムポストに送っておくね",
       "source_en": "Got something good?\r\nI'll send the item to your Item Post.",
-      "text": "Etwas Gutes gezogen?\r\nDein Gewinn geht an die Gegenstandspost."
+      "text": "Etwas Gutes gezogen?\r\nDein Gewinn geht in die Gegenstandspost."
     },
     {
       "key": "gacha_msg_annotation",
@@ -80,7 +80,7 @@
       "tag_source": "source_en",
       "source_jp": "排出率は均一です",
       "source_en": "The discharge rate is uniform.",
-      "text": "Alle verbleibenden Lose haben dieselbe Ziehungswahrscheinlichkeit."
+      "text": "Alle Gewinnchancen sind gleich."
     },
     {
       "key": "gacha_msg_box_state",
@@ -112,7 +112,7 @@
       "tag_source": "source_en",
       "source_jp": "ロットで獲得した商品はアイテムポストに送られます",
       "source_en": "Items acquired in the lot will be sent via item\r\npost.",
-      "text": "Gewinne werden an deine\r\nGegenstandspost gesendet."
+      "text": "Gewinne werden in deine\r\nGegenstandspost gesendet."
     },
     {
       "key": "gacha_msg_class_a",
@@ -272,7 +272,7 @@
       "tag_source": "source_en",
       "source_jp": "<COL ffdc78>サービス特典</COL>は＜<OPCS>＞の発動中に\r\n利用可能となります",
       "source_en": "<COL ffdc78>Service benefit</COL>will be\r\navailable while <<OPCS>> is in effect",
-      "text": "<COL ffdc78>Dienstleistung</COL>wird\r\n verfügbar sein, während <<OPCS>> in Kraft ist"
+      "text": "<COL ffdc78>Servicebonus</COL> ist verfügbar,\r\nsolange <<OPCS>> aktiv ist."
     },
     {
       "key": "gacha_msg_dialog_start_conf",

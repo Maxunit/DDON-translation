@@ -1,0 +1,38 @@
+{
+  "gmd_path": "ui\\00_message\\quest_info\\q80301071_00.gmd",
+  "arc_path": "\\quest\\q80301071.arc",
+  "entries": [
+    {
+      "key": "q80301071_00_81",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "【諜報日課】エリ警備塔　資材回収",
+      "source_en": "[Daily Espionage] Eli Guard Tower - \r\nRecover Materials",
+      "text": "[Täglicher Spähauftrag] Wachturm Eli – Material beschaffen"
+    },
+    {
+      "key": "q80301071_00_81",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "メフィスからの依頼を受け、協力する",
+      "source_en": "Accept the request from Mephis and cooperate.",
+      "text": "Nimm Mephis’ Auftrag an und hilf ihm."
+    },
+    {
+      "key": "q80301071_00_4442",
+      "read_index": "2",
+      "tag_source": "source_jp",
+      "source_jp": "<STG 636>で<NPC 680>と待ち合わせる",
+      "source_en": "Meet up with <NPC 680> at <STG 636>",
+      "text": "Geh zu „<STG 636>“ und triff dich mit <NPC 680>."
+    },
+    {
+      "key": "q80301071_00_4443",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "＜<SQDI NAME>＞を＜<SQDI NUM>＞個、<NPC 680>に渡す（残り:<SQDI DNUM>）",
+      "source_en": "Deliver <SQDI NAME> x<SQDI NUM> to <NPC 680> (need: <SQDI DNUM>)",
+      "text": "<SQDI NAME> ×<SQDI NUM> an\r\n<NPC 680> liefern (noch <SQDI DNUM>)."
+    }
+  ]
+}

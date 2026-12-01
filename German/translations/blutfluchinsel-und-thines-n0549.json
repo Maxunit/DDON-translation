@@ -1,0 +1,638 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n0549.gmd",
+  "arc_path": "\\npc\\n0549.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "おう、調査の進捗はどうだ？",
+      "source_en": "Oh, how's the investigation going?",
+      "text": "Na, wie läuft die Erkundung?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "辺りをぐるっと歩いてみたが\r\nこの島の生態系はレスタニアとは\r\nえらく違うようだな",
+      "source_en": "I walked around the area and the ecosystem of\r\nthis island seems to be very\r\ndifferent from Lestania.",
+      "text": "Ich hab mich hier ein wenig umgesehen. Auf\r\nder Insel leben ganz andere Tiere und\r\nPflanzen als in Lestania."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "いつ、どんな魔物が飛び出してくるかわからんぞ\r\nとっさの状況にも対処できるよう\r\n装備や持ち物は常に見直しておけよ\r\n調査探索の基本だ！",
+      "source_en": "You never know when and what kind of creatures\r\nwill come at you. Always review your equipment and\r\nitems so you can handle any situation that arises.\r\nIt's the fundamentals of exploration and\r\ninvestigation!",
+      "text": "Hier kann dich jederzeit ein Monster\r\nüberraschen. Prüf oft deine Ausrüstung und\r\nVorräte. Wer auf alles gefasst ist, kann sicher\r\nerkunden!"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "この魔赤島調査隊は精鋭揃いだ\r\n難しい任務ではあるが、士気も高い\r\n――俺か？　俺も久しぶりに勇み立ってるな！",
+      "source_en": "This Bloodbane Isle expedition team is comprised\r\nof elite members. Although it is a difficult\r\nmission, their morale is high.—As for me? I'm\r\nalso feeling a surge of courage after a long time!",
+      "text": "Für die Blutfluchinsel haben wir die Besten\r\nversammelt. Der Auftrag ist hart, aber alle sind\r\nvoller Tatendrang. Ich? So aufgeregt war ich\r\nschon lange nicht mehr!"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "前はグリッテン砦の防衛戦に参加していたんだが\r\nモゴックの奴が墜ちてからは\r\nいまいち張り合いが無くてな――",
+      "source_en": "I used to be involved in the defense of Fort\r\nGritten, but since that Mogok guy went down, I\r\nhaven't had the same level of excitement—the\r\ncompetition has really been lacking.",
+      "text": "Früher hab ich Festung Gritten verteidigt. Seit\r\nMogok gefallen ist, fehlt mir dort die\r\nHerausforderung …"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "ここのエリアマスター就任の打診を受けた時は\r\nこれぞ、と思ったものだ！",
+      "source_en": "When I received the offer to become an Area\r\nMaster here, I thought, \"This is it!\"",
+      "text": "Als man mir den Posten als Gebietsmeister\r\nangeboten hat, dachte ich gleich: Das ist es!"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "見ての通り、この駐屯地は臨時のものだ\r\nだが、調査のために必要なものについては\r\nそれなりの質のものを集めている",
+      "source_en": "As you can see, this base is temporary but we\r\nhave gathered the necessary equipment\r\nfor the investigation.",
+      "text": "Wie du siehst, ist das hier ein provisorisches\r\nLager. Für die Erkundung haben wir trotzdem\r\nbrauchbare Ausrüstung zusammengetragen."
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "質だけじゃなく、数もきっちり揃えてあるぞ！\r\nお前の部下たちにも遠慮なく使うよう\r\n言っておいてくれ",
+      "source_en": "Not only the quantity, but also the quality is\r\nmeticulous! Please tell your subordinates to use\r\nit without hesitation.",
+      "text": "Und wir haben genug davon! Sag deinen\r\nLeuten, dass sie sich ruhig bedienen können."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "おう、来たな！\r\nあらためて自己紹介しておこうか\r\n魔赤島調査隊、隊長のベルトランだ\r\nこの島のエリアマスターも兼任している",
+      "source_en": "Oh, you've arrived! Let me introduce myself\r\nagain. I'm Bertrand, the captain of the Bloodbane\r\nIsle research team. I'm also the Area\r\nMaster of this island.",
+      "text": "Da bist du ja! Ich stell mich noch mal\r\nordentlich vor. Bertrand, Leiter der Expedition\r\nund Gebietsmeister der Blutfluchinsel."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "エリアマスターとは言っても\r\nこんな状況だ\r\nまだ何一つわからんがな！\r\nまずは拠点を一通り設営したところだ",
+      "source_en": "Even though I say I'm an Area Master, the\r\nsituation is like this. I still don't understand\r\nanything! First, I have to set up the base.",
+      "text": "Gebietsmeister schön und gut. Wir wissen fast\r\nnichts über die Insel! Immerhin steht unser\r\nerster Stützpunkt."
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "――そう不安そうな顔をするな！\r\n島の全体像を早期に探るべく\r\n身軽な人員を俺直属の斥候隊として\r\n連れてきたから安心してくれ！",
+      "source_en": "Don't look so worried! I've brought a team of\r\nagile individuals as my direct reconnaissance\r\nunit to swiftly explore the entire\r\nisland. So, rest assured!",
+      "text": "Schau nicht so besorgt! Ich hab flinke Späher\r\nmitgebracht, die mir direkt unterstehen. So\r\nmachen wir uns rasch ein Bild von der Insel."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "彼らにはなるべく戦闘を避けさせ\r\n島の地形や魔物の生息状況を\r\n重点的に探らせていく予定だ",
+      "source_en": "We'll have them avoid combat as much as possible,\r\nand focus on exploring the island's terrain and\r\ndemonic inhabitants.",
+      "text": "Meine Späher sollen Kämpfen möglichst aus\r\ndem Weg gehen. Sie erkunden das Gelände\r\nund sehen nach, wo welche Monster leben."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "そして、斥候隊を始めとする\r\n各部隊からの情報を統括したり\r\n調査の方向性を監督するのが俺の仕事ってわけだ",
+      "source_en": "And so, my job involves overseeing information\r\nfrom various units, including the scout team, and\r\nsupervising the direction of the investigation.",
+      "text": "Bei mir laufen die Berichte der Späher und der\r\nanderen Trupps zusammen. Ich entscheide\r\ndann, wo wir weiterforschen."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "監督といっても\r\nお前たちはそれぞれの判断で\r\n調査を進めてくれて構わん！\r\nジョゼフ様直々のお達しだ",
+      "source_en": "Speaking of the overseer, each of you can proceed\r\nwith the investigation based on your own judgment!\r\nThis is a direct order from Joseph himself.",
+      "text": "Das heißt aber nicht, dass ihr auf meine\r\nBefehle warten müsst. Erkundet die Insel nach\r\neigenem Ermessen. Das kommt von Joseph\r\npersönlich!"
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "俺もこの拠点で大人しくしているつもりは無いぞ！\r\nこの未知の状況、己の実力を計るには\r\n絶好のチャンスだ！　腕が鳴るな！",
+      "source_en": "I don't intend to sit still at this base either!\r\nIn this unknown situation, it's the perfect\r\nopportunity to test my\r\nabilities. I'm itching to go!",
+      "text": "Ich sitze hier bestimmt nicht untätig herum!\r\nAuf so einer unbekannten Insel kann ich\r\nendlich zeigen, was ich kann. Mir juckt’s\r\nschon in den Fingern!"
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "調査の進捗はどうだ？\r\n支援品を割り当てておいたから\r\n持っていくといい\r\n今後の働きに期待してるぞ！",
+      "source_en": "How is the progress of the investigation? I have\r\nallocated support items, so it would be good to\r\nbring them along. I am expecting great work\r\nfrom you in the future!",
+      "text": "Wie kommt ihr voran? Ich hab euch\r\nVersorgungsgüter zugeteilt. Nimm sie mit. Ich\r\nsetze weiter auf euch!"
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "調査の成果が出始めているな\r\n厳しい状況に変わりはないが\r\nこの調子で進めていこう",
+      "source_en": "The results of the investigation are beginning to\r\nshow, but the situation remains severe. Let's\r\ncontinue in this way.",
+      "text": "Die Erkundung trägt erste Früchte. Leichter\r\nwird’s dadurch nicht, aber wir bleiben dran."
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "お前の隊もいつも頑張ってくれている\r\n支援品を少し大目に持っていくといい\r\n今後も期待してるぞ！",
+      "source_en": "Your squad always does a great job, too.\r\nYou can take a little extra\r\nsupport supplies with you!\r\nI'm looking forward to seeing more\r\nof you in the future!",
+      "text": "Dein Trupp leistet gute Arbeit. Nimm etwas\r\nmehr von den Versorgungsgütern mit. Ich zähl\r\nweiter auf euch!"
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "ふむ、この調査隊の中でも\r\nずば抜けた動きをしているのが\r\nお前の隊だろう！\r\nさすがはジョゼフ様のお墨付きだ！",
+      "source_en": "Hmmm, of all these survey teams, the one that\r\nstands out from the rest is yours!\r\nThat's what I'm talking about, Masters\r\nJoseph's endorsement!",
+      "text": "Unter all den Trupps sticht deiner besonders\r\nhervor! Joseph wusste, warum er euch\r\nempfohlen hat."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "走り回ればそれだけ消耗もしているだろう\r\n支援品の割り当てを増やしておくから\r\n遠慮せずに持っていってくれ",
+      "source_en": "If you keep running around, you'll\r\nexhaust yourself even more.\r\nI'll increase the allocation of support items, so\r\nplease don't hesitate to take them.",
+      "text": "Bei all euren Erkundungen geht bestimmt\r\neiniges an Vorräten drauf. Ich erhöhe eure\r\nZuteilung. Nehmt ruhig alles mit!"
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "それにしても、拠点にできるような\r\n状態の良い洞窟を早々に発見できたのは\r\n本当に幸運だったな！",
+      "source_en": "Regardless, being able to quickly discover a cave\r\nin such a good condition, that could serve as a\r\nbase was truly fortunate!",
+      "text": "Wir hatten wirklich Glück, so früh eine Höhle\r\nzu finden, die sich als Stützpunkt eignet!"
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "島の南の方にある洞窟を知っているか？\r\n調査隊内では《不浄の掃き溜め》と\r\n呼んでいる洞窟だ",
+      "source_en": "Do you know about the cave located in the\r\nsouthern part of the island? Within our\r\nexpedition team, we refer to it as the\r\n\"Cesspool of Filth\".",
+      "text": "Kennst du die Höhle im Süden der Insel? Wir\r\nnennen sie „Schmutzgrube“."
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "実はあそこも、この洞窟と同時期に\r\n発見していたんだが\r\nここと違って、内部が凄まじい状態でな",
+      "source_en": "Actually, we also discovered that place around\r\nthe same time as this cave.\r\nBut unlike here, the interior is\r\nin a terrible state.",
+      "text": "Wir haben sie etwa zur selben Zeit wie diese\r\nHöhle entdeckt. Drinnen sah es allerdings\r\nfurchtbar aus."
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "何らかの肉食獣が棲みついていたのか\r\nそこら辺に腐った死肉が散乱して――\r\n臭いもそれはひどいもんだった！",
+      "source_en": "Some kind of predator was living in the area.\r\nThere was rotting dead meat scattered around— and\r\nthe smell was terrible!",
+      "text": "Da muss ein Raubtier gehaust haben. Überall\r\nlagen verrottete Fleischreste. Und der Gestank\r\nerst!"
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "奥に肉食獣が潜伏しているのを予感して\r\n早期に封鎖しておいたんだが、\r\nお前の実力があれば探索できそうだ",
+      "source_en": "I had a hunch there was a predator lurking in the\r\nback, so I sealed it off early.\r\nI'm sure you could explore it if you're up to it.",
+      "text": "Wir hatten den Verdacht, dass das Tier noch in\r\nder Tiefe lauert. Deshalb hab ich die Höhle\r\nrasch abgeriegelt. Du dürftest ihr aber\r\ngewachsen sein."
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "もし臭いが気にならない性質なら\r\n内部を探索しに行ってみてくれ",
+      "source_en": "If it's in your nature to not mind the smell, go\r\nand explore the interior.",
+      "text": "Wenn dir der Gestank nichts ausmacht, sieh\r\ndich dort mal um."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "そういえば、ここから西に行ったところに\r\n開けた土地があるんだが知っているか？\r\n調査隊では《滝を臨む蝕地》と呼んでいるが――",
+      "source_en": "By the way, do you know that there is an open\r\npiece of land if you go west from here? The\r\nsurvey team calls it \"Corrupted Ground\r\nFacing the Waterfall\".",
+      "text": "Kennst du die offene Fläche westlich von hier?\r\nWir nennen sie „Klippe am Wasserfall“."
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "あそこには以前から\r\n侵食ゴブリンどもがうろついていたんだが\r\n最近、数が増えて大きな群れになっているようだ",
+      "source_en": "There have been corruptions, infected goblins\r\nwandering around over there for a while, but\r\nrecently, their number has increased and they\r\nseem to have formed a large herd.",
+      "text": "Dort treiben sich schon länger befallene\r\nGoblins herum. Inzwischen scheinen es so\r\nviele zu sein, dass sie ein richtiges Rudel\r\nbilden."
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "元がゴブリンとはいえ\r\n侵食の作用で凶暴化している上に\r\n数がいると中々厄介だぞ\r\n侮って痛い目を見ないよう気を付けてくれ",
+      "source_en": "Even though they are goblins, they become even\r\nmore aggressive due to the corrupting effect, and\r\nit can be troublesome when there are many of them.\r\nBe careful not to underestimate them and\r\nsuffer the consequences.",
+      "text": "Es sind zwar Goblins, doch der Befall macht\r\nsie besonders wild. Und in der Menge werden\r\nsie gefährlich. Unterschätz sie bloß nicht!"
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "ちょうどいいタイミングで来てくれた！\r\nお前に頼みたいことがあってな",
+      "source_en": "You came just in time!\r\nI have a favor to ask you.",
+      "text": "Du kommst zur rechten Zeit! Ich hätte eine\r\nBitte."
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "この拠点から南西の方角の海岸沿いに\r\n古い地下聖堂のような場所が見つかってな\r\n封鎖されていたが、先日ようやく開けることができた",
+      "source_en": "From this base, a place resembling an old\r\nunderground cathedral was discovered along the\r\nsouthwestern coast. It had been sealed off, but\r\nwas finally able to be opened the other day.",
+      "text": "Südwestlich vom Lager haben wir an der Küste\r\netwas wie eine alte Krypta entdeckt. Der\r\nEingang war versperrt. Neulich haben wir ihn\r\nendlich geöffnet."
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "中は水が流れていて静かな雰囲気だ――\r\n俺たちは《せせらぎの地下聖堂》と呼んでいる\r\nまぁ、実際に聖堂として使われていたのかは\r\n定かではないが――",
+      "source_en": "Inside, water is flowing, creating a serene\r\natmosphere— We call it the \"Crypt of Murmurs.\"\r\nWell, it's unclear whether it was actually used\r\nas a sanctuary— but it has a\r\nholy land-like ambiance.",
+      "text": "Drinnen ist es still, bis auf das fließende\r\nWasser. Wir nennen sie „Krypta des\r\nWasserrauschens“. Ob es wirklich mal eine\r\nKrypta war, weiß ich nicht."
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "この島には珍しく、文化的な造形物が\r\n数多く残されているようだ\r\nあそこを探ることで、何か得るものが\r\nあるんじゃないかと思ってな",
+      "source_en": "Unusually for this island, there seems to be a\r\ngreat number of cultural structures that have\r\nbeen preserved. I believe there may be something\r\nto gain by exploring there.",
+      "text": "Dort sind viele von Hand gefertigte Dinge\r\nerhalten, wie man sie auf der Insel sonst kaum\r\nfindet. Wir könnten bei der Suche einiges\r\nlernen."
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "だが、内部には危険度の高い\r\n魔物が徘徊していて、\r\n相応の戦力を持った者でないと\r\nとても調査は任せられん",
+      "source_en": "However, within, there are highly dangerous\r\nenemies wandering around, and unless one\r\npossesses sufficient fighting power, I cannot\r\nentrust the investigation to them.",
+      "text": "Drinnen streifen allerdings gefährliche\r\nMonster umher. Mit der Erkundung kann ich\r\nnur erfahrene Kämpfer betrauen."
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "そこで、お前に頼みたいというわけだ\r\n調査に向かうタイミングは任せよう\r\n準備ができたら、また声をかけてくれ！",
+      "source_en": "That's why I'm asking for your help. I'll leave\r\nit to you to decide when to head out to\r\ninvestigate. When you're ready,\r\ngive me a call again!",
+      "text": "Deshalb frage ich dich. Wann du aufbrichst,\r\nüberlass ich dir. Sprich mich wieder an, wenn\r\ndu so weit bist!"
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "各隊員の尽力によって\r\nこの島の調査も進みつつあるな！\r\n中でもお前の隊の働きは格別だ！",
+      "source_en": "Thanks to the efforts of each team member, the\r\ninvestigation of this island is progressing!\r\nYour team's work, in particular, is exceptional!",
+      "text": "Dank aller Beteiligten kommen wir auf der Insel\r\nvoran. Und dein Trupp hat besonders viel dazu\r\nbeigetragen!"
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "この状況では中々報いてやることもできないが\r\nせめて支援品の割り当てだけでも\r\n増やせるように手配しておこう！",
+      "source_en": "In this situation, it may not be possible to\r\nretaliate right away, but let's at least make\r\narrangements to increase the\r\nallocation of aid supplies!",
+      "text": "Viel kann ich euch hier dafür nicht geben.\r\nAber ich sorge wenigstens dafür, dass ihr\r\nmehr Versorgungsgüter bekommt."
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "この島に一つ、塔があるだろう\r\n《聖遺の塔》と呼ばれているあそこだ\r\nあの近くに古い井戸があってな",
+      "source_en": "There should be one tower on this island, it's\r\ncalled the \"Sage Tower Ruins\". There is an\r\nold well near there.",
+      "text": "Du kennst doch die Ruinen des Turms der\r\nWeisen. In der Nähe gibt’s einen alten\r\nBrunnen."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "井戸蓋の部分が錆び付いていて\r\n開けられなかったんだが\r\nこの間、ようやくこじ開けることができた",
+      "source_en": "The part of the well cover was rusted and\r\ncouldn't be opened, but recently, I was finally\r\nable to pry it open.",
+      "text": "Der Deckel war festgerostet. Neulich haben wir\r\nihn endlich aufgestemmt."
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "中の探索までは中々手が回っていないが\r\nもしお前の手が空いていたら\r\n覗いてみても損は無いだろう",
+      "source_en": "I haven't gotten around to exploring inside, but\r\nif you're available, it wouldn't hurt\r\nto take a peek.",
+      "text": "Für die Erkundung fehlen uns noch die Leute.\r\nWenn du gerade Zeit hast, lohnt sich ein Blick\r\nhinein bestimmt."
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "北の方の沿岸に、肉食の魔物が集まりやすい\r\n開けた土地があるのを知っているか？\r\n獲物の死肉が溜め込まれている広場だ",
+      "source_en": "Did you know that there is an open area of land\r\non the northern coast where carnivorous\r\ncreatures tend to congregate?\r\nIt's a square where the carcasses of\r\ntheir prey are stored.",
+      "text": "An der Nordküste sammeln sich räuberische\r\nMonster auf einer offenen Fläche. Dort horten\r\nsie die Reste ihrer Beute. Kennst du den\r\nPlatz?"
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "先日、あの広場に\r\n新手のナイトメアが舞い降りたんだが\r\n隊士を討伐に向かわせてみても、飛び回る上に\r\n歌ったり叫んだりで手に負えんらしい",
+      "source_en": "The other day, a new nightmare\r\nlanded in that plaza.\r\nI sent a squad to take it down, but they were\r\nflying around, singing and screaming and it was\r\ntoo much for them to handle.",
+      "text": "Neulich ist dort ein Nachtmahr gelandet.\r\nMeine Leute kommen nicht an ihn ran. Er fliegt\r\numher, singt und schreit."
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "ナイトメアの声には\r\n特殊な魔力が込められているからな\r\nあの辺りに近づく時は注意してくれ",
+      "source_en": "The voice of the Nightmare contains a special\r\nkind of magick, so be cautious when\r\ngetting close to that area.",
+      "text": "In der Stimme eines Nachtmahrs steckt eine\r\nbesondere Magie. Pass auf, wenn du in die\r\nNähe kommst."
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "そうだ、お前にも話しておこう\r\nこの島に来て最初に調査することになった\r\n《侵食魔の巣窟》の奥に\r\n更なる空間が広がっていたのを覚えているか？",
+      "source_en": "That's right, I should tell you too. When I first\r\ncame to this island, I was assigned to\r\ninvestigate the depths of the \"Infected Den\". Do\r\nyou remember that there was a\r\nfurther expanse beyond it?",
+      "text": "Sag mal, erinnerst du dich an unsere erste\r\nErkundung im Nest der Befallenen? Ganz\r\nhinten ging es damals noch weiter."
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "予想以上に侵食が進んでいたことから\r\n一旦は俺の判断で封鎖していたんだが\r\n島全体の調査も進んできたことを考えて\r\nそろそろ封鎖を解こうと思ってな",
+      "source_en": "The Corruption had progressed more than\r\nanticipated, so I temporarily sealed it off based\r\non my judgment. However, considering that the\r\ninvestigation of the entire island has also\r\nprogressed, I think it's about time to lift the\r\nblockade.",
+      "text": "Der Befall war dort schlimmer als erwartet.\r\nDeshalb hab ich den Zugang gesperrt. Jetzt,\r\nda wir die Insel besser kennen, will ich ihn\r\nwieder öffnen."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "奥は侵食が進み\r\n特に強力な侵食魔が巣食っていることは\r\nまず間違いないだろう",
+      "source_en": "The depths have been corrupted, and there is no\r\ndoubt that a powerful infected\r\ndemon is nesting there.",
+      "text": "Weiter hinten ist der Befall weit\r\nfortgeschritten. Rechne dort mit besonders\r\nstarken Befallenen."
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "調査に入る時は\r\nくれぐれも警戒を怠らないように\r\n抗侵薬の予備も豊富に用意して向かってくれ",
+      "source_en": "When entering the investigation, please be\r\nextremely cautious and do not neglect your\r\nvigilance. Please also bring ample supplies of\r\nCorruption Preventative with you.",
+      "text": "Bleib bei der Erkundung auf der Hut und steck\r\nreichlich Befallsschutz ein."
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "ちょっとばかりマズい状況になってきてな\r\n\"侵食\"の進行スピードがこちらの予想を\r\n上回っているようだ――",
+      "source_en": "The situation is becoming a bit troublesome. The\r\nspeed of Corruption seems to be\r\nsurpassing our expectations.",
+      "text": "Wir haben ein Problem. Der Befall breitet sich\r\nschneller aus, als wir erwartet hatten …"
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "《翼風高原》に\r\n侵食ゴアサイクロプスが現れたんだが\r\nこいつがまた派手に侵食が進んだ個体だ",
+      "source_en": "An \"Infected Goreclops\" has appeared in the Wing\r\nWind Plateau, and this individual's infection has\r\nadvanced quite dramatically.",
+      "text": "Auf dem Windschwingen-Plateau ist ein\r\nBefallener Gorezyklop aufgetaucht. Den hat es\r\nbesonders schlimm erwischt."
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "\"侵食核\"って呼び名らしいが、とにかく頭に\r\nイバラみたいなものを２本も生やしてやがる\r\nあれは体に回りきった毒が\r\n行き場を失って噴きだしたような状態だ",
+      "source_en": "It's called the \"Corruption Core,\" it's got two\r\nthorny appendages sticking out of it. It's like\r\nthe poison in the body has run out of places to\r\ngo and started to burst out.",
+      "text": "„Befallskerne“ heißen die Dinger wohl. Zwei\r\nDornen wachsen ihm aus dem Kopf. Als hätte\r\nsich das Gift im Körper so gestaut, dass es\r\nnach außen dringt."
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "侵食が進んだ魔物は凶暴性が増すのは\r\n前に説明した通りだが\r\nあそこまで侵食が進んでしまうと\r\nもう別種の魔物と考えた方がいいだろうな――",
+      "source_en": "As I explained before, when a monster's\r\ncorruption advances, its aggressiveness increases.\r\nHowever, when the corruption has progressed to\r\nthat extent, it might be better to consider it as\r\na different species of creature altogether.",
+      "text": "Je weiter der Befall fortschreitet, desto wilder\r\nwerden die Monster. Das hab ich dir schon\r\nerklärt. Aber so weit, wie der ist, ist er fast ein\r\nanderes Monster."
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "ともかく、あれは並の隊士に任せるわけにはいかない\r\nかと言って、調査の妨げになる恐れから\r\n放置するのも気がかりだ",
+      "source_en": "Anyway, leaving it to ordinary squad members\r\nisn't an option, but at the same time, I'm\r\nconcerned that it might hinder the investigation.",
+      "text": "Meinen Leuten kann ich so einen Gegner nicht\r\nzumuten. Laufen lassen können wir ihn auch\r\nkaum, denn er gefährdet die Erkundung."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "頼めるのであれば、お前に討伐を\r\n任せたいんだが――\r\n引き受けてくれるのであれば\r\nあらためて詳細を説明しよう",
+      "source_en": "If it's possible to rely on you, I would like to\r\nentrust the subjugation to you... If you are\r\nwilling to accept, let me\r\nexplain the details again.",
+      "text": "Ich würde dir gern die Jagd überlassen. Wenn\r\ndu dich der Sache annimmst, erklär ich dir die\r\nEinzelheiten."
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "お前の隊の目覚ましい働きには\r\nまったく舌を巻くばかりだ！\r\nさすがはレオの後任と期待されるだけあるな！",
+      "source_en": "The remarkable work of your squad is\r\nabsolutely mind-blowing!\r\nYou are indeed the expected successor to Leo!",
+      "text": "Dein Trupp hat mich wirklich beeindruckt! Kein\r\nWunder, dass man dich für Leos Nachfolge im\r\nAuge hat."
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "本当はもっときちんと報いてやりたいものだが\r\nこの島では手に入るものに限りがあるからな――\r\nその中でも一際良い物が\r\nお前の隊に回るよう手配しよう",
+      "source_en": "I actually want to reward you more properly, but\r\nthere are limitations to what can be obtained on\r\nthis island. Among those, I will arrange for\r\nsomething particularly good to be\r\nallocated to your squad.",
+      "text": "Ich würde euch gern mehr dafür geben, aber\r\ndie Vorräte auf der Insel sind knapp. Ich sorge\r\ndafür, dass dein Trupp das Beste davon\r\nbekommt."
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "これからもその調子で調査を進めてくれ\r\n頼りにしているぞ！",
+      "source_en": "Keep up the good work and keep up the research.\r\nI'm counting on you!",
+      "text": "Erkunde die Insel weiter so gründlich. Ich zähl\r\nauf dich!"
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "橋を渡ったところに大きな坑道跡があるのは\r\nもう知っているか？",
+      "source_en": "There is a large mine site across the bridge. Do\r\nyou already know about it?",
+      "text": "Weißt du schon, dass auf der anderen Seite\r\nder Brücke ein großer alter Stollen liegt?"
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "古い坑道は崩落が怖いからな\r\n安全確保のために今まで封鎖していたが\r\n地盤もそう脆くはないようだから\r\n封鎖を解くことにした",
+      "source_en": "Because there is fear of collapse in the old\r\ntunnels, We have been sealing them off for safety\r\nmeasures. However, since the ground doesn't seem\r\nto be too weak, We have decided to lift the seal.",
+      "text": "Aus Angst vor Einstürzen war der Stollen\r\ngesperrt. Das Gestein scheint aber stabil\r\ngenug zu sein. Deshalb lass ich ihn wieder\r\nöffnen."
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "お前には一足先に教えておこう\r\n前人未踏の場所を探索してみたければ\r\n今が絶好の機会だぞ！",
+      "source_en": "Let me tell you in advance; If you want to\r\nexplore uncharted territory, now is\r\na great opportunity!",
+      "text": "Ich sag’s dir als Erstes. Wenn du einen Ort\r\nerkunden willst, den noch keiner von uns\r\nbetreten hat, ist jetzt die Gelegenheit!"
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "西の方に水量の多い洞窟があってな\r\n恐らくあそこが辺り一帯の\r\n水源になってるんだろう",
+      "source_en": "There is a cave with a lot of water to the west.\r\nIt is likely that it is the source\r\nof water in this area.",
+      "text": "Im Westen gibt’s eine Höhle mit reichlich\r\nWasser. Wahrscheinlich entspringen dort die\r\nBäche der ganzen Gegend."
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "中に入ると四方八方から滝の音が聞こえて\r\n方向感覚を失いそうになるくらいだ\r\n調査隊では《滝鳴洞穴》と呼んでいる",
+      "source_en": "Once inside, you can hear the sound of the\r\nwaterfall from all directions and almost lose\r\nyour sense of direction. The survey team calls it\r\n\"Echo Cascade Cavern .\"",
+      "text": "Drinnen hörst du überall Wasserfälle. Da\r\nverlierst du schnell die Richtung. Wir nennen\r\nsie „Höhle des Wasserfallechos“."
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "この島は全体的に水が豊富な印象だが\r\n《滝鳴洞穴》は別格だぞ",
+      "source_en": "I get the impression that water is plentiful on\r\nthis island as a whole, but Echo Cascade\r\nCavern is something else!",
+      "text": "Wasser gibt’s auf der ganzen Insel genug.\r\nAber die Höhle des Wasserfallechos ist noch\r\nmal was anderes."
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "暗い洞窟内で流される危険性や\r\n滝の存在を考慮して封鎖していたが、\r\nお前にはそんな心配は要らんな",
+      "source_en": "We had it sealed off due to the danger of being\r\nswept away in the dark cave and the presence of\r\nwaterfalls, but you don't need\r\nto worry about that.",
+      "text": "Wegen der Wasserfälle hatten wir sie gesperrt.\r\nIn der Dunkelheit kann dich die Strömung\r\nleicht mitreißen. Du wirst schon\r\nzurechtkommen."
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "封鎖を解いておこう\r\n一度行ってみてくれ",
+      "source_en": "Let's lift the blockade; Please go and\r\nsee for yourself.",
+      "text": "Ich lass die Sperre aufheben. Sieh dich dort\r\nmal um."
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "ふむ――\r\n最近は侵食のペースが以前にも増して\r\n早まっているように思わないか？",
+      "source_en": "Hmm... Don't you think that the rate of\r\ncorruption has been increasing recently?",
+      "text": "Hm … Kommt’s dir auch so vor, als würde der\r\nBefall neuerdings noch schneller um sich\r\ngreifen?"
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "この間、《菌糸の襲窟》と呼んでいる洞窟の\r\n初期調査が終わったんだが\r\n内部もかなり侵食が進んでいて\r\nそこらへん菌胞だらけになってやがってな",
+      "source_en": "Recently, we finished the initial investigation\r\nof a cave known as the \"Fungal Colony Caves,\" but\r\nthe interior is heavily corrupted. The place is\r\nfilled with fungal spores.",
+      "text": "Die erste Erkundung der Myzelhöhle ist\r\nabgeschlossen. Der Befall ist dort schon weit\r\nfortgeschritten. Die ganze Höhle ist voller\r\nSporen."
+    },
+    {
+      "key": "",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "斥候に行った隊士も\r\nあらかじめ抗侵薬を飲んでから向かったそうだ",
+      "source_en": "Even the troopers who went scouting took\r\nCorruption Preventative before they went.",
+      "text": "Unsere Späher haben wohl schon vor dem\r\nAufbruch Befallsschutz genommen."
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "実際はそこまでするほどではないんだが\r\n気持ちはわからんでもない有様だ――",
+      "source_en": "In reality, it might not be as bad as it seems,\r\nbut I can understand the concern about it.",
+      "text": "Eigentlich war das nicht nötig. Aber wer die\r\nHöhle gesehen hat, versteht, warum."
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "当然、侵食魔もウヨウヨしている\r\nお前も《菌糸の襲窟》に向かう時は\r\n抗侵薬を忘れずに持っていくようにな",
+      "source_en": "Of course, the infected creatures are also\r\ncrawling about. When you head towards the Fungal\r\nColony Caves, make sure to bring the Corruption\r\nPreventative with you.",
+      "text": "Natürlich wimmelt es dort von Befallenen.\r\nNimm Befallsschutz mit, wenn du in die\r\nMyzelhöhle gehst."
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "ううむ――\r\nいや、少しばかり悩ましい事態になってな",
+      "source_en": "Hmm... Well, it seems that things have\r\nbecome somewhat troubling.",
+      "text": "Hm … Wir haben da ein kleines Problem."
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "《菌糸の襲窟》の奥に、侵食ベヘモットが\r\n潜んでいることがわかったんだが\r\nこいつが厄介で――\r\nすでに３人の隊士が負傷して帰ったほどだ",
+      "source_en": "We discovered that a Corrupted Behemoth lurks in\r\nthe depths of the \"Fungal Colony Caves\", and it's\r\na troublesome one. Three squad members have\r\nalready returned injured because of it.",
+      "text": "Tief in der Myzelhöhle haust ein Befallener\r\nBehemoth. Ein übler Brocken. Schon drei\r\nmeiner Leute sind verletzt zurückgekommen."
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "本来であれば俺が向かいたいところだが\r\nストックしてある医療物資が\r\n底を尽きかけていることもあって、\r\n物資の確保が何よりの急務になってしまった",
+      "source_en": "Normally, I would have headed there myself, but\r\nour stock of medical supplies is running out, and\r\nsecuring supplies has become a matter\r\nof the utmost urgency.",
+      "text": "Am liebsten würde ich selbst gehen. Aber\r\nunsere Arzneivorräte gehen zur Neige. Zuerst\r\nmuss ich Nachschub besorgen."
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "医療物資の確保も無しに\r\n隊士を討伐に送り出したり、\r\nまして一人討伐に飛び出したとなっては\r\n間違いなくクラリッサに文句を言われるからな――",
+      "source_en": "Sending squad members to face this threat without\r\nsecuring medical supplies, let alone heading out\r\nto face it alone, will definitely earn me a\r\nscolding from Clarissa.",
+      "text": "Clarissa würde mir was erzählen, wenn ich\r\nohne Nachschub Leute auf die Jagd schicke.\r\nErst recht, wenn ich selbst allein losziehe …"
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "そうだ\r\nお前、クラリッサに内緒で\r\nあの侵食ベヘモットを\r\n討伐してきてくれないか？",
+      "source_en": "Yeah. Can you, without letting Clarissa know, go\r\nand defeat that Corrupted Behemoth for us?",
+      "text": "Sag mal, könntest du den Befallenen\r\nBehemoth für mich jagen? Aber Clarissa muss\r\nnichts davon wissen."
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "今までも大型の侵食魔を何体も\r\n相手にしてきたお前なら、きっと倒せるはずだ！\r\nこんな大物とやり合う機会もそう無いぞ！\r\nどうだ？　気になったらあらためて声をかけてくれ",
+      "source_en": "You've faced numerous large Corrupted Beasts in\r\nthe past, and I believe you can defeat it!\r\nOpportunities to challenge such a formidable foe\r\nare rare. So, what do you say? If you're\r\ninterested, let me know, and we can discuss it\r\nfurther.",
+      "text": "Du hast schon so manchen großen Befallenen\r\nbesiegt. So ein Brocken begegnet dir nicht alle\r\nTage! Wenn dich die Jagd reizt, sprich mich\r\nwieder an."
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "良いニュースがあるぞ！\r\n調査が進んだことで\r\nレスタニアからの物資を運ぶルートの整備も\r\nずいぶんと捗ってな！",
+      "source_en": "I have good news! With the progress of the\r\ninvestigation, the maintenance of the route for\r\ntransporting supplies from Lestania is\r\ncoming along quite well!",
+      "text": "Gute Neuigkeiten! Seit wir die Insel besser\r\nkennen, geht es auch mit der Nachschubroute\r\naus Lestania gut voran."
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "今後はより良い支援物資が安定して\r\n送られてくるそうだ\r\nこれで、お前の隊も少しは楽になるだろう",
+      "source_en": "They're going to be sending a steady stream of\r\nbetter relief supplies from now on.\r\nThis should make things a little\r\neasier on your squad.",
+      "text": "Künftig sollen regelmäßig bessere\r\nVersorgungsgüter eintreffen. Das macht es\r\ndeinem Trupp hoffentlich etwas leichter."
+    },
+    {
+      "key": "",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "それにしても、お前がいなければ\r\n今頃この島の調査もここまでは進んで\r\nいなかっただろう！",
+      "source_en": "Still, without you, we wouldn't have made this\r\nmuch progress in our survey of the island by now!",
+      "text": "Ohne dich wären wir bei der Erkundung der\r\nInsel wohl längst nicht so weit gekommen!"
+    },
+    {
+      "key": "",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "魔赤島調査にかける熱意、そして実力――\r\nどれをとっても抜きんでた働きだ！\r\n今後も期待しているぞ！",
+      "source_en": "The passion and skills dedicated to the\r\ninvestigation of Bloodbane Isle are exceptional!\r\nWe are expecting great things in the future!",
+      "text": "Du hast für die Blutfluchinsel alles gegeben\r\nund gezeigt, was du kannst. Hervorragende\r\nArbeit! Ich zähl weiter auf dich!"
+    }
+  ]
+}

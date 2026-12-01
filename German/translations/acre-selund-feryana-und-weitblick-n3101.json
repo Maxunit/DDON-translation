@@ -1,0 +1,126 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n3101.gmd",
+  "arc_path": "\\npc\\n3101.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "あら、覚者様じゃない\r\n今日はどうしました？",
+      "source_en": "Oh, it's not the Arisen, is it? What can I\r\ndo for you today?",
+      "text": "Ah, der Erweckte! Was kann ich heute für\r\nEuch tun?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "ぐっすり眠ると、心も体も癒されますものね\r\n適切な休養って大切なんですよ\r\nああ、お代は<VAL PRICE_INN>です\r\n休んでいかれるでしょう？",
+      "source_en": "When you sleep soundly, both your heart and body\r\nare healed, you know.\r\nProper rest is really important. Ah, the cost is\r\n<VAL PRICE_INN>.\r\nWill you be taking a rest?",
+      "text": "Guter Schlaf tut Leib und Seele gut. Erholung\r\nist wichtig! Eine Nacht kostet <VAL PRICE_INN>.\r\nMöchtet Ihr bleiben?"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "そうですね――今はベッドにも空きがあるし\r\n自由に眠っていってもらって大丈夫です\r\nこういう日があってもいいじゃないですか",
+      "source_en": "I see...\r\nWell, we have plenty of beds available right now,\r\nso feel free to sleep as long as you need.\r\nIt's okay to have days like this, you know.",
+      "text": "Heute sind ein paar Betten frei. Legt Euch\r\nruhig hin. Solche Tage muss es auch mal\r\ngeben."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "そんな体でここまで来られたなんて\r\nそれだけで上等ってものですよ\r\nさぁ、《弱化の治療》は<VAL PRICE_WEAK>です\r\n治療しますよね？",
+      "source_en": "Just the fact that you made it here in such a\r\nstate is impressive in itself.\r\nNow, the cost for [Weakness Treatment] is <VAL PRICE_WEAK>\r\n.\r\nShall we proceed with the treatment?",
+      "text": "Dass Ihr es so weit geschafft habt, ist schon\r\neine Leistung. Eure Schwäche zu behandeln\r\nkostet <VAL PRICE_WEAK>. Soll ich anfangen?"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "あらら、覚者様はきっと心が疲れてるんですよ\r\nじゃなければ、《弱化》もしてないのに\r\n治療してほしがるわけないもの\r\nちょっと眠っていかれたら？",
+      "source_en": "Oh my, I'm sure the Arisen must be weary.\r\nOtherwise, you wouldn't be seeking treatment\r\nwithout even being weakened.\r\nWhy not rest awhile?",
+      "text": "Vielleicht seid Ihr einfach erschöpft.\r\nGeschwächt seid Ihr jedenfalls nicht. Ruhig\r\neine Weile zu schlafen täte Euch bestimmt gut."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "激戦の野営地でもありませんからね\r\nこの城内での体調不良は、大体眠れば\r\nよくなるんです",
+      "source_en": "This is not a battlefield camp, so you\r\ndon't have to worry.\r\nMost of the time, if you rest, your\r\ncondition will improve.",
+      "text": "Das hier ist kein Feldlager mitten in der\r\nSchlacht. In der Burg geht es den meisten\r\nnach einer Nacht Schlaf wieder besser."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "私が一番気を付けたいのは、心の健康――\r\n勝利の喜びで疲れや病気に\r\n気付かなくなっちゃう人が時々いるのよねぇ",
+      "source_en": "What I'm most concerned about is mental\r\nhealth—sometimes people get so caught up in the\r\njoy of victory that they don't\r\nnotice fatigue or illness.",
+      "text": "Am wichtigsten ist mir, wie es den Leuten\r\nseelisch geht. Vor lauter Freude über einen\r\nSieg merken manche gar nicht, dass sie müde\r\noder krank sind."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "今、一番気を付けたいのは、心の健康――\r\n勝利の喜びで疲れや病気に\r\n気付かなくなっちゃう人が時々いるのよねぇ",
+      "source_en": "The most important thing is mental health—\r\nsometimes people get so caught up in the joy of\r\nvictory that they don't notice fatigue or illness.",
+      "text": "Jetzt müssen wir vor allem darauf achten, wie\r\nes den Leuten seelisch geht. In der Freude\r\nüber einen Sieg merken manche nicht, dass\r\nsie müde oder krank sind."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "メルテムは放っておくと\r\nすぐ傷だらけになるから困ってるんです\r\n覚者様も、あまり無理はなさらないでくださいね",
+      "source_en": "I'm worried about Meltem because they tend to get\r\nhurt easily if left alone.\r\nArisen, please try to avoid\r\noverexerting yourself as well.",
+      "text": "Wenn ich Meltem aus den Augen lasse, ist sie\r\ngleich voller Schrammen. Erweckter, verlangt\r\nauch Ihr Euch bitte nicht zu viel ab."
+    }
+  ]
+}

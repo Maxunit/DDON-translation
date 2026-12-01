@@ -1,0 +1,118 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n2100.gmd",
+  "arc_path": "\\npc\\n2100.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "旅の準備をされますか？　覚者様\r\n私で力になれることでしたら\r\n喜んで奉仕させていただきます",
+      "source_en": "Do you need any assistance in preparing for your\r\njourney, Ser Arisen?\r\nIf there's anything I can do to help, I would\r\nbe happy to serve you.",
+      "text": "Möchtet Ihr Euch auf Eure Reise vorbereiten,\r\nErweckter? Wenn ich Euch dabei helfen kann,\r\nstehe ich gern zu Diensten."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "休まれますか？　覚者様\r\n恐れ入りますが管理費として\r\n<VAL PRICE_INN>のみ頂戴いたします\r\nよろしいでしょうか",
+      "source_en": "Will you take a rest, Ser Arisen?\r\nI apologize for the inconvenience, but I would\r\nlike to request only <VAL PRICE_INN> as a management fee.\r\nWould that be acceptable?",
+      "text": "Möchtet Ihr rasten, Erweckter? Für den\r\nUnterhalt bitte ich Euch um <VAL PRICE_INN>. Seid Ihr\r\neinverstanden?"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》ですか？　覚者様\r\n恐れ入りますが\r\n<VAL PRICE_WEAK>ほど頂戴いたします\r\nよろしいでしょうか",
+      "source_en": "Is it \"Weakness Treatment,\" Ser Arisen?\r\nI apologize, but it would be <VAL PRICE_WEAK> in total.\r\nWould that be acceptable?",
+      "text": "Möchtet Ihr Eure Schwäche behandeln lassen,\r\nErweckter? Das kostet <VAL PRICE_WEAK>. Seid Ihr\r\neinverstanden?"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "あら、覚者様は《弱化》状態ではありませんね\r\n安心いたしました",
+      "source_en": "It seems that [Treatment for\r\nWeakness] is not necessary.\r\nHowever, if you are still tired, it would be good\r\nto take a break at my place.",
+      "text": "Oh, Ihr seid gar nicht geschwächt, Erweckter.\r\nDas beruhigt mich."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "お疲れですか？\r\n覚者様、ここはあなた様のための場\r\nすぐに寝所の準備をいたしましょう",
+      "source_en": "Are you tired?\r\nSer Arisen, this is a place for you.\r\nLet us prepare your sleeping quarters immediately.",
+      "text": "Seid Ihr müde? Diese Stätte steht Euch offen,\r\nErweckter. Ich richte Euch sofort ein Bett her."
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "どうぞこの地でお身体を休め\r\n支度を整えてくださいませ\r\nお力添えできることがあれば、何なりと",
+      "source_en": "Please rest your body here and prepare yourself.\r\nIf there's anything I can assist you with, please\r\ndon't hesitate to ask.",
+      "text": "Ruht Euch hier aus und bereitet Euch auf die\r\nReise vor. Wenn ich Euch helfen kann, sagt\r\nmir einfach Bescheid."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "必要な品に関しては\r\nそちらのデレードにお言いつけください",
+      "source_en": "Regarding the necessary items, please inform\r\nyour squire over there.",
+      "text": "Wenn Euch etwas an Vorräten fehlt, wendet\r\nEuch bitte an Deredo dort drüben."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "私ども自身を含め、この《ポーン郷》は\r\n全て覚者様のために開かれし場所\r\nそして、お役に立つことこそ私達の存在意義",
+      "source_en": "Including ourselves, this Pawn Cathedral is a\r\nplace opened for all Arisen.\r\nAnd thus, our existence lies in being of service.",
+      "text": "Die Vasallenkathedrale steht Euch offen,\r\nErweckter. Wir alle hier sind für Euch da. Euch\r\nzu helfen, gibt unserem Dasein seinen Sinn."
+    }
+  ]
+}

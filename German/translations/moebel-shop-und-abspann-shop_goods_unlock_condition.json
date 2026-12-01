@@ -1,0 +1,46 @@
+{
+  "gmd_path": "ui\\00_message\\common\\shop_goods_unlock_condition.gmd",
+  "arc_path": "\\ui\\uGUIPopDetail01.arc",
+  "entries": [
+    {
+      "key": "SHOP_GOODS_UNLOCK_CONDITION_2",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "%sの\r\nランキング%d位以内に入賞",
+      "source_en": "%s\r\ncleared with rank %d or better.",
+      "text": "%s\r\nErreiche Rang %d oder besser."
+    },
+    {
+      "key": "SHOP_GOODS_UNLOCK_CONDITION_3",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "%sの\r\n%sを%d体討伐（%d/%d）",
+      "source_en": "Defeat %s\r\n%s x%d. (%d/%d)",
+      "text": "%s\r\nGegner: %s\r\nBesiege %d von ihnen (%d/%d)."
+    },
+    {
+      "key": "SHOP_GOODS_UNLOCK_CONDITION_4",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "%sにて\r\nウォーミッション累積ポイントを\r\n%s <UNIT PT>獲得（%s/%s）",
+      "source_en": "Acquire\r\n%s\r\nWar Mission Accumulated Points,\r\n%s <UNIT PT>. (%s/%s)",
+      "text": "%s\r\nSammle in Kriegsmissionen insgesamt\r\n%s <UNIT PT> (%s/%s)."
+    },
+    {
+      "key": "SHOP_GOODS_UNLOCK_CONDITION_5",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "現在選択中のジョブで\r\nプレイポイントのコンテンツを解放済み",
+      "source_en": "Currently selected job with Play point content\r\nalready released",
+      "text": "Spielpunkte-Inhalte mit der gewählten\r\nKlasse freigeschaltet."
+    },
+    {
+      "key": "SHOP_GOODS_UNLOCK_CONDITION_6",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "LV.%d以上の\r\n%sを%d体討伐（%d/%d）",
+      "source_en": "Defeat LV.%d or more\r\n%s x%d. (%d/%d)",
+      "text": "Ab St. %d\r\nGegner: %s\r\nBesiege %d von ihnen (%d/%d)."
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n1603.gmd",
+  "arc_path": "\\npc\\n1603.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "あ、泊ってく？　だったら\r\n<VAL PRICE_INN>よ\r\nもちろん酒場も自由に使ってね",
+      "source_en": "Oh, are you staying over?\r\nIn that case, it's <VAL PRICE_INN>.\r\nFeel free to use the Tavern as well.",
+      "text": "Bleibst du über Nacht? Das kostet <VAL PRICE_INN>.\r\nIn der Taverne bist du natürlich auch\r\nwillkommen."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "温泉浸かってゆっくりしてさ\r\n酒のんで楽しく休んでいくといいわよ！\r\n山掘りも冒険者も、うちは大歓迎よ！",
+      "source_en": "Soak in the hot springs, relax, have a drink\r\nand have a good rest!\r\nMountain diggers and adventurers are\r\nwelcome at our place!",
+      "text": "Gönn dir ein Bad in den heißen Quellen und\r\ntrink was Schönes dazu! Bei uns sind\r\nBergleute genauso willkommen wie\r\nAbenteurer!"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "自慢の料理も食べていってね！\r\nキノザは料理にも温泉を使ってるんだから\r\nたっぷり元気つけてもらわなきゃ！",
+      "source_en": "Please try their signature dishes too!\r\nKinoza uses hot springs in their cooking as well.\r\nYou need to get plenty of energy!",
+      "text": "Probier auch unsere Küche! In Kinoza kochen\r\nwir sogar mit Quellwasser. Da kommst du\r\nbestimmt wieder zu Kräften!"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "大坑道へ行くなら十分気をつけてよ\r\n鉱石目当ての人がよく行くって言っても\r\n全員無事だったわけじゃないからね",
+      "source_en": "If you're going to the big\r\ntunnels, be very careful.\r\nEven though people often go there for the ore,\r\nnot all of them were safe.",
+      "text": "Pass gut auf, wenn du in die Volden-Stollen\r\ngehst. Viele gehen dort nach Erz suchen, aber\r\nlängst nicht alle kommen heil zurück."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "あ、《弱化の治療》？　だったら\r\n<VAL PRICE_WEAK>よ\r\n大変な目にあったみたいね",
+      "source_en": "Ah, [Weakness Treatment]? In\r\nthat case, the price is\r\n<VAL PRICE_WEAK>.\r\nYou seem to have had a tough time.",
+      "text": "Du willst die Schwäche behandeln lassen? Das\r\nkostet <VAL PRICE_WEAK>. Dich hat es wohl ganz schön\r\nerwischt."
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "ん～、だけどあなた《弱化》じゃないわよ\r\nただの疲れすぎじゃないかしら",
+      "source_en": "Hmmm, but you're not \"weakened\" I think\r\nyou're just too tired.",
+      "text": "Hm, du bist gar nicht geschwächt. Bist du\r\nvielleicht einfach nur todmüde?"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "はーい、キノザ組合宿へようこそ！\r\nゆっくりしていってね",
+      "source_en": "Yes, welcome to the Kinoza Association Inn!\r\nPlease make yourself at home.",
+      "text": "Willkommen in der Gildenherberge von Kinoza!\r\nMach’s dir bequem."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "あら、休んでく？　じゃあゆっくりしてってよ\r\n宿代はタダよ、あなただけ特別なんだから！\r\nその代わり冒険話を聞かせてね",
+      "source_en": "Oh, you want to take a break?　Then take your time.\r\nThe accommodation is free, you're the\r\nonly one who's special!\r\nTell us about your adventures in return!",
+      "text": "Willst du rasten? Mach’s dir bequem. Für\r\ndich ist die Nacht kostenlos! Dafür erzählst du\r\nmir ein bisschen von deinen Abenteuern."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "この辺りって、毒沼やら油田やらいろいろあるでしょ\r\n入っちゃって相当大変な目に合う人も多いのよ",
+      "source_en": "There are all kinds of poisonous swamps and\r\noil fields around here.\r\nMany people get into a lot of\r\ntrouble if they get in.",
+      "text": "Hier in der Gegend gibt es Giftsümpfe und\r\nÖlfelder. Viele geraten in Schwierigkeiten, weil\r\nsie sich da hineinwagen."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "応急処置ができるよう\r\nしっかりと準備してったほうがいいわよ",
+      "source_en": "You'd better make sure you're prepared\r\nfor first aid at",
+      "text": "Pack lieber ein, was du für die erste Hilfe\r\nbrauchst. Dann bist du vorbereitet."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "気を付けてても\r\n魔物にぶっとばされて毒まみれ――\r\nとかしょっちゅうなんだから",
+      "source_en": "Even if you're careful, you can still get hit by\r\nmonsters and covered in poison...",
+      "text": "Selbst wenn man aufpasst, schleudert einen\r\nein Monster schnell mal mitten ins Gift.\r\nPassiert hier dauernd."
+    }
+  ]
+}

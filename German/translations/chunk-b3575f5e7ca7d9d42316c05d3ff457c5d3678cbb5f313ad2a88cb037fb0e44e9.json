@@ -136,7 +136,7 @@
       "tag_source": "source_en",
       "source_jp": "このマンドラゴラを<COL ffdc78>黄金石で即時育成</COL>します\r\nよろしいですか？\r\nマンドラゴラ：<VAL>\r\n作るもの：<VAL>\r\n育成時間：<VAL>\r\n<COL ffdc78>黄金石<VAL>個</COL>を消費します (所持数：<VAL>)",
       "source_en": "I will <COL ffdc78>immediately train</COL> this\r\nmandragora with Golden Gemstones\r\nMay I?\r\nMandragora: <VAL>\r\nWhat you make: <VAL>\r\nTraining time: <VAL>\r\n<COL ffdc78>Consume <VAL> Golden\r\nstones</COL>(number in your\r\npossession: <VAL>)",
-      "text": "Möchtest du diese Mandragora mit Goldsteinen<COL ffdc78>sofort aufziehen</COL>?\r\nDie Aufzucht endet ohne Wartezeit.\r\nFortfahren?\r\nMandragora: <VAL>\r\nZuchtziel: <VAL>\r\nAufzuchtdauer: <VAL>\r\n<COL ffdc78>Kosten: <VAL>\r\nGoldsteine</COL>\r\n(Im Besitz: <VAL>)"
+      "text": "Diese Mandragora mit Goldsteinen\r\n<COL ffdc78>sofort aufziehen</COL>?\r\nMandragora: <VAL>\r\nZuchtziel: <VAL>\r\nAufzuchtdauer: <VAL>\r\nKosten: <COL ffdc78><VAL> Goldsteine</COL>\r\n(Im Besitz: <VAL>)"
     },
     {
       "key": "myroom_mandragora_3A0_1_10_dialog_e×1",
@@ -288,7 +288,7 @@
       "tag_source": "source_en",
       "source_jp": "このマンドラゴラを<COL ffdc78>黄金石で即時育成</COL>します\r\nよろしいですか？\r\n<COL ffdc78>黄金石<VAL>個</COL>を消費します(所持数：<VAL>)",
       "source_en": "I will <COL ffdc78>immediately train</COL> this\r\nmandragora with Golden Gemstones\r\nMay I?\r\n<COL ffdc78>consume <VAL></COL> Golden Gemstones (number\r\nof Golden Gemstones in your possession: <VAL>)",
-      "text": "Möchtest du diese Mandragora mit Goldsteinen<COL ffdc78>sofort aufziehen</COL>?\r\nDie Aufzucht endet ohne Wartezeit.\r\nFortfahren?\r\n<COL ffdc78>Kosten: <VAL></COL> Goldsteine\r\n(Im Besitz: <VAL>)"
+      "text": "Diese Mandragora mit Goldsteinen\r\n<COL ffdc78>sofort aufziehen</COL>?\r\nKosten: <COL ffdc78><VAL> Goldsteine</COL>\r\n(Im Besitz: <VAL>)"
     },
     {
       "key": "myroom_mandragora_3A2_4_dialog",
@@ -352,7 +352,7 @@
       "tag_source": "source_en",
       "source_jp": "注意事項\r\n・半角２文字～１２文字まで入力可能です\r\n・半角英数字と一部の記号 '.,:;!?&-_ が使用可能です",
       "source_en": "You may enter between 2 and 12 characters.\r\nValid input: letters, numbers, and these symbols:\r\n'.,:;!?&-_",
-      "text": "Du darfst zwischen 2 und 12 Zeichen eingeben.\r\nGültige Eingabe: Buchstaben, Zahlen und diese Symbole:\r\n'.,:;!?&-_"
+      "text": "Du darfst 2 bis 12 Zeichen eingeben.\r\nErlaubt: A-Z, a-z, 0-9 und diese Zeichen:\r\n'.,:;!?&-_"
     },
     {
       "key": "myroom_mandragora_4A0_4_dialog_button",

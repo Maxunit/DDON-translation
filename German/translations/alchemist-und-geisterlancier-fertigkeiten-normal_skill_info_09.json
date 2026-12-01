@@ -1,0 +1,110 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\normal_skill_info_09.gmd",
+  "arc_path": "\\skill\\normal_skill_data_09.arc",
+  "entries": [
+    {
+      "key": "NORMAL_SKILL_INFO_09_136",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "錬成物質を生みだし前方に放つ",
+      "source_en": "Create an alchemical substance\r\nand fire it forward.",
+      "text": "Erschaffe alchemistische Materie\r\nund schleudere sie nach vorn."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_09_137",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "錬成物質を生みだし広範囲に放つ",
+      "source_en": "Create alchemical substances\r\nand release them over a wide area.",
+      "text": "Erschaffe alchemistische Materie und\r\nschleudere sie über einen weiten Bereich."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_09_143",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "空中で錬成物質を生みだし下方に放つ",
+      "source_en": "Create an alchemical substance while in the air,\r\nand fire it downward.",
+      "text": "Erschaffe in der Luft alchemistische\r\nMaterie und schleudere sie nach unten."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_09_144",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "空中で錬成物質を生みだし前方に放つ",
+      "source_en": "Create an alchemical substance while in the air,\r\nand launch it spinning forward.",
+      "text": "Erschaffe in der Luft alchemistische\r\nMaterie und schleudere sie nach vorn."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_09_138",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "錬成物質を一点集中して成長させる\r\nタイミングよくボタンを押すと攻撃回数が増加\r\n空中でも発動可能\r\n<COL ffdc78>LV UPで攻撃回数が増加し、錬成物質を\r\nより成長させる＜クラスター・マギス＞に進化</COL>",
+      "source_en": "Focuses alchemical substances to grow \r\nconcentrically. Timed button presses increase \r\nattack hits. Aerial activation possible.\r\n<COL ffdc78>LV↑: Evolves to Cluster Magis ↑Hits\r\n/↑Expansion radius</COL>",
+      "text": "Bündle und verdichte Materie.\r\nGut getimte Eingaben bringen mehr Treffer.\r\nAuch in der Luft einsetzbar.\r\n<COL ffdc78>Die Aufwertung zu „Stärker verdichten“\r\nbringt mehr Treffer und verdichtet stärker.</COL>"
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_09_139",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "錬成物質を一点集中して、さらに成長させる\r\nタイミングよくボタンを押すと攻撃回数が増加\r\n空中でも発動可能",
+      "source_en": "Concentrate an alchemical substance on one point\r\nand expand it outwards. Pressing the set button with correct timing\r\nincreases the number of attacks.\r\nCan be activated even while in the air.",
+      "text": "Bündle Materie und verdichte sie stärker.\r\nGut getimte Eingaben bringen mehr Treffer.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_09_142",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "エリクシルが秘めた性質を解放する\r\n空中でも発動可能",
+      "source_en": "Unleash the Elixir's hidden potential.\r\nCan be activated even while in the air.",
+      "text": "Setze die Wirkung des Elixiers frei.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_09_141",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "装備しているエリクシルを切替える\r\nエリクシルの種類により、エリクシル\r\n発動時に発生する状態異常が変化する\r\n空中でも発動可能",
+      "source_en": "Switch the currently equipped elixir.\r\nDepending on the Elixir's type, the status abnormality\r\ninflicted upon Elixir activation changes.\r\nCan be activated even while in the air.",
+      "text": "Wechsle auf ein anderes Elixier.\r\nEs bestimmt, welchen Zustand du\r\nbeim Auslösen hervorrufst.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_09_140",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "錬成物質を生みつつ、素早く後方に身を逸らす\r\n錬成物質に敵の攻撃が接触すると、自動で\r\n攻撃が繰り出される",
+      "source_en": "Create a mass of alchemical substances that\r\nquickly propels you backward. When an enemy's attack comes into\r\ncontact with the mass, it will explode outward and damage them.",
+      "text": "Weiche schnell zurück und hinterlasse\r\nalchemistische Materie. Trifft ein Angriff\r\ndie Materie, kontert sie automatisch."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_09_145",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "空中に錬成式で足場を生成し\r\nそれを蹴ることでより遠くまで跳ぶ",
+      "source_en": "Generate a temporary foothold while in the air\r\nand propel yourself by kicking off of it.",
+      "text": "Erschaffe in der Luft einen Tritt.\r\nStoße dich daran ab, um weiter zu springen."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_09_147",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "しがみついた状態で\r\n錬成物質を一点集中して、さらに成長させる\r\nタイミングよくボタンを押すと攻撃回数が増加\r\n<COL ffdc78>LV UPで攻撃回数が増加し、錬成物質を\r\nより成長させる＜コンクラスター・マギス＞に進化</COL>",
+      "source_en": "While climbing, focuses alchemical\r\nsubstance to expand outward. Timed\r\nbutton presses increase attack hits.\r\n<COL ffdc78>LV↑: Evolves to Concluster Magis ↑Hits\r\n/↑Expansion radius</COL>",
+      "text": "Bündle und verdichte Materie beim\r\nFestklammern. Mit gut getimten Eingaben\r\ntriffst du öfter.\r\n<COL ffdc78>„Stärkere Klammerverdichtung“ bringt\r\nmehr Treffer und verdichtet stärker.</COL>"
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_09_148",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "しがみついた状態で\r\n錬成物質を一点集中して、さらに成長させる\r\nタイミングよくボタンを押すと攻撃回数が増加",
+      "source_en": "While climbing an enemy,\r\nconcentrate an alchemical substance on one point and expand it \r\noutwards. Pressing the set button with correct timing increases\r\nthe number of attacks.",
+      "text": "Bündle und verdichte die Materie\r\nbeim Festklammern noch stärker.\r\nGut getimte Eingaben bringen mehr Treffer."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_09_164",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "敵の攻撃に対してタイミングよく自身のスキルを\r\n放つことで、敵の攻撃を防いで錬成物質を\r\n付着させる。また、自身に金を纏って一定時間\r\n敵の攻撃を遮断する\r\n一部の回避／防御スキルでは発動不可",
+      "source_en": "Precisely timed skill activation blocks\r\nenemy attacks, applying alchemical\r\nsubstances to them. Also briefly covers\r\nthe user in gold. Cannot be used with\r\ncertain evasion or blocking skills.",
+      "text": "Setze beim gegnerischen Angriff im\r\nrichtigen Moment eine Fertigkeit ein.\r\nDu blockst und heftest Materie an den\r\nGegner. Eine Goldhülle fängt kurz weitere\r\nAngriffe ab. Manche Ausweich- und\r\nSchutzfertigkeiten lösen den Konter nicht aus."
+    }
+  ]
+}

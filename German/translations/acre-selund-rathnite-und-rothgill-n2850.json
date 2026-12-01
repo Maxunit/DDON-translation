@@ -1,0 +1,126 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n2850.gmd",
+  "arc_path": "\\npc\\n2850.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "よう、元気してる？",
+      "source_en": "Hey, are you doing well?",
+      "text": "Na, wie geht's?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "休んでいくなら<VAL PRICE_INN>だ\r\n見ての通り、ここって色んな店があるから\r\nちょっと騒がしいけど――耳栓も貸し出すからさ\r\nそれでもいいかい？",
+      "source_en": "If you want to rest, it's <VAL PRICE_INN>.\r\nAs you can see, there are various shops here, so\r\nit might get noisy, but we can provide\r\nearplugs if you'd like.",
+      "text": "Eine Rast kostet <VAL PRICE_INN>. Bei all den Läden\r\nhier ist es laut. Aber ich verleihe Ohrstöpsel.\r\nBleibst du trotzdem?"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "ああ、休みたいのか\r\nえーっと、ベッドは空いてるな――\r\nサービスしとくぜ、好きに使ってってくれ",
+      "source_en": "Ah, do you want to take a break?\r\nUm, the bed is available...\r\nI'll provide the service, so use\r\nit however you like.",
+      "text": "Du willst dich ausruhen? Mal sehen … Ein Bett\r\nist frei. Geht aufs Haus. Mach's dir bequem."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》かい？\r\nよしきた、気合入れて治療するよ\r\n<VAL PRICE_WEAK>だけど、いいかな",
+      "source_en": "[Weakness Treatment,] huh?\r\nAlright, I'll put my fighting\r\nspirit into the treatment.\r\nIt's <VAL PRICE_WEAK>, but is that okay?",
+      "text": "Du willst deine Schwäche behandeln lassen?\r\nKlar, ich kümmer mich gründlich drum. Das\r\nkostet <VAL PRICE_WEAK>. Einverstanden?"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "んー、弱化してないけどな\r\nほら、気持ちの問題じゃないか？\r\nちょっとそこら辺で好みの子に\r\n声かけてこれば気も晴れるよ、きっと",
+      "source_en": "Well, you haven't weakened, you know. It's all\r\nabout the state of mind, isn't it?\r\nJust try talking to someone you like around here,\r\nand your spirits will lift for sure.",
+      "text": "Hm, du bist nicht geschwächt. Vielleicht\r\nbrauchst du nur etwas Ablenkung. Sprich doch\r\njemanden an, der dir gefällt. Das hebt die\r\nLaune!"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "どっかに可愛い子いたら教えてくれよ\r\nこんな時だからこそ、楽しみが必要さ！",
+      "source_en": "If you find a cute girl somewhere, let me know.\r\nEspecially at times like this, we need\r\nsomething to look forward to!",
+      "text": "Wenn du irgendwo ein hübsches Mädel siehst,\r\nsag mir Bescheid. Gerade jetzt braucht man\r\ndoch etwas, worauf man sich freuen kann!"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "ちょっと微笑んでくれる可愛い子が\r\nいるってだけで毎日頑張れるってもんだろ？　\r\nホント、それだけでいいんだよな～",
+      "source_en": "Just having a cute girl who smiles at me makes me\r\nable to do my best every day.\r\nReally, that's all I need～",
+      "text": "Wenn dir ein hübsches Mädel zulächelt,\r\nkannst du dich den ganzen Tag ins Zeug\r\nlegen. Mehr brauch ich gar nicht."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "まぁ、どんなに可愛い子がいても\r\n俺のフィアンセには適わないだろうけど――",
+      "source_en": "Well, no matter how cute of a girl, she wouldn't\r\nbe suitable as my fiancee...",
+      "text": "Na ja, so hübsch wie meine Verlobte ist\r\nsowieso keine …"
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "嫌がってたけど、村に残してきたんだよな\r\nだって、こんなとこに連れてくるのも危ないだろ\r\nあいつからは少しの危険だって\r\n遠ざけておきたかったんだ",
+      "source_en": "I know they didn't want to, but they left me\r\nbehind in the village.\r\nBecause it's dangerous to bring me to a place\r\nlike this, right?\r\nI just wanted to keep a little distance from\r\nthem, even if it meant a small danger.",
+      "text": "Sie wollte mit, aber ich hab sie im Dorf\r\ngelassen. Hier ist es zu gefährlich. Ich wollte\r\nsie vor allem bewahren, was ihr wehtun\r\nkönnte."
+    }
+  ]
+}

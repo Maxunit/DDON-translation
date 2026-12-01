@@ -1,0 +1,110 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\normal_skill_command_10.gmd",
+  "arc_path": "\\skill\\normal_skill_data_10.arc",
+  "entries": [
+    {
+      "key": "NORMAL_SKILL_COMMAND_10_149",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "<KC ATTACK1>を連続して押す\r\nアタックブーストで強化可能",
+      "source_en": "Repeatedly press <KC ATTACK1>.\r\nFurther enhanced with Attack Boost.",
+      "text": "<KC ATTACK1> wiederholt drücken.\r\nMit „Angriff verstärken“ stärker."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_10_150",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "<KC ATTACK1>後、少し遅らせて<KC ATTACK1>を連続して押す\r\nアタックブーストで強化可能",
+      "source_en": "Press <KC ATTACK1>, delay a moment\r\nand then repeatedly press <KC ATTACK1>.\r\nFurther enhanced in Attack Boost mode.",
+      "text": "<KC ATTACK1> drücken. Kurz warten,\r\ndann <KC ATTACK1> wiederholt drücken.\r\nMit „Angriff verstärken“ stärker."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_10_158",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "空中で<KC ATTACK1>を押す\r\nアタックブーストで強化可能",
+      "source_en": "While in the air, press <KC ATTACK1>.\r\nFurther enhanced in Attack Boost mode.",
+      "text": "In der Luft <KC ATTACK1> drücken.\r\nMit „Angriff verstärken“ stärker."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_10_159",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "<PADM>空中で左スティックを倒しながら<KC ATTACK1>を押す<KEYM>空中で移動キーを押しながら<KC ATTACK1>を押す</KEYM>\r\nアタックブーストで強化可能",
+      "source_en": "While in the air, press <PADM><KC ATTACK1> while\r\nmoving the left stick<KEYM><KC ATTACK1> while\r\nholding movement keys</KEYM>.\r\nFurther enhanced with Attack Boost.",
+      "text": "<PADM>In der Luft den linken Stick bewegen\r\nund <KC ATTACK1> drücken.<KEYM>In der Luft eine Bewegungstaste halten\r\nund <KC ATTACK1> drücken.</KEYM>\r\nMit „Angriff verstärken“ stärker."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_10_151",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "<KC ATTACK2>を押す\r\nヒールブーストで強化可能",
+      "source_en": "Press <KC ATTACK2>.\r\nFurther enhanced with Heal Boost.",
+      "text": "<KC ATTACK2> drücken.\r\nMit „Heilung verstärken“ stärker."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_10_152",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "<KC ATTACK2>を押す\r\nヒールブーストで強化可能",
+      "source_en": "Press <KC ATTACK2>.\r\nFurther enhanced with Heal Boost.",
+      "text": "<KC ATTACK2> drücken.\r\nMit „Heilung verstärken“ stärker."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_10_161",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "吹き飛ばされ中に<KC JUMP>を押す",
+      "source_en": "While being knocked away, press <KC JUMP>.",
+      "text": "Beim Wegschleudern\r\n<KC JUMP> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_10_153",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "<KC AVOID>を押す",
+      "source_en": "Press <KC AVOID>.",
+      "text": "<KC AVOID> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_10_155",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "<KC ELIXIR_CHANGE>を押す",
+      "source_en": "Press <KC ELIXIR_CHANGE>.",
+      "text": "<KC ELIXIR_CHANGE> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_10_156",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "<KC SKILL_NORMAL1>を押す",
+      "source_en": "Press <KC SKILL_NORMAL1>.",
+      "text": "<KC SKILL_NORMAL1> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_10_162",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "ブースト発動中に<KC ELIXIR_CHANGE>または<KC SKILL_NORMAL1>を押す",
+      "source_en": "During boost, press <KC ELIXIR_CHANGE> or <KC SKILL_NORMAL1>.",
+      "text": "Bei aktiver Verstärkung\r\n<KC ELIXIR_CHANGE> oder\r\n<KC SKILL_NORMAL1> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_10_160",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "しがみつき中に<KC ATTACK1>を連続して押す\r\nアタックブーストで強化可能",
+      "source_en": "Repeatedly press <KC ATTACK1> while climbing.\r\nFurther enhanced in Attack Boost mode.",
+      "text": "Beim Festklammern\r\n<KC ATTACK1> wiederholt drücken.\r\nMit „Angriff verstärken“ stärker."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_10_163",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "ブースト発動中に<KC ELIXIR_CHANGE>または<KC SKILL_NORMAL1>を押す",
+      "source_en": "During boost, press <KC ELIXIR_CHANGE> or <KC SKILL_NORMAL1>.",
+      "text": "Bei aktiver Verstärkung\r\n<KC ELIXIR_CHANGE> oder\r\n<KC SKILL_NORMAL1> drücken."
+    }
+  ]
+}

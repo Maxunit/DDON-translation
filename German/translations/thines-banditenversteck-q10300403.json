@@ -1,0 +1,698 @@
+{
+  "gmd_path": "ui\\00_message\\quest\\q10300403.gmd",
+  "arc_path": "\\quest\\q10300403.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "あ、ねぇねぇ！\r\nさっきスニーカーさんがスッと大食堂にやって来てさ\r\nすごいこと頼まれちゃった！",
+      "source_en": "Hey, listen! Ser Sunika just\r\nslid into the mess hall and\r\nasked me something crazy!",
+      "text": "Hey, hör mal! Sunika hat sich vorhin\r\nin den Speisesaal geschlichen und\r\nmich um was Verrücktes gebeten!"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "\"幻の食材\"の話――\r\n聞きたいよね？",
+      "source_en": "The story of the \"Phantom Ingredient\"―\r\nYou want to hear it, don't you?",
+      "text": "Willst du was über eine\r\nsagenumwobene Zutat hören?",
+      "alternate_sources": [
+        {
+          "source_jp": "\"幻の食材\"の話――聞きたいよね？",
+          "source_en": "The story of the \"Phantom Ingredient\"―\r\nYou want to hear it, don't you?"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "やっぱり聞きたいよね！\r\n実は――",
+      "source_en": "I knew you'd want to hear it!\r\nActually...",
+      "text": "Wusst ich doch! Also …"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "前に盗賊だった料理人さんが作ってくれた\r\n絶品の鍋料理があったらしくてさ\r\nスニーカーさんも一度だけ\r\n食べたことがあるみたいなの",
+      "source_en": "There was apparently an exquisite hot pot dish\r\nmade by a former bandit turned cook.\r\nSer Sunika also seems to have eaten it\r\njust once before.",
+      "text": "Ein Koch, der früher bei der Bande war,\r\nhat mal einen köstlichen Eintopf\r\ngemacht. Sunika hat ihn wohl ein\r\neinziges Mal gegessen."
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "でも、それを作った人はもう\r\n盗賊から足を洗っちゃって\r\n連絡が取れないんだって",
+      "source_en": "But the person who made it\r\nhas already left the bandits,\r\nso we can't contact them.",
+      "text": "Der Koch hat das Diebesleben\r\naufgegeben. Jetzt weiß keiner mehr,\r\nwie man ihn erreicht."
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "ちゃんとしたレシピもないし\r\nもう作るのは難しそうなんだけど――",
+      "source_en": "We don't even have a recipe,\r\nso making it again sounds tough...",
+      "text": "Ein richtiges Rezept gibt es nicht.\r\nDen Eintopf kriegen sie wohl kaum\r\nnoch mal hin."
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "せめてその鍋に入っていた\r\n\"フワフワなのに、ワイルドな噛みごたえ\"\r\nなお肉の正体を知りたいんだって",
+      "source_en": "At the very least, they\r\nwant to know what kind of\r\nmeat was in that pot—\r\nthe one described as\r\n\"Soft and fluffy, but with a toothsome bite.\"",
+      "text": "Aber Sunika will wenigstens wissen,\r\nwas das für Fleisch war. „Zart und\r\ntrotzdem mit Biss“, hat er gesagt.",
+      "alternate_sources": [
+        {
+          "source_jp": "せめてその鍋に入っていた\r\n\"フワフワなのに、ワイルドな噛みごたえ\"なお肉の正体を知りたいんだって",
+          "source_en": "At the very least, they\r\nwant to know what kind of\r\nmeat was in that pot—\r\nthe one described as\r\n\"Soft and fluffy, but with a toothsome bite.\""
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "で――\r\n色々調べて檻を仕掛けたのはいいけど\r\nお化けが出そうな気がして怖いから\r\nアタシたちに様子を見てきて欲しいんだって",
+      "source_en": "So—after investigating and\r\nsetting up a cage, it was all\r\nfine, but now they're scared\r\nghosts might show up, so\r\nthey want us to check it out.",
+      "text": "Er hat sich umgehört und einen\r\nFangkäfig aufgestellt. Aber er hat\r\nAngst vor Gespenstern und will,\r\ndass wir für ihn nachsehen."
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "こんな話聞いたら、気になっちゃうよね？\r\n準備できたら、すぐにでも出発しようよ！",
+      "source_en": "You can't help but get\r\ncurious after hearing that,\r\nright? Get ready and let's\r\nset out immediately!",
+      "text": "Na, bist du jetzt neugierig?\r\nSobald du bereit bist, können wir los!"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "アタシはすぐにでも出発できるよ\r\nあなたは――",
+      "source_en": "I'm ready to leave whenever you are.",
+      "text": "Ich könnte sofort aufbrechen.\r\nUnd du?"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "うーん、その顔は\r\nどう見ても準備万端だよね？",
+      "source_en": "Hmm, judging by your face,\r\nI'd say you're totally ready!",
+      "text": "Du siehst aus, als wärst du\r\nlängst bereit."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "出発する",
+      "source_en": "Depart.",
+      "text": "Aufbrechen"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "――少し待ってほしい",
+      "source_en": "—Wait a minute.",
+      "text": "Warte kurz."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "よし！\r\n\"幻の食材\"が逃げちゃわないうちに、出発！",
+      "source_en": "Alright! Let's head out before the\r\n\"Phantom Ingredient\" gets away!",
+      "text": "Also los! Bevor uns die sagenumwobene\r\nZutat davonläuft!",
+      "alternate_sources": [
+        {
+          "source_jp": "よし！\r\n\"幻の食材\"が逃げちゃわないうちに、出発！",
+          "source_en": "Alright! Let's head out before the\r\n\"Phantom Ingredient\" gets away!"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "準備万端の顔にして\r\nなるべく早めに来てね！",
+      "source_en": "Put on your 'adventuring' face\r\nand come as soon as possible!",
+      "text": "Komm bald wieder, sobald du so weit\r\nbist, ja?"
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "ねぇねぇ！\r\n\"幻の食材\"の正体、何だと思う？",
+      "source_en": "Hey hey! What do you think the true\r\nidentity of the \"Phantom Ingredient\" is?",
+      "text": "Was glaubst du, was diese\r\nsagenumwobene Zutat ist?",
+      "alternate_sources": [
+        {
+          "source_jp": "ねぇねぇ！\r\n\"幻の食材\"の正体、何だと思う？",
+          "source_en": "Hey hey! What do you think the true\r\nidentity of the \"Phantom Ingredient\" is?"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "巨大な豚",
+      "source_en": "Giant Pig",
+      "text": "Ein riesiges Schwein"
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "リザードマン",
+      "source_en": "Saurian",
+      "text": "Ein Echsenmensch"
+    },
+    {
+      "key": "",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "やっぱり、ブタさんだよね！\r\n今まで見たことも食べたこともないくらい\r\nそう、大きくて脂ののった、絶品の――",
+      "source_en": "It just has to be pork!\r\nThe kind that's huge and marbled,\r\na masterpiece I've never seen or tasted...",
+      "text": "Klar, ein Schwein! So eins haben wir\r\nnoch nie gesehen oder gegessen.\r\nGroß, schön fett und köstlich …"
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "うう、考えるだけで\r\nよだれが溢れてきちゃうね",
+      "source_en": "Guh, just thinking about it\r\nmakes my mouth water.",
+      "text": "Allein beim Gedanken daran läuft mir\r\ndas Wasser im Mund zusammen."
+    },
+    {
+      "key": "",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "ほら！\r\nはやく檻の仕掛けられた場所に行こう！",
+      "source_en": "Here we go! \r\nLet's hurry to the place where the cage is set!",
+      "text": "Los! Schauen wir schnell nach,\r\nwo er den Käfig aufgestellt hat!"
+    },
+    {
+      "key": "",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "やめてよね\r\n\"アイツ\"が美味しいわけないじゃない",
+      "source_en": "Come on, stop it—\r\nthere's no way that thing\r\ncould taste good.",
+      "text": "Hör bloß auf. Als ob dieses Ding\r\nschmecken würde!",
+      "alternate_sources": [
+        {
+          "source_jp": "やめてよね\r\n\"アイツ\"が美味しいわけないじゃない",
+          "source_en": "Come on, stop it—\r\nthere's no way that thing\r\ncould taste good."
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "イノシシがこんな人里に近いところにいるのって\r\nなんだか珍しいね",
+      "source_en": "Come on, stop it—\r\nthere's no way that thing\r\ncould taste good.",
+      "text": "Wildschweine so nah an den Häusern.\r\nDas sieht man nicht oft."
+    },
+    {
+      "key": "",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "何ていうか\r\n鬼気迫るものがあったというか",
+      "source_en": "How should I put it...\r\nit had this intense,\r\nalmost menacing aura.",
+      "text": "Die wirkten ja richtig wild.\r\nSogar für Wildschweine."
+    },
+    {
+      "key": "",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "\"野生のざわめき\"を感じたような――\r\n\"幻の食材\"と、何か関係があるのかな？",
+      "source_en": "It felt like I sensed some\r\nkind of 'wild stirring'—\r\nmaybe it's connected to\r\nthe 'phantom ingredient'?",
+      "text": "Da ist irgendwas in Aufruhr.\r\nHat das mit der sagenumwobenen\r\nZutat zu tun?",
+      "alternate_sources": [
+        {
+          "source_jp": "野生のざわめき\"を感じたような――\"幻の食材\"と、何か関係があるのかな？",
+          "source_en": "It felt like I sensed some\r\nkind of 'wild stirring'—\r\nmaybe it's connected to\r\nthe 'phantom ingredient'?"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "とにかく――\r\n檻のある場所、行ってみよっか",
+      "source_en": "Anyway―\r\nLet's go check out the place with the cage.",
+      "text": "Schauen wir erst mal beim\r\nFangkäfig nach."
+    },
+    {
+      "key": "",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "はぁ――はぁ――\r\nな、なに――今の",
+      "source_en": "*Panting*\r\nW-what... was that...?",
+      "text": "Puh, puh … W-Was war das?"
+    },
+    {
+      "key": "",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "こんなすごいの、今まで見たことないよ\r\nこれが\"幻\"かと思った――\r\n目の前がイノシシで埋め尽くされて――",
+      "source_en": "This is incredible-\r\nI've never seen anything like it!\r\nIt felt like a dream-\r\nmy whole view just filled with boars!",
+      "text": "So was hab ich noch nie gesehen.\r\nFast wie ein Trugbild. Überall,\r\nwo ich hingeschaut hab, waren\r\nnur Wildschweine!",
+      "alternate_sources": [
+        {
+          "source_jp": "こんなすごいの、今まで見たことないよ\r\nこれが\"幻\"かと思った――目の前がイノシシで埋め尽くされて――",
+          "source_en": "This is incredible-\r\nI've never seen anything like it!\r\nIt felt like a dream-\r\nmy whole view just filled with boars!"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "と、とにかく――何とか生き延びたけど\r\n檻、空っぽだったね――",
+      "source_en": "Well... I barely made it out alive,\r\nonly to find the cage totally empty...",
+      "text": "Wir haben's irgendwie überlebt.\r\nAber der Käfig ist leer."
+    },
+    {
+      "key": "",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "というか、なんかとてつもない力で\r\nこじ開けられて扉がふっとんでるよ\r\n――ど、どうする？",
+      "source_en": "The door... it was forced open with tremendous\r\npower and sent flying. What... what should we do?",
+      "text": "Etwas hat ihn mit unglaublicher\r\nKraft aufgebrochen.\r\nDie Tür ist rausgeflogen.\r\nW-Was machen wir jetzt?"
+    },
+    {
+      "key": "",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "報告へ行く",
+      "source_en": "Go report",
+      "text": "Bericht erstatten"
+    },
+    {
+      "key": "",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "ここで待ち伏せする",
+      "source_en": "Ambush them here",
+      "text": "Hier auf die Lauer legen"
+    },
+    {
+      "key": "",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "そ、そうだね――\r\n正体は分かんなかったけど\r\n危ないヤツっていう情報は手に入れたし――",
+      "source_en": "I see... We may not know its true nature,\r\nbut we've confirmed it's dangerous at least...",
+      "text": "Ja, vielleicht hast du recht.\r\nWir wissen zwar nicht, was es war,\r\naber gefährlich ist es auf jeden Fall."
+    },
+    {
+      "key": "",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "まだ息は上がってるけど\r\nスニーカーさんに報告しに行こっか――",
+      "source_en": "I'm still catching my breath, but maybe\r\nwe should go tell Ser Sunika about this―",
+      "text": "Ich bin immer noch außer Atem.\r\nGehen wir und sagen Sunika Bescheid."
+    },
+    {
+      "key": "",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "ええっ――\r\nどんなヤツが出るかも分からないし\r\nあなたがいてくれても、さすがに怖いよ",
+      "source_en": "Wait―without knowing what might appear,\r\nI'm still terrified even with you here...",
+      "text": "Was? Wir wissen doch gar nicht,\r\nwas da auftauchen könnte.\r\nSelbst mit dir hier ist mir das zu heikel."
+    },
+    {
+      "key": "",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "アタシの野生の勘が\"危ない\"って言ってるんだ\r\nとにかくここ、離れよ？",
+      "source_en": "My gut's telling me this is seriously bad―\r\nlet's just get away from this place, okay?",
+      "text": "Alles in mir sagt, dass es hier\r\ngefährlich ist. Lass uns weggehen, ja?",
+      "alternate_sources": [
+        {
+          "source_jp": "アタシの野生の勘が\"危ない\"って言ってるんだとにかくここ、離れよ？",
+          "source_en": "My gut's telling me this is seriously bad―\r\nlet's just get away from this place, okay?"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "（ダミーデータ）",
+      "source_en": "(dummy data)",
+      "text": "(Platzhalter)"
+    },
+    {
+      "key": "",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "はぁ――はぁ――\r\n走りっぱなしで、これ以上歩けない――",
+      "source_en": "Huff... huff...\r\nI've been running nonstop, \r\nI can't take another step...",
+      "text": "Puh, puh … Ich bin so viel gerannt.\r\nIch kann keinen Schritt mehr gehen."
+    },
+    {
+      "key": "",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "さっき見たもののこと\r\nスニーカーさんに伝えてきて――",
+      "source_en": "Hurry and report what we saw to Ser Sunika―",
+      "text": "Sag Sunika bitte, was wir\r\nvorhin gesehen haben."
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "何ですって！\r\n檻がこじ開けられていた――\r\nしかも、大量のイノシシに襲われた――と",
+      "source_en": "You're joking! The cage has been forced open―\r\nand we were attacked by a horde of boars―",
+      "text": "Was sagt Ihr da? Der Fangkäfig\r\nwurde aufgebrochen? Und Ihr wurdet\r\nvon Wildschweinen angegriffen?"
+    },
+    {
+      "key": "",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "覚者さんとキャリーの姐さんを\r\nとんでもない目に合わせてしまって\r\nなんと詫びればいいやら――",
+      "source_en": "I don't know how to apologize for putting \r\nSer Arisen and Miss Carrie in such a \r\nterrible situation...",
+      "text": "Ich hab Euch und Carrie da in\r\nwas Übles reingeritten.\r\nIch weiß gar nicht, was ich sagen soll."
+    },
+    {
+      "key": "",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "その上、さっき運んで来てもらった\r\n食料があれば、俺らも当分暮らせそうでさ",
+      "source_en": "Besides, with the food you brought us earlier, \r\nwe should be able to survive for a while.",
+      "text": "Und mit den Vorräten, die Ihr\r\ngebracht habt, kommen wir erst mal\r\neine Weile über die Runden."
+    },
+    {
+      "key": "",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "色んな頼みごとを気軽に引き受けてくれて――\r\nほんと、キャリーの姐さんとあんたには\r\n感謝してもしきれねぇや",
+      "source_en": "I can't thank you and Miss Carrie enough \r\nfor taking care of my various requests.",
+      "text": "Ihr habt uns jeden Gefallen getan,\r\num den wir Euch gebeten haben.\r\nIch kann Euch und Carrie gar nicht\r\ngenug danken."
+    },
+    {
+      "key": "",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "大したお礼にはなりやせんが――\r\n前にキャリーの姐さんが探してた\r\n酒樽を修理するための<COL ff2600>《巨大な木材》</COL>",
+      "source_en": "Though hardly sufficient repayment,\r\nhere's that <COL ff2600>[Giant Lumber]</COL> \r\nMiss Carrie sought earlier for barrel repairs...",
+      "text": "Das reicht als Dank wohl kaum,\r\naber Carrie brauchte doch\r\n<COL ff2600>riesige Holzstücke</COL> für ihr Weinfass."
+    },
+    {
+      "key": "",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "見つけておきやしたぜ\r\n持っていってくださいや",
+      "source_en": "Managed to track it down―\r\nplease take it with you.",
+      "text": "Ich hab welche für sie gefunden.\r\nNehmt sie bitte mit."
+    },
+    {
+      "key": "",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "当然、これだけで済ませる気はありませんぜ\r\n今後もキャリーの姐さんがお困りの時は\r\n何でも協力しやしょう\r\n食堂の復旧――応援してますぜ",
+      "source_en": "Naturally, this doesn't settle our debt―\r\nshould Ms. Carrie ever need aid, I stand ready \r\nto help however possible.\r\nCount on me for the dining hall's revival efforts!",
+      "text": "Natürlich ist das längst nicht alles.\r\nWenn Carrie noch mal Hilfe braucht,\r\ntun wir alles, was wir können.\r\nBeim Wiederaufbau des Speisesaals\r\nkann sie auf uns zählen."
+    },
+    {
+      "key": "",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "ほんとにほんとに\r\nありがとうございやした！",
+      "source_en": "My deepest, most sincere thanks to you!",
+      "text": "Vielen, vielen Dank!"
+    },
+    {
+      "key": "",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "何ですって！\r\n檻がこじ開けられていた――\r\nしかも、大量のイノシシに襲われた――と",
+      "source_en": "What do you mean! The cage has been opened— \r\nand worse still, I was beset by a \r\nhuge horde of wild boars...",
+      "text": "Was sagt Ihr da? Der Fangkäfig\r\nwurde aufgebrochen? Und Ihr wurdet\r\nvon Wildschweinen angegriffen?"
+    },
+    {
+      "key": "",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "覚者さんとキャリーの姐さんを\r\nとんでもない目に合わせてしまって\r\nなんと詫びればいいやら――",
+      "source_en": "I don't know how to apologize for putting \r\nSer Arisen and Miss Carrie in such a \r\nterrible situation...",
+      "text": "Ich hab Euch und Carrie da in\r\nwas Übles reingeritten.\r\nIch weiß gar nicht, was ich sagen soll."
+    },
+    {
+      "key": "",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "その上、さっき運んで来てもらった\r\n食料があれば、俺らも当分暮らせそうでさ",
+      "source_en": "Besides, with the food you brought us earlier, \r\nwe should be able to survive for a while.",
+      "text": "Und mit den Vorräten, die Ihr\r\ngebracht habt, kommen wir erst mal\r\neine Weile über die Runden."
+    },
+    {
+      "key": "",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "色んな頼みごとを気軽に引き受けてくれて――\r\nほんと、キャリーの姐さんとあんたには\r\n感謝してもしきれねぇや",
+      "source_en": "I can't thank you and Miss Carrie enough \r\nfor taking care of my various requests.",
+      "text": "Ihr habt uns jeden Gefallen getan,\r\num den wir Euch gebeten haben.\r\nIch kann Euch und Carrie gar nicht\r\ngenug danken."
+    },
+    {
+      "key": "",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "今後、キャリーの姐さんがお困りの時は\r\n何でも協力しやしょう\r\n食堂の復旧――応援してますぜ",
+      "source_en": "Whenever Miss Carrie faces difficulties, \r\nI'll gladly offer my assistance in any way \r\npossible. The dining hall's\r\nrestoration has my full support!",
+      "text": "Wenn Carrie noch mal Hilfe braucht,\r\ntun wir alles, was wir können.\r\nBeim Wiederaufbau des Speisesaals\r\nkann sie auf uns zählen."
+    },
+    {
+      "key": "",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "ああ、スニーカーさんに声かけてきてくれたんだね\r\nありがとう――",
+      "source_en": "Ah, you got in touch with Ser Sunika on my behalf.\r\nI'm grateful―",
+      "text": "Du hast Sunika also Bescheid gesagt.\r\nDanke!"
+    },
+    {
+      "key": "",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "まだ疲れは残ってるけど――\r\nティネス砦に帰らなきゃね",
+      "source_en": "I'm still exhausted, but... \r\nwe need to return to Fort Thines now.",
+      "text": "Ich bin immer noch müde.\r\nAber wir müssen zur Festung Thines\r\nzurück."
+    },
+    {
+      "key": "",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "ねぇ――\r\nなんか、また誰かいる気がするんだけど――",
+      "source_en": "Hey...\r\nI get the feeling there's another person here...",
+      "text": "Sag mal … Ich hab das Gefühl,\r\nda ist schon wieder jemand."
+    },
+    {
+      "key": "",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "しかも今回は、なんていうか\r\nより力のこもった視線を感じる――",
+      "source_en": "And this time, I definitely feel a much\r\nmore intense gaze upon us...",
+      "text": "Diesmal starrt mich jemand\r\nso richtig an."
+    },
+    {
+      "key": "",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "例のごとく、あなたにお任せしちゃうね！",
+      "source_en": "As usual, I'll leave it up to you!",
+      "text": "Du weißt ja, wie das läuft.\r\nIch überlass das dir!"
+    },
+    {
+      "key": "",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "へへ、やっぱり気付いてもらえましたか",
+      "source_en": "Heh, so you noticed after all.",
+      "text": "Hehe. Ihr habt mich also doch bemerkt."
+    },
+    {
+      "key": "",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "今回はキャリーの姐さんじゃなく\r\n覚者さん――あんたにどうしても\r\n頼みたいことがあってここまで来たんです",
+      "source_en": "This time it's not Miss Carrie I need, but you,\r\nSer Arisen. I came all this way because\r\nthere's something I must ask of you.",
+      "text": "Diesmal will ich zu Euch, Erweckter.\r\nIch muss Euch um was bitten.\r\nDarum bin ich hergekommen."
+    },
+    {
+      "key": "",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "話を聞く",
+      "source_en": "Listen.",
+      "text": "Zuhören"
+    },
+    {
+      "key": "",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "無視する",
+      "source_en": "Ignore.",
+      "text": "Ignorieren"
+    },
+    {
+      "key": "",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "じ、実は――\"幻の食材\"が諦められずに\r\n今度はもっと頑丈な檻を仕掛けて\r\n草葉の陰からこっそり見張ってたんですがね",
+      "source_en": "W-well... The truth is—\r\nI just couldn't give up on that \r\n'Phantom Ingredient,' \r\nso I set up a sturdier cage this time\r\nand have been hiding in the grass, \r\nkeeping watch...",
+      "text": "A-also … die sagenumwobene Zutat\r\nließ mir keine Ruhe. Diesmal stellte ich\r\neinen stabileren Käfig auf und beobachtete\r\nihn heimlich aus dem hohen Gras.",
+      "alternate_sources": [
+        {
+          "source_jp": "じ、実は――\"幻の食材\"が諦められずに今度はもっと頑丈な檻を仕掛けて草葉の陰からこっそり見張ってたんですがね",
+          "source_en": "W-well... The truth is—\r\nI just couldn't give up on that \r\n'Phantom Ingredient,' \r\nso I set up a sturdier cage this time\r\nand have been hiding in the grass, \r\nkeeping watch..."
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "突然、とんでもねぇ気配を感じて\r\n慌てて逃げようとしたら\r\n自慢の足を挫いちまいまして",
+      "source_en": "All at once, I sensed something monstrous,\r\nscrambled to flee in terror,\r\nand managed to twist my own prized leg...",
+      "text": "Dann hab ich plötzlich gemerkt,\r\ndass da was Gewaltiges ist. Ich wollte\r\nwegrennen und hab mir dabei\r\nden Fuß verstaucht."
+    },
+    {
+      "key": "",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "いや、情けない話で――\r\nだけど\"ヤツ\"は必ず現れてるはずなんでさ！",
+      "source_en": "Embarrassing to admit, but—\r\nthat thing has to appear eventually!",
+      "text": "Ziemlich peinlich. Aber das Vieh\r\nwar bestimmt da, sag ich Euch!",
+      "alternate_sources": [
+        {
+          "source_jp": "いや、情けない話で――\r\nだけど\"ヤツ\"は必ず現れてるはずなんでさ！",
+          "source_en": "Embarrassing to admit, but—\r\nthat thing has to appear eventually!"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "覚者さんの腕っぷしは風の噂に聞いてます\r\n――どうにかひとつ、様子を\r\n見て来てもらえませんかね？",
+      "source_en": "I've heard rumors of your strength, Ser Arisen.\r\nMight I trouble you to investigate \r\nthis matter for me?",
+      "text": "Man hört so einiges darüber, wie gut\r\nIhr kämpfen könnt. Könntet Ihr\r\nfür mich nachsehen?"
+    },
+    {
+      "key": "",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "そんな――せっかく先回りまでして潜んでたのに\r\n無視はあんまりじゃないですかい",
+      "source_en": "I went to such lengths to ambush you—\r\nYou can't just ignore me.",
+      "text": "Ach, kommt schon. Ich bin Euch extra\r\nvorausgelaufen und hab mich hier\r\nversteckt. Ignoriert mich nicht einfach!"
+    },
+    {
+      "key": "",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "突然、とんでもねぇ気配を感じて\r\n慌てて逃げようとしたら\r\n自慢の足を挫いちまいまして",
+      "source_en": "Suddenly, I felt a terrible presence, and in my \r\nhaste to escape, I sprained my leg, \r\nwhich is my pride and joy.",
+      "text": "Dann hab ich plötzlich gemerkt,\r\ndass da was Gewaltiges ist. Ich wollte\r\nwegrennen und hab mir dabei\r\nden Fuß verstaucht."
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "いや、情けない話で――\r\nだけど\"ヤツ\"は必ず現れてるはずなんでさ！",
+      "source_en": "I know, it's pathetic.\r\nBut I'm sure it's out there!",
+      "text": "Ziemlich peinlich. Aber das Vieh\r\nwar bestimmt da, sag ich Euch!",
+      "alternate_sources": [
+        {
+          "source_jp": "いや、情けない話で――\r\nだけど\"ヤツ\"は必ず現れてるはずなんでさ！",
+          "source_en": "I know, it's pathetic.\r\nBut I'm sure it's out there!"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "覚者さんの腕っぷしは風の噂に聞いてます\r\n――どうにかひとつ、様子を\r\n見て来てもらえませんかね？",
+      "source_en": "I've heard rumors of Ser Arisen's prowess.\r\n—Would you please go and check on it for me?",
+      "text": "Man hört so einiges darüber, wie gut\r\nIhr kämpfen könnt. Könntet Ihr\r\nfür mich nachsehen?"
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "お願いしますよ――\r\nどうしても\"幻の食材\"が諦められねぇんです",
+      "source_en": "Please—\r\nI can't let go of that 'Phantom Ingredient'!",
+      "text": "Bitte … Die sagenumwobene Zutat\r\ngeht mir einfach nicht aus dem Kopf.",
+      "alternate_sources": [
+        {
+          "source_jp": "お願いしますよ――\r\nどうしても\"幻の食材\"が諦められねぇんです",
+          "source_en": "Please—\r\nI can't let go of that 'Phantom Ingredient'!"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "今頃、\"ヤツ\"は必ず現れてるはずなんでさ\r\nそこを覚者さんの腕っぷしで何とか――！",
+      "source_en": "That thing's gotta show up any moment now—\r\nUse your legendary strength, Ser Arisen!",
+      "text": "Das Vieh ist jetzt bestimmt da.\r\nMit Eurem Können sollte sich doch\r\nwas machen lassen, Erweckter!",
+      "alternate_sources": [
+        {
+          "source_jp": "今頃、\"ヤツ\"は必ず現れてるはずなんでさそこを覚者さんの腕っぷしで何とか――！",
+          "source_en": "That thing's gotta show up any moment now—\r\nUse your legendary strength, Ser Arisen!"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "え？\r\n足を挫いたスニーカーさんが来てた？\r\nへぇ――足を挫いててもアタシより速いんだね",
+      "source_en": "Huh? Ser Sunika came despite his hurt leg?\r\nWow... even injured, he's faster than me!",
+      "text": "Was, Sunika war hier? Mit einem\r\nverstauchten Fuß? Der ist selbst\r\ndamit schneller als ich!"
+    },
+    {
+      "key": "",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "それにしても、やっぱり\"幻の食材\"は気になるな\r\nさっきはとんでもない目にあったけど――\r\n今度は檻にかかってるかもしれないんだよね？",
+      "source_en": "I still can't forget that Phantom Ingredient.\r\nSure, last time was rough, but—\r\nThink it might be in our cage this time?",
+      "text": "Ich will aber auch wissen, was die\r\nsagenumwobene Zutat ist. Vorhin\r\nwurde es gefährlich, aber diesmal\r\nsitzt sie vielleicht im Käfig, oder?",
+      "alternate_sources": [
+        {
+          "source_jp": "それにしても、やっぱり\"幻の食材\"は気になるなさっきはとんでもない目にあったけど――今度は檻にかかってるかもしれないんだよね？",
+          "source_en": "I still can't forget that Phantom Ingredient.\r\nSure, last time was rough, but—\r\nThink it might be in our cage this time?"
+        }
+      ]
+    },
+    {
+      "key": "",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "そうとなれば、これはもう\r\n行くしかないでしょ！",
+      "source_en": "Well then, there's no choice but to go!",
+      "text": "Dann müssen wir einfach hin!"
+    },
+    {
+      "key": "",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "今度は念入りに準備して――\r\nもしものことを考えて\r\n一週間分の食料も用意して向かおう！",
+      "source_en": "Proper preparations this time.\r\nPlanning for worst-case scenarios...\r\nA week's supplies before leaving!",
+      "text": "Diesmal bereiten wir uns gut vor.\r\nNehmen wir für alle Fälle genug\r\nVorräte für eine ganze Woche mit!"
+    },
+    {
+      "key": "",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "めいっぱい袋に詰め込むのに時間かかるから\r\n準備できたらまた声かけるね！",
+      "source_en": "Stuffing these bags to bursting takes ages—\r\nI'll shout when we're good to go!",
+      "text": "Den Sack so voll zu packen dauert.\r\nIch sag Bescheid, sobald ich fertig bin!"
+    }
+  ]
+}

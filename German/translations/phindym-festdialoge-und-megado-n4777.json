@@ -1,0 +1,150 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n4777.gmd",
+  "arc_path": "\\npc\\n4777.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "さぁさぁ、お疲れでしょう\r\nメガドでお休みならうちへどうぞ！",
+      "source_en": "Come, come, you must be tired.\r\nIf you want to rest at Megado, come to our place!",
+      "text": "Kommt herein! Ihr seid bestimmt müde. Wenn\r\nIhr in Megado rasten wollt, seid Ihr bei uns\r\nrichtig!"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "覚者さまのためなら\r\n一番いいお部屋を<VAL PRICE_INN>で\r\nご用意いたしますよ！\r\n寝心地も眺めも最高なんですから！",
+      "source_en": "For our esteemed Master Arisen, We will prepare\r\nthe finest room for you at the price of <VAL PRICE_INN>!\r\nBoth the comfort and the view\r\nare simply outstanding!",
+      "text": "Für <VAL PRICE_INN> bekommt Ihr unser bestes\r\nZimmer, Erweckter. In keinem schläft es sich\r\nbesser, und die Aussicht ist herrlich!"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "いえいえ、他ならぬ覚者さまですから\r\n無料でご案内いたしますとも！\r\nもちろんお休みになりますよね？",
+      "source_en": "No, no, since it's none other than Master Arisen,\r\nI'll guide you there for free, of course!\r\nYou'll be taking a break, right?",
+      "text": "Aber für Euch, Erweckter, ist das Zimmer\r\nnatürlich umsonst! Ihr bleibt doch zum\r\nAusruhen, oder?"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "まぁー、弱化なさっているなんて\r\nお辛いことでしょう\r\n《弱化の治療》は<VAL PRICE_WEAK>ですよ\r\n早速取り掛かってもよろしいでしょうか？",
+      "source_en": "Oh my, I can't believe you've been [Weakened].\r\nI'm so sorry you're in pain.\r\nThe [Weakness Treatment] is <VAL PRICE_WEAK>.\r\nMay I get right to it?",
+      "text": "Ach je, Ihr seid geschwächt. Das ist bestimmt\r\nunangenehm. Die Behandlung kostet\r\n<VAL PRICE_WEAK>. Soll ich gleich anfangen?"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "あらあら、ここにいらっしゃるまでに\r\n治ってしまわれたみたい――\r\nさすがは覚者さまですね！",
+      "source_en": "Oh my, it seems you have already been\r\nhealed before coming here.\r\nTruly, you are a remarkable Arisen!",
+      "text": "Ach, Ihr habt Euch auf dem Weg hierher schon\r\nerholt? Von einem Erweckten hätte ich nichts\r\nanderes erwartet!"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "うちはメガドでいっちばん古くからある\r\n宿屋なんですよ！\r\n古くて狭そうに見える？\r\n――それが\"味\"ってものじゃないですか",
+      "source_en": "Our inn is the oldest one around in Megado!\r\nIt looks old and cramped, doesn't it?\r\n—But that's what gives it its charm, right?",
+      "text": "Unser Gasthaus ist das älteste in ganz\r\nMegado! Alt und eng, sagt Ihr? Ich nenne das\r\nCharme."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "長くやっている宿屋ですから\r\nかつてはお忍びで居住層に遊びにいらした\r\n王族もお泊りになったとか、ならないとか――",
+      "source_en": "Since we've been in business for a long time,\r\nit's said that royalty used to come and stay here\r\nincognito to visit the Residential Level.",
+      "text": "Früher sollen sich sogar Leute aus dem\r\nKönigshaus unerkannt ins Wohnviertel\r\ngeschlichen und bei uns übernachtet haben.\r\nSo sagt man jedenfalls …"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "戦いに出る方は、宿でついでに\r\n戦技を見直されることも多いんでしょう？\r\nだから、戦技補佐ができる人に\r\nいてもらうことにしたんですよ",
+      "source_en": "For those who go into battle, it's quite common\r\nfor them to also take the opportunity to reassess\r\ntheir combat skills at the inn, right?\r\nThat's why I decided to have someone who can\r\nprovide arts support there as well.",
+      "text": "Viele Gäste gehen vor dem Kampf im Gasthaus\r\nnoch mal ihre Kampftechniken durch. Darum\r\nhaben wir jemanden eingestellt, der ihnen\r\ndabei hilft."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "ええ、ええ\r\n宿は営業していますとも！\r\nどうぞごゆっくりお休みくださいね",
+      "source_en": "Yes, yes.\r\nThe inn is definitely open for business!\r\nPlease feel free to rest and relax.",
+      "text": "Aber sicher haben wir geöffnet! Ruht Euch aus\r\nund lasst Euch Zeit."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "覚者さまも何かとお疲れでしょう\r\nせっかくアッカーシェランに\r\n来ていただいているのですから\r\nやわらかなベッドくらいご用意しなければね",
+      "source_en": "Master Arisen, you must be tired\r\nfrom your activities.\r\nSince you have come all the way to Acre Selund,\r\nwe must prepare a soft bed for you.",
+      "text": "Ihr seid gewiss müde, Erweckter. Ihr seid extra\r\nnach Acre Selund gekommen. Da schulden wir\r\nEuch wenigstens ein weiches Bett."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "オークがメガドに攻め入ってきた時は\r\nこれ以上酷いことなんて無いと\r\n思ったものですけどね――",
+      "source_en": "When the orcs invaded Megado, I thought there\r\ncouldn't be anything worse than that, but well...",
+      "text": "Als die Orks in Megado einfielen, dachte ich,\r\nschlimmer könnte es nicht kommen …"
+    },
+    {
+      "key": "",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "覚者さま、ぜひ疲れを取ってから\r\nご出発くださいね\r\nわたしたちには、このくらいしか\r\nできないものですから",
+      "source_en": "Master Arisen, please rest and\r\nrecover before you depart.\r\nWe can only do so much for you, after all.",
+      "text": "Ruht Euch vor der Weiterreise aus, Erweckter.\r\nViel mehr können wir im Augenblick nicht für\r\nEuch tun."
+    }
+  ]
+}

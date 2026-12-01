@@ -1,0 +1,2350 @@
+{
+  "gmd_path": "ui\\00_message\\achievement\\achievement_info.gmd",
+  "arc_path": "\\ui\\uGUIAchievement.arc",
+  "entries": [
+    {
+      "key": "ACHIEVEMENT_INFO_450",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「横たわる神」クリア",
+      "source_en": "Clear quest [The Slumbering God]",
+      "text": "Schließe die Quest\r\n„Der schlummernde Gott“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_519",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「異界の戦士」クリア",
+      "source_en": "Clear quest [Soldiers of the Rift]",
+      "text": "Schließe die Quest\r\n„Soldaten des Rifts“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_520",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「湯煙の館」クリア",
+      "source_en": "Clear quest [The House of Steam]",
+      "text": "Schließe die Quest\r\n„Das Haus im Dampf“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_521",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「神の目覚め」クリア",
+      "source_en": "Clear quest [The God's Awakening]",
+      "text": "Schließe die Quest\r\n„Das Erwachen des Gottes“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_522",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「闇を纏う娘」クリア",
+      "source_en": "Clear quest [The Girl Clad in Darkness]",
+      "text": "Schließe die Quest\r\n„Das Mädchen im Dunkel“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_523",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「命の行方」クリア",
+      "source_en": "Clear quest [The Course of Life]",
+      "text": "Schließe die Quest\r\n„Wohin das Leben führt“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_524",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「束の間の休息」クリア",
+      "source_en": "Clear quest [A Brief Respite]",
+      "text": "Schließe die Quest\r\n„Eine kurze Atempause“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_525",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「託された未来」クリア",
+      "source_en": "Clear quest [The Entrusted Future]",
+      "text": "Schließe die Quest\r\n„Die Zukunft in unseren Händen“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_526",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「戦士たちの困惑」クリア",
+      "source_en": "Clear quest [The Quandary of Soldiers]",
+      "text": "Schließe die Quest\r\n„Zerstrittene Krieger“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_527",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "クエスト「偉大なる錬金術師」クリア",
+      "source_en": "Clear quest [The Great Alchemist]",
+      "text": "Schließe die Quest\r\n„Der große Alchemist“ ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_528",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "ボードクエスト（討伐）を初めてクリア",
+      "source_en": "Complete your first bounty Board Quest",
+      "text": "Schließe deinen ersten Jagdauftrag ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_529",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "ボードクエスト（討伐）を30回クリア",
+      "source_en": "Complete 30 bounty Board Quests",
+      "text": "Schließe 30 Jagdaufträge ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_530",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "ボードクエスト（討伐）を100回クリア",
+      "source_en": "Complete 100 bounty Board Quests",
+      "text": "Schließe 100 Jagdaufträge ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_531",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "ボードクエスト（討伐）を300回クリア",
+      "source_en": "Complete 300 bounty Board Quests",
+      "text": "Schließe 300 Jagdaufträge ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_532",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "ボードクエスト（討伐）を600回クリア",
+      "source_en": "Complete 600 bounty Board Quests",
+      "text": "Schließe 600 Jagdaufträge ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_533",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "ボードクエスト（納品）を初めてクリア",
+      "source_en": "Complete your first delivery Board Quest",
+      "text": "Schließe deinen ersten Lieferauftrag ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_534",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "ボードクエスト（納品）を30回クリア",
+      "source_en": "Complete 30 delivery Board Quests",
+      "text": "Schließe 30 Lieferaufträge ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_535",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "ボードクエスト（納品）を100回クリア",
+      "source_en": "Complete 100 delivery Board Quests",
+      "text": "Schließe 100 Lieferaufträge ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_536",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "ボードクエスト（納品）を300回クリア",
+      "source_en": "Complete 300 delivery Board Quests",
+      "text": "Schließe 300 Lieferaufträge ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_537",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "ボードクエスト（納品）を600回クリア",
+      "source_en": "Complete 600 delivery Board Quests",
+      "text": "Schließe 600 Lieferaufträge ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_538",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "ワールドクエスト（未公開）を初めてクリア",
+      "source_en": "Complete your first Hidden Quest",
+      "text": "Schließe deine erste verborgene\r\nWeltquest ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_539",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "ワールドクエスト（未公開）を10回クリア",
+      "source_en": "Complete 10 Hidden Quests",
+      "text": "Schließe 10 verborgene\r\nWeltquests ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_540",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "ワールドクエスト（未公開）を50回クリア",
+      "source_en": "Complete 50 Hidden Quests",
+      "text": "Schließe 50 verborgene\r\nWeltquests ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_541",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "ワールドクエスト（公開）を初めてクリア",
+      "source_en": "Complete your first World Quest",
+      "text": "Schließe deine erste veröffentlichte\r\nWeltquest ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_542",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "ワールドクエスト（公開）を10回クリア",
+      "source_en": "Complete 10 World Quests",
+      "text": "Schließe 10 veröffentlichte\r\nWeltquests ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_543",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "ワールドクエスト（公開）を100回クリア",
+      "source_en": "Complete 100 World Quests",
+      "text": "Schließe 100 veröffentlichte\r\nWeltquests ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_544",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "ワールドクエスト（公開）を300回クリア",
+      "source_en": "Complete 300 World Quests",
+      "text": "Schließe 300 veröffentlichte\r\nWeltquests ab."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_582",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "敵を総計100体討伐",
+      "source_en": "Kill 100 total enemies",
+      "text": "Besiege insgesamt 100 Gegner."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_583",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "敵を総計300体討伐",
+      "source_en": "Kill 300 total enemies",
+      "text": "Besiege insgesamt 300 Gegner."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_584",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "敵を総計1000体討伐",
+      "source_en": "Kill 1000 total enemies",
+      "text": "Besiege insgesamt 1000 Gegner."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_585",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "敵を総計10000体討伐",
+      "source_en": "Kill 10000 total enemies",
+      "text": "Besiege insgesamt 10000 Gegner."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_590",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "《ゴブリン》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Goblin] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Goblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_591",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "《ゴブリン》系エネミーを200体討伐",
+      "source_en": "Kill 200 [Goblin] enemies",
+      "text": "Besiege 200 Gegner vom Typ „Goblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_592",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "《ゴブリン》系エネミーを500体討伐",
+      "source_en": "Kill 500 [Goblin] enemies",
+      "text": "Besiege 500 Gegner vom Typ „Goblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_608",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "《ホブゴブリン》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Hobgoblin] enemies",
+      "text": "Besiege 30 Gegner vom Typ „Hobgoblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_609",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "《ホブゴブリン》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Hobgoblin] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Hobgoblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_610",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "《ホブゴブリン》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Hobgoblin] enemies",
+      "text": "Besiege 300 Gegner vom Typ „Hobgoblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_623",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "《ウルフ》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Wolf] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Wolf“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_624",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "《ウルフ》系エネミーを200体討伐",
+      "source_en": "Kill 200 [Wolf] enemies",
+      "text": "Besiege 200 Gegner vom Typ „Wolf“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_625",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "《ウルフ》系エネミーを500体討伐",
+      "source_en": "Kill 500 [Wolf] enemies",
+      "text": "Besiege 500 Gegner vom Typ „Wolf“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_629",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "《グリムワーグ》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Grimwarg] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Grimwarg“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_630",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "《グリムワーグ》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Grimwarg] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Grimwarg“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_631",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "《グリムワーグ》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Grimwarg] enemies",
+      "text": "Besiege 300 Gegner vom Typ „Grimwarg“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_632",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "シャドーウルフを50体討伐",
+      "source_en": "Kill 50 [Shadow Wolves]",
+      "text": "Besiege 50 Schattenwölfe."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_633",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "シャドーウルフを100体討伐",
+      "source_en": "Kill 100 [Shadow Wolves]",
+      "text": "Besiege 100 Schattenwölfe."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_634",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "シャドーウルフを300体討伐",
+      "source_en": "Kill 300 [Shadow Wolves]",
+      "text": "Besiege 300 Schattenwölfe."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_635",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "《錬魔オオカミ》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Alchemized Wolf] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Alchemiewolf“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_636",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "《錬魔オオカミ》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Alchemized Wolf] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Alchemiewolf“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_637",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "《錬魔オオカミ》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Alchemized Wolf] enemies",
+      "text": "Besiege 300 Gegner vom Typ „Alchemiewolf“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_641",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "《スケルトン》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Skeleton] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Skelett“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_642",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "《スケルトン》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Skeleton] enemies",
+      "text": "Besiege 300 Gegner vom Typ „Skelett“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_643",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "《スケルトン》系エネミーを1000体討伐",
+      "source_en": "Kill 1000 [Skeleton] enemies",
+      "text": "Besiege 1000 Gegner vom Typ „Skelett“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_650",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "スカルロードを30体討伐",
+      "source_en": "Kill 30 [Skull Lords]",
+      "text": "Besiege 30 Schädelfürsten."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_651",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "スカルロードを100体討伐",
+      "source_en": "Kill 100 [Skull Lords]",
+      "text": "Besiege 100 Schädelfürsten."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_652",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "スカルロードを200体討伐",
+      "source_en": "Kill 200 [Skull Lords]",
+      "text": "Besiege 200 Schädelfürsten."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_653",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "リビングアーマーを30体討伐",
+      "source_en": "Kill 30 [Living Armors]",
+      "text": "Besiege 30 Belebte Rüstungen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_654",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "リビングアーマーを100体討伐",
+      "source_en": "Kill 100 [Living Armors]",
+      "text": "Besiege 100 Belebte Rüstungen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_655",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "リビングアーマーを200体討伐",
+      "source_en": "Kill 200 [Living Armors]",
+      "text": "Besiege 200 Belebte Rüstungen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_662",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "デスナイトを30体討伐",
+      "source_en": "Kill 30 [Death Knights]",
+      "text": "Besiege 30 Todesritter."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_663",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "デスナイトを100体討伐",
+      "source_en": "Kill 100 [Death Knights]",
+      "text": "Besiege 100 Todesritter."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_664",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "デスナイトを200体討伐",
+      "source_en": "Kill 200 [Death Knights]",
+      "text": "Besiege 200 Todesritter."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_665",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "ゴーストメイルを30体討伐",
+      "source_en": "Kill 30 [Ghost Mails]",
+      "text": "Besiege 30 Geisterrüstungen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_666",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "ゴーストメイルを100体討伐",
+      "source_en": "Kill 100 [Ghost Mails]",
+      "text": "Besiege 100 Geisterrüstungen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_667",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "ゴーストメイルを300体討伐",
+      "source_en": "Kill 300 [Ghost Mails]",
+      "text": "Besiege 300 Geisterrüstungen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_668",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンアルケミーを30体討伐",
+      "source_en": "Kill 30 [Alchemized Skeletons]",
+      "text": "Besiege 30 Alchemieskelette."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_669",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンアルケミーを100体討伐",
+      "source_en": "Kill 100 [Alchemized Skeletons]",
+      "text": "Besiege 100 Alchemieskelette."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_670",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "スケルトンアルケミーを300体討伐",
+      "source_en": "Kill 300 [Alchemized Skeletons]",
+      "text": "Besiege 300 Alchemieskelette."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_671",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "《リザードマン》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Saurian] enemies",
+      "text": "Besiege 30 Gegner vom Typ\r\n„Echsenmensch“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_672",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "《リザードマン》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Saurian] enemies",
+      "text": "Besiege 100 Gegner vom Typ\r\n„Echsenmensch“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_673",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "《リザードマン》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Saurian] enemies",
+      "text": "Besiege 300 Gegner vom Typ\r\n„Echsenmensch“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_677",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "《サルファーリザード》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Sulfur Saurian] enemies",
+      "text": "Besiege 30 Gegner vom Typ\r\n„Schwefelechse“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_678",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "《サルファーリザード》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Sulfur Saurian] enemies",
+      "text": "Besiege 100 Gegner vom Typ\r\n„Schwefelechse“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_679",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "《サルファーリザード》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Sulfur Saurian] enemies",
+      "text": "Besiege 300 Gegner vom Typ\r\n„Schwefelechse“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_683",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "《ロックリザード》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Rock Saurian] enemies",
+      "text": "Besiege 30 Gegner vom Typ „Felsenechse“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_684",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "《ロックリザード》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Rock Saurian] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Felsenechse“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_685",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "《ロックリザード》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Rock Saurian] enemies",
+      "text": "Besiege 300 Gegner vom Typ „Felsenechse“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_689",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "ブルーニュートを30体討伐",
+      "source_en": "Kill 30 [Blue Newts]",
+      "text": "Besiege 30 Blaumolche."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_690",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "ブルーニュートを100体討伐",
+      "source_en": "Kill 100 [Blue Newts]",
+      "text": "Besiege 100 Blaumolche."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_691",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "ブルーニュートを300体討伐",
+      "source_en": "Kill 300 [Blue Newts]",
+      "text": "Besiege 300 Blaumolche."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_692",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "《アンデッド》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Undead] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Untoter“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_693",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "《アンデッド》系エネミーを200体討伐",
+      "source_en": "Kill 200 [Undead] enemies",
+      "text": "Besiege 200 Gegner vom Typ „Untoter“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_694",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "《アンデッド》系エネミーを500体討伐",
+      "source_en": "Kill 500 [Undead] enemies",
+      "text": "Besiege 500 Gegner vom Typ „Untoter“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_707",
+      "read_index": "82",
+      "tag_source": "source_en",
+      "source_jp": "《液状人形》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Liquid Puppet] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Flüssigwesen“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_708",
+      "read_index": "83",
+      "tag_source": "source_en",
+      "source_jp": "《液状人形》系エネミーを200体討伐",
+      "source_en": "Kill 200 [Liquid Puppet] enemies",
+      "text": "Besiege 200 Gegner vom Typ „Flüssigwesen“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_709",
+      "read_index": "84",
+      "tag_source": "source_en",
+      "source_jp": "《液状人形》系エネミーを500体討伐",
+      "source_en": "Kill 500 [Liquid Puppet] enemies",
+      "text": "Besiege 500 Gegner vom Typ „Flüssigwesen“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_713",
+      "read_index": "85",
+      "tag_source": "source_en",
+      "source_jp": "《コープス》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Corpse] enemies",
+      "text": "Besiege 30 Gegner vom Typ\r\n„Leichenwesen“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_714",
+      "read_index": "86",
+      "tag_source": "source_en",
+      "source_jp": "《コープス》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Corpse] enemies",
+      "text": "Besiege 100 Gegner vom Typ\r\n„Leichenwesen“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_715",
+      "read_index": "87",
+      "tag_source": "source_en",
+      "source_jp": "《コープス》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Corpse] enemies",
+      "text": "Besiege 300 Gegner vom Typ\r\n„Leichenwesen“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_719",
+      "read_index": "88",
+      "tag_source": "source_en",
+      "source_jp": "《ハーピー》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Harpy] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Harpyie“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_720",
+      "read_index": "89",
+      "tag_source": "source_en",
+      "source_jp": "《ハーピー》系エネミーを200体討伐",
+      "source_en": "Kill 200 [Harpy] enemies",
+      "text": "Besiege 200 Gegner vom Typ „Harpyie“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_721",
+      "read_index": "90",
+      "tag_source": "source_en",
+      "source_jp": "《ハーピー》系エネミーを500体討伐",
+      "source_en": "Kill 500 [Harpy] enemies",
+      "text": "Besiege 500 Gegner vom Typ „Harpyie“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_725",
+      "read_index": "91",
+      "tag_source": "source_en",
+      "source_jp": "ハーピーアルケミーを30体討伐",
+      "source_en": "Kill 30 [Alchemized Harpies]",
+      "text": "Besiege 30 Alchemieharpyien."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_726",
+      "read_index": "92",
+      "tag_source": "source_en",
+      "source_jp": "ハーピーアルケミーを100体討伐",
+      "source_en": "Kill 100 [Alchemized Harpies]",
+      "text": "Besiege 100 Alchemieharpyien."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_727",
+      "read_index": "93",
+      "tag_source": "source_en",
+      "source_jp": "ハーピーアルケミーを300体討伐",
+      "source_en": "Kill 300 [Alchemized Harpies]",
+      "text": "Besiege 300 Alchemieharpyien."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_728",
+      "read_index": "94",
+      "tag_source": "source_en",
+      "source_jp": "シャドーハーピーを30体討伐",
+      "source_en": "Kill 30 [Shadow Harpies]",
+      "text": "Besiege 30 Schattenharpyien."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_729",
+      "read_index": "95",
+      "tag_source": "source_en",
+      "source_jp": "シャドーハーピーを100体討伐",
+      "source_en": "Kill 100 [Shadow Harpies]",
+      "text": "Besiege 100 Schattenharpyien."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_730",
+      "read_index": "96",
+      "tag_source": "source_en",
+      "source_jp": "シャドーハーピーを300体討伐",
+      "source_en": "Kill 300 [Shadow Harpies]",
+      "text": "Besiege 300 Schattenharpyien."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_731",
+      "read_index": "97",
+      "tag_source": "source_en",
+      "source_jp": "《地蟲》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Ground Insect] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Bodeninsekt“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_732",
+      "read_index": "98",
+      "tag_source": "source_en",
+      "source_jp": "《地蟲》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Ground Insect] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Bodeninsekt“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_733",
+      "read_index": "99",
+      "tag_source": "source_en",
+      "source_jp": "《地蟲》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Ground Insect] enemies",
+      "text": "Besiege 300 Gegner vom Typ „Bodeninsekt“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_737",
+      "read_index": "100",
+      "tag_source": "source_en",
+      "source_jp": "《スライム》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Slime] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Schleim“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_738",
+      "read_index": "101",
+      "tag_source": "source_en",
+      "source_jp": "《スライム》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Slime] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Schleim“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_739",
+      "read_index": "102",
+      "tag_source": "source_en",
+      "source_jp": "《スライム》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Slime] enemies",
+      "text": "Besiege 300 Gegner vom Typ „Schleim“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_752",
+      "read_index": "103",
+      "tag_source": "source_en",
+      "source_jp": "《メルガン》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Mergan] enemies",
+      "text": "Besiege 30 Gegner vom Typ „Mergan“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_753",
+      "read_index": "104",
+      "tag_source": "source_en",
+      "source_jp": "《メルガン》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Mergan] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Mergan“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_754",
+      "read_index": "105",
+      "tag_source": "source_en",
+      "source_jp": "《メルガン》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Mergan] enemies",
+      "text": "Besiege 300 Gegner vom Typ „Mergan“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_773",
+      "read_index": "106",
+      "tag_source": "source_en",
+      "source_jp": "《バンデッド》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Banded] enemies",
+      "text": "Besiege 30 Gegner vom Typ\r\n„Bandenmitglied“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_774",
+      "read_index": "107",
+      "tag_source": "source_en",
+      "source_jp": "《バンデッド》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Banded] enemies",
+      "text": "Besiege 100 Gegner vom Typ\r\n„Bandenmitglied“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_775",
+      "read_index": "108",
+      "tag_source": "source_en",
+      "source_jp": "《バンデッド》系エネミーを200体討伐",
+      "source_en": "Kill 200 [Banded] enemies",
+      "text": "Besiege 200 Gegner vom Typ\r\n„Bandenmitglied“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_794",
+      "read_index": "109",
+      "tag_source": "source_en",
+      "source_jp": "《ローグ》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Rogue] enemies",
+      "text": "Besiege 30 Gegner vom Typ „Räuber“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_795",
+      "read_index": "110",
+      "tag_source": "source_en",
+      "source_jp": "《ローグ》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Rogue] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Räuber“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_796",
+      "read_index": "111",
+      "tag_source": "source_en",
+      "source_jp": "《ローグ》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Rogue] enemies",
+      "text": "Besiege 300 Gegner vom Typ „Räuber“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_818",
+      "read_index": "112",
+      "tag_source": "source_en",
+      "source_jp": "《ミストマン》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Mist Man] enemies",
+      "text": "Besiege 30 Gegner vom Typ „Nebelwesen“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_819",
+      "read_index": "113",
+      "tag_source": "source_en",
+      "source_jp": "《ミストマン》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Mist Man] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Nebelwesen“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_820",
+      "read_index": "114",
+      "tag_source": "source_en",
+      "source_jp": "《ミストマン》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Mist Man] enemies",
+      "text": "Besiege 300 Gegner vom Typ „Nebelwesen“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_836",
+      "read_index": "115",
+      "tag_source": "source_en",
+      "source_jp": "《呪縛ポーン》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Lost Pawns]",
+      "text": "Besiege 30 Gegner vom Typ\r\n„Verirrter Vasall“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_837",
+      "read_index": "116",
+      "tag_source": "source_en",
+      "source_jp": "《呪縛ポーン》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Lost Pawns]",
+      "text": "Besiege 100 Gegner vom Typ\r\n„Verirrter Vasall“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_838",
+      "read_index": "117",
+      "tag_source": "source_en",
+      "source_jp": "《呪縛ポーン》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Lost Pawns]",
+      "text": "Besiege 300 Gegner vom Typ\r\n„Verirrter Vasall“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_863",
+      "read_index": "118",
+      "tag_source": "source_en",
+      "source_jp": "《フォレストゴブリン》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Forest Goblin] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Waldgoblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_864",
+      "read_index": "119",
+      "tag_source": "source_en",
+      "source_jp": "《フォレストゴブリン》系エネミーを200体討伐",
+      "source_en": "Kill 200 [Forest Goblin] enemies",
+      "text": "Besiege 200 Gegner vom Typ „Waldgoblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_865",
+      "read_index": "120",
+      "tag_source": "source_en",
+      "source_jp": "《フォレストゴブリン》系エネミーを500体討伐",
+      "source_en": "Kill 500 [Forest Goblin] enemies",
+      "text": "Besiege 500 Gegner vom Typ „Waldgoblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_872",
+      "read_index": "121",
+      "tag_source": "source_en",
+      "source_jp": "《レッドキャップ》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Redcap] enemies",
+      "text": "Besiege 30 Gegner vom Typ „Rotkappe“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_873",
+      "read_index": "122",
+      "tag_source": "source_en",
+      "source_jp": "《レッドキャップ》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Redcap] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Rotkappe“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_874",
+      "read_index": "123",
+      "tag_source": "source_en",
+      "source_jp": "《レッドキャップ》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Redcap] enemies",
+      "text": "Besiege 300 Gegner vom Typ „Rotkappe“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_881",
+      "read_index": "124",
+      "tag_source": "source_en",
+      "source_jp": "《錬魔ゴブリン》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Alchemized Goblin] enemies",
+      "text": "Besiege 50 Gegner vom Typ\r\n„Alchemiegoblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_882",
+      "read_index": "125",
+      "tag_source": "source_en",
+      "source_jp": "《錬魔ゴブリン》系エネミーを200体討伐",
+      "source_en": "Kill 200 [Alchemized Goblin] enemies",
+      "text": "Besiege 200 Gegner vom Typ\r\n„Alchemiegoblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_883",
+      "read_index": "126",
+      "tag_source": "source_en",
+      "source_jp": "《錬魔ゴブリン》系エネミーを500体討伐",
+      "source_en": "Kill 500 [Alchemized Goblin] enemies",
+      "text": "Besiege 500 Gegner vom Typ\r\n„Alchemiegoblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_899",
+      "read_index": "127",
+      "tag_source": "source_en",
+      "source_jp": "《シャドーゴブリン》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Shadow Goblin] enemies",
+      "text": "Besiege 30 Gegner vom Typ\r\n„Schattengoblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_900",
+      "read_index": "128",
+      "tag_source": "source_en",
+      "source_jp": "《シャドーゴブリン》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Shadow Goblin] enemies",
+      "text": "Besiege 100 Gegner vom Typ\r\n„Schattengoblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_901",
+      "read_index": "129",
+      "tag_source": "source_en",
+      "source_jp": "《シャドーゴブリン》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Shadow Goblin] enemies",
+      "text": "Besiege 300 Gegner vom Typ\r\n„Schattengoblin“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_914",
+      "read_index": "130",
+      "tag_source": "source_en",
+      "source_jp": "キラービーを50体討伐",
+      "source_en": "Kill 50 [Killer Bees]",
+      "text": "Besiege 50 Killerbienen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_915",
+      "read_index": "131",
+      "tag_source": "source_en",
+      "source_jp": "キラービーを200体討伐",
+      "source_en": "Kill 200 [Killer Bees]",
+      "text": "Besiege 200 Killerbienen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_916",
+      "read_index": "132",
+      "tag_source": "source_en",
+      "source_jp": "キラービーを500体討伐",
+      "source_en": "Kill 500 [Killer Bees]",
+      "text": "Besiege 500 Killerbienen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_917",
+      "read_index": "133",
+      "tag_source": "source_en",
+      "source_jp": "《サイクロプス》系エネミーを10体討伐",
+      "source_en": "Kill 10 [Cyclops] enemies",
+      "text": "Besiege 10 Gegner vom Typ „Zyklop“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_918",
+      "read_index": "134",
+      "tag_source": "source_en",
+      "source_jp": "《サイクロプス》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Cyclops] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Zyklop“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_919",
+      "read_index": "135",
+      "tag_source": "source_en",
+      "source_jp": "《サイクロプス》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Cyclops] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Zyklop“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_929",
+      "read_index": "136",
+      "tag_source": "source_en",
+      "source_jp": "コロッサスを10体討伐",
+      "source_en": "Kill 10 [Colossi]",
+      "text": "Besiege 10 Kolosse."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_930",
+      "read_index": "137",
+      "tag_source": "source_en",
+      "source_jp": "コロッサスを30体討伐",
+      "source_en": "Kill 30 [Colossi]",
+      "text": "Besiege 30 Kolosse."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_931",
+      "read_index": "138",
+      "tag_source": "source_en",
+      "source_jp": "コロッサスを100体討伐",
+      "source_en": "Kill 100 [Colossi]",
+      "text": "Besiege 100 Kolosse."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_935",
+      "read_index": "139",
+      "tag_source": "source_en",
+      "source_jp": "エントを10体討伐",
+      "source_en": "Kill 10 [Ents]",
+      "text": "Besiege 10 Ents."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_936",
+      "read_index": "140",
+      "tag_source": "source_en",
+      "source_jp": "エントを30体討伐",
+      "source_en": "Kill 30 [Ents]",
+      "text": "Besiege 30 Ents."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_937",
+      "read_index": "141",
+      "tag_source": "source_en",
+      "source_jp": "エントを100体討伐",
+      "source_en": "Kill 100 [Ents]",
+      "text": "Besiege 100 Ents."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_938",
+      "read_index": "142",
+      "tag_source": "source_en",
+      "source_jp": "《トロール》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Troll] enemies",
+      "text": "Besiege 30 Gegner vom Typ „Troll“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_939",
+      "read_index": "143",
+      "tag_source": "source_en",
+      "source_jp": "《トロール》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Troll] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Troll“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_940",
+      "read_index": "144",
+      "tag_source": "source_en",
+      "source_jp": "《トロール》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Troll] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Troll“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_944",
+      "read_index": "145",
+      "tag_source": "source_en",
+      "source_jp": "ゴーレムを10体討伐",
+      "source_en": "Kill 10 [Golems]",
+      "text": "Besiege 10 Golems."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_945",
+      "read_index": "146",
+      "tag_source": "source_en",
+      "source_jp": "ゴーレムを30体討伐",
+      "source_en": "Kill 30 [Golems]",
+      "text": "Besiege 30 Golems."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_946",
+      "read_index": "147",
+      "tag_source": "source_en",
+      "source_jp": "ゴーレムを100体討伐",
+      "source_en": "Kill 100 [Golems]",
+      "text": "Besiege 100 Golems."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_947",
+      "read_index": "148",
+      "tag_source": "source_en",
+      "source_jp": "《巨人兵》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Giant Warrior] enemies",
+      "text": "Besiege 30 Gegner vom Typ „Riesensoldat“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_948",
+      "read_index": "149",
+      "tag_source": "source_en",
+      "source_jp": "《巨人兵》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Giant Warrior] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Riesensoldat“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_949",
+      "read_index": "150",
+      "tag_source": "source_en",
+      "source_jp": "《巨人兵》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Giant Warrior] enemies",
+      "text": "Besiege 300 Gegner vom Typ „Riesensoldat“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_953",
+      "read_index": "151",
+      "tag_source": "source_en",
+      "source_jp": "ジオゴーレムを10体討伐",
+      "source_en": "Kill 10 [Geo Golems]",
+      "text": "Besiege 10 Geo-Golems."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_954",
+      "read_index": "152",
+      "tag_source": "source_en",
+      "source_jp": "ジオゴーレムを30体討伐",
+      "source_en": "Kill 30 [Geo Golems]",
+      "text": "Besiege 30 Geo-Golems."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_955",
+      "read_index": "153",
+      "tag_source": "source_en",
+      "source_jp": "ジオゴーレムを100体討伐",
+      "source_en": "Kill 100 [Geo Golems]",
+      "text": "Besiege 100 Geo-Golems."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_956",
+      "read_index": "154",
+      "tag_source": "source_en",
+      "source_jp": "キメラを10体討伐",
+      "source_en": "Kill 10 [Chimeras]",
+      "text": "Besiege 10 Chimären."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_957",
+      "read_index": "155",
+      "tag_source": "source_en",
+      "source_jp": "キメラを30体討伐",
+      "source_en": "Kill 30 [Chimeras]",
+      "text": "Besiege 30 Chimären."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_958",
+      "read_index": "156",
+      "tag_source": "source_en",
+      "source_jp": "キメラを100体討伐",
+      "source_en": "Kill 100 [Chimeras]",
+      "text": "Besiege 100 Chimären."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_959",
+      "read_index": "157",
+      "tag_source": "source_en",
+      "source_jp": "ホワイトキメラを10体討伐",
+      "source_en": "Kill 10 [White Chimeras]",
+      "text": "Besiege 10 Weiße Chimären."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_960",
+      "read_index": "158",
+      "tag_source": "source_en",
+      "source_jp": "ホワイトキメラを30体討伐",
+      "source_en": "Kill 30 [White Chimeras]",
+      "text": "Besiege 30 Weiße Chimären."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_961",
+      "read_index": "159",
+      "tag_source": "source_en",
+      "source_jp": "ホワイトキメラを100体討伐",
+      "source_en": "Kill 100 [White Chimeras]",
+      "text": "Besiege 100 Weiße Chimären."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_962",
+      "read_index": "160",
+      "tag_source": "source_en",
+      "source_jp": "シャドーキメラを10体討伐",
+      "source_en": "Kill 10 [Shadow Chimeras]",
+      "text": "Besiege 10 Schattenchimären."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_963",
+      "read_index": "161",
+      "tag_source": "source_en",
+      "source_jp": "シャドーキメラを30体討伐",
+      "source_en": "Kill 30 [Shadow Chimeras]",
+      "text": "Besiege 30 Schattenchimären."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_964",
+      "read_index": "162",
+      "tag_source": "source_en",
+      "source_jp": "シャドーキメラを100体討伐",
+      "source_en": "Kill 100 [Shadow Chimeras]",
+      "text": "Besiege 100 Schattenchimären."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_965",
+      "read_index": "163",
+      "tag_source": "source_en",
+      "source_jp": "グリフィンを10体討伐",
+      "source_en": "Kill 10 [Griffins]",
+      "text": "Besiege 10 Greife."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_966",
+      "read_index": "164",
+      "tag_source": "source_en",
+      "source_jp": "グリフィンを30体討伐",
+      "source_en": "Kill 30 [Griffins]",
+      "text": "Besiege 30 Greife."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_967",
+      "read_index": "165",
+      "tag_source": "source_en",
+      "source_jp": "グリフィンを100体討伐",
+      "source_en": "Kill 100 [Griffins]",
+      "text": "Besiege 100 Greife."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_968",
+      "read_index": "166",
+      "tag_source": "source_en",
+      "source_jp": "コカトリスを10体討伐",
+      "source_en": "Kill 10 [Cockatrices]",
+      "text": "Besiege 10 Kokatris."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_969",
+      "read_index": "167",
+      "tag_source": "source_en",
+      "source_jp": "コカトリスを30体討伐",
+      "source_en": "Kill 30 [Cockatrices]",
+      "text": "Besiege 30 Kokatris."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_970",
+      "read_index": "168",
+      "tag_source": "source_en",
+      "source_jp": "コカトリスを100体討伐",
+      "source_en": "Kill 100 [Cockatrices]",
+      "text": "Besiege 100 Kokatris."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_971",
+      "read_index": "169",
+      "tag_source": "source_en",
+      "source_jp": "スフィンクスを10体討伐",
+      "source_en": "Kill 10 [Sphinxes]",
+      "text": "Besiege 10 Sphinxe."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_972",
+      "read_index": "170",
+      "tag_source": "source_en",
+      "source_jp": "スフィンクスを30体討伐",
+      "source_en": "Kill 30 [Sphinxes]",
+      "text": "Besiege 30 Sphinxe."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_973",
+      "read_index": "171",
+      "tag_source": "source_en",
+      "source_jp": "スフィンクスを100体討伐",
+      "source_en": "Kill 100 [Sphinxes]",
+      "text": "Besiege 100 Sphinxe."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_974",
+      "read_index": "172",
+      "tag_source": "source_en",
+      "source_jp": "ブラックグリフィンを10体討伐",
+      "source_en": "Kill 10 [Black Griffins]",
+      "text": "Besiege 10 Schwarze Greife."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_975",
+      "read_index": "173",
+      "tag_source": "source_en",
+      "source_jp": "ブラックグリフィンを30体討伐",
+      "source_en": "Kill 30 [Black Griffins]",
+      "text": "Besiege 30 Schwarze Greife."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_976",
+      "read_index": "174",
+      "tag_source": "source_en",
+      "source_jp": "ブラックグリフィンを100体討伐",
+      "source_en": "Kill 100 [Black Griffins]",
+      "text": "Besiege 100 Schwarze Greife."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_977",
+      "read_index": "175",
+      "tag_source": "source_en",
+      "source_jp": "グリフィンアルケミーを10体討伐",
+      "source_en": "Kill 10 [Alchemized Griffins]",
+      "text": "Besiege 10 Alchemiegreife."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_978",
+      "read_index": "176",
+      "tag_source": "source_en",
+      "source_jp": "グリフィンアルケミーを30体討伐",
+      "source_en": "Kill 30 [Alchemized Griffins]",
+      "text": "Besiege 30 Alchemiegreife."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_979",
+      "read_index": "177",
+      "tag_source": "source_en",
+      "source_jp": "グリフィンアルケミーを100体討伐",
+      "source_en": "Kill 100 [Alchemized Griffins]",
+      "text": "Besiege 100 Alchemiegreife."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_980",
+      "read_index": "178",
+      "tag_source": "source_en",
+      "source_jp": "《ナイトメア》系エネミーを10体討伐",
+      "source_en": "Kill 10 [Nightmare] enemies",
+      "text": "Besiege 10 Gegner vom Typ „Nachtmahr“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_981",
+      "read_index": "179",
+      "tag_source": "source_en",
+      "source_jp": "《ナイトメア》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Nightmare] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Nachtmahr“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_982",
+      "read_index": "180",
+      "tag_source": "source_en",
+      "source_jp": "《ナイトメア》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Nightmare] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Nachtmahr“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_983",
+      "read_index": "181",
+      "tag_source": "source_en",
+      "source_jp": "《ジュエルアイ》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Jewel Eye] enemies",
+      "text": "Besiege 30 Gegner vom Typ „Juwelenauge“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_984",
+      "read_index": "182",
+      "tag_source": "source_en",
+      "source_jp": "《ジュエルアイ》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Jewel Eye] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Juwelenauge“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_985",
+      "read_index": "183",
+      "tag_source": "source_en",
+      "source_jp": "《ジュエルアイ》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Jewel Eye] enemies",
+      "text": "Besiege 300 Gegner vom Typ „Juwelenauge“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_995",
+      "read_index": "184",
+      "tag_source": "source_en",
+      "source_jp": "アルケミーアイを10体討伐",
+      "source_en": "Kill 10 [Alchemy Eyes]",
+      "text": "Besiege 10 Alchemieaugen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_996",
+      "read_index": "185",
+      "tag_source": "source_en",
+      "source_jp": "アルケミーアイを50体討伐",
+      "source_en": "Kill 50 [Alchemy Eyes]",
+      "text": "Besiege 50 Alchemieaugen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_997",
+      "read_index": "186",
+      "tag_source": "source_en",
+      "source_jp": "アルケミーアイを100体討伐",
+      "source_en": "Kill 100 [Alchemy Eyes]",
+      "text": "Besiege 100 Alchemieaugen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_998",
+      "read_index": "187",
+      "tag_source": "source_en",
+      "source_jp": "《オーガ》系エネミーを20体討伐",
+      "source_en": "Kill 20 [Ogre] enemies",
+      "text": "Besiege 20 Gegner vom Typ „Oger“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_999",
+      "read_index": "188",
+      "tag_source": "source_en",
+      "source_jp": "《オーガ》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Ogre] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Oger“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1000",
+      "read_index": "189",
+      "tag_source": "source_en",
+      "source_jp": "《オーガ》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Ogre] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Oger“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1001",
+      "read_index": "190",
+      "tag_source": "source_en",
+      "source_jp": "《エイプ》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Ape] enemies",
+      "text": "Besiege 30 Gegner vom Typ „Affe“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1002",
+      "read_index": "191",
+      "tag_source": "source_en",
+      "source_jp": "《エイプ》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Ape] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Affe“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1003",
+      "read_index": "192",
+      "tag_source": "source_en",
+      "source_jp": "《エイプ》系エネミーを200体討伐",
+      "source_en": "Kill 200 [Ape] enemies",
+      "text": "Besiege 200 Gegner vom Typ „Affe“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1004",
+      "read_index": "193",
+      "tag_source": "source_en",
+      "source_jp": "グールを20体討伐",
+      "source_en": "Kill 20 [Ghouls]",
+      "text": "Besiege 20 Ghule."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1005",
+      "read_index": "194",
+      "tag_source": "source_en",
+      "source_jp": "グールを50体討伐",
+      "source_en": "Kill 50 [Ghouls]",
+      "text": "Besiege 50 Ghule."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1006",
+      "read_index": "195",
+      "tag_source": "source_en",
+      "source_jp": "グールを100体討伐",
+      "source_en": "Kill 100 [Ghouls]",
+      "text": "Besiege 100 Ghule."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1010",
+      "read_index": "196",
+      "tag_source": "source_en",
+      "source_jp": "シルバーロアを20体討伐",
+      "source_en": "Kill 20 [Silver Roars]",
+      "text": "Besiege 20 Silberbrüller."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1011",
+      "read_index": "197",
+      "tag_source": "source_en",
+      "source_jp": "シルバーロアを50体討伐",
+      "source_en": "Kill 50 [Silver Roars]",
+      "text": "Besiege 50 Silberbrüller."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1012",
+      "read_index": "198",
+      "tag_source": "source_en",
+      "source_jp": "シルバーロアを100体討伐",
+      "source_en": "Kill 100 [Silver Roars]",
+      "text": "Besiege 100 Silberbrüller."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1013",
+      "read_index": "199",
+      "tag_source": "source_en",
+      "source_jp": "ワイトを20体討伐",
+      "source_en": "Kill 20 [Wights]",
+      "text": "Besiege 20 Wiedergänger."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1014",
+      "read_index": "200",
+      "tag_source": "source_en",
+      "source_jp": "ワイトを50体討伐",
+      "source_en": "Kill 50 [Wights]",
+      "text": "Besiege 50 Wiedergänger."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1015",
+      "read_index": "201",
+      "tag_source": "source_en",
+      "source_jp": "ワイトを100体討伐",
+      "source_en": "Kill 100 [Wights]",
+      "text": "Besiege 100 Wiedergänger."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1016",
+      "read_index": "202",
+      "tag_source": "source_en",
+      "source_jp": "ウィッチを20体討伐",
+      "source_en": "Kill 20 [Witches]",
+      "text": "Besiege 20 Hexen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1017",
+      "read_index": "203",
+      "tag_source": "source_en",
+      "source_jp": "ウィッチを50体討伐",
+      "source_en": "Kill 50 [Witches]",
+      "text": "Besiege 50 Hexen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1018",
+      "read_index": "204",
+      "tag_source": "source_en",
+      "source_jp": "ウィッチを100体討伐",
+      "source_en": "Kill 100 [Witches]",
+      "text": "Besiege 100 Hexen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1019",
+      "read_index": "205",
+      "tag_source": "source_en",
+      "source_jp": "エンプレスゴーストを10体討伐",
+      "source_en": "Kill 10 [Empress Ghosts]",
+      "text": "Besiege 10 Geisterkaiserinnen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1020",
+      "read_index": "206",
+      "tag_source": "source_en",
+      "source_jp": "エンプレスゴーストを30体討伐",
+      "source_en": "Kill 30 [Empress Ghosts]",
+      "text": "Besiege 30 Geisterkaiserinnen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1021",
+      "read_index": "207",
+      "tag_source": "source_en",
+      "source_jp": "エンプレスゴーストを100体討伐",
+      "source_en": "Kill 100 [Empress Ghosts]",
+      "text": "Besiege 100 Geisterkaiserinnen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1022",
+      "read_index": "208",
+      "tag_source": "source_en",
+      "source_jp": "ドレイクを10体討伐",
+      "source_en": "Kill 10 [Drakes]",
+      "text": "Besiege 10 Drachen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1023",
+      "read_index": "209",
+      "tag_source": "source_en",
+      "source_jp": "ドレイクを30体討伐",
+      "source_en": "Kill 30 [Drakes]",
+      "text": "Besiege 30 Drachen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1024",
+      "read_index": "210",
+      "tag_source": "source_en",
+      "source_jp": "ドレイクを100体討伐",
+      "source_en": "Kill 100 [Drakes]",
+      "text": "Besiege 100 Drachen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1025",
+      "read_index": "211",
+      "tag_source": "source_en",
+      "source_jp": "ウィルムを10体討伐",
+      "source_en": "Kill 10 [Wyrms]",
+      "text": "Besiege 10 Wyrme."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1026",
+      "read_index": "212",
+      "tag_source": "source_en",
+      "source_jp": "ウィルムを30体討伐",
+      "source_en": "Kill 30 [Wyrms]",
+      "text": "Besiege 30 Wyrme."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1027",
+      "read_index": "213",
+      "tag_source": "source_en",
+      "source_jp": "ウィルムを100体討伐",
+      "source_en": "Kill 100 [Wyrms]",
+      "text": "Besiege 100 Wyrme."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1028",
+      "read_index": "214",
+      "tag_source": "source_en",
+      "source_jp": "リンドブルムを10体討伐",
+      "source_en": "Kill 10 [Lindwurms]",
+      "text": "Besiege 10 Lindwürmer."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1029",
+      "read_index": "215",
+      "tag_source": "source_en",
+      "source_jp": "リンドブルムを30体討伐",
+      "source_en": "Kill 30 [Lindwurms]",
+      "text": "Besiege 30 Lindwürmer."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1030",
+      "read_index": "216",
+      "tag_source": "source_en",
+      "source_jp": "リンドブルムを100体討伐",
+      "source_en": "Kill 100 [Lindwurms]",
+      "text": "Besiege 100 Lindwürmer."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1031",
+      "read_index": "217",
+      "tag_source": "source_en",
+      "source_jp": "アングルスを10体討伐",
+      "source_en": "Kill 10 [Angules]",
+      "text": "Besiege 10 Angules."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1032",
+      "read_index": "218",
+      "tag_source": "source_en",
+      "source_jp": "アングルスを30体討伐",
+      "source_en": "Kill 30 [Angules]",
+      "text": "Besiege 30 Angules."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1033",
+      "read_index": "219",
+      "tag_source": "source_en",
+      "source_jp": "アングルスを100体討伐",
+      "source_en": "Kill 100 [Angules]",
+      "text": "Besiege 100 Angules."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1034",
+      "read_index": "220",
+      "tag_source": "source_en",
+      "source_jp": "ベヘモットを10体討伐",
+      "source_en": "Kill 10 [Behemoths]",
+      "text": "Besiege 10 Behemoths."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1035",
+      "read_index": "221",
+      "tag_source": "source_en",
+      "source_jp": "ベヘモットを50体討伐",
+      "source_en": "Kill 50 [Behemoths]",
+      "text": "Besiege 50 Behemoths."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1036",
+      "read_index": "222",
+      "tag_source": "source_en",
+      "source_jp": "ベヘモットを100体討伐",
+      "source_en": "Kill 100 [Behemoths]",
+      "text": "Besiege 100 Behemoths."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1043",
+      "read_index": "223",
+      "tag_source": "source_en",
+      "source_jp": "《オーク》系エネミーを30体討伐",
+      "source_en": "Kill 30 [Orc] enemies",
+      "text": "Besiege 30 Gegner vom Typ „Ork“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1044",
+      "read_index": "224",
+      "tag_source": "source_en",
+      "source_jp": "《オーク》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Orc] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Ork“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1045",
+      "read_index": "225",
+      "tag_source": "source_en",
+      "source_jp": "《オーク》系エネミーを300体討伐",
+      "source_en": "Kill 300 [Orc] enemies",
+      "text": "Besiege 300 Gegner vom Typ „Ork“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1061",
+      "read_index": "226",
+      "tag_source": "source_en",
+      "source_jp": "《リーダーオーク》系エネミーを20体討伐",
+      "source_en": "Kill 20 [Orc Leader] enemies",
+      "text": "Besiege 20 Gegner vom Typ „Orkanführer“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1062",
+      "read_index": "227",
+      "tag_source": "source_en",
+      "source_jp": "《リーダーオーク》系エネミーを50体討伐",
+      "source_en": "Kill 50 [Orc Leader] enemies",
+      "text": "Besiege 50 Gegner vom Typ „Orkanführer“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1063",
+      "read_index": "228",
+      "tag_source": "source_en",
+      "source_jp": "《リーダーオーク》系エネミーを100体討伐",
+      "source_en": "Kill 100 [Orc Leader] enemies",
+      "text": "Besiege 100 Gegner vom Typ „Orkanführer“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1070",
+      "read_index": "229",
+      "tag_source": "source_en",
+      "source_jp": "ギガン・マキナを10体討伐",
+      "source_en": "Kill 10 [Gigant Machinas]",
+      "text": "Besiege 10 Gigant-Machinas."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1071",
+      "read_index": "230",
+      "tag_source": "source_en",
+      "source_jp": "ギガン・マキナを30体討伐",
+      "source_en": "Kill 30 [Gigant Machinas]",
+      "text": "Besiege 30 Gigant-Machinas."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1072",
+      "read_index": "231",
+      "tag_source": "source_en",
+      "source_jp": "ギガン・マキナを100体討伐",
+      "source_en": "Kill 100 [Gigant Machinas]",
+      "text": "Besiege 100 Gigant-Machinas."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1073",
+      "read_index": "232",
+      "tag_source": "source_en",
+      "source_jp": "ウサギを5体狩猟",
+      "source_en": "Hunt 5 [Rabbits]",
+      "text": "Jage 5 Kaninchen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1074",
+      "read_index": "233",
+      "tag_source": "source_en",
+      "source_jp": "牛を5体狩猟",
+      "source_en": "Hunt 5 [Oxen]",
+      "text": "Jage 5 Rinder."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1076",
+      "read_index": "234",
+      "tag_source": "source_en",
+      "source_jp": "《シカ》系動物を5体狩猟",
+      "source_en": "Hunt 5 [Deer] animals",
+      "text": "Jage 5 Tiere vom Typ „Hirsch“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1077",
+      "read_index": "235",
+      "tag_source": "source_en",
+      "source_jp": "《ブタ》系動物を5体狩猟",
+      "source_en": "Hunt 5 [Pig] animals",
+      "text": "Jage 5 Tiere vom Typ „Schwein“."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1079",
+      "read_index": "236",
+      "tag_source": "source_en",
+      "source_jp": "カブトグモを5体狩猟",
+      "source_en": "Hunt 5 [Spiders]",
+      "text": "Jage 5 Panzerspinnen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1081",
+      "read_index": "237",
+      "tag_source": "source_en",
+      "source_jp": "オオネズミを5体狩猟",
+      "source_en": "Hunt 5 [Giant Rats]",
+      "text": "Jage 5 Riesenratten."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1082",
+      "read_index": "238",
+      "tag_source": "source_en",
+      "source_jp": "ズールを1体討伐",
+      "source_en": "Kill [Zuhl]",
+      "text": "Besiege Zuhl."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1083",
+      "read_index": "239",
+      "tag_source": "source_en",
+      "source_jp": "ズールを5体討伐",
+      "source_en": "Kill 5 [Zuhls]",
+      "text": "Besiege Zuhl 5-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1084",
+      "read_index": "240",
+      "tag_source": "source_en",
+      "source_jp": "ズールを10体討伐",
+      "source_en": "Kill 10 [Zuhls]",
+      "text": "Besiege Zuhl 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1085",
+      "read_index": "241",
+      "tag_source": "source_en",
+      "source_jp": "エルダードラゴンを1体討伐",
+      "source_en": "Kill an [Elder Dragon]",
+      "text": "Besiege einen Uralten Drachen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1086",
+      "read_index": "242",
+      "tag_source": "source_en",
+      "source_jp": "エルダードラゴンを5体討伐",
+      "source_en": "Kill 5 [Elder Dragons]",
+      "text": "Besiege 5 Uralte Drachen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1087",
+      "read_index": "243",
+      "tag_source": "source_en",
+      "source_jp": "エルダードラゴンを10体討伐",
+      "source_en": "Kill 10 [Elder Dragons]",
+      "text": "Besiege 10 Uralte Drachen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1091",
+      "read_index": "244",
+      "tag_source": "source_en",
+      "source_jp": "竜力の継承で覚者の体力値を初めて強化",
+      "source_en": "Get your first Health upgrade by\r\noffering Blood Orbs to the White Dragon",
+      "text": "Erhöhe im Erbe der Drachenkraft\r\nzum ersten Mal deine maximalen LP."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1092",
+      "read_index": "245",
+      "tag_source": "source_en",
+      "source_jp": "竜力の継承で覚者の体力値を20回強化",
+      "source_en": "Increase Health 20 times by\r\noffering Blood Orbs to the White Dragon",
+      "text": "Erhöhe im Erbe der Drachenkraft\r\n20-mal deine maximalen LP."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1093",
+      "read_index": "246",
+      "tag_source": "source_en",
+      "source_jp": "竜力の継承で覚者のスタミナ値を初めて強化",
+      "source_en": "Get your first Stamina upgrade by\r\noffering Blood Orbs to the White Dragon",
+      "text": "Erhöhe im Erbe der Drachenkraft\r\nzum ersten Mal deine maximale Ausdauer."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1094",
+      "read_index": "247",
+      "tag_source": "source_en",
+      "source_jp": "竜力の継承で覚者のスタミナ値を28回強化",
+      "source_en": "Increase Stamina 28 times by\r\noffering Blood Orbs to the White Dragon",
+      "text": "Erhöhe im Erbe der Drachenkraft\r\n28-mal deine maximale Ausdauer."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1095",
+      "read_index": "248",
+      "tag_source": "source_en",
+      "source_jp": "竜力の継承で覚者のアビリティコストを初めて強化",
+      "source_en": "Get your first Augment Cost upgrade by\r\noffering Blood Orbs to the White Dragon",
+      "text": "Erhöhe im Erbe der Drachenkraft erstmals\r\ndas Limit für Begabungskosten."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1096",
+      "read_index": "249",
+      "tag_source": "source_en",
+      "source_jp": "竜力の継承で覚者のアビリティコストを12回強化",
+      "source_en": "Increase Augment Cost 12 times by\r\noffering Blood Orbs to the White Dragon",
+      "text": "Erhöhe im Erbe der Drachenkraft 12-mal\r\ndas Limit für Begabungskosten."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1097",
+      "read_index": "250",
+      "tag_source": "source_en",
+      "source_jp": "竜力の継承でメインポーン契約枠を初めて増加",
+      "source_en": "Increase your main pawn contract limit for the\r\nfirst time\r\nby offering Blood Orbs to the White Dragon",
+      "text": "Schalte im Erbe der Drachenkraft erstmals\r\neinen Vertragsplatz für Hauptvasallen frei."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1098",
+      "read_index": "251",
+      "tag_source": "source_en",
+      "source_jp": "竜力の継承でサポートポーン雇用枠を2回増加",
+      "source_en": "Increase your support pawn hire limit 2 times\r\nby offering Blood Orbs to the White Dragon",
+      "text": "Erhöhe im Erbe der Drachenkraft 2-mal\r\ndas Limit für Hilfsvasallen."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1099",
+      "read_index": "252",
+      "tag_source": "source_en",
+      "source_jp": "ファイターのジョブレベルが\r\n10に到達",
+      "source_en": "Lv. 10 Fighter",
+      "text": "Erreiche Stufe 10 als Kämpfer."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1100",
+      "read_index": "253",
+      "tag_source": "source_en",
+      "source_jp": "ファイターのジョブレベルが\r\n40に到達",
+      "source_en": "Lv. 40 Fighter",
+      "text": "Erreiche Stufe 40 als Kämpfer."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1101",
+      "read_index": "254",
+      "tag_source": "source_en",
+      "source_jp": "ファイターのジョブレベルが\r\n60に到達",
+      "source_en": "Lv. 60 Fighter",
+      "text": "Erreiche Stufe 60 als Kämpfer."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1102",
+      "read_index": "255",
+      "tag_source": "source_en",
+      "source_jp": "ハンターのジョブレベルが\r\n10に到達",
+      "source_en": "Lv. 10 Hunter",
+      "text": "Erreiche Stufe 10 als Jäger."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1103",
+      "read_index": "256",
+      "tag_source": "source_en",
+      "source_jp": "ハンターのジョブレベルが\r\n40に到達",
+      "source_en": "Lv. 40 Hunter",
+      "text": "Erreiche Stufe 40 als Jäger."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1104",
+      "read_index": "257",
+      "tag_source": "source_en",
+      "source_jp": "ハンターのジョブレベルが\r\n60に到達",
+      "source_en": "Lv. 60 Hunter",
+      "text": "Erreiche Stufe 60 als Jäger."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1105",
+      "read_index": "258",
+      "tag_source": "source_en",
+      "source_jp": "プリーストのジョブレベルが\r\n10に到達",
+      "source_en": "Lv. 10 Priest",
+      "text": "Erreiche Stufe 10 als Priester."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1106",
+      "read_index": "259",
+      "tag_source": "source_en",
+      "source_jp": "プリーストのジョブレベルが\r\n40に到達",
+      "source_en": "Lv. 40 Priest",
+      "text": "Erreiche Stufe 40 als Priester."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1107",
+      "read_index": "260",
+      "tag_source": "source_en",
+      "source_jp": "プリーストのジョブレベルが\r\n60に到達",
+      "source_en": "Lv. 60 Priest",
+      "text": "Erreiche Stufe 60 als Priester."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1108",
+      "read_index": "261",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージのジョブレベルが\r\n10に到達",
+      "source_en": "Lv. 10 Shield Sage",
+      "text": "Erreiche Stufe 10 als Schildweiser."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1109",
+      "read_index": "262",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージのジョブレベルが\r\n40に到達",
+      "source_en": "Lv. 40 Shield Sage",
+      "text": "Erreiche Stufe 40 als Schildweiser."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1110",
+      "read_index": "263",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージのジョブレベルが\r\n60に到達",
+      "source_en": "Lv. 60 Shield Sage",
+      "text": "Erreiche Stufe 60 als Schildweiser."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1111",
+      "read_index": "264",
+      "tag_source": "source_en",
+      "source_jp": "シーカーのジョブレベルが\r\n10に到達",
+      "source_en": "Lv. 10 Seeker",
+      "text": "Erreiche Stufe 10 als Kundschafter."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1112",
+      "read_index": "265",
+      "tag_source": "source_en",
+      "source_jp": "シーカーのジョブレベルが\r\n40に到達",
+      "source_en": "Lv. 40 Seeker",
+      "text": "Erreiche Stufe 40 als Kundschafter."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1113",
+      "read_index": "266",
+      "tag_source": "source_en",
+      "source_jp": "シーカーのジョブレベルが\r\n60に到達",
+      "source_en": "Lv. 60 Seeker",
+      "text": "Erreiche Stufe 60 als Kundschafter."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1114",
+      "read_index": "267",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーのジョブレベルが\r\n10に到達",
+      "source_en": "Lv. 10 Sorcerer",
+      "text": "Erreiche Stufe 10 als Erzmagier."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1115",
+      "read_index": "268",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーのジョブレベルが\r\n40に到達",
+      "source_en": "Lv. 40 Sorcerer",
+      "text": "Erreiche Stufe 40 als Erzmagier."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1116",
+      "read_index": "269",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーのジョブレベルが\r\n60に到達",
+      "source_en": "Lv. 60 Sorcerer",
+      "text": "Erreiche Stufe 60 als Erzmagier."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1117",
+      "read_index": "270",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーのジョブレベルが\r\n10に到達",
+      "source_en": "Lv. 10 Element Archer",
+      "text": "Erreiche Stufe 10 als Elementarschütze."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1118",
+      "read_index": "271",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーのジョブレベルが\r\n40に到達",
+      "source_en": "Lv. 40 Element Archer",
+      "text": "Erreiche Stufe 40 als Elementarschütze."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1119",
+      "read_index": "272",
+      "tag_source": "source_en",
+      "source_jp": "エレメントアーチャーのジョブレベルが\r\n60に到達",
+      "source_en": "Lv. 60 Element Archer",
+      "text": "Erreiche Stufe 60 als Elementarschütze."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1120",
+      "read_index": "273",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーのジョブレベルが\r\n10に到達",
+      "source_en": "Lv. 10 Warrior",
+      "text": "Erreiche Stufe 10 als Krieger."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1121",
+      "read_index": "274",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーのジョブレベルが\r\n40に到達",
+      "source_en": "Lv. 40 Warrior",
+      "text": "Erreiche Stufe 40 als Krieger."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1122",
+      "read_index": "275",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーのジョブレベルが\r\n60に到達",
+      "source_en": "Lv. 60 Warrior",
+      "text": "Erreiche Stufe 60 als Krieger."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1123",
+      "read_index": "276",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストのジョブレベルが\r\n10に到達",
+      "source_en": "Lv. 10 Alchemist",
+      "text": "Erreiche Stufe 10 als Alchemist."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1124",
+      "read_index": "277",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストのジョブレベルが\r\n40に到達",
+      "source_en": "Lv. 40 Alchemist",
+      "text": "Erreiche Stufe 40 als Alchemist."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1125",
+      "read_index": "278",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストのジョブレベルが\r\n60に到達",
+      "source_en": "Lv. 60 Alchemist",
+      "text": "Erreiche Stufe 60 als Alchemist."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1126",
+      "read_index": "279",
+      "tag_source": "source_en",
+      "source_jp": "ファイター・シーカー・ウォリアーの\r\nジョブレベルが60に到達",
+      "source_en": "Reach job level 60 as Fighter, Seeker and Warrior",
+      "text": "Erreiche Stufe 60 als Kämpfer,\r\nKundschafter und Krieger."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1127",
+      "read_index": "280",
+      "tag_source": "source_en",
+      "source_jp": "ハンター・エレメントアーチャーの\r\nジョブレベルが60に到達",
+      "source_en": "Reach job level 60 as Hunter and Element Archer",
+      "text": "Erreiche Stufe 60 als Jäger\r\nund Elementarschütze."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1128",
+      "read_index": "281",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージ・アルケミストの\r\nジョブレベルが60に到達",
+      "source_en": "Reach job level 60 as Shield Sage and Alchemist",
+      "text": "Erreiche Stufe 60 als Schildweiser\r\nund Alchemist."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1129",
+      "read_index": "282",
+      "tag_source": "source_en",
+      "source_jp": "プリースト・エレメントアーチャーの\r\nジョブレベルが60に到達",
+      "source_en": "Reach job level 60 as Priest and Element Archer",
+      "text": "Erreiche Stufe 60 als Priester\r\nund Elementarschütze."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1130",
+      "read_index": "283",
+      "tag_source": "source_en",
+      "source_jp": "プリースト・ソーサラー・シールドセージの\r\nジョブレベルが60に到達",
+      "source_en": "Reach job level 60 as Priest, Sorcerer and Shield\r\nSage",
+      "text": "Erreiche Stufe 60 als Priester,\r\nErzmagier und Schildweiser."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1132",
+      "read_index": "284",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストまでの9種のジョブレベルが60に到達",
+      "source_en": "Reach job level 60 with 9 vocations up to\r\nAlchemist",
+      "text": "Erreiche Stufe 60 mit allen neun Klassen\r\nbis einschließlich Alchemist."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1133",
+      "read_index": "285",
+      "tag_source": "source_en",
+      "source_jp": "カスタムスキルを10回\r\n習得、またはレベルアップ",
+      "source_en": "Learn or upgrade custom skills 10 times",
+      "text": "Lerne oder verbessere Spezialfertigkeiten\r\ninsgesamt 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1134",
+      "read_index": "286",
+      "tag_source": "source_en",
+      "source_jp": "カスタムスキルを50回\r\n習得、またはレベルアップ",
+      "source_en": "Learn or upgrade custom skills 50 times",
+      "text": "Lerne oder verbessere Spezialfertigkeiten\r\ninsgesamt 50-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1135",
+      "read_index": "287",
+      "tag_source": "source_en",
+      "source_jp": "カスタムスキルを100回\r\n習得、またはレベルアップ",
+      "source_en": "Learn or upgrade custom skills 100 times",
+      "text": "Lerne oder verbessere Spezialfertigkeiten\r\ninsgesamt 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1136",
+      "read_index": "288",
+      "tag_source": "source_en",
+      "source_jp": "カスタムスキルを300回\r\n習得、またはレベルアップ",
+      "source_en": "Learn or upgrade custom skills 300 times",
+      "text": "Lerne oder verbessere Spezialfertigkeiten\r\ninsgesamt 300-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1137",
+      "read_index": "289",
+      "tag_source": "source_en",
+      "source_jp": "アビリティを10回\r\n習得、またはレベルアップ",
+      "source_en": "Learn or upgrade augments 10 times",
+      "text": "Lerne oder verbessere Begabungen\r\ninsgesamt 10-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1138",
+      "read_index": "290",
+      "tag_source": "source_en",
+      "source_jp": "アビリティを100回\r\n習得、またはレベルアップ",
+      "source_en": "Learn or upgrade augments 100 times",
+      "text": "Lerne oder verbessere Begabungen\r\ninsgesamt 100-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1139",
+      "read_index": "291",
+      "tag_source": "source_en",
+      "source_jp": "アビリティを300回\r\n習得、またはレベルアップ",
+      "source_en": "Learn or upgrade augments 300 times",
+      "text": "Lerne oder verbessere Begabungen\r\ninsgesamt 300-mal."
+    },
+    {
+      "key": "ACHIEVEMENT_INFO_1140",
+      "read_index": "292",
+      "tag_source": "source_en",
+      "source_jp": "アビリティを500回\r\n習得、またはレベルアップ",
+      "source_en": "Learn or upgrade augments 500 times",
+      "text": "Lerne oder verbessere Begabungen\r\ninsgesamt 500-mal."
+    }
+  ]
+}

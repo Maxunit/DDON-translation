@@ -1,0 +1,110 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\normal_skill_info_08.gmd",
+  "arc_path": "\\skill\\normal_skill_data_08.arc",
+  "entries": [
+    {
+      "key": "NORMAL_SKILL_INFO_08_113",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "闘波の矢を生成し、魔道弓を前方に向けて構える\r\n空中でも発動可能",
+      "source_en": "Creates Seeker Arrows when aiming the Magick Bow.\r\nUsable in mid-air.",
+      "text": "Erzeuge einen Angriffspfeil und richte\r\nden Magiebogen nach vorn.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_08_114",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "魔道弓を敵に向け、対象を捉える\r\n捉える敵が多いほど、闘波の矢の威力上昇速度が\r\n速くなる。空中でも発動可能",
+      "source_en": "Aim to lock onto enemies. Charge rate  \r\nincreases with more targets locked.  \r\nActivates even mid-air.",
+      "text": "Richte den Magiebogen auf Gegner,\r\num sie zu erfassen. Je mehr Ziele du\r\nerfasst, desto schneller wird der\r\nAngriffspfeil stärker. Auch in der Luft."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_08_115",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "捉えた敵に向けて闘波の矢を放ち、攻撃を与える\r\n空中でも発動可能",
+      "source_en": "Fire the Seeker Arrow towards the\r\ntargeted enemy.\r\nCan be activated even while in the air.",
+      "text": "Schieße Angriffspfeile auf die erfassten\r\nGegner. Auch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_08_116",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "闘波の矢の威力を強化する\r\n空中でも発動可能",
+      "source_en": "Increases damage of the Seeker Arrow.\r\nCan be activated even while in the air.",
+      "text": "Verstärke den Angriffspfeil.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_08_117",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "助真の矢を生成し、魔道弓を前方に向けて構える\r\n空中でも発動可能",
+      "source_en": "Hold the Magick Bow forward, and create True Aid Arrows.\r\nCan be activated even while in the air.",
+      "text": "Erzeuge einen Hilfspfeil und richte\r\nden Magiebogen nach vorn.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_08_118",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "魔道弓を味方に向け、対象を捉える\r\n捉える味方が多いほど、助真の矢の回復力\r\n上昇速度が速くなる。空中でも発動可能",
+      "source_en": "Face the Magick Bow towards an ally, and\r\ncapture them within its sights. The more allies that are targeted,\r\nthe higher the rate at which the True Aid Arrow charges.\r\nCan be activated even while in the air.",
+      "text": "Richte den Magiebogen auf Verbündete,\r\num sie zu erfassen. Je mehr Ziele du\r\nerfasst, desto schneller steigt die Heilung\r\ndes Hilfspfeils. Auch in der Luft."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_08_119",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "捉えた味方に向けて助真の矢を放ち、味方の傷を癒す\r\n空中でも発動可能",
+      "source_en": "Fire the True Aid Arrow at a targeted ally\r\nand heal their wounds.\r\nCan be activated even while in the air.",
+      "text": "Schieße Hilfspfeile auf die erfassten\r\nVerbündeten, um ihre Wunden zu heilen.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_08_120",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "助真の矢の威力を強化する\r\n空中でも発動可能",
+      "source_en": "Enhances the recovery power of the True Aid Arrow.\r\nCan be activated even while in the air.",
+      "text": "Erhöhe die Heilkraft des Hilfspfeils.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_08_121",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "前方に蹴りを放つ\r\n空中でも発動可能",
+      "source_en": "Kicks forward.\r\nCan be activated even while in the air.",
+      "text": "Tritt nach vorn.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_08_122",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "自身の傷を癒す\r\n空中でも発動可能",
+      "source_en": "Heal your wounds.\r\nCan be activated even while in the air.",
+      "text": "Heile deine eigenen Wunden.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_08_123",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "照準をより多数の目標に合わせ、狙いを定める\r\n空中でも発動可能",
+      "source_en": "Increase the maximum number of targets\r\nthat can be locked on while aiming.\r\nCan be activated even while in the air.",
+      "text": "Erfasse mehr Ziele gleichzeitig.\r\nAuch in der Luft einsetzbar."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_08_135",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "しがみついた状態から、魔矢を放ち\r\nスタミナを癒す魔法陣を発現させる",
+      "source_en": "While climbing an enemy, release a magickal\r\narrow that restores the stamina of party members near it.",
+      "text": "Feuere beim Festklammern einen\r\nMagiepfeil ab. Er erzeugt ein Feld,\r\ndas Ausdauer wiederherstellt."
+    },
+    {
+      "key": "NORMAL_SKILL_INFO_08_178",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "複数の魔矢を放つ攻撃スキルの捕捉対象を\r\n単体を捉えるシングルロックオンと\r\n複数を捉えるマルチロックオンに切り替える\r\n空中でも発動可能",
+      "source_en": "Switches magick arrow targeting\r\nbetween single-lock and multi-lock\r\nmodes. Aerial activation possible.",
+      "text": "Wechsle bei Angriffen mit mehreren\r\nMagiepfeilen zwischen Einzelziel und\r\nMehrfacherfassung.\r\nAuch in der Luft einsetzbar."
+    }
+  ]
+}

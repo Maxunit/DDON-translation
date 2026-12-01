@@ -1,0 +1,22 @@
+{
+  "gmd_path": "ui\\00_message\\quest_info\\q40200040_00.gmd",
+  "arc_path": "\\quest\\q40200040.arc",
+  "entries": [
+    {
+      "key": "q40200040_00_321",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "＜エリアオーダー＞魔赤島補給",
+      "source_en": "Area Order: Bloodbane Isle Resupply",
+      "text": "Gebietsauftrag: Nachschub für die Blutfluchinsel"
+    },
+    {
+      "key": "q40200040_00_321",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "魔赤島調査隊隊長として<LQIM>収集令を出す！\r\n隊の備蓄を確認していて気付いたのだが、かなり蓄えが少なくなってきているようだ\r\n調査中に目についたら採取を頼む！\r\n<LQVA>個あればひとまず十分だろう",
+      "source_en": "As the leader of the Bloodbane Isle\r\nexpedition team, I issue a \r\n<LQIM> collection order! \r\nI noticed that our reserves are running\r\nlow while checking the stock. Please gather\r\n<LQVA> if you come across any during your\r\ninvestigation. That should be enough for now.",
+      "text": "Der Erkundungstrupp hat einen Sammelauftrag:\r\n<LQIM>! Unsere\r\nVorräte werden knapp. Sammelt bei der\r\nErkundung, was ihr findet. <LQVA> Stück reichen\r\nvorerst."
+    }
+  ]
+}

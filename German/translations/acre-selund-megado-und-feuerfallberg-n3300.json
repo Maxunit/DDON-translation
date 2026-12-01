@@ -1,0 +1,126 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n3300.gmd",
+  "arc_path": "\\npc\\n3300.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "どうした、何か不都合でもあるのか？",
+      "source_en": "What's wrong, something the matter?",
+      "text": "Was ist los? Gibt's ein Problem?"
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "具合が悪いならそう言え\r\nタダでとはいかないが\r\n<VAL PRICE_INN>で寝床を用意してやる\r\nどうだ、休んでいくのか？",
+      "source_en": "If you're feeling unwell, just say so.\r\nIt won't be for free, but I can provide you with\r\na place to sleep at <VAL PRICE_INN>.\r\nSo, will you take a rest?",
+      "text": "Wenn du dich nicht gut fühlst, sag's. Für\r\n<VAL PRICE_INN> richte ich dir ein Bett her. Na, willst\r\ndu bleiben?"
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "具合が悪いなら寝床を用意してやる\r\nま、あんたみたいな人間が普段寝てるような\r\n静かで柔らかい寝床じゃあないがな\r\n――それでもいいか？",
+      "source_en": "If you're feeling unwell, I'll prepare a\r\nsleeping area for you.\r\nWell, it won't be the kind of quiet and soft bed\r\nthat someone like you usually sleeps in, though.\r\nIs that still alright?",
+      "text": "Wenn's dir schlecht geht, mach ich dir ein Bett\r\nfertig. Es ist nicht so ruhig und weich wie das,\r\nwas du gewohnt bist. Willst du dich trotzdem\r\nhinlegen?"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》か\r\n<VAL PRICE_WEAK>払えるっていうなら\r\nここで治してやるぜ\r\n手持ちの金は十分か？",
+      "source_en": "If you can pay <VAL PRICE_WEAK>, then I'll treat your\r\n[Weakness] right here.\r\nHave you that on hand?",
+      "text": "Du willst deine Schwäche behandeln lassen?\r\nFür <VAL PRICE_WEAK> mach ich das. Hast du genug\r\nGeld dabei?"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "Yes",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "No",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "――面白くもない冗談はやめろ\r\nそういうことをやってると\r\n本当に《弱化》した時に困るぞ",
+      "source_en": "—Stop with the bad jokes.\r\nIf you keep doing things like that, you'll really\r\nbe in trouble when you're actually weakened.",
+      "text": "Lass die schlechten Scherze. Wenn du so\r\nweitermachst, wirst du schon sehen, wie es\r\nsich anfühlt, wirklich geschwächt zu sein."
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "ここで寝ようと思ったら\r\n人の話し声や足音は絶えねぇうえに\r\n誰かが食ってる飯の臭いはするしで\r\n最初は苦労するかもしれねぇな",
+      "source_en": "If you're thinking of sleeping here, know this.\r\nYou'll be hearing conversation and footsteps all\r\nthrough the night, and you'll catch the\r\nsmell of someone eating.\r\nIt may be tough at first.",
+      "text": "Wenn du hier schlafen willst, gewöhn dich an\r\nStimmen und Schritte und daran, dass es\r\ndauernd nach Essen riecht. Anfangs ist das\r\nnicht leicht."
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "でも、慣れるとそれが\r\n\"安心する物音\"になるんだ\r\n不思議だろ",
+      "source_en": "But once you get used to it, that becomes\r\na \"reassuring sound\".\r\nStrange, isn't it?",
+      "text": "Wenn du dich daran gewöhnt hast, wirken die\r\nGeräusche beruhigend. Seltsam, was?"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "おい、外に出たら\r\nまた魔軍との戦いだろうが\r\n準備は万端にしていけ",
+      "source_en": "Hey, listen up!\r\nOnce you step outside, you'll be facing\r\nthe demon horde again.\r\nMake sure you're fully prepared.",
+      "text": "Sobald du draußen bist, kämpfst du wieder\r\ngegen die Dämonenarmee. Sei also auf alles\r\nvorbereitet."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "言っておくが、お前の心配をしてるんじゃない\r\nアッカーシェランの心配をしてるんだ\r\nお前には万全の状態で出発してもらわないと困る",
+      "source_en": "I'll tell you this, but I'm not worried about you.\r\nI'm worried about Acre Selund.\r\nI need you departing in perfect condition.",
+      "text": "Ich mach mir keine Sorgen um dich. Ich mach\r\nmir Sorgen um Acre Selund. Deshalb musst du\r\nin Bestform aufbrechen."
+    }
+  ]
+}

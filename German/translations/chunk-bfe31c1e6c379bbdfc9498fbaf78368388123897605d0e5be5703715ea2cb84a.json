@@ -8,7 +8,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME PAWN>をパーティーから外せませんでした",
       "source_en": "Could not remove \r\n<NAME PAWN> from the party.",
-      "text": "\r\n<NAME PAWN> konnte nicht aus der Gruppe entfernt werden."
+      "text": "<NAME PAWN>\r\nkonnte nicht aus der Gruppe entfernt werden."
     },
     {
       "key": "ana_party_pawn_remove_q",
@@ -64,7 +64,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME PAWN>の冒険回数が0になりました\r\nパーティーから外れます",
       "source_en": "The remaining adventures of \r\n<NAME PAWN> is now 0.\r\nThey will leave the party.",
-      "text": "\r\n<NAME PAWN> hat keine Abenteuer mehr übrig.\r\nDer Vasall verlässt die Gruppe."
+      "text": "<NAME PAWN> hat keine Abenteuer mehr übrig.\r\nDer Vasall verlässt die Gruppe."
     },
     {
       "key": "ana_pawn_crafter_dec",
@@ -80,7 +80,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME PAWN>のクラフト回数が0になりました",
       "source_en": "The remaining crafts of \r\n<NAME PAWN> is now 0.",
-      "text": "\r\n<NAME PAWN> hat keine Herstellungsaufträge mehr übrig."
+      "text": "<NAME PAWN>\r\nhat keine Herstellungsaufträge mehr übrig."
     },
     {
       "key": "ana_pawn_delete",
@@ -104,7 +104,7 @@
       "tag_source": "source_en",
       "source_jp": "保管ボックスの空きが足りないので装備品が消えますが、<NAME PAWN>を削除してよろしいですか？",
       "source_en": "There is not enough storage space to hold the\r\nequipment of <NAME PAWN>. \r\nAre you sure you want to delete?",
-      "text": "Im Lager ist nicht genug Platz für die\r\nAusrüstung von <NAME PAWN>.\r\nMöchtest du den Vasallen trotzdem löschen?"
+      "text": "Im Lager ist nicht genug Platz.\r\nDie Ausrüstung von <NAME PAWN>\r\ngeht beim Löschen verloren. Fortfahren?"
     },
     {
       "key": "ana_pawn_expedition_report_em_subjugation",
@@ -144,7 +144,7 @@
       "tag_source": "source_en",
       "source_jp": "ポーンが参加できる状態ではないためキャンセルされました",
       "source_en": "The pawn has been canceled because it has entered\r\na state where it can no longer participate.",
-      "text": "Dieser Vasall kann nicht mehr teilnehmen.\r\nEr wurde daher aus der Gruppe entfernt."
+      "text": "Die Teilnahme des Vasallen wurde abgebrochen,\r\nweil er derzeit nicht teilnehmen kann."
     },
     {
       "key": "ana_permit_friend",
@@ -240,7 +240,7 @@
       "tag_source": "source_en",
       "source_jp": "クイックパーティー中のため参加できません",
       "source_en": "You can no longer participate in a quick party\r\nbecause you are in a party.",
-      "text": "Die Schnellsuche ist nicht mehr verfügbar,\r\nweil du bereits in einer Gruppe bist."
+      "text": "Während der Schnellsuche kannst du\r\nnicht beitreten."
     },
     {
       "key": "ana_quick_pt_recruiting_ng",
@@ -248,7 +248,7 @@
       "tag_source": "source_en",
       "source_jp": "クイックパーティー中のため募集できません",
       "source_en": "You cannot recruit for quick party while in a\r\nfull party.",
-      "text": "Bei voller Gruppe steht die Schnellsuche\r\nnicht zur Verfügung."
+      "text": "Während der Schnellsuche kannst du\r\nkeine Mitspieler suchen."
     },
     {
       "key": "ana_quickparty_leave_ng",
@@ -264,7 +264,7 @@
       "tag_source": "source_en",
       "source_jp": "準備完了できなかったプレイヤーがいたため\r\n再マッチングを行います",
       "source_en": "Someone has declined the quick party invite.\r\nYou have begun re-matching.",
-      "text": "Jemand hat die Einladung abgelehnt.\r\nDie Schnellsuche läuft erneut."
+      "text": "Mindestens ein Spieler war nicht bereit.\r\nDie Schnellsuche beginnt erneut."
     },
     {
       "key": "ana_quickpt_fail_by_friend",
@@ -472,7 +472,7 @@
       "tag_source": "source_en",
       "source_jp": "続けてパーティーへの参加要請を送りますか？",
       "source_en": "Do you want to send a party participation request?",
-      "text": "Möchtest du eine Gruppenanfrage schicken?"
+      "text": "Möchtest du erneut eine\r\nGruppenanfrage schicken?"
     },
     {
       "key": "ana_skill_release_order_start",
@@ -480,7 +480,7 @@
       "tag_source": "source_en",
       "source_jp": "新しいジョブ修練の課題を開始しました",
       "source_en": "A new job training order has begun.",
-      "text": "Eine neue Aufgabe im Klassentraining ist verfügbar."
+      "text": "Eine neue Aufgabe im Klassentraining\r\nhat begonnen."
     }
   ],
   "schema_version": 1,

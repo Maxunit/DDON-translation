@@ -32,7 +32,7 @@
       "tag_source": "source_en",
       "source_jp": "周囲から <NAME TARGET> の気配が消えた",
       "source_en": "The signs of <NAME TARGET> \r\nhave disappeared from the surroundings.",
-      "text": "Von <NAME TARGET>\r\nist in der Nähe nichts mehr zu spüren."
+      "text": "Von <NAME TARGET> ist in der Nähe nichts mehr zu spüren."
     },
     {
       "key": "syslog_action_ensa",
@@ -48,7 +48,7 @@
       "tag_source": "source_en",
       "source_jp": "\"怨塊\"を失い、<NAME TARGET> の力が弱まっていく――",
       "source_en": "Grudge Pillars have been destroyed, <NAME TARGET>\r\nis weakening",
-      "text": "Die Grollsäulen sind zerstört.<NAME TARGET>\r\n verliert an Kraft."
+      "text": "Nach dem Verlust einer Grollsäule verliert <NAME TARGET> an Kraft."
     },
     {
       "key": "syslog_action_ensa_target_i",
@@ -200,7 +200,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET> が周囲の敵の標的になった",
       "source_en": "<NAME TARGET> \r\nhas become the target of the surrounding enemies.",
-      "text": "<NAME TARGET>\r\nist jetzt das Ziel der Gegner in der Nähe."
+      "text": "Gegner in der Nähe haben <NAME TARGET> im Visier."
     },
     {
       "key": "syslog_action_ikai_01",
@@ -208,7 +208,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET> が異界に飛ばされた――",
       "source_en": "<NAME TARGET> \r\nwas teleported to a different world",
-      "text": "<NAME TARGET>\r\nwurde in die Anderswelt versetzt."
+      "text": "<NAME TARGET> wurde in die Anderswelt versetzt."
     },
     {
       "key": "syslog_action_ikai_02",
@@ -336,7 +336,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET> が魔物を呼び寄せている――",
       "source_en": "<NAME TARGET> \r\nis calling monsters",
-      "text": "<NAME TARGET>\r\nlockt Monster an."
+      "text": "<NAME TARGET> lockt Monster an."
     },
     {
       "key": "syslog_action_summon_enemy02",
@@ -344,7 +344,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET> が魔物を召喚しようとしている――",
       "source_en": "<NAME TARGET> \r\nis summoning monsters",
-      "text": "<NAME TARGET>\r\nsteht kurz davor, Monster zu beschwören."
+      "text": "<NAME TARGET> will Monster beschwören."
     },
     {
       "key": "syslog_action_summon_enemy_clear",
@@ -360,7 +360,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET> が竜巻を起こそうとしている",
       "source_en": "<NAME TARGET> \r\nis about to create a tornado.",
-      "text": "<NAME TARGET>\r\nsteht kurz davor, einen Wirbelsturm zu entfesseln."
+      "text": "<NAME TARGET> will einen Wirbelsturm entfesseln."
     },
     {
       "key": "syslog_action_tornado_target",
@@ -368,7 +368,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET> が竜巻に狙われている",
       "source_en": "<NAME TARGET> \r\nhas become the target of the tornado.",
-      "text": "Der Wirbelsturm zielt auf <NAME TARGET>.\r\n"
+      "text": "Der Wirbelsturm zielt auf <NAME TARGET>."
     },
     {
       "key": "syslog_archieve_get",
@@ -376,7 +376,7 @@
       "tag_source": "source_en",
       "source_jp": "アチーブメント「<NAME ACHIEVE>」を獲得しました",
       "source_en": "Earned achievement\r\n\"<NAME ACHIEVE>\".",
-      "text": "Erfolg erzielt:\r\n„<NAME ACHIEVE>“."
+      "text": "Erfolg erzielt: „<NAME ACHIEVE>“."
     },
     {
       "key": "syslog_areamaster_ap_get",
@@ -392,7 +392,7 @@
       "tag_source": "source_en",
       "source_jp": "冒険ガイドにクエストが存在しないため\r\n現在のナビゲート設定を解除しました",
       "source_en": "Because there is no quest in the Adventure Guide,\r\nI have now canceled the current navigation\r\nsettings.",
-      "text": "Im Abenteuerleitfaden steht keine Quest mehr.\r\nDie bisherige Questnavigation\r\nwurde daher deaktiviert."
+      "text": "Keine Quest im Abenteuerführer. Questnavigation deaktiviert."
     },
     {
       "key": "syslog_battle_danger",
@@ -408,7 +408,7 @@
       "tag_source": "source_en",
       "source_jp": "<NAME TARGET>が行動不能になりました",
       "source_en": "<NAME TARGET> \r\nhas been incapacitated.",
-      "text": "<NAME TARGET>\r\nwurde handlungsunfähig."
+      "text": "<NAME TARGET> wurde handlungsunfähig."
     },
     {
       "key": "syslog_battle_die",

@@ -1,0 +1,134 @@
+{
+  "gmd_path": "ui\\00_message\\npc\\base\\n2502.gmd",
+  "arc_path": "\\npc\\n2502.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "戦士に休息の場を提供するのがわしの仕事だ\r\n宿の手配から弱化回復まで、何でも言ってくれ",
+      "source_en": "It is my job to provide a place\r\nof rest for warriors.\r\nFrom arranging accommodations to weakening\r\nrecovery, tell me anything you need.",
+      "text": "Ich sorge dafür, dass sich unsere Krieger\r\nausruhen können. Ob Bett oder Behandlung\r\ngegen Schwäche, sag's einfach."
+    },
+    {
+      "key": "",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "勇猛な戦士にも休息は必要だ\r\n必要な時に必要なだけ休まねばならん",
+      "source_en": "Even a brave warrior needs rest.\r\nYou must rest as much as\r\nnecessary, when necessary.",
+      "text": "Auch der tapferste Krieger braucht mal Ruhe.\r\nWenn du eine Pause brauchst, nimm dir so viel\r\nZeit wie nötig."
+    },
+    {
+      "key": "",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "寝床を使うなら<VAL PRICE_INN>貰うことになるが\r\nいいか？",
+      "source_en": "If you use the bed, you will have to pay <VAL PRICE_INN>\r\ngold, but are you okay with that?",
+      "text": "Ein Bett kostet <VAL PRICE_INN>. Einverstanden?"
+    },
+    {
+      "key": "",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "見ての通り、今は空いている\r\nよし、好きな寝床を使うといい！",
+      "source_en": "As you can see, it is currently vacant.\r\nAlright, you should use whichever\r\nsleeping spot you like!",
+      "text": "Wie du siehst, ist gerade nichts los. Such dir\r\neinfach ein Bett aus!"
+    },
+    {
+      "key": "",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "戦って、一時の休息を楽しむ――\r\nそしてまた戦いに出る！\r\nどうだ、これこそ戦士として理想の生活だろう",
+      "source_en": "Fight, and enjoy a momentary rest-- And then, go\r\nforth to battle again!\r\nHow is it? This is surely the ideal life as\r\na Soldier, isn't it?",
+      "text": "Kämpfen, die kurze Ruhe genießen und wieder\r\nin den Kampf ziehen! Das ist doch das Leben,\r\ndas sich jeder Krieger wünscht, was?"
+    },
+    {
+      "key": "",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "《弱化の治療》なら\r\n<VAL PRICE_WEAK>必要だが――",
+      "source_en": "If it's [Weakness Treatment], it's <VAL PRICE_WEAK>.\r\nWhat do you want to do?",
+      "text": "Wenn ich deine Schwäche behandeln soll,\r\nkostet es <VAL PRICE_WEAK> …"
+    },
+    {
+      "key": "",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "はい",
+      "source_en": "OK",
+      "text": "Ja"
+    },
+    {
+      "key": "",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "いいえ",
+      "source_en": "Cancel",
+      "text": "Nein"
+    },
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "ハッハッハ！\r\n弱化にはなっていないようだ\r\n弱気にはなっているようだがな",
+      "source_en": "Hahaha!\r\nYou don't seem to have weakened.\r\nYou seem to have become more timid, though.",
+      "text": "Hahaha! Geschwächt bist du nicht. Bloß ein\r\nbisschen kleinmütig, wie mir scheint!"
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "わしも今は引退してのんびりしているが\r\n鍛練は怠っていないぞ",
+      "source_en": "I am also currently retired and enjoying a\r\nleisurely life, but I have not\r\nneglected my training.",
+      "text": "Ich bin zwar nicht mehr im Dienst und lass es\r\nruhiger angehen. Mein Training lass ich aber\r\nnicht schleifen."
+    },
+    {
+      "key": "",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "――まずは身の証を立ててから\r\n来るべきじゃないのか？",
+      "source_en": "First, shouldn't we establish our\r\ncredibility before we come?",
+      "text": "Solltest du dich nicht erst vor dem Stamm\r\nbeweisen, bevor du hierherkommst?"
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "身の証を立てる前に\r\n休息を取りたいというなら\r\nそりゃ、かまわんが――",
+      "source_en": "Before proving your innocence, if you wish to\r\ntake some rest, Well then, it's fine...",
+      "text": "Wenn du dich vorher ein wenig ausruhen\r\nmöchtest, hab ich nichts dagegen …"
+    }
+  ]
+}

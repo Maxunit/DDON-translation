@@ -1,0 +1,22 @@
+{
+  "gmd_path": "ui\\00_message\\quest_info\\q40000175_00.gmd",
+  "arc_path": "\\quest\\q40000175.arc",
+  "entries": [
+    {
+      "key": "q40000175_00_175",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "取引",
+      "source_en": "Transactions",
+      "text": "Ein Tauschgeschäft"
+    },
+    {
+      "key": "q40000175_00_175",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "<LQIM>を持ってるか？\r\n<LQVA>個あるなら取引したい",
+      "source_en": "Do you have <LQIM>? \r\nI'd like to trade if you have <LQVA> pieces.",
+      "text": "Hast du <LQIM>?\r\nWenn du <LQVA> Stück übrig hast, würde ich gern\r\nhandeln."
+    }
+  ]
+}

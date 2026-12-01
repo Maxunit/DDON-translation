@@ -1,0 +1,182 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\custom_skill_info_07.gmd",
+  "arc_path": "\\skill\\custom_skill_data_07.arc",
+  "entries": [
+    {
+      "key": "CUSTOM_SKILL_INFO_07_80",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "大剣を突き刺し、勢いよく斬り上げる\r\n敵を高く打ち上げることが可能\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６でモーション変化／攻撃ヒット数増加</COL>",
+      "source_en": "Stabs foes then fiercely slashes upward.\r\nCan send foes flying high into the air.\r\n<COL ffdc78>LV ↑: Increases damage.\r\nLV.6: Motion changes. Increases number of hits.</COL>",
+      "text": "Stoße mit dem Großschwert zu und\r\nreiße es hoch. Das schleudert Gegner\r\nhoch in die Luft.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Andere Bewegung und mehr Treffer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_82",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "大剣の切っ先を前方に構え、\r\n敵を押しこみながら突進する\r\n<PADM>左スティック<KEYM>移動キー</KEYM>で任意方向へ移動できる\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で移動距離が延長／攻撃ヒット数増加</COL>",
+      "source_en": "Charge forward with blade extended,\r\nknocking down any caught in its path.\r\n<PADM>Left stick<KEYM>movement keys</KEYM> steer charge. \r\n<COL ffdc78>LV+: Boosts attack power. \r\nLV6: Extends range/hits more times.</COL> ",
+      "text": "Stürme mit vorgestreckter Klinge voran\r\nund schiebe Gegner vor dir her.\r\nSteuere mit <PADM>dem linken Stick<KEYM>den Bewegungstasten</KEYM>.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Weiterer Anlauf und mehr Treffer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_81",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "前方に踏み込みながら剣の柄を打ち込む\r\n敵を怯ませやすく、怒り状態の敵のスタミナも\r\n減らしやすい\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６でスタミナ消費減少／攻撃範囲拡大</COL>",
+      "source_en": "Steps forward with hilt strike. Easily staggers\r\nenemies and drains enraged stamina.\r\n<COL ffdc78>LV ↑: Boosts attack power. \r\nLV6: Cuts stamina cost / Extends range.</COL>",
+      "text": "Setze vor und schlage mit dem Knauf zu.\r\nBringt Gegner leicht ins Taumeln. Zehrt\r\nstark an der Ausdauer wütender Gegner.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Weniger Ausdauerverbrauch\r\nund größerer Wirkungsbereich.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_83",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "後方へ避けつつ攻撃を繰り出す\r\nとっさの回避手段としても有効\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６でモーション変化／追加入力で追加攻撃\r\n敵の攻撃を直前回避時、追加攻撃の威力上昇</COL>",
+      "source_en": "Steps backward in a swift evasive maneuver\r\nwhile delivering a slashing blow.\r\n<COL ffdc78>LV ↑: Increases damage.\r\nLV.6: Motion changes with an additional attack.\r\nAdds an additional input.</COL>",
+      "text": "Springe zurück und schlage dabei zu.\r\nSo kannst du kurzfristig ausweichen.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Andere Bewegung. Nochmal\r\ndrücken, um nachzusetzen. Der Folgehieb\r\ntrifft härter nach knappem Ausweichen.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_84",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "素早く大剣を回転させ、\r\n自身の全周囲になぎ払い攻撃を繰り出す\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で攻撃範囲拡大</COL>",
+      "source_en": "Spins the blade in a swift circle,\r\nslashing at foes all around the user.\r\n<COL ffdc78>LV ↑: Increases damage.\r\nLV.6: Increases the range of the effect.</COL>",
+      "text": "Wirble das Großschwert rasch im Kreis\r\nund triff Gegner um dich herum.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Größerer Wirkungsbereich.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_85",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "力を溜め、刀身で敵を叩きつける\r\n敵を気絶させやすい\r\n溜め満了の瞬間にボタンを離すと威力大幅上昇\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で溜め段階拡張（１→２）</COL>",
+      "source_en": "Charges power to slam foes with blade.\r\nHigh Stun potential. Perfect release\r\ntiming maximizes damage. \r\n<COL ffdc78>LV ↑: +Damage. LV6: Gains charge tier (1→2).</COL>",
+      "text": "Sammle Kraft und schlage mit der Klinge zu.\r\nDas betäubt Gegner leicht. Lass bei voller\r\nLadung sofort los, um härter zu treffen.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Zwei Ladestufen statt einer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_87",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "上空に対して鋭い突きを繰り出す\r\n空中の敵などに有効\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で攻撃範囲拡大／攻撃ヒット数増加</COL>",
+      "source_en": "Thrust your blade with great force into the air.\r\nEspecially effective against aerial enemies.\r\n<COL ffdc78>LV ↑: Increases damage.\r\nLV.6: Increases the range of the effect.\r\nIncreases number of hits.</COL>",
+      "text": "Führe einen scharfen Stoß nach oben aus.\r\nWirkt gut gegen Gegner in der Luft.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Trifft einen größeren Bereich\r\nund kann öfter treffen.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_86",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "大剣を構えて待機、敵の攻撃を弾き返した後、\r\n連続動作で反撃する\r\n敵の攻撃を弾き返したときのみ、連続行動を行う\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で攻撃ヒット数増加／受付時間延長</COL>",
+      "source_en": "Readies greatsword to parry enemy attacks,\r\nfollowed by counter combo. Only executes\r\nchain after successful parry. \r\n<COL ffdc78>LV ↑: +Damage. LV6: +Hits/Longer parry window.</COL>",
+      "text": "Geh in Abwehrstellung. Wehre einen Angriff\r\nmit dem Großschwert ab und kontere\r\nmit einer Hiebfolge.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Mehr Treffer und mehr Zeit\r\nzum Abfangen des Angriffs.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_90",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "一歩踏み込み、敵の攻撃を受けとめる。様々な動作\r\nから発動することができる（連続では行えない）\r\n攻撃を受けとめるとリベンジゲージが大きく増加\r\n<COL ffdc78>LV UP毎にリベンジゲージ蓄積値上昇\r\nLV.６でのけぞり、吹き飛び中でも発動可能</COL>",
+      "source_en": "Steps forward to absorb enemy attacks.\r\nCan cancel many actions (but not itself).\r\nSuccessfully absorbing fills revenge gauge\r\nsignificantly. \r\n<COL ffdc78>LV ↑: +gauge gain. \r\nLV6: Can activate during hitstun.</COL>",
+      "text": "Tritt vor und fange den Angriff ab.\r\nAus vielen Aktionen heraus einsetzbar.\r\nVor dem nächsten Einsatz kurz warten.\r\nAbfangen füllt die Racheleiste stark.\r\n<COL ffdc78>Je Stufe füllt sich die Racheleiste stärker.\r\nStufe 6: Einsatz auch beim Taumeln\r\noder Wegschleudern möglich.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_89",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "大剣を左右交互に振り下ろし、連続して敵を斬り刻む\r\nボタンの連打で攻撃回数が増加する\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で最大攻撃回数増加（７→１１）</COL>",
+      "source_en": "Alternates greatsword swings to shred foes.\r\nRapid inputs increase attack count.\r\n<COL ffdc78>LV ↑: +Damage. LV6: Max hits increased (7→11).</COL>",
+      "text": "Hiebe von links und rechts halten\r\nden Gegner unter Druck. Drücke die\r\nTaste wiederholt für mehr Hiebe.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Bis zu elf Hiebe statt sieben.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_91",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "高く跳躍し、一点集中で力強く大剣を突き立てる\r\n攻撃範囲は狭いが威力は絶大\r\n落下距離により威力が上昇\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で攻撃ヒット数増加</COL>",
+      "source_en": "Jump high and deliver a focused,\r\npowerful greatsword strike. Small\r\nrange but devastating damage.\r\nDamage increases with drop distance. \r\n<COL ffdc78>LV ↑: +Damage. LV6: +Hits per attack.</COL>",
+      "text": "Springe hoch und ramme das Großschwert\r\nmit Wucht auf einen Punkt. Der Treffer\r\nrichtet auf engem Raum hohen Schaden an.\r\nJe tiefer der Sturz, desto mehr Schaden.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Mehr Treffer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_88",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "力を十分に溜めた後、渾身の一撃を繰り出す\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で剣に風圧が追加／攻撃ヒット数増加</COL>",
+      "source_en": "After channeling enough energy, release\r\na devastating slash with your body's entire might.\r\n<COL ffdc78>LV ↑: Increases damage of skill.\r\nLV.6: Adds wind pressure to the blade and increases number\r\nof hits.</COL>",
+      "text": "Sammle Kraft und führe einen\r\nSchwerthieb mit aller Macht aus.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Winddruck um die Klinge\r\nund mehr Treffer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_139",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "しがみついた状態から大剣で揺さぶりながら抉る\r\nボタンの連打で揺さぶり回数が増加する\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で一定回数揺さぶると攻撃速度が上昇し\r\n引き抜き時の攻撃ヒット数が増加する</COL>",
+      "source_en": "While climbing an enemy, thrust the blade\r\ndeep into them and vigorously shake it around.\r\nThe number of shakes increases with repeated button presses.\r\n<COL ffdc78>LV ↑: Increases damage of skill.\r\nLV.6: Increases maximum number of shakes.</COL>",
+      "text": "Ramme beim Festklammern das Schwert\r\nin den Gegner und rüttle an der Klinge.\r\nDrücke wiederholt, um öfter zu rütteln.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Nach mehrmaligem Rütteln\r\nsteigt das Angriffstempo. Beim\r\nHerausziehen trifft die Klinge öfter.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_140",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "渾身の力で大剣を地面に突き刺し、大地を揺るがす\r\n地上ではボタンの長押し、空中では発動時の落下距離\r\nにより威力が上昇。倒れた状態の敵に対し真価を発揮\r\n<COL ffdc78>LV UP毎に攻撃威力の上昇\r\nLV.６で溜め段階上昇（１→２）</COL>",
+      "source_en": "Plunges greatsword with full force, shaking\r\nthe earth. Holding button (ground) or fall height\r\n(air) increases damage. Most effective against\r\ndowned foes. \r\n<COL ffdc78>LV ↑: +Damage. LV6: Charge tier up (1→2).</COL>",
+      "text": "Ramme das Großschwert in den Boden\r\nund lass die Erde beben. Wirkt besonders\r\ngut gegen Gegner am Boden. Längeres Laden\r\nund größere Fallhöhe erhöhen den Schaden.\r\n<COL ffdc78>Je Stufe mehr Schaden.\r\nStufe 6: Zwei Ladestufen statt einer.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_180",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nダメージ量が増加\r\nリベンジゲージ最大時に威力が上昇／ヒット数増加\r\n<COL ff7878>亜人／鬼人／巨人系の敵に与えるダメージ量が増加</COL>",
+      "source_en": "EX Additional Effects:\r\nIncrease damage.\r\nFurther increase damage when revenge gauge is full.\r\n<COL ff7878>Further increase damage to Demihuman/Ogre/Giant enemies.</COL>",
+      "text": "Zusätzliche EX-Effekte\r\nMehr Schaden. Bei voller Racheleiste\r\nsteigt der Schaden weiter und du triffst öfter.\r\n<COL ff7878>Mehr Schaden gegen Halbmenschen,\r\nOgerwesen und Riesen.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_181",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n攻撃を受ける瞬間に発動すると\r\nダメージ量が増加すると同時に\r\n攻撃を敵に接触させる度にリベンジゲージが増加\r\nスタミナが続くか中断しない限り、突進を継続できる",
+      "source_en": "EX Additional Effects:\r\nIf this skill is used before being hit, damage increases and\r\nrevenge gauge increases as you hit enemies.",
+      "text": "Zusätzliche EX-Effekte\r\nBeim Auslösen unmittelbar vor einem\r\nerlittenen Treffer steigt der Schaden.\r\nJeder Treffer füllt dann die Racheleiste.\r\nDu stürmst weiter, bis die Ausdauer\r\nerschöpft ist oder du abbrichst."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_182",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nダメージ量が増加\r\n気絶攻力が増加\r\n攻撃回数が増加（１→２）\r\n２回目の攻撃はボタン長押しで溜め可能",
+      "source_en": "EX Additional Effects:\r\nIncrease damage.\r\nIncrease Stun Power.\r\nIncrease the number of hits (1→2).\r\nThe second hit can be activated by pressing\r\nand holding the assigned button.",
+      "text": "Zusätzliche EX-Effekte\r\nMehr Schaden und höhere Betäubungskraft.\r\nZwei Schläge statt einem. Halte die Taste,\r\num den zweiten Schlag aufzuladen."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_183",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nチャンス攻力がやや増加\r\n疲労攻力がやや増加\r\n<COL ff7878>戦甲を攻撃時、ダメージ量が増加</COL>",
+      "source_en": "EX Additional Effects:\r\nSlightly increase Chance Attack.\r\nSlightly increase exhaust power.\r\n<COL ff7878>Further increase damage against War-Ready enemies</COL>",
+      "text": "Zusätzliche EX-Effekte\r\nChancen- und Erschöpfungskraft\r\nsteigen leicht.\r\n<COL ff7878>Mehr Schaden gegen Kriegsrüstungen.</COL>"
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_225",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nダメージ量が増加\r\nリベンジゲージ最大時に威力が上昇\r\n敵の攻撃を直前回避すると追加攻撃のすり抜け時間が延長",
+      "source_en": "EX Additional Effects:\r\nIncrease damage.\r\nFurther increase damage when revenge gauge is full.\r\nIncrease invulnerability duration if you avoid the enemy at the\r\nclosest possible moment.",
+      "text": "Zusätzliche EX-Effekte\r\nMehr Schaden, besonders bei voller\r\nRacheleiste. Nach knappem Ausweichen\r\nmacht der Folgehieb länger unverwundbar."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_226",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n敵の攻撃を直前回避すると\r\n追加攻撃のダメージ量が増加すると同時に\r\n攻撃を敵に接触させる度にリベンジゲージが増加",
+      "source_en": "EX Additional Effects:\r\nIncrease damage of the additional hits after evasion\r\nif you avoid the enemy at the closest possible moment.\r\nIncrease revenge gauge as you hit enemies.",
+      "text": "Zusätzliche EX-Effekte\r\nNach knappem Ausweichen richtet der\r\nFolgehieb mehr Schaden an und füllt\r\ndie Racheleiste mit jedem Treffer."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_227",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\nモーションが変化し、攻撃ヒット数が増加\r\nのけぞり中にも発動可能",
+      "source_en": "EX Additional Effects:\r\nChange motions, increase the number of hits.\r\nCan be used when staggered.",
+      "text": "Zusätzliche EX-Effekte\r\nAndere Bewegung und mehr Treffer.\r\nAuch beim Taumeln einsetzbar."
+    },
+    {
+      "key": "CUSTOM_SKILL_INFO_07_228",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "【ＥＸ追加効果】\r\n吹き飛ばし力が増加\r\n前方への攻撃範囲が大幅に拡張",
+      "source_en": "EX Additional Effects:\r\nIncrease Knockdown Power.\r\nExtend the range of the attack forward.",
+      "text": "Zusätzliche EX-Effekte\r\nMehr Wucht. Der Angriff reicht\r\nwesentlich weiter nach vorn."
+    }
+  ]
+}

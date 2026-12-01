@@ -1,0 +1,4622 @@
+{
+  "gmd_path": "ui\\00_message\\named\\named_param.gmd",
+  "arc_path": "\\ui\\gui_cmn.arc",
+  "entries": [
+    {
+      "key": "namedparam_1739",
+      "read_index": "1232",
+      "tag_source": "source_en",
+      "source_jp": "先遣隊",
+      "source_en": " Vanguard ",
+      "text": " Vorhut: "
+    },
+    {
+      "key": "namedparam_1740",
+      "read_index": "1233",
+      "tag_source": "source_en",
+      "source_jp": "悪しき竜軍甲兵",
+      "source_en": " Evil Dragon Army Armored Soldiers ",
+      "text": " Panzertruppe des Bösen Drachen: "
+    },
+    {
+      "key": "namedparam_1741",
+      "read_index": "1234",
+      "tag_source": "source_en",
+      "source_jp": "第一悪しき竜軍本隊",
+      "source_en": " Main force of the First Evil Dragon Army ",
+      "text": " 1. Hauptkorps des Bösen Drachen "
+    },
+    {
+      "key": "namedparam_1742",
+      "read_index": "1235",
+      "tag_source": "source_en",
+      "source_jp": "第一悪しき竜軍本隊",
+      "source_en": " Main force of the First Evil Dragon Army ",
+      "text": " 1. Hauptkorps des Bösen Drachen "
+    },
+    {
+      "key": "namedparam_1743",
+      "read_index": "1236",
+      "tag_source": "source_en",
+      "source_jp": "第一増援部隊",
+      "source_en": " First Reinforcement Unit ",
+      "text": " Erster Verstärkungstrupp "
+    },
+    {
+      "key": "namedparam_1744",
+      "read_index": "1237",
+      "tag_source": "source_en",
+      "source_jp": "第二悪しき竜軍本隊",
+      "source_en": " The Second Evil Dragon Army Main Unit ",
+      "text": " 2. Hauptkorps des Bösen Drachen "
+    },
+    {
+      "key": "namedparam_1745",
+      "read_index": "1238",
+      "tag_source": "source_en",
+      "source_jp": "第二悪しき竜軍本隊",
+      "source_en": " The Second Evil Dragon Army Main Unit ",
+      "text": " 2. Hauptkorps des Bösen Drachen "
+    },
+    {
+      "key": "namedparam_1746",
+      "read_index": "1239",
+      "tag_source": "source_en",
+      "source_jp": "第二増援部隊",
+      "source_en": " Second Reinforcement Unit ",
+      "text": " Zweiter Verstärkungstrupp "
+    },
+    {
+      "key": "namedparam_1747",
+      "read_index": "1240",
+      "tag_source": "source_en",
+      "source_jp": "第三悪しき竜軍本隊",
+      "source_en": " Third Evil Dragon Army Main Unit ",
+      "text": " 3. Hauptkorps des Bösen Drachen "
+    },
+    {
+      "key": "namedparam_1748",
+      "read_index": "1241",
+      "tag_source": "source_en",
+      "source_jp": "第三悪しき竜軍本隊",
+      "source_en": " Third Evil Dragon Army Main Unit ",
+      "text": " 3. Hauptkorps des Bösen Drachen "
+    },
+    {
+      "key": "namedparam_1749",
+      "read_index": "1242",
+      "tag_source": "source_en",
+      "source_jp": "第三増援部隊",
+      "source_en": " Third Reinforcement Unit ",
+      "text": " Dritter Verstärkungstrupp "
+    },
+    {
+      "key": "namedparam_1750",
+      "read_index": "1243",
+      "tag_source": "source_en",
+      "source_jp": "謎のオーク",
+      "source_en": " Mysterious Orc ",
+      "text": " Rätselhafter Ork "
+    },
+    {
+      "key": "namedparam_1751",
+      "read_index": "1244",
+      "tag_source": "source_en",
+      "source_jp": "捕虜の見張り",
+      "source_en": " Prisoner's Guard ",
+      "text": " Gefangenenwache "
+    },
+    {
+      "key": "namedparam_1752",
+      "read_index": "1245",
+      "tag_source": "source_en",
+      "source_jp": "村を襲撃する",
+      "source_en": " Village Raiding ",
+      "text": " Dorfüberfall: "
+    },
+    {
+      "key": "namedparam_1753",
+      "read_index": "1246",
+      "tag_source": "source_en",
+      "source_jp": "占領軍の大将",
+      "source_en": " Occupation Army Leader ",
+      "text": " General der Besatzungstruppen "
+    },
+    {
+      "key": "namedparam_1754",
+      "read_index": "1247",
+      "tag_source": "source_en",
+      "source_jp": "砦を占拠する",
+      "source_en": " Fort Occupying ",
+      "text": " Festungsbesatzer: "
+    },
+    {
+      "key": "namedparam_1755",
+      "read_index": "1248",
+      "tag_source": "source_en",
+      "source_jp": "ロスギルを狙うオーク",
+      "source_en": " Orc Aiming For Rothgill ",
+      "text": " Ork, der Rothgill bedroht "
+    },
+    {
+      "key": "namedparam_1756",
+      "read_index": "1249",
+      "tag_source": "source_en",
+      "source_jp": "洞窟の主",
+      "source_en": " Master of the Grotto ",
+      "text": " Herr der Grotte "
+    },
+    {
+      "key": "namedparam_1757",
+      "read_index": "1250",
+      "tag_source": "source_en",
+      "source_jp": "行く手を阻む",
+      "source_en": " Obstructing ",
+      "text": " Wegblockade: "
+    },
+    {
+      "key": "namedparam_1758",
+      "read_index": "1251",
+      "tag_source": "source_en",
+      "source_jp": "獣の将",
+      "source_en": " Beast Commander ",
+      "text": " Bestiengeneral "
+    },
+    {
+      "key": "namedparam_1759",
+      "read_index": "1252",
+      "tag_source": "source_en",
+      "source_jp": "砦を占拠する",
+      "source_en": " Fort Occupying ",
+      "text": " Festungsbesatzer: "
+    },
+    {
+      "key": "namedparam_1760",
+      "read_index": "1253",
+      "tag_source": "source_en",
+      "source_jp": "将の腰巾着",
+      "source_en": " Warlord's Lackey ",
+      "text": " Handlanger des Generals "
+    },
+    {
+      "key": "namedparam_1761",
+      "read_index": "1254",
+      "tag_source": "source_en",
+      "source_jp": "襲撃の",
+      "source_en": " Raid ",
+      "text": " Überfall: "
+    },
+    {
+      "key": "namedparam_1762",
+      "read_index": "1255",
+      "tag_source": "source_en",
+      "source_jp": "襲撃の",
+      "source_en": " Raid ",
+      "text": " Überfall: "
+    },
+    {
+      "key": "namedparam_1763",
+      "read_index": "1256",
+      "tag_source": "source_en",
+      "source_jp": "進軍の",
+      "source_en": " Marching ",
+      "text": " Auf dem Vormarsch: "
+    },
+    {
+      "key": "namedparam_1764",
+      "read_index": "1257",
+      "tag_source": "source_en",
+      "source_jp": "進軍の",
+      "source_en": " Marching ",
+      "text": " Auf dem Vormarsch: "
+    },
+    {
+      "key": "namedparam_1765",
+      "read_index": "1258",
+      "tag_source": "source_en",
+      "source_jp": "ジフール城の門番",
+      "source_en": " Jifule Castle Gatekeeper ",
+      "text": " Torwächter der Festung Jifule "
+    },
+    {
+      "key": "namedparam_1766",
+      "read_index": "1259",
+      "tag_source": "source_en",
+      "source_jp": "ジフール城の門番",
+      "source_en": " Jifule Castle Gatekeeper ",
+      "text": " Torwächter der Festung Jifule "
+    },
+    {
+      "key": "namedparam_1767",
+      "read_index": "1260",
+      "tag_source": "source_en",
+      "source_jp": "ジフール城の門番",
+      "source_en": " Jifule Castle Gatekeeper ",
+      "text": " Torwächter der Festung Jifule "
+    },
+    {
+      "key": "namedparam_1768",
+      "read_index": "1261",
+      "tag_source": "source_en",
+      "source_jp": "古の扉の番兵",
+      "source_en": " Old Door Guard ",
+      "text": " Wächter des alten Tors "
+    },
+    {
+      "key": "namedparam_1769",
+      "read_index": "1262",
+      "tag_source": "source_en",
+      "source_jp": "古の扉の番兵",
+      "source_en": " Old Door Guard ",
+      "text": " Wächter des alten Tors "
+    },
+    {
+      "key": "namedparam_1770",
+      "read_index": "1263",
+      "tag_source": "source_en",
+      "source_jp": "居残り番兵",
+      "source_en": " Detainee Guard ",
+      "text": " Zurückgebliebene Wache "
+    },
+    {
+      "key": "namedparam_1771",
+      "read_index": "1264",
+      "tag_source": "source_en",
+      "source_jp": "捕虜の見張り",
+      "source_en": " Prisoner's Guard ",
+      "text": " Gefangenenwache "
+    },
+    {
+      "key": "namedparam_1776",
+      "read_index": "1269",
+      "tag_source": "source_en",
+      "source_jp": "砦外雑兵",
+      "source_en": " Troop outside the Fort ",
+      "text": " Soldat vor der Festung "
+    },
+    {
+      "key": "namedparam_1777",
+      "read_index": "1270",
+      "tag_source": "source_en",
+      "source_jp": "正門の番人",
+      "source_en": " Main Gate Guard ",
+      "text": " Haupttorwache "
+    },
+    {
+      "key": "namedparam_1778",
+      "read_index": "1271",
+      "tag_source": "source_en",
+      "source_jp": "砦外雑兵",
+      "source_en": " Troop outside the Fort ",
+      "text": " Soldat vor der Festung "
+    },
+    {
+      "key": "namedparam_1779",
+      "read_index": "1272",
+      "tag_source": "source_en",
+      "source_jp": "砦内雑兵",
+      "source_en": " Troop inside the Fort ",
+      "text": " Soldat in der Festung "
+    },
+    {
+      "key": "namedparam_1780",
+      "read_index": "1273",
+      "tag_source": "source_en",
+      "source_jp": "敵陣旗に集う雑兵",
+      "source_en": " Troop Gathering at Enemy Flags ",
+      "text": " Soldat am feindlichen Banner "
+    },
+    {
+      "key": "namedparam_1781",
+      "read_index": "1274",
+      "tag_source": "source_en",
+      "source_jp": "兵器・補強隊",
+      "source_en": " Weapon Reinforcement Unit ",
+      "text": " Trupp zur Waffenverstärkung "
+    },
+    {
+      "key": "namedparam_1782",
+      "read_index": "1275",
+      "tag_source": "source_en",
+      "source_jp": "番兵",
+      "source_en": " Guard ",
+      "text": " Wachsoldat "
+    },
+    {
+      "key": "namedparam_1783",
+      "read_index": "1276",
+      "tag_source": "source_en",
+      "source_jp": "陣地防衛隊長",
+      "source_en": " Encampment Defense Commander ",
+      "text": " Kommandant der Lagerwache "
+    },
+    {
+      "key": "namedparam_1784",
+      "read_index": "1277",
+      "tag_source": "source_en",
+      "source_jp": "陣地防衛兵",
+      "source_en": " Encampment Defense Troop ",
+      "text": " Soldat der Lagerwache "
+    },
+    {
+      "key": "namedparam_1785",
+      "read_index": "1278",
+      "tag_source": "source_en",
+      "source_jp": "敵陣守護隊長",
+      "source_en": " Enemy Camp Guard Commander ",
+      "text": " Kommandant der Feindlagerwache "
+    },
+    {
+      "key": "namedparam_1786",
+      "read_index": "1279",
+      "tag_source": "source_en",
+      "source_jp": "敵陣守護兵",
+      "source_en": " Enemy Camp Guard Troop ",
+      "text": " Soldat der Feindlagerwache "
+    },
+    {
+      "key": "namedparam_1787",
+      "read_index": "1280",
+      "tag_source": "source_en",
+      "source_jp": "砲撃場兵",
+      "source_en": " Bombardment Location Troop ",
+      "text": " Geschützbediener "
+    },
+    {
+      "key": "namedparam_1788",
+      "read_index": "1281",
+      "tag_source": "source_en",
+      "source_jp": "陣地防衛隊長",
+      "source_en": " Encampment Defense Commander ",
+      "text": " Kommandant der Lagerwache "
+    },
+    {
+      "key": "namedparam_1789",
+      "read_index": "1282",
+      "tag_source": "source_en",
+      "source_jp": "陣地防衛兵",
+      "source_en": " Encampment Defense Troop ",
+      "text": " Soldat der Lagerwache "
+    },
+    {
+      "key": "namedparam_1790",
+      "read_index": "1283",
+      "tag_source": "source_en",
+      "source_jp": "陣地防衛隊長",
+      "source_en": " Encampment Defense Commander ",
+      "text": " Kommandant der Lagerwache "
+    },
+    {
+      "key": "namedparam_1791",
+      "read_index": "1284",
+      "tag_source": "source_en",
+      "source_jp": "陣地防衛兵",
+      "source_en": " Encampment Defense Troop ",
+      "text": " Soldat der Lagerwache "
+    },
+    {
+      "key": "namedparam_1795",
+      "read_index": "1288",
+      "tag_source": "source_en",
+      "source_jp": "魔領進攻軍雑兵",
+      "source_en": " Invasion Force Grunt ",
+      "text": " Fußsoldat des Invasionsheers "
+    },
+    {
+      "key": "namedparam_1796",
+      "read_index": "1289",
+      "tag_source": "source_en",
+      "source_jp": "魔領進攻軍一等兵",
+      "source_en": " Invasion Force Soldier ",
+      "text": " Gefreiter des Invasionsheers "
+    },
+    {
+      "key": "namedparam_1797",
+      "read_index": "1290",
+      "tag_source": "source_en",
+      "source_jp": "魔領進攻軍特攻兵",
+      "source_en": " Invasion Force Assault Trooper ",
+      "text": " Stoßsoldat des Invasionsheers "
+    },
+    {
+      "key": "namedparam_1798",
+      "read_index": "1291",
+      "tag_source": "source_en",
+      "source_jp": "・エクストラ",
+      "source_en": " (Extra) ",
+      "text": " (Extra) "
+    },
+    {
+      "key": "namedparam_1799",
+      "read_index": "1292",
+      "tag_source": "source_en",
+      "source_jp": "・エクストラ",
+      "source_en": " (Extra) ",
+      "text": " (Extra) "
+    },
+    {
+      "key": "namedparam_1800",
+      "read_index": "1293",
+      "tag_source": "source_en",
+      "source_jp": "・エクストラ",
+      "source_en": " (Extra) ",
+      "text": " (Extra) "
+    },
+    {
+      "key": "namedparam_1801",
+      "read_index": "1294",
+      "tag_source": "source_en",
+      "source_jp": "・エクストラ",
+      "source_en": " (Extra) ",
+      "text": " (Extra) "
+    },
+    {
+      "key": "namedparam_1802",
+      "read_index": "1295",
+      "tag_source": "source_en",
+      "source_jp": "泉の守護者",
+      "source_en": " Guardian of the Spring ",
+      "text": " Hüter der Quelle "
+    },
+    {
+      "key": "namedparam_1803",
+      "read_index": "1296",
+      "tag_source": "source_en",
+      "source_jp": "最終練磨",
+      "source_en": " Final Test ",
+      "text": " Letzte Prüfung: "
+    },
+    {
+      "key": "namedparam_1804",
+      "read_index": "1297",
+      "tag_source": "source_en",
+      "source_jp": "最終練磨",
+      "source_en": " Final Test ",
+      "text": " Letzte Prüfung: "
+    },
+    {
+      "key": "namedparam_1808",
+      "read_index": "1301",
+      "tag_source": "source_en",
+      "source_jp": "伝令士官",
+      "source_en": " Aide-de-camp ",
+      "text": " Meldeoffizier: "
+    },
+    {
+      "key": "namedparam_1825",
+      "read_index": "1302",
+      "tag_source": "source_en",
+      "source_jp": "ロスギル襲撃部隊",
+      "source_en": " Rothgill Raid Force ",
+      "text": " Angriffstrupp vor Rothgill "
+    },
+    {
+      "key": "namedparam_1826",
+      "read_index": "1303",
+      "tag_source": "source_en",
+      "source_jp": "試練を与えし竜",
+      "source_en": " Dragon That Bestows Trials ",
+      "text": " Drache der Prüfungen "
+    },
+    {
+      "key": "namedparam_1827",
+      "read_index": "1304",
+      "tag_source": "source_en",
+      "source_jp": "試練",
+      "source_en": " Trial ",
+      "text": " Prüfung: "
+    },
+    {
+      "key": "namedparam_1828",
+      "read_index": "1305",
+      "tag_source": "source_en",
+      "source_jp": "拠点防衛",
+      "source_en": " Base Defense ",
+      "text": " Stützpunktwache: "
+    },
+    {
+      "key": "namedparam_1829",
+      "read_index": "1306",
+      "tag_source": "source_en",
+      "source_jp": "防衛士官",
+      "source_en": " Defense Officer ",
+      "text": " Wachoffizier: "
+    },
+    {
+      "key": "namedparam_1831",
+      "read_index": "1308",
+      "tag_source": "source_en",
+      "source_jp": "トリンの家畜",
+      "source_en": " Thorin's Livestock ",
+      "text": " Thorins Vieh "
+    },
+    {
+      "key": "namedparam_1832",
+      "read_index": "1309",
+      "tag_source": "source_en",
+      "source_jp": "？？？",
+      "source_en": " ？？？ ",
+      "text": " ？？？ "
+    },
+    {
+      "key": "namedparam_1833",
+      "read_index": "1310",
+      "tag_source": "source_en",
+      "source_jp": "？？？",
+      "source_en": " ？？？ ",
+      "text": " ？？？ "
+    },
+    {
+      "key": "namedparam_1834",
+      "read_index": "1311",
+      "tag_source": "source_en",
+      "source_jp": "試練",
+      "source_en": " Trial ",
+      "text": " Prüfung: "
+    },
+    {
+      "key": "namedparam_1836",
+      "read_index": "1312",
+      "tag_source": "source_en",
+      "source_jp": "処刑官",
+      "source_en": " Execution Officer ",
+      "text": " Scharfrichter: "
+    },
+    {
+      "key": "namedparam_1837",
+      "read_index": "1313",
+      "tag_source": "source_en",
+      "source_jp": "処刑長",
+      "source_en": " Execution Head ",
+      "text": " Oberster Scharfrichter: "
+    },
+    {
+      "key": "namedparam_1838",
+      "read_index": "1314",
+      "tag_source": "source_en",
+      "source_jp": "大砲士官",
+      "source_en": " Artillery Officer ",
+      "text": " Artillerieoffizier: "
+    },
+    {
+      "key": "namedparam_1839",
+      "read_index": "1315",
+      "tag_source": "source_en",
+      "source_jp": "襲撃",
+      "source_en": " Raid ",
+      "text": " Überfall: "
+    },
+    {
+      "key": "namedparam_1840",
+      "read_index": "1316",
+      "tag_source": "source_en",
+      "source_jp": "メダルコレクター",
+      "source_en": " Medal Collector ",
+      "text": " Medaillensammler: "
+    },
+    {
+      "key": "namedparam_1841",
+      "read_index": "1317",
+      "tag_source": "source_en",
+      "source_jp": "メダルコレクター",
+      "source_en": " Medal Collector ",
+      "text": " Medaillensammler: "
+    },
+    {
+      "key": "namedparam_1842",
+      "read_index": "1318",
+      "tag_source": "source_en",
+      "source_jp": "メダルコレクター",
+      "source_en": " Medal Collector ",
+      "text": " Medaillensammler: "
+    },
+    {
+      "key": "namedparam_1843",
+      "read_index": "1319",
+      "tag_source": "source_en",
+      "source_jp": "メダルコレクター",
+      "source_en": " Medal Collector ",
+      "text": " Medaillensammler: "
+    },
+    {
+      "key": "namedparam_1861",
+      "read_index": "1333",
+      "tag_source": "source_en",
+      "source_jp": "従属",
+      "source_en": " Subordinate ",
+      "text": " Untergeben: "
+    },
+    {
+      "key": "namedparam_1862",
+      "read_index": "1334",
+      "tag_source": "source_en",
+      "source_jp": "従属",
+      "source_en": " Subordinate ",
+      "text": " Untergeben: "
+    },
+    {
+      "key": "namedparam_1863",
+      "read_index": "1335",
+      "tag_source": "source_en",
+      "source_jp": "従属",
+      "source_en": " Subordinate ",
+      "text": " Untergeben: "
+    },
+    {
+      "key": "namedparam_1864",
+      "read_index": "1336",
+      "tag_source": "source_en",
+      "source_jp": "従属",
+      "source_en": " Subordinate ",
+      "text": " Untergeben: "
+    },
+    {
+      "key": "namedparam_1865",
+      "read_index": "1337",
+      "tag_source": "source_en",
+      "source_jp": "関所の番兵",
+      "source_en": " Gatekeeper ",
+      "text": " Wache am Kontrollpunkt "
+    },
+    {
+      "key": "namedparam_1893",
+      "read_index": "1365",
+      "tag_source": "source_en",
+      "source_jp": "魔領進攻軍二等兵",
+      "source_en": " Invasion Force Private ",
+      "text": " Rekrut des Invasionsheers "
+    },
+    {
+      "key": "namedparam_1894",
+      "read_index": "1366",
+      "tag_source": "source_en",
+      "source_jp": "魔領進攻軍一等兵",
+      "source_en": " Invasion Force Soldier ",
+      "text": " Gefreiter des Invasionsheers "
+    },
+    {
+      "key": "namedparam_1895",
+      "read_index": "1367",
+      "tag_source": "source_en",
+      "source_jp": "魔領進攻軍兵長",
+      "source_en": " Invasion Force Battalion Commander ",
+      "text": " Obergefreiter des Invasionsheers "
+    },
+    {
+      "key": "namedparam_1898",
+      "read_index": "1370",
+      "tag_source": "source_en",
+      "source_jp": "占領軍の",
+      "source_en": " Occupation Army ",
+      "text": " Besatzungstrupp: "
+    },
+    {
+      "key": "namedparam_1899",
+      "read_index": "1371",
+      "tag_source": "source_en",
+      "source_jp": "ロスギルを狙うマンティコア",
+      "source_en": " Manticore Aiming For Rothgill ",
+      "text": " Mantikor, der Rothgill bedroht "
+    },
+    {
+      "key": "namedparam_1901",
+      "read_index": "1373",
+      "tag_source": "source_en",
+      "source_jp": "砦の番兵",
+      "source_en": " Fort Guard ",
+      "text": " Festungswache: "
+    },
+    {
+      "key": "namedparam_1905",
+      "read_index": "1374",
+      "tag_source": "source_en",
+      "source_jp": "10ｍ級",
+      "source_en": " 10m grade ",
+      "text": " 10-Meter-Klasse: "
+    },
+    {
+      "key": "namedparam_1906",
+      "read_index": "1375",
+      "tag_source": "source_en",
+      "source_jp": "7ｍ級",
+      "source_en": " 7m grade ",
+      "text": " 7-Meter-Klasse: "
+    },
+    {
+      "key": "namedparam_1907",
+      "read_index": "1376",
+      "tag_source": "source_en",
+      "source_jp": "超大型",
+      "source_en": " Colossal ",
+      "text": " Kolossal: "
+    },
+    {
+      "key": "namedparam_1947",
+      "read_index": "1398",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_1948",
+      "read_index": "1399",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_1949",
+      "read_index": "1400",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_1950",
+      "read_index": "1401",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_1957",
+      "read_index": "1404",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_1958",
+      "read_index": "1405",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_1961",
+      "read_index": "1406",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_1962",
+      "read_index": "1407",
+      "tag_source": "source_en",
+      "source_jp": "未使用",
+      "source_en": " Unused ",
+      "text": " Unbenutzt: "
+    },
+    {
+      "key": "namedparam_1965",
+      "read_index": "1408",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_1975",
+      "read_index": "1416",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_1978",
+      "read_index": "1417",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_1979",
+      "read_index": "1418",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_1982",
+      "read_index": "1419",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_1983",
+      "read_index": "1420",
+      "tag_source": "source_en",
+      "source_jp": "獣の将",
+      "source_en": " Beast Commander ",
+      "text": " Bestiengeneral "
+    },
+    {
+      "key": "namedparam_1988",
+      "read_index": "1423",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_1989",
+      "read_index": "1424",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_1990",
+      "read_index": "1425",
+      "tag_source": "source_en",
+      "source_jp": "正門の番人",
+      "source_en": " Main Gate Guard ",
+      "text": " Haupttorwache "
+    },
+    {
+      "key": "namedparam_1991",
+      "read_index": "1426",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_2003",
+      "read_index": "1432",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_2004",
+      "read_index": "1433",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_2016",
+      "read_index": "1434",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_2017",
+      "read_index": "1435",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_2020",
+      "read_index": "1438",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_2021",
+      "read_index": "1439",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_2022",
+      "read_index": "1440",
+      "tag_source": "source_en",
+      "source_jp": "強勢",
+      "source_en": " Powerful ",
+      "text": " Mächtig: "
+    },
+    {
+      "key": "namedparam_2023",
+      "read_index": "1441",
+      "tag_source": "source_en",
+      "source_jp": "砦内残党兵",
+      "source_en": " Remnant Soldier within The Fort ",
+      "text": " Versprengter Festungssoldat "
+    },
+    {
+      "key": "namedparam_2024",
+      "read_index": "1442",
+      "tag_source": "source_en",
+      "source_jp": "砦内残党兵",
+      "source_en": " Remnant Soldier within The Fort ",
+      "text": " Versprengter Festungssoldat "
+    },
+    {
+      "key": "namedparam_2041",
+      "read_index": "1459",
+      "tag_source": "source_en",
+      "source_jp": "メダルオーナー",
+      "source_en": " Medal Owner ",
+      "text": " Medaillenbesitzer: "
+    },
+    {
+      "key": "namedparam_2042",
+      "read_index": "1460",
+      "tag_source": "source_en",
+      "source_jp": "メダルオーナー",
+      "source_en": " Medal Owner ",
+      "text": " Medaillenbesitzer: "
+    },
+    {
+      "key": "namedparam_2043",
+      "read_index": "1461",
+      "tag_source": "source_en",
+      "source_jp": "メダルオーナー",
+      "source_en": " Medal Owner ",
+      "text": " Medaillenbesitzer: "
+    },
+    {
+      "key": "namedparam_2044",
+      "read_index": "1462",
+      "tag_source": "source_en",
+      "source_jp": "メダルオーナー",
+      "source_en": " Medal Owner ",
+      "text": " Medaillenbesitzer: "
+    },
+    {
+      "key": "namedparam_2045",
+      "read_index": "1463",
+      "tag_source": "source_en",
+      "source_jp": "はぐれ",
+      "source_en": " Stray ",
+      "text": " Abtrünnig: "
+    },
+    {
+      "key": "namedparam_2046",
+      "read_index": "1464",
+      "tag_source": "source_en",
+      "source_jp": "脱走した白い",
+      "source_en": " Escaped White ",
+      "text": " Entlaufen, weiß: "
+    },
+    {
+      "key": "namedparam_2058",
+      "read_index": "1476",
+      "tag_source": "source_en",
+      "source_jp": "不完全な",
+      "source_en": " Defective ",
+      "text": " Unvollkommen: "
+    },
+    {
+      "key": "namedparam_2079",
+      "read_index": "1487",
+      "tag_source": "source_en",
+      "source_jp": "王家用4",
+      "source_en": " Royal Family 4 ",
+      "text": " Königshaus 4 "
+    },
+    {
+      "key": "namedparam_2080",
+      "read_index": "1488",
+      "tag_source": "source_en",
+      "source_jp": "王家用5",
+      "source_en": " Royal Family 5 ",
+      "text": " Königshaus 5 "
+    },
+    {
+      "key": "namedparam_2081",
+      "read_index": "1489",
+      "tag_source": "source_en",
+      "source_jp": "王家用6",
+      "source_en": " Royal Family 6 ",
+      "text": " Königshaus 6 "
+    },
+    {
+      "key": "namedparam_2082",
+      "read_index": "1490",
+      "tag_source": "source_en",
+      "source_jp": "王家用7",
+      "source_en": " Royal Family 7 ",
+      "text": " Königshaus 7 "
+    },
+    {
+      "key": "namedparam_2083",
+      "read_index": "1491",
+      "tag_source": "source_en",
+      "source_jp": "王家用8",
+      "source_en": " Royal Family 8 ",
+      "text": " Königshaus 8 "
+    },
+    {
+      "key": "namedparam_2091",
+      "read_index": "1499",
+      "tag_source": "source_en",
+      "source_jp": "彷徨う",
+      "source_en": " Wandering ",
+      "text": " Umherirrend: "
+    },
+    {
+      "key": "namedparam_2092",
+      "read_index": "1500",
+      "tag_source": "source_en",
+      "source_jp": "不死の眷属",
+      "source_en": " Undead Follower ",
+      "text": " Untotes Gefolge: "
+    },
+    {
+      "key": "namedparam_2093",
+      "read_index": "1501",
+      "tag_source": "source_en",
+      "source_jp": "地底の遺壁",
+      "source_en": " Underground Ruins Wall ",
+      "text": " Mauer der unterirdischen Ruinen: "
+    },
+    {
+      "key": "namedparam_2094",
+      "read_index": "1502",
+      "tag_source": "source_en",
+      "source_jp": "氷獄の番人",
+      "source_en": " Ice Prison Guard ",
+      "text": " Eisgefängniswache: "
+    },
+    {
+      "key": "namedparam_2095",
+      "read_index": "1503",
+      "tag_source": "source_en",
+      "source_jp": "深森の落胤",
+      "source_en": " Deep Woods Bastard ",
+      "text": " Spross des tiefen Waldes: "
+    },
+    {
+      "key": "namedparam_2096",
+      "read_index": "1504",
+      "tag_source": "source_en",
+      "source_jp": "紅蓮の魔将",
+      "source_en": " Lord of Crimson ",
+      "text": " Scharlachroter Dämonengeneral: "
+    },
+    {
+      "key": "namedparam_2097",
+      "read_index": "1505",
+      "tag_source": "source_en",
+      "source_jp": "彷徨う",
+      "source_en": " Wandering ",
+      "text": " Umherirrend: "
+    },
+    {
+      "key": "namedparam_2098",
+      "read_index": "1506",
+      "tag_source": "source_en",
+      "source_jp": "不死の眷属ゾンビ",
+      "source_en": " Undead Follower Zombie ",
+      "text": " Zombie des untoten Gefolges "
+    },
+    {
+      "key": "namedparam_2099",
+      "read_index": "1507",
+      "tag_source": "source_en",
+      "source_jp": "不死の眷属",
+      "source_en": " Undead Follower ",
+      "text": " Untotes Gefolge: "
+    },
+    {
+      "key": "namedparam_2100",
+      "read_index": "1508",
+      "tag_source": "source_en",
+      "source_jp": "不死の眷属スクワイア・ゾンビ",
+      "source_en": " Undead Follower Squire Zombie ",
+      "text": " Knappenzombie des untoten Gefolges "
+    },
+    {
+      "key": "namedparam_2101",
+      "read_index": "1509",
+      "tag_source": "source_en",
+      "source_jp": "不死の眷属プレイグ・ボンバー",
+      "source_en": " Undead Follower Plague Bomber ",
+      "text": " Seuchenbomber des untoten Gefolges "
+    },
+    {
+      "key": "namedparam_2102",
+      "read_index": "1510",
+      "tag_source": "source_en",
+      "source_jp": "氷獄の番人",
+      "source_en": " Ice Prison Guard ",
+      "text": " Eisgefängniswache: "
+    },
+    {
+      "key": "namedparam_2104",
+      "read_index": "1511",
+      "tag_source": "source_en",
+      "source_jp": "深森の落胤ムーンウルフ",
+      "source_en": " Bastard Moon Wolf of the Deep Woods ",
+      "text": " Mondwolf, Spross des tiefen Waldes "
+    },
+    {
+      "key": "namedparam_2108",
+      "read_index": "1515",
+      "tag_source": "source_en",
+      "source_jp": "お菓子大好き魔女",
+      "source_en": " Candy-loving Witch ",
+      "text": " Naschhexe "
+    },
+    {
+      "key": "namedparam_2109",
+      "read_index": "1516",
+      "tag_source": "source_en",
+      "source_jp": "レベルキャップ白竜（仮）",
+      "source_en": " The White Dragon Level Cap (tentative) ",
+      "text": " Weißer Drache (Stufenlimit, vorläufig) "
+    },
+    {
+      "key": "namedparam_2110",
+      "read_index": "1517",
+      "tag_source": "source_en",
+      "source_jp": "レベルキャップ白竜そに２（仮）",
+      "source_en": " The White Dragon Level Cap 2 (tentative) ",
+      "text": " Weißer Drache (Stufenlimit 2, vorläufig) "
+    },
+    {
+      "key": "namedparam_2111",
+      "read_index": "1518",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_2112",
+      "read_index": "1519",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_2113",
+      "read_index": "1520",
+      "tag_source": "source_en",
+      "source_jp": "宵闇より出でし翼",
+      "source_en": " Wing Emerging at Twilight ",
+      "text": " Schwingen aus der Dämmerung "
+    },
+    {
+      "key": "namedparam_2115",
+      "read_index": "1521",
+      "tag_source": "source_en",
+      "source_jp": "揺籃鳥",
+      "source_en": " Cradle Bird ",
+      "text": " Wiegenvogel "
+    },
+    {
+      "key": "namedparam_2135",
+      "read_index": "1541",
+      "tag_source": "source_en",
+      "source_jp": "揺籃鳥",
+      "source_en": " Cradle Bird ",
+      "text": " Wiegenvogel "
+    },
+    {
+      "key": "namedparam_2145",
+      "read_index": "1546",
+      "tag_source": "source_en",
+      "source_jp": "迷いエント",
+      "source_en": " Lost Ent ",
+      "text": " Verirrter Ent "
+    },
+    {
+      "key": "namedparam_2158",
+      "read_index": "1559",
+      "tag_source": "source_en",
+      "source_jp": "不完全な",
+      "source_en": " Defective ",
+      "text": " Unvollkommen: "
+    },
+    {
+      "key": "namedparam_2159",
+      "read_index": "1560",
+      "tag_source": "source_en",
+      "source_jp": "不完全な",
+      "source_en": " Defective ",
+      "text": " Unvollkommen: "
+    },
+    {
+      "key": "namedparam_2171",
+      "read_index": "1561",
+      "tag_source": "source_en",
+      "source_jp": "堅牢無比な門番長",
+      "source_en": " Matchless Gatekeeper Leader ",
+      "text": " Unbeugsamer Torwachenführer "
+    },
+    {
+      "key": "namedparam_2172",
+      "read_index": "1562",
+      "tag_source": "source_en",
+      "source_jp": "堅牢無比な",
+      "source_en": " Matchless ",
+      "text": " Unbeugsam: "
+    },
+    {
+      "key": "namedparam_2173",
+      "read_index": "1563",
+      "tag_source": "source_en",
+      "source_jp": "堅牢無比な",
+      "source_en": " Matchless ",
+      "text": " Unbeugsam: "
+    },
+    {
+      "key": "namedparam_2174",
+      "read_index": "1564",
+      "tag_source": "source_en",
+      "source_jp": "堅牢無比な",
+      "source_en": " Matchless ",
+      "text": " Unbeugsam: "
+    },
+    {
+      "key": "namedparam_2175",
+      "read_index": "1565",
+      "tag_source": "source_en",
+      "source_jp": "堅牢無比な",
+      "source_en": " Matchless ",
+      "text": " Unbeugsam: "
+    },
+    {
+      "key": "namedparam_2176",
+      "read_index": "1566",
+      "tag_source": "source_en",
+      "source_jp": "必死な門番長",
+      "source_en": " Desperate Gatekeeper Leader ",
+      "text": " Verzweifelter Torwachenführer "
+    },
+    {
+      "key": "namedparam_2177",
+      "read_index": "1567",
+      "tag_source": "source_en",
+      "source_jp": "必死な",
+      "source_en": " Desperate ",
+      "text": " Verzweifelt: "
+    },
+    {
+      "key": "namedparam_2178",
+      "read_index": "1568",
+      "tag_source": "source_en",
+      "source_jp": "必死な",
+      "source_en": " Desperate ",
+      "text": " Verzweifelt: "
+    },
+    {
+      "key": "namedparam_2179",
+      "read_index": "1569",
+      "tag_source": "source_en",
+      "source_jp": "必死な",
+      "source_en": " Desperate ",
+      "text": " Verzweifelt: "
+    },
+    {
+      "key": "namedparam_2180",
+      "read_index": "1570",
+      "tag_source": "source_en",
+      "source_jp": "必死な",
+      "source_en": " Desperate ",
+      "text": " Verzweifelt: "
+    },
+    {
+      "key": "namedparam_2181",
+      "read_index": "1571",
+      "tag_source": "source_en",
+      "source_jp": "弱った門番長",
+      "source_en": " Weakened Gatekeeper Leader ",
+      "text": " Geschwächter Torwachenführer "
+    },
+    {
+      "key": "namedparam_2182",
+      "read_index": "1572",
+      "tag_source": "source_en",
+      "source_jp": "弱った",
+      "source_en": " Weakened ",
+      "text": " Geschwächt: "
+    },
+    {
+      "key": "namedparam_2183",
+      "read_index": "1573",
+      "tag_source": "source_en",
+      "source_jp": "弱った",
+      "source_en": " Weakened ",
+      "text": " Geschwächt: "
+    },
+    {
+      "key": "namedparam_2184",
+      "read_index": "1574",
+      "tag_source": "source_en",
+      "source_jp": "弱った",
+      "source_en": " Weakened ",
+      "text": " Geschwächt: "
+    },
+    {
+      "key": "namedparam_2185",
+      "read_index": "1575",
+      "tag_source": "source_en",
+      "source_jp": "弱った",
+      "source_en": " Weakened ",
+      "text": " Geschwächt: "
+    },
+    {
+      "key": "namedparam_2186",
+      "read_index": "1576",
+      "tag_source": "source_en",
+      "source_jp": "魔軍残党の将",
+      "source_en": " Demon Army Remnant Leader ",
+      "text": " General des versprengten Dämonenheers "
+    },
+    {
+      "key": "namedparam_2187",
+      "read_index": "1577",
+      "tag_source": "source_en",
+      "source_jp": "魔軍残党の将",
+      "source_en": " Demon Army Remnant Leader ",
+      "text": " General des versprengten Dämonenheers "
+    },
+    {
+      "key": "namedparam_2188",
+      "read_index": "1578",
+      "tag_source": "source_en",
+      "source_jp": "魔軍残党の将",
+      "source_en": " Demon Army Remnant Leader ",
+      "text": " General des versprengten Dämonenheers "
+    },
+    {
+      "key": "namedparam_2189",
+      "read_index": "1579",
+      "tag_source": "source_en",
+      "source_jp": "魔軍残党の哨戒兵",
+      "source_en": " Demon Army Remnant Patrol ",
+      "text": " Späher des versprengten Dämonenheers "
+    },
+    {
+      "key": "namedparam_2190",
+      "read_index": "1580",
+      "tag_source": "source_en",
+      "source_jp": "魔軍残党の哨戒兵",
+      "source_en": " Demon Army Remnant Patrol ",
+      "text": " Späher des versprengten Dämonenheers "
+    },
+    {
+      "key": "namedparam_2191",
+      "read_index": "1581",
+      "tag_source": "source_en",
+      "source_jp": "魔軍残党の哨戒兵",
+      "source_en": " Demon Army Remnant Patrol ",
+      "text": " Späher des versprengten Dämonenheers "
+    },
+    {
+      "key": "namedparam_2192",
+      "read_index": "1582",
+      "tag_source": "source_en",
+      "source_jp": "魔軍残党の",
+      "source_en": " Demon Army Remnant ",
+      "text": " Versprengtes Dämonenheer: "
+    },
+    {
+      "key": "namedparam_2193",
+      "read_index": "1583",
+      "tag_source": "source_en",
+      "source_jp": "魔軍残党の",
+      "source_en": " Demon Army Remnant ",
+      "text": " Versprengtes Dämonenheer: "
+    },
+    {
+      "key": "namedparam_2194",
+      "read_index": "1584",
+      "tag_source": "source_en",
+      "source_jp": "魔軍残党の",
+      "source_en": " Demon Army Remnant ",
+      "text": " Versprengtes Dämonenheer: "
+    },
+    {
+      "key": "namedparam_2198",
+      "read_index": "1585",
+      "tag_source": "source_en",
+      "source_jp": "隔離された",
+      "source_en": " Isolated ",
+      "text": " Abgesondert: "
+    },
+    {
+      "key": "namedparam_2199",
+      "read_index": "1586",
+      "tag_source": "source_en",
+      "source_jp": "隔離された",
+      "source_en": " Isolated ",
+      "text": " Abgesondert: "
+    },
+    {
+      "key": "namedparam_2200",
+      "read_index": "1587",
+      "tag_source": "source_en",
+      "source_jp": "隔離された",
+      "source_en": " Isolated ",
+      "text": " Abgesondert: "
+    },
+    {
+      "key": "namedparam_2206",
+      "read_index": "1590",
+      "tag_source": "source_en",
+      "source_jp": "隔離された",
+      "source_en": " Isolated ",
+      "text": " Abgesondert: "
+    },
+    {
+      "key": "namedparam_2207",
+      "read_index": "1591",
+      "tag_source": "source_en",
+      "source_jp": "隔離された",
+      "source_en": " Isolated ",
+      "text": " Abgesondert: "
+    },
+    {
+      "key": "namedparam_2208",
+      "read_index": "1592",
+      "tag_source": "source_en",
+      "source_jp": "隔離された",
+      "source_en": " Isolated ",
+      "text": " Abgesondert: "
+    },
+    {
+      "key": "namedparam_2209",
+      "read_index": "1593",
+      "tag_source": "source_en",
+      "source_jp": "堅牢無比な門番長",
+      "source_en": " Matchless Gatekeeper Leader ",
+      "text": " Unbeugsamer Torwachenführer "
+    },
+    {
+      "key": "namedparam_2210",
+      "read_index": "1594",
+      "tag_source": "source_en",
+      "source_jp": "必死な門番長",
+      "source_en": " Desperate Gatekeeper Leader ",
+      "text": " Verzweifelter Torwachenführer "
+    },
+    {
+      "key": "namedparam_2211",
+      "read_index": "1595",
+      "tag_source": "source_en",
+      "source_jp": "弱った門番長",
+      "source_en": " Weakened Gatekeeper Leader ",
+      "text": " Geschwächter Torwachenführer "
+    },
+    {
+      "key": "namedparam_2217",
+      "read_index": "1600",
+      "tag_source": "source_en",
+      "source_jp": "不完全な",
+      "source_en": " Defective ",
+      "text": " Unvollkommen: "
+    },
+    {
+      "key": "namedparam_2220",
+      "read_index": "1602",
+      "tag_source": "source_en",
+      "source_jp": "怒りの働きバチ",
+      "source_en": " Worker Bee of Rage ",
+      "text": " Wütende Arbeiterbiene "
+    },
+    {
+      "key": "namedparam_2302",
+      "read_index": "1652",
+      "tag_source": "source_en",
+      "source_jp": "塔を占領する",
+      "source_en": " Tower Occupying ",
+      "text": " Turmbesatzer: "
+    },
+    {
+      "key": "namedparam_2303",
+      "read_index": "1653",
+      "tag_source": "source_en",
+      "source_jp": "追跡",
+      "source_en": " Pursuit ",
+      "text": " Verfolgung: "
+    },
+    {
+      "key": "namedparam_2304",
+      "read_index": "1654",
+      "tag_source": "source_en",
+      "source_jp": "追跡",
+      "source_en": " Pursuit ",
+      "text": " Verfolgung: "
+    },
+    {
+      "key": "namedparam_2305",
+      "read_index": "1655",
+      "tag_source": "source_en",
+      "source_jp": "追跡",
+      "source_en": " Pursuit ",
+      "text": " Verfolgung: "
+    },
+    {
+      "key": "namedparam_2306",
+      "read_index": "1656",
+      "tag_source": "source_en",
+      "source_jp": "占領する",
+      "source_en": " Occupying ",
+      "text": " Besatzung: "
+    },
+    {
+      "key": "namedparam_2307",
+      "read_index": "1657",
+      "tag_source": "source_en",
+      "source_jp": "行く手を阻む",
+      "source_en": " Obstructing ",
+      "text": " Wegblockade: "
+    },
+    {
+      "key": "namedparam_2311",
+      "read_index": "1661",
+      "tag_source": "source_en",
+      "source_jp": "眠りから覚めた",
+      "source_en": " Awoken ",
+      "text": " Aus dem Schlaf erwacht: "
+    },
+    {
+      "key": "namedparam_2312",
+      "read_index": "1662",
+      "tag_source": "source_en",
+      "source_jp": "古精霊竜の守獣",
+      "source_en": " Old Spirit Dragon Guard Beast ",
+      "text": " Schutzbestie des alten Geisterdrachen: "
+    },
+    {
+      "key": "namedparam_2313",
+      "read_index": "1663",
+      "tag_source": "source_en",
+      "source_jp": "古精霊竜の守獣",
+      "source_en": " Old Spirit Dragon Guard Beast ",
+      "text": " Schutzbestie des alten Geisterdrachen: "
+    },
+    {
+      "key": "namedparam_2314",
+      "read_index": "1664",
+      "tag_source": "source_en",
+      "source_jp": "襲撃の",
+      "source_en": " Raid ",
+      "text": " Überfall: "
+    },
+    {
+      "key": "namedparam_2316",
+      "read_index": "1665",
+      "tag_source": "source_en",
+      "source_jp": "行方を阻む",
+      "source_en": " Obstructing ",
+      "text": " Wegblockade: "
+    },
+    {
+      "key": "namedparam_2317",
+      "read_index": "1666",
+      "tag_source": "source_en",
+      "source_jp": "黒き戦士の家畜",
+      "source_en": " Black Warrior's Tamed ",
+      "text": " Gezähmte Bestie des Schwarzen Kriegers "
+    },
+    {
+      "key": "namedparam_2318",
+      "read_index": "1667",
+      "tag_source": "source_en",
+      "source_jp": "城を占拠する",
+      "source_en": " Castle Occupying ",
+      "text": " Schlossbesatzer: "
+    },
+    {
+      "key": "namedparam_2319",
+      "read_index": "1668",
+      "tag_source": "source_en",
+      "source_jp": "白竜黒騎士",
+      "source_en": " White Dragon Black Knight ",
+      "text": " Schwarzer Ritter des Weißen Drachen "
+    },
+    {
+      "key": "namedparam_2330",
+      "read_index": "1672",
+      "tag_source": "source_en",
+      "source_jp": "メガド護衛兵？",
+      "source_en": " Megado Guard? ",
+      "text": " Wache von Megado? "
+    },
+    {
+      "key": "namedparam_2331",
+      "read_index": "1673",
+      "tag_source": "source_en",
+      "source_jp": "メガドの狂犬",
+      "source_en": " Megado's Mad Dog ",
+      "text": " Rasender Hund von Megado "
+    },
+    {
+      "key": "namedparam_2332",
+      "read_index": "1674",
+      "tag_source": "source_en",
+      "source_jp": "侵入したオーク",
+      "source_en": " Invasion Orc ",
+      "text": " Eingedrungener Ork "
+    },
+    {
+      "key": "namedparam_2333",
+      "read_index": "1675",
+      "tag_source": "source_en",
+      "source_jp": "侵入したオーク",
+      "source_en": " Invasion Orc ",
+      "text": " Eingedrungener Ork "
+    },
+    {
+      "key": "namedparam_2334",
+      "read_index": "1676",
+      "tag_source": "source_en",
+      "source_jp": "侵入したオーク",
+      "source_en": " Invasion Orc ",
+      "text": " Eingedrungener Ork "
+    },
+    {
+      "key": "namedparam_2335",
+      "read_index": "1677",
+      "tag_source": "source_en",
+      "source_jp": "憲兵隊小隊長",
+      "source_en": " Military Police Captain ",
+      "text": " Zugführer der Militärpolizei "
+    },
+    {
+      "key": "namedparam_2336",
+      "read_index": "1678",
+      "tag_source": "source_en",
+      "source_jp": "憲兵隊兵士",
+      "source_en": " Military Police Soldier ",
+      "text": " Soldat der Militärpolizei "
+    },
+    {
+      "key": "namedparam_2340",
+      "read_index": "1682",
+      "tag_source": "source_en",
+      "source_jp": "憲兵隊警邏小隊長",
+      "source_en": " Captain of the Military Police Patrol Unit ",
+      "text": " Patrouillenführer der Militärpolizei "
+    },
+    {
+      "key": "namedparam_2341",
+      "read_index": "1683",
+      "tag_source": "source_en",
+      "source_jp": "憲兵隊兵士",
+      "source_en": " Military Police Soldier ",
+      "text": " Soldat der Militärpolizei "
+    },
+    {
+      "key": "namedparam_2342",
+      "read_index": "1684",
+      "tag_source": "source_en",
+      "source_jp": "侵入した",
+      "source_en": " Invasion ",
+      "text": " Eingedrungen: "
+    },
+    {
+      "key": "namedparam_2343",
+      "read_index": "1685",
+      "tag_source": "source_en",
+      "source_jp": "侵略する",
+      "source_en": " Invading ",
+      "text": " Auf Eroberungszug: "
+    },
+    {
+      "key": "namedparam_2344",
+      "read_index": "1686",
+      "tag_source": "source_en",
+      "source_jp": "侵略する",
+      "source_en": " Invading ",
+      "text": " Auf Eroberungszug: "
+    },
+    {
+      "key": "namedparam_2355",
+      "read_index": "1694",
+      "tag_source": "source_en",
+      "source_jp": "冥府の使い魔",
+      "source_en": " Netherworld Familiar ",
+      "text": " Vertrauter der Unterwelt "
+    },
+    {
+      "key": "namedparam_2356",
+      "read_index": "1695",
+      "tag_source": "source_en",
+      "source_jp": "冥府の獄吏",
+      "source_en": " Netherworld Gaoler ",
+      "text": " Kerkermeister der Unterwelt "
+    },
+    {
+      "key": "namedparam_2357",
+      "read_index": "1696",
+      "tag_source": "source_en",
+      "source_jp": "冥府の使い魔",
+      "source_en": " Netherworld Familiar ",
+      "text": " Vertrauter der Unterwelt "
+    },
+    {
+      "key": "namedparam_2358",
+      "read_index": "1697",
+      "tag_source": "source_en",
+      "source_jp": "冥府の悪魔",
+      "source_en": " Netherworld Fiend ",
+      "text": " Dämon der Unterwelt "
+    },
+    {
+      "key": "namedparam_2359",
+      "read_index": "1698",
+      "tag_source": "source_en",
+      "source_jp": "冥府の使い魔",
+      "source_en": " Netherworld Familiar ",
+      "text": " Vertrauter der Unterwelt "
+    },
+    {
+      "key": "namedparam_2360",
+      "read_index": "1699",
+      "tag_source": "source_en",
+      "source_jp": "冥府の獄吏",
+      "source_en": " Netherworld Gaoler ",
+      "text": " Kerkermeister der Unterwelt "
+    },
+    {
+      "key": "namedparam_2361",
+      "read_index": "1700",
+      "tag_source": "source_en",
+      "source_jp": "冥府の使い魔",
+      "source_en": " Netherworld Familiar ",
+      "text": " Vertrauter der Unterwelt "
+    },
+    {
+      "key": "namedparam_2362",
+      "read_index": "1701",
+      "tag_source": "source_en",
+      "source_jp": "奈落の王",
+      "source_en": " King of the Netherworld ",
+      "text": " König des Abgrunds "
+    },
+    {
+      "key": "namedparam_2363",
+      "read_index": "1702",
+      "tag_source": "source_en",
+      "source_jp": "冥府の使い魔",
+      "source_en": " Netherworld Familiar ",
+      "text": " Vertrauter der Unterwelt "
+    },
+    {
+      "key": "namedparam_2364",
+      "read_index": "1703",
+      "tag_source": "source_en",
+      "source_jp": "冥府の獄吏",
+      "source_en": " Netherworld Gaoler ",
+      "text": " Kerkermeister der Unterwelt "
+    },
+    {
+      "key": "namedparam_2365",
+      "read_index": "1704",
+      "tag_source": "source_en",
+      "source_jp": "冥府の使い魔",
+      "source_en": " Netherworld Familiar ",
+      "text": " Vertrauter der Unterwelt "
+    },
+    {
+      "key": "namedparam_2366",
+      "read_index": "1705",
+      "tag_source": "source_en",
+      "source_jp": "壊滅させるもの",
+      "source_en": " The Devastator ",
+      "text": " Der Verwüster "
+    },
+    {
+      "key": "namedparam_2367",
+      "read_index": "1706",
+      "tag_source": "source_en",
+      "source_jp": "冥府の番人",
+      "source_en": " Netherworld Guardian ",
+      "text": " Wächter der Unterwelt "
+    },
+    {
+      "key": "namedparam_2368",
+      "read_index": "1707",
+      "tag_source": "source_en",
+      "source_jp": "死を約束するもの",
+      "source_en": " One That Promises Death ",
+      "text": " Der den Tod verheißt "
+    },
+    {
+      "key": "namedparam_2369",
+      "read_index": "1708",
+      "tag_source": "source_en",
+      "source_jp": "屋敷の鍵番",
+      "source_en": " Mansion Gatekeeper ",
+      "text": " Torwächter des Anwesens "
+    },
+    {
+      "key": "namedparam_2370",
+      "read_index": "1709",
+      "tag_source": "source_en",
+      "source_jp": "使役獣",
+      "source_en": " Enslaved Beast ",
+      "text": " Unterjochte Bestie: "
+    },
+    {
+      "key": "namedparam_2416",
+      "read_index": "1755",
+      "tag_source": "source_en",
+      "source_jp": "フラッグブレイカー",
+      "source_en": " Flag Breaker ",
+      "text": " Bannerbrecher "
+    },
+    {
+      "key": "namedparam_2443",
+      "read_index": "1774",
+      "tag_source": "source_en",
+      "source_jp": "野盗",
+      "source_en": " Bandit ",
+      "text": " Wegelagerer "
+    },
+    {
+      "key": "namedparam_2444",
+      "read_index": "1775",
+      "tag_source": "source_en",
+      "source_jp": "野盗",
+      "source_en": " Bandit ",
+      "text": " Wegelagerer "
+    },
+    {
+      "key": "namedparam_2479",
+      "read_index": "1778",
+      "tag_source": "source_en",
+      "source_jp": "メダルコレクター",
+      "source_en": " Medal Collector ",
+      "text": " Medaillensammler: "
+    },
+    {
+      "key": "namedparam_2480",
+      "read_index": "1779",
+      "tag_source": "source_en",
+      "source_jp": "メダルオーナー",
+      "source_en": " Medal Owner ",
+      "text": " Medaillenbesitzer: "
+    },
+    {
+      "key": "namedparam_2483",
+      "read_index": "1782",
+      "tag_source": "source_en",
+      "source_jp": "メダルコレクター",
+      "source_en": " Medal Collector ",
+      "text": " Medaillensammler: "
+    },
+    {
+      "key": "namedparam_2484",
+      "read_index": "1783",
+      "tag_source": "source_en",
+      "source_jp": "メダルオーナー",
+      "source_en": " Medal Owner ",
+      "text": " Medaillenbesitzer: "
+    },
+    {
+      "key": "namedparam_2487",
+      "read_index": "1786",
+      "tag_source": "source_en",
+      "source_jp": "メダルコレクター",
+      "source_en": " Medal Collector ",
+      "text": " Medaillensammler: "
+    },
+    {
+      "key": "namedparam_2488",
+      "read_index": "1787",
+      "tag_source": "source_en",
+      "source_jp": "メダルオーナー",
+      "source_en": " Medal Owner ",
+      "text": " Medaillenbesitzer: "
+    },
+    {
+      "key": "namedparam_2491",
+      "read_index": "1790",
+      "tag_source": "source_en",
+      "source_jp": "メダルコレクター",
+      "source_en": " Medal Collector ",
+      "text": " Medaillensammler: "
+    },
+    {
+      "key": "namedparam_2492",
+      "read_index": "1791",
+      "tag_source": "source_en",
+      "source_jp": "メダルオーナー",
+      "source_en": " Medal Owner ",
+      "text": " Medaillenbesitzer: "
+    },
+    {
+      "key": "namedparam_2495",
+      "read_index": "1794",
+      "tag_source": "source_en",
+      "source_jp": "メダルコレクター",
+      "source_en": " Medal Collector ",
+      "text": " Medaillensammler: "
+    },
+    {
+      "key": "namedparam_2496",
+      "read_index": "1795",
+      "tag_source": "source_en",
+      "source_jp": "メダルオーナー",
+      "source_en": " Medal Owner ",
+      "text": " Medaillenbesitzer: "
+    },
+    {
+      "key": "namedparam_2499",
+      "read_index": "1798",
+      "tag_source": "source_en",
+      "source_jp": "メダルコレクター",
+      "source_en": " Medal Collector ",
+      "text": " Medaillensammler: "
+    },
+    {
+      "key": "namedparam_2500",
+      "read_index": "1799",
+      "tag_source": "source_en",
+      "source_jp": "メダルオーナー",
+      "source_en": " Medal Owner ",
+      "text": " Medaillenbesitzer: "
+    },
+    {
+      "key": "namedparam_2503",
+      "read_index": "1802",
+      "tag_source": "source_en",
+      "source_jp": "メダルコレクター",
+      "source_en": " Medal Collector ",
+      "text": " Medaillensammler: "
+    },
+    {
+      "key": "namedparam_2504",
+      "read_index": "1803",
+      "tag_source": "source_en",
+      "source_jp": "メダルオーナー",
+      "source_en": " Medal Owner ",
+      "text": " Medaillenbesitzer: "
+    },
+    {
+      "key": "namedparam_2507",
+      "read_index": "1806",
+      "tag_source": "source_en",
+      "source_jp": "メダルコレクター",
+      "source_en": " Medal Collector ",
+      "text": " Medaillensammler: "
+    },
+    {
+      "key": "namedparam_2508",
+      "read_index": "1807",
+      "tag_source": "source_en",
+      "source_jp": "メダルオーナー",
+      "source_en": " Medal Owner ",
+      "text": " Medaillenbesitzer: "
+    },
+    {
+      "key": "namedparam_2510",
+      "read_index": "1809",
+      "tag_source": "source_en",
+      "source_jp": "朽ちた騎士の残魂",
+      "source_en": " Remnant Soul of a Decayed Knight ",
+      "text": " Geist eines verfallenen Ritters "
+    },
+    {
+      "key": "namedparam_2511",
+      "read_index": "1810",
+      "tag_source": "source_en",
+      "source_jp": "朽ちた兵士の残魂",
+      "source_en": " Remnant Soul of a Decayed Soldier ",
+      "text": " Geist eines verfallenen Soldaten "
+    },
+    {
+      "key": "namedparam_2512",
+      "read_index": "1811",
+      "tag_source": "source_en",
+      "source_jp": "朽ちた魔女の残魂",
+      "source_en": " Remnant Soul of a Decayed Witch ",
+      "text": " Geist einer verfallenen Hexe "
+    },
+    {
+      "key": "namedparam_2514",
+      "read_index": "1813",
+      "tag_source": "source_en",
+      "source_jp": "離宮の番人",
+      "source_en": " Detached Palace Guard ",
+      "text": " Wache der Nebenresidenz "
+    },
+    {
+      "key": "namedparam_2515",
+      "read_index": "1814",
+      "tag_source": "source_en",
+      "source_jp": "急襲の",
+      "source_en": " Raid ",
+      "text": " Überfall: "
+    },
+    {
+      "key": "namedparam_2516",
+      "read_index": "1815",
+      "tag_source": "source_en",
+      "source_jp": "戦の将部隊",
+      "source_en": " War Master Unit ",
+      "text": " Trupp des Kriegsgenerals: "
+    },
+    {
+      "key": "namedparam_2517",
+      "read_index": "1816",
+      "tag_source": "source_en",
+      "source_jp": "戦の将の子飼い",
+      "source_en": " War Master's Pet ",
+      "text": " Gezähmt vom Kriegsgeneral: "
+    },
+    {
+      "key": "namedparam_2518",
+      "read_index": "1817",
+      "tag_source": "source_en",
+      "source_jp": "戦の将",
+      "source_en": " War Master ",
+      "text": " Kriegsgeneral "
+    },
+    {
+      "key": "namedparam_2519",
+      "read_index": "1818",
+      "tag_source": "source_en",
+      "source_jp": "火垂れ山に巣食う炎獣",
+      "source_en": " Firefall Mountain Haunting Flame Beast ",
+      "text": " Flammenbestie vom Feuerfallberg "
+    },
+    {
+      "key": "namedparam_2520",
+      "read_index": "1819",
+      "tag_source": "source_en",
+      "source_jp": "古代の亡霊",
+      "source_en": " Ancient Ghost ",
+      "text": " Uralter Geist "
+    },
+    {
+      "key": "namedparam_2521",
+      "read_index": "1820",
+      "tag_source": "source_en",
+      "source_jp": "古代の亡者",
+      "source_en": " Ancient Undead ",
+      "text": " Uralter Untoter "
+    },
+    {
+      "key": "namedparam_2522",
+      "read_index": "1821",
+      "tag_source": "source_en",
+      "source_jp": "行く手を阻む",
+      "source_en": " Obstructing ",
+      "text": " Wegblockade: "
+    },
+    {
+      "key": "namedparam_2523",
+      "read_index": "1822",
+      "tag_source": "source_en",
+      "source_jp": "行く手を阻む",
+      "source_en": " Obstructing ",
+      "text": " Wegblockade: "
+    },
+    {
+      "key": "namedparam_2524",
+      "read_index": "1823",
+      "tag_source": "source_en",
+      "source_jp": "行く手を阻む",
+      "source_en": " Obstructing ",
+      "text": " Wegblockade: "
+    },
+    {
+      "key": "namedparam_2525",
+      "read_index": "1824",
+      "tag_source": "source_en",
+      "source_jp": "悪しき竜",
+      "source_en": " The Evil Dragon ",
+      "text": " Der Böse Drache "
+    },
+    {
+      "key": "namedparam_2528",
+      "read_index": "1827",
+      "tag_source": "source_en",
+      "source_jp": "離宮を徘徊する",
+      "source_en": " Detached Palace Roaming ",
+      "text": " Auf Streife in der Nebenresidenz: "
+    },
+    {
+      "key": "namedparam_2556",
+      "read_index": "1855",
+      "tag_source": "source_en",
+      "source_jp": "百人長の亡霊",
+      "source_en": " Centurion's Spirit ",
+      "text": " Geist des Zenturios "
+    },
+    {
+      "key": "namedparam_2557",
+      "read_index": "1856",
+      "tag_source": "source_en",
+      "source_jp": "初代王の亡霊",
+      "source_en": " The Ghost of the First King ",
+      "text": " Geist des ersten Königs "
+    },
+    {
+      "key": "namedparam_2561",
+      "read_index": "1859",
+      "tag_source": "source_en",
+      "source_jp": "離宮の番人",
+      "source_en": " Detached Palace Guard ",
+      "text": " Wache der Nebenresidenz "
+    },
+    {
+      "key": "namedparam_2562",
+      "read_index": "1860",
+      "tag_source": "source_en",
+      "source_jp": "・エクストラ",
+      "source_en": " (Extra) ",
+      "text": " (Extra) "
+    },
+    {
+      "key": "namedparam_2563",
+      "read_index": "1861",
+      "tag_source": "source_en",
+      "source_jp": "・エクストラ",
+      "source_en": " (Extra) ",
+      "text": " (Extra) "
+    },
+    {
+      "key": "namedparam_2564",
+      "read_index": "1862",
+      "tag_source": "source_en",
+      "source_jp": "魔炎の竜晶",
+      "source_en": " Dragon Crystal of Flame ",
+      "text": " Drachenkristall der Dämonenflamme "
+    },
+    {
+      "key": "namedparam_2565",
+      "read_index": "1863",
+      "tag_source": "source_en",
+      "source_jp": "魔岩の竜晶",
+      "source_en": " Dragon Crystal of Earth ",
+      "text": " Drachenkristall des Dämonenfelsens "
+    },
+    {
+      "key": "namedparam_2566",
+      "read_index": "1864",
+      "tag_source": "source_en",
+      "source_jp": "魔風の竜晶",
+      "source_en": " Dragon Crystal of Wind ",
+      "text": " Drachenkristall des Dämonenwinds "
+    },
+    {
+      "key": "namedparam_2567",
+      "read_index": "1865",
+      "tag_source": "source_en",
+      "source_jp": "魔領進攻軍特殊兵",
+      "source_en": " Invasion Force First Class Soldier ",
+      "text": " Spezialsoldat des Invasionsheers "
+    },
+    {
+      "key": "namedparam_2569",
+      "read_index": "1867",
+      "tag_source": "source_en",
+      "source_jp": "騎士団の仇敵",
+      "source_en": " The Knights' Bitter Enemy ",
+      "text": " Erzfeind der Ritterschaft "
+    },
+    {
+      "key": "namedparam_2570",
+      "read_index": "1868",
+      "tag_source": "source_en",
+      "source_jp": "騎士団の仇敵",
+      "source_en": " The Knights' Bitter Enemy ",
+      "text": " Erzfeind der Ritterschaft "
+    },
+    {
+      "key": "namedparam_2571",
+      "read_index": "1869",
+      "tag_source": "source_en",
+      "source_jp": "騎士団の仇敵",
+      "source_en": " The Knights' Bitter Enemy ",
+      "text": " Erzfeind der Ritterschaft "
+    },
+    {
+      "key": "namedparam_2576",
+      "read_index": "1874",
+      "tag_source": "source_en",
+      "source_jp": "総大将・鬼神",
+      "source_en": " Demon General ",
+      "text": " Dämonisches Oberkommando: "
+    },
+    {
+      "key": "namedparam_2582",
+      "read_index": "1880",
+      "tag_source": "source_en",
+      "source_jp": "偉大なる錬金術師",
+      "source_en": " The Great Alchemist ",
+      "text": " Der große Alchemist "
+    },
+    {
+      "key": "namedparam_2591",
+      "read_index": "1888",
+      "tag_source": "source_en",
+      "source_jp": "火焔の竜晶",
+      "source_en": " Flame Dragon Crystal ",
+      "text": " Flammen-Drachenkristall "
+    },
+    {
+      "key": "namedparam_2592",
+      "read_index": "1889",
+      "tag_source": "source_en",
+      "source_jp": "火焔の竜晶",
+      "source_en": " Flame Dragon Crystal ",
+      "text": " Flammen-Drachenkristall "
+    },
+    {
+      "key": "namedparam_2593",
+      "read_index": "1890",
+      "tag_source": "source_en",
+      "source_jp": "火焔の竜晶",
+      "source_en": " Flame Dragon Crystal ",
+      "text": " Flammen-Drachenkristall "
+    },
+    {
+      "key": "namedparam_2594",
+      "read_index": "1891",
+      "tag_source": "source_en",
+      "source_jp": "火焔の竜晶",
+      "source_en": " Flame Dragon Crystal ",
+      "text": " Flammen-Drachenkristall "
+    },
+    {
+      "key": "namedparam_2596",
+      "read_index": "1892",
+      "tag_source": "source_en",
+      "source_jp": "ミュータント・",
+      "source_en": " Mutant ",
+      "text": " Mutiert: "
+    },
+    {
+      "key": "namedparam_2599",
+      "read_index": "1894",
+      "tag_source": "source_en",
+      "source_jp": "ミュータント・",
+      "source_en": " Mutant ",
+      "text": " Mutiert: "
+    },
+    {
+      "key": "namedparam_2600",
+      "read_index": "1895",
+      "tag_source": "source_en",
+      "source_jp": "大輪の",
+      "source_en": " Large-flowered ",
+      "text": " Großblütig: "
+    },
+    {
+      "key": "namedparam_2602",
+      "read_index": "1897",
+      "tag_source": "source_en",
+      "source_jp": "グレート・",
+      "source_en": " Great ",
+      "text": " Groß: "
+    },
+    {
+      "key": "namedparam_2606",
+      "read_index": "1899",
+      "tag_source": "source_en",
+      "source_jp": "リトル・",
+      "source_en": " Little ",
+      "text": " Klein: "
+    },
+    {
+      "key": "namedparam_2607",
+      "read_index": "1900",
+      "tag_source": "source_en",
+      "source_jp": "ヒュージ・",
+      "source_en": " Huge ",
+      "text": " Riesig: "
+    },
+    {
+      "key": "namedparam_2610",
+      "read_index": "1903",
+      "tag_source": "source_en",
+      "source_jp": "ロイグの元家畜",
+      "source_en": " Loeg's Former Tamed ",
+      "text": " Einst von Loeg gezähmte Bestie "
+    },
+    {
+      "key": "namedparam_2612",
+      "read_index": "1904",
+      "tag_source": "source_en",
+      "source_jp": "黒き戦士の家畜",
+      "source_en": " Black Warrior's Tamed ",
+      "text": " Gezähmte Bestie des Schwarzen Kriegers "
+    },
+    {
+      "key": "namedparam_2613",
+      "read_index": "1905",
+      "tag_source": "source_en",
+      "source_jp": "黒き戦士",
+      "source_en": " Black Warrior ",
+      "text": " Schwarzer Krieger "
+    },
+    {
+      "key": "namedparam_2619",
+      "read_index": "1911",
+      "tag_source": "source_en",
+      "source_jp": "甘い香りのする",
+      "source_en": " Sweet scent of ",
+      "text": " Mit süßem Duft: "
+    },
+    {
+      "key": "namedparam_2620",
+      "read_index": "1912",
+      "tag_source": "source_en",
+      "source_jp": "甘党の",
+      "source_en": " Sweet Tooth ",
+      "text": " Naschkatze: "
+    },
+    {
+      "key": "namedparam_2621",
+      "read_index": "1913",
+      "tag_source": "source_en",
+      "source_jp": "若木の",
+      "source_en": " Sapling ",
+      "text": " Jungtrieb: "
+    },
+    {
+      "key": "namedparam_2622",
+      "read_index": "1914",
+      "tag_source": "source_en",
+      "source_jp": "怒りの親玉エント",
+      "source_en": " Angry Ent Chieftain ",
+      "text": " Rasender Ent-Häuptling "
+    },
+    {
+      "key": "namedparam_2623",
+      "read_index": "1915",
+      "tag_source": "source_en",
+      "source_jp": "至って普通の",
+      "source_en": " Extremely Ordinary ",
+      "text": " Ganz gewöhnlich: "
+    },
+    {
+      "key": "namedparam_2624",
+      "read_index": "1916",
+      "tag_source": "source_en",
+      "source_jp": "ズールの亡霊",
+      "source_en": " Ghost of Zuhl ",
+      "text": " Zuhls Geist "
+    },
+    {
+      "key": "namedparam_2633",
+      "read_index": "1925",
+      "tag_source": "source_en",
+      "source_jp": "悪しき竜に仕える",
+      "source_en": " Evil Dragon Servant ",
+      "text": " Im Dienst des Bösen Drachen: "
+    },
+    {
+      "key": "namedparam_2634",
+      "read_index": "1926",
+      "tag_source": "source_en",
+      "source_jp": "悪しき竜に仕える",
+      "source_en": " Evil Dragon Servant ",
+      "text": " Im Dienst des Bösen Drachen: "
+    },
+    {
+      "key": "namedparam_2641",
+      "read_index": "1933",
+      "tag_source": "source_en",
+      "source_jp": "火焔の竜晶",
+      "source_en": " Flame Dragon Crystal ",
+      "text": " Flammen-Drachenkristall "
+    },
+    {
+      "key": "namedparam_2642",
+      "read_index": "1934",
+      "tag_source": "source_en",
+      "source_jp": "火焔の竜晶",
+      "source_en": " Flame Dragon Crystal ",
+      "text": " Flammen-Drachenkristall "
+    },
+    {
+      "key": "namedparam_2643",
+      "read_index": "1935",
+      "tag_source": "source_en",
+      "source_jp": "火焔の竜晶",
+      "source_en": " Flame Dragon Crystal ",
+      "text": " Flammen-Drachenkristall "
+    },
+    {
+      "key": "namedparam_2644",
+      "read_index": "1936",
+      "tag_source": "source_en",
+      "source_jp": "火焔の竜晶",
+      "source_en": " Flame Dragon Crystal ",
+      "text": " Flammen-Drachenkristall "
+    },
+    {
+      "key": "namedparam_2647",
+      "read_index": "1939",
+      "tag_source": "source_en",
+      "source_jp": "魔炎の竜晶",
+      "source_en": " Dragon Crystal of Flame ",
+      "text": " Drachenkristall der Dämonenflamme "
+    },
+    {
+      "key": "namedparam_2648",
+      "read_index": "1940",
+      "tag_source": "source_en",
+      "source_jp": "魔岩の竜晶",
+      "source_en": " Dragon Crystal of Earth ",
+      "text": " Drachenkristall des Dämonenfelsens "
+    },
+    {
+      "key": "namedparam_2649",
+      "read_index": "1941",
+      "tag_source": "source_en",
+      "source_jp": "魔風の竜晶",
+      "source_en": " Dragon Crystal of Wind ",
+      "text": " Drachenkristall des Dämonenwinds "
+    },
+    {
+      "key": "namedparam_2652",
+      "read_index": "1944",
+      "tag_source": "source_en",
+      "source_jp": "魔炎の竜晶",
+      "source_en": " Dragon Crystal of Flame ",
+      "text": " Drachenkristall der Dämonenflamme "
+    },
+    {
+      "key": "namedparam_2653",
+      "read_index": "1945",
+      "tag_source": "source_en",
+      "source_jp": "魔岩の竜晶",
+      "source_en": " Dragon Crystal of Earth ",
+      "text": " Drachenkristall des Dämonenfelsens "
+    },
+    {
+      "key": "namedparam_2654",
+      "read_index": "1946",
+      "tag_source": "source_en",
+      "source_jp": "魔風の竜晶",
+      "source_en": " Dragon Crystal of Wind ",
+      "text": " Drachenkristall des Dämonenwinds "
+    },
+    {
+      "key": "namedparam_2657",
+      "read_index": "1949",
+      "tag_source": "source_en",
+      "source_jp": "脚の速い",
+      "source_en": " Fleet-footed ",
+      "text": " Flink: "
+    },
+    {
+      "key": "namedparam_2659",
+      "read_index": "1951",
+      "tag_source": "source_en",
+      "source_jp": "黄泉がえりし泉の守護者",
+      "source_en": " Guardian of the Underworld Spring ",
+      "text": " Wiedergekehrter Hüter der Quelle "
+    },
+    {
+      "key": "namedparam_2660",
+      "read_index": "1952",
+      "tag_source": "source_en",
+      "source_jp": "黄泉がえりし戦の将の子飼い",
+      "source_en": " The Reincarnated Warlord's Pet ",
+      "text": " Wiedergekehrte Bestie des Kriegsgenerals "
+    },
+    {
+      "key": "namedparam_2661",
+      "read_index": "1953",
+      "tag_source": "source_en",
+      "source_jp": "黄泉がえりし古の扉の番兵",
+      "source_en": " Guardian of the Ancient Gate of the Underworld ",
+      "text": " Wiedergekehrter Wächter des alten Tors "
+    },
+    {
+      "key": "namedparam_2662",
+      "read_index": "1954",
+      "tag_source": "source_en",
+      "source_jp": "黄泉がえりし古代の亡霊",
+      "source_en": " Ancient Spirit of the Underworld ",
+      "text": " Wiedergekehrter uralter Geist "
+    },
+    {
+      "key": "namedparam_2663",
+      "read_index": "1955",
+      "tag_source": "source_en",
+      "source_jp": "冥府の徘徊魔",
+      "source_en": " Prowler of the Underworld ",
+      "text": " Streuner der Unterwelt "
+    },
+    {
+      "key": "namedparam_2664",
+      "read_index": "1956",
+      "tag_source": "source_en",
+      "source_jp": "冥府の拷問者",
+      "source_en": " Torturer of the Underworld ",
+      "text": " Folterknecht der Unterwelt "
+    },
+    {
+      "key": "namedparam_2665",
+      "read_index": "1957",
+      "tag_source": "source_en",
+      "source_jp": "冥府の徘徊魔",
+      "source_en": " Prowler of the Underworld ",
+      "text": " Streuner der Unterwelt "
+    },
+    {
+      "key": "namedparam_2666",
+      "read_index": "1958",
+      "tag_source": "source_en",
+      "source_jp": "饗宴の主",
+      "source_en": " Lord of the Feast ",
+      "text": " Herr des Gastmahls "
+    },
+    {
+      "key": "namedparam_2667",
+      "read_index": "1959",
+      "tag_source": "source_en",
+      "source_jp": "冥府の徘徊魔",
+      "source_en": " Prowler of the Underworld ",
+      "text": " Streuner der Unterwelt "
+    },
+    {
+      "key": "namedparam_2668",
+      "read_index": "1960",
+      "tag_source": "source_en",
+      "source_jp": "冥府の拷問者",
+      "source_en": " Torturer of the Underworld ",
+      "text": " Folterknecht der Unterwelt "
+    },
+    {
+      "key": "namedparam_2669",
+      "read_index": "1961",
+      "tag_source": "source_en",
+      "source_jp": "冥府の徘徊魔",
+      "source_en": " Prowler of the Underworld ",
+      "text": " Streuner der Unterwelt "
+    },
+    {
+      "key": "namedparam_2670",
+      "read_index": "1962",
+      "tag_source": "source_en",
+      "source_jp": "死滅都市の悪魔",
+      "source_en": " Devil in a Dead City ",
+      "text": " Dämon der toten Stadt "
+    },
+    {
+      "key": "namedparam_2671",
+      "read_index": "1963",
+      "tag_source": "source_en",
+      "source_jp": "冥府の徘徊魔",
+      "source_en": " Prowler of the Underworld ",
+      "text": " Streuner der Unterwelt "
+    },
+    {
+      "key": "namedparam_2672",
+      "read_index": "1964",
+      "tag_source": "source_en",
+      "source_jp": "冥府の拷問者",
+      "source_en": " Torturer of the Underworld ",
+      "text": " Folterknecht der Unterwelt "
+    },
+    {
+      "key": "namedparam_2673",
+      "read_index": "1965",
+      "tag_source": "source_en",
+      "source_jp": "冥府の徘徊魔",
+      "source_en": " Prowler of the Underworld ",
+      "text": " Streuner der Unterwelt "
+    },
+    {
+      "key": "namedparam_2674",
+      "read_index": "1966",
+      "tag_source": "source_en",
+      "source_jp": "忌まわしき首領",
+      "source_en": " Accursed Lord ",
+      "text": " Verfluchter Anführer "
+    },
+    {
+      "key": "namedparam_2675",
+      "read_index": "1967",
+      "tag_source": "source_en",
+      "source_jp": "冥府の徘徊魔",
+      "source_en": " Prowler of the Underworld ",
+      "text": " Streuner der Unterwelt "
+    },
+    {
+      "key": "namedparam_2676",
+      "read_index": "1968",
+      "tag_source": "source_en",
+      "source_jp": "冥府の拷問者",
+      "source_en": " Torturer of the Underworld ",
+      "text": " Folterknecht der Unterwelt "
+    },
+    {
+      "key": "namedparam_2677",
+      "read_index": "1969",
+      "tag_source": "source_en",
+      "source_jp": "冥府の徘徊魔",
+      "source_en": " Prowler of the Underworld ",
+      "text": " Streuner der Unterwelt "
+    },
+    {
+      "key": "namedparam_2678",
+      "read_index": "1970",
+      "tag_source": "source_en",
+      "source_jp": "堕ちたる者",
+      "source_en": " The Fallen ",
+      "text": " Der Gefallene "
+    },
+    {
+      "key": "namedparam_2679",
+      "read_index": "1971",
+      "tag_source": "source_en",
+      "source_jp": "封印から目覚めし指輪の守護者",
+      "source_en": " Guardian of the Ring ",
+      "text": " Erwachter Hüter des versiegelten Rings "
+    },
+    {
+      "key": "namedparam_2718",
+      "read_index": "1988",
+      "tag_source": "source_en",
+      "source_jp": "行く手を阻む",
+      "source_en": " Obstructing ",
+      "text": " Wegblockade: "
+    },
+    {
+      "key": "namedparam_2747",
+      "read_index": "1992",
+      "tag_source": "source_en",
+      "source_jp": "危険な（仮）",
+      "source_en": " Dangerous (temporary) ",
+      "text": " Gefährlich (vorläufig): "
+    },
+    {
+      "key": "namedparam_2748",
+      "read_index": "1993",
+      "tag_source": "source_en",
+      "source_jp": "とっても危険な（仮）",
+      "source_en": " Very dangerous (temporary) ",
+      "text": " Sehr gefährlich (vorläufig): "
+    },
+    {
+      "key": "namedparam_2749",
+      "read_index": "1994",
+      "tag_source": "source_en",
+      "source_jp": "突然変異（仮）",
+      "source_en": " Mutation (tentative) ",
+      "text": " Mutiert (vorläufig): "
+    },
+    {
+      "key": "namedparam_2752",
+      "read_index": "1997",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2753",
+      "read_index": "1998",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2754",
+      "read_index": "1999",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2757",
+      "read_index": "2002",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2758",
+      "read_index": "2003",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2759",
+      "read_index": "2004",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2761",
+      "read_index": "2006",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2762",
+      "read_index": "2007",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2763",
+      "read_index": "2008",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2765",
+      "read_index": "2010",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2766",
+      "read_index": "2011",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2767",
+      "read_index": "2012",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2769",
+      "read_index": "2014",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2770",
+      "read_index": "2015",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2771",
+      "read_index": "2016",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2773",
+      "read_index": "2018",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2774",
+      "read_index": "2019",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2775",
+      "read_index": "2020",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2794",
+      "read_index": "2035",
+      "tag_source": "source_en",
+      "source_jp": "魔軍戦車・",
+      "source_en": " Demon Army Tanks ",
+      "text": " Kampfwagen des Dämonenheers: "
+    },
+    {
+      "key": "namedparam_2802",
+      "read_index": "2043",
+      "tag_source": "source_en",
+      "source_jp": "古精霊竜の守獣",
+      "source_en": " Old Spirit Dragon Guard Beast ",
+      "text": " Schutzbestie des alten Geisterdrachen: "
+    },
+    {
+      "key": "namedparam_2804",
+      "read_index": "2045",
+      "tag_source": "source_en",
+      "source_jp": "いにしえの邪眼・",
+      "source_en": " Ancient Evil Eye ",
+      "text": " Uraltes Dämonenauge: "
+    },
+    {
+      "key": "namedparam_2817",
+      "read_index": "2058",
+      "tag_source": "source_en",
+      "source_jp": "不完全な",
+      "source_en": " Defective ",
+      "text": " Unvollkommen: "
+    },
+    {
+      "key": "namedparam_2819",
+      "read_index": "2060",
+      "tag_source": "source_en",
+      "source_jp": "力に呑まれし王者・",
+      "source_en": " The Ruler Overwhelmed by Power ",
+      "text": " Von der Macht verzehrter Herrscher: "
+    },
+    {
+      "key": "namedparam_2821",
+      "read_index": "2062",
+      "tag_source": "source_en",
+      "source_jp": "古代の亡霊",
+      "source_en": " Ancient Ghost ",
+      "text": " Uralter Geist "
+    },
+    {
+      "key": "namedparam_2829",
+      "read_index": "2070",
+      "tag_source": "source_en",
+      "source_jp": "賢竜・",
+      "source_en": "  Wise Dragon ",
+      "text": "  Weiser Drache: "
+    },
+    {
+      "key": "namedparam_2830",
+      "read_index": "2071",
+      "tag_source": "source_en",
+      "source_jp": "白竜黒騎士",
+      "source_en": " White Dragon Black Knight ",
+      "text": " Schwarzer Ritter des Weißen Drachen "
+    },
+    {
+      "key": "namedparam_2831",
+      "read_index": "2072",
+      "tag_source": "source_en",
+      "source_jp": "対の幻影・天",
+      "source_en": " Duality Illusion: Heaven ",
+      "text": " Zwillingsphantom (Himmel) "
+    },
+    {
+      "key": "namedparam_2832",
+      "read_index": "2073",
+      "tag_source": "source_en",
+      "source_jp": "対の幻影・地",
+      "source_en": " Duality Illusion: Earth ",
+      "text": " Zwillingsphantom (Erde) "
+    },
+    {
+      "key": "namedparam_2833",
+      "read_index": "2074",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2837",
+      "read_index": "2075",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2838",
+      "read_index": "2076",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2839",
+      "read_index": "2077",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2843",
+      "read_index": "2078",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2844",
+      "read_index": "2079",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2848",
+      "read_index": "2080",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2849",
+      "read_index": "2081",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2852",
+      "read_index": "2082",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2853",
+      "read_index": "2083",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2856",
+      "read_index": "2084",
+      "tag_source": "source_en",
+      "source_jp": "弱化した賢竜・",
+      "source_en": " Weakened Wise Dragon ",
+      "text": " Geschwächter weiser Drache: "
+    },
+    {
+      "key": "namedparam_2857",
+      "read_index": "2085",
+      "tag_source": "source_en",
+      "source_jp": "はぐれ",
+      "source_en": " Stray ",
+      "text": " Abtrünnig: "
+    },
+    {
+      "key": "namedparam_2858",
+      "read_index": "2086",
+      "tag_source": "source_en",
+      "source_jp": "弱化した",
+      "source_en": " Weakened ",
+      "text": " Geschwächt: "
+    },
+    {
+      "key": "namedparam_2859",
+      "read_index": "2087",
+      "tag_source": "source_en",
+      "source_jp": "弱化した",
+      "source_en": " Weakened ",
+      "text": " Geschwächt: "
+    },
+    {
+      "key": "namedparam_2860",
+      "read_index": "2088",
+      "tag_source": "source_en",
+      "source_jp": "弱化した",
+      "source_en": " Weakened ",
+      "text": " Geschwächt: "
+    },
+    {
+      "key": "namedparam_2861",
+      "read_index": "2089",
+      "tag_source": "source_en",
+      "source_jp": "黒剣を護る",
+      "source_en": " Protecting the Black Sword ",
+      "text": " Wacht über das schwarze Schwert: "
+    },
+    {
+      "key": "namedparam_2862",
+      "read_index": "2090",
+      "tag_source": "source_en",
+      "source_jp": "黒剣を護る",
+      "source_en": " Protecting the Black Sword ",
+      "text": " Wacht über das schwarze Schwert: "
+    },
+    {
+      "key": "namedparam_2863",
+      "read_index": "2091",
+      "tag_source": "source_en",
+      "source_jp": "死を約束するもの",
+      "source_en": " One That Promises Death ",
+      "text": " Der den Tod verheißt "
+    },
+    {
+      "key": "namedparam_2864",
+      "read_index": "2092",
+      "tag_source": "source_en",
+      "source_jp": "冥府の番人",
+      "source_en": " Netherworld Guardian ",
+      "text": " Wächter der Unterwelt "
+    },
+    {
+      "key": "namedparam_2866",
+      "read_index": "2094",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2867",
+      "read_index": "2095",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2868",
+      "read_index": "2096",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2871",
+      "read_index": "2099",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2872",
+      "read_index": "2100",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2873",
+      "read_index": "2101",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2875",
+      "read_index": "2103",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2876",
+      "read_index": "2104",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2877",
+      "read_index": "2105",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2879",
+      "read_index": "2107",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2880",
+      "read_index": "2108",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2881",
+      "read_index": "2109",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2883",
+      "read_index": "2111",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2884",
+      "read_index": "2112",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2885",
+      "read_index": "2113",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2887",
+      "read_index": "2115",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2888",
+      "read_index": "2116",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2889",
+      "read_index": "2117",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2890",
+      "read_index": "2118",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2894",
+      "read_index": "2119",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2895",
+      "read_index": "2120",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2896",
+      "read_index": "2121",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2900",
+      "read_index": "2122",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2901",
+      "read_index": "2123",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2905",
+      "read_index": "2124",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2906",
+      "read_index": "2125",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2909",
+      "read_index": "2126",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2910",
+      "read_index": "2127",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2914",
+      "read_index": "2129",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2915",
+      "read_index": "2130",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2916",
+      "read_index": "2131",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2919",
+      "read_index": "2134",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2920",
+      "read_index": "2135",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2921",
+      "read_index": "2136",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2923",
+      "read_index": "2138",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2924",
+      "read_index": "2139",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2925",
+      "read_index": "2140",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2927",
+      "read_index": "2142",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2928",
+      "read_index": "2143",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2929",
+      "read_index": "2144",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2931",
+      "read_index": "2146",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2932",
+      "read_index": "2147",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2933",
+      "read_index": "2148",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2935",
+      "read_index": "2150",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2936",
+      "read_index": "2151",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2937",
+      "read_index": "2152",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2938",
+      "read_index": "2153",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2942",
+      "read_index": "2154",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2943",
+      "read_index": "2155",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2944",
+      "read_index": "2156",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2948",
+      "read_index": "2157",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2949",
+      "read_index": "2158",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2953",
+      "read_index": "2159",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2954",
+      "read_index": "2160",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2957",
+      "read_index": "2161",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2958",
+      "read_index": "2162",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2962",
+      "read_index": "2164",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2963",
+      "read_index": "2165",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2964",
+      "read_index": "2166",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2967",
+      "read_index": "2169",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2968",
+      "read_index": "2170",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2969",
+      "read_index": "2171",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2971",
+      "read_index": "2173",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2972",
+      "read_index": "2174",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2973",
+      "read_index": "2175",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2975",
+      "read_index": "2177",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2976",
+      "read_index": "2178",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2977",
+      "read_index": "2179",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2979",
+      "read_index": "2181",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2980",
+      "read_index": "2182",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2981",
+      "read_index": "2183",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2983",
+      "read_index": "2185",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2984",
+      "read_index": "2186",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2985",
+      "read_index": "2187",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_2986",
+      "read_index": "2188",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2990",
+      "read_index": "2189",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2991",
+      "read_index": "2190",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2992",
+      "read_index": "2191",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_2996",
+      "read_index": "2192",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_2997",
+      "read_index": "2193",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_3001",
+      "read_index": "2194",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_3002",
+      "read_index": "2195",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_3005",
+      "read_index": "2196",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_3006",
+      "read_index": "2197",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_3017",
+      "read_index": "2198",
+      "tag_source": "source_en",
+      "source_jp": "黒剣を護る",
+      "source_en": " Protecting the Black Sword ",
+      "text": " Wacht über das schwarze Schwert: "
+    },
+    {
+      "key": "namedparam_3019",
+      "read_index": "2200",
+      "tag_source": "source_en",
+      "source_jp": "黒剣を護る",
+      "source_en": " Protecting the Black Sword ",
+      "text": " Wacht über das schwarze Schwert: "
+    },
+    {
+      "key": "namedparam_3021",
+      "read_index": "2202",
+      "tag_source": "source_en",
+      "source_jp": "黒剣を護る",
+      "source_en": " Protecting the Black Sword ",
+      "text": " Wacht über das schwarze Schwert: "
+    },
+    {
+      "key": "namedparam_3023",
+      "read_index": "2204",
+      "tag_source": "source_en",
+      "source_jp": "闇の渦に巣食う",
+      "source_en": " Nestled in the Vortex of Darkness ",
+      "text": " Im Wirbel der Finsternis: "
+    },
+    {
+      "key": "namedparam_3024",
+      "read_index": "2205",
+      "tag_source": "source_en",
+      "source_jp": "MQ(仮）",
+      "source_en": " MQ (temporary) ",
+      "text": " Hauptquest (vorläufig) "
+    },
+    {
+      "key": "namedparam_3025",
+      "read_index": "2206",
+      "tag_source": "source_en",
+      "source_jp": "黒剣を護る",
+      "source_en": " Protecting the Black Sword ",
+      "text": " Wacht über das schwarze Schwert: "
+    },
+    {
+      "key": "namedparam_3027",
+      "read_index": "2208",
+      "tag_source": "source_en",
+      "source_jp": "黒剣を護る",
+      "source_en": " Protecting the Black Sword ",
+      "text": " Wacht über das schwarze Schwert: "
+    },
+    {
+      "key": "namedparam_3029",
+      "read_index": "2210",
+      "tag_source": "source_en",
+      "source_jp": "黒剣を護る",
+      "source_en": " Protecting the Black Sword ",
+      "text": " Wacht über das schwarze Schwert: "
+    },
+    {
+      "key": "namedparam_3031",
+      "read_index": "2212",
+      "tag_source": "source_en",
+      "source_jp": "闇の渦に巣食う",
+      "source_en": " Nestled in the Vortex of Darkness ",
+      "text": " Im Wirbel der Finsternis: "
+    },
+    {
+      "key": "namedparam_3032",
+      "read_index": "2213",
+      "tag_source": "source_en",
+      "source_jp": "MQ(仮）",
+      "source_en": " MQ (temporary) ",
+      "text": " Hauptquest (vorläufig) "
+    },
+    {
+      "key": "namedparam_3033",
+      "read_index": "2214",
+      "tag_source": "source_en",
+      "source_jp": "黒剣を護る",
+      "source_en": " Protecting the Black Sword ",
+      "text": " Wacht über das schwarze Schwert: "
+    },
+    {
+      "key": "namedparam_3035",
+      "read_index": "2216",
+      "tag_source": "source_en",
+      "source_jp": "黒剣を護る",
+      "source_en": " Protecting the Black Sword ",
+      "text": " Wacht über das schwarze Schwert: "
+    },
+    {
+      "key": "namedparam_3037",
+      "read_index": "2218",
+      "tag_source": "source_en",
+      "source_jp": "黒剣を護る",
+      "source_en": " Protecting the Black Sword ",
+      "text": " Wacht über das schwarze Schwert: "
+    },
+    {
+      "key": "namedparam_3039",
+      "read_index": "2220",
+      "tag_source": "source_en",
+      "source_jp": "闇の渦に巣食う",
+      "source_en": " Nestled in the Vortex of Darkness ",
+      "text": " Im Wirbel der Finsternis: "
+    },
+    {
+      "key": "namedparam_3040",
+      "read_index": "2221",
+      "tag_source": "source_en",
+      "source_jp": "MQ(仮）",
+      "source_en": " MQ (temporary) ",
+      "text": " Hauptquest (vorläufig) "
+    },
+    {
+      "key": "namedparam_3041",
+      "read_index": "2222",
+      "tag_source": "source_en",
+      "source_jp": "黒剣を護る",
+      "source_en": " Protecting the Black Sword ",
+      "text": " Wacht über das schwarze Schwert: "
+    },
+    {
+      "key": "namedparam_3043",
+      "read_index": "2224",
+      "tag_source": "source_en",
+      "source_jp": "黒剣を護る",
+      "source_en": " Protecting the Black Sword ",
+      "text": " Wacht über das schwarze Schwert: "
+    },
+    {
+      "key": "namedparam_3045",
+      "read_index": "2226",
+      "tag_source": "source_en",
+      "source_jp": "闇の渦に巣食う",
+      "source_en": " Nestled in the Vortex of Darkness ",
+      "text": " Im Wirbel der Finsternis: "
+    },
+    {
+      "key": "namedparam_3046",
+      "read_index": "2227",
+      "tag_source": "source_en",
+      "source_jp": "レオ",
+      "source_en": " Leo ",
+      "text": " Leo "
+    },
+    {
+      "key": "namedparam_3047",
+      "read_index": "2228",
+      "tag_source": "source_en",
+      "source_jp": "黒竜",
+      "source_en": " Black Dragon ",
+      "text": " Schwarzer Drache "
+    },
+    {
+      "key": "namedparam_3048",
+      "read_index": "2229",
+      "tag_source": "source_en",
+      "source_jp": "堕ちたる者",
+      "source_en": " The Fallen ",
+      "text": " Der Gefallene "
+    },
+    {
+      "key": "namedparam_3049",
+      "read_index": "2230",
+      "tag_source": "source_en",
+      "source_jp": "満開メガトンマンドラゴラ",
+      "source_en": " Full Bloom Megaton Mandragora ",
+      "text": " Megaton-Mandragora in voller Blüte "
+    },
+    {
+      "key": "namedparam_3050",
+      "read_index": "2231",
+      "tag_source": "source_en",
+      "source_jp": "満開メガトンハバネロ",
+      "source_en": " Full Bloom Megaton Habanero ",
+      "text": " Megaton-Habanero in voller Blüte "
+    },
+    {
+      "key": "namedparam_3051",
+      "read_index": "2232",
+      "tag_source": "source_en",
+      "source_jp": "アトロポス・クイーンビー",
+      "source_en": "  Atropos, Queen Bee  ",
+      "text": "  Atropos, die Bienenkönigin  "
+    },
+    {
+      "key": "namedparam_3052",
+      "read_index": "2233",
+      "tag_source": "source_en",
+      "source_jp": "炎の傀儡ギガン・マキナ",
+      "source_en": " Flame Puppet Gigant Machina ",
+      "text": " Gigant-Machina, Marionette des Feuers "
+    },
+    {
+      "key": "namedparam_3053",
+      "read_index": "2234",
+      "tag_source": "source_en",
+      "source_jp": "氷の傀儡フロスト・マキナ",
+      "source_en": " Ice Puppet Frost Machina ",
+      "text": " Frost-Machina, Marionette des Eises "
+    },
+    {
+      "key": "namedparam_3054",
+      "read_index": "2235",
+      "tag_source": "source_en",
+      "source_jp": "マリオネットマスターウィッチ",
+      "source_en": " Marionette Master Witch ",
+      "text": " Hexe der Marionetten "
+    },
+    {
+      "key": "namedparam_3055",
+      "read_index": "2236",
+      "tag_source": "source_en",
+      "source_jp": "暴食フットバイター",
+      "source_en": " Gluttonous Foot-Biter ",
+      "text": " Unersättlicher Fußbeißer "
+    },
+    {
+      "key": "namedparam_3056",
+      "read_index": "2237",
+      "tag_source": "source_en",
+      "source_jp": "暴食フットバイター？",
+      "source_en": " Gluttonous Foot-Biter? ",
+      "text": " Unersättlicher Fußbeißer? "
+    },
+    {
+      "key": "namedparam_3057",
+      "read_index": "2238",
+      "tag_source": "source_en",
+      "source_jp": "虹の輝きリトルビフレスト",
+      "source_en": " Rainbow Glitter Little Bifrost ",
+      "text": " Kleiner Bifrest im Regenbogenglanz "
+    },
+    {
+      "key": "namedparam_3058",
+      "read_index": "2239",
+      "tag_source": "source_en",
+      "source_jp": "変異型狂侵グリフィン",
+      "source_en": " Mutated Severely Infected Griffin ",
+      "text": " Mutierter schwer befallener Greif "
+    },
+    {
+      "key": "namedparam_3059",
+      "read_index": "2240",
+      "tag_source": "source_en",
+      "source_jp": "ヒュージフリージングスライム",
+      "source_en": " Huge Freezing Slime ",
+      "text": " Riesiger Frostschleim "
+    },
+    {
+      "key": "namedparam_3060",
+      "read_index": "2241",
+      "tag_source": "source_en",
+      "source_jp": "谷の賢者ノーム・エント",
+      "source_en": "  Gnome Ent, the Sage of the Valley",
+      "text": "  Gnomenent, der Weise des Tals"
+    },
+    {
+      "key": "namedparam_3061",
+      "read_index": "2242",
+      "tag_source": "source_en",
+      "source_jp": "未完の魔眼パイモンルビーアイ",
+      "source_en": " Incomplete Magick Eye: Ruby-Eye Paimon ",
+      "text": " Paimon-Rubinauge, unfertiges Zauberauge "
+    },
+    {
+      "key": "namedparam_3062",
+      "read_index": "2243",
+      "tag_source": "source_en",
+      "source_jp": "ヒュージディープスライム",
+      "source_en": " Huge Deep Slime ",
+      "text": " Riesiger Tiefenschleim "
+    },
+    {
+      "key": "namedparam_3063",
+      "read_index": "2244",
+      "tag_source": "source_en",
+      "source_jp": "目覚めた石像ヘルガーゴイル",
+      "source_en": " Awakened Stone Statue: Hell Gargoyle ",
+      "text": " Höllengargoyle, erwachte Steinfigur "
+    },
+    {
+      "key": "namedparam_3064",
+      "read_index": "2245",
+      "tag_source": "source_en",
+      "source_jp": "スモールリザード",
+      "source_en": " Small Lizard ",
+      "text": " Kleine Echse "
+    },
+    {
+      "key": "namedparam_3065",
+      "read_index": "2246",
+      "tag_source": "source_en",
+      "source_jp": "狼王ダイアウルフ",
+      "source_en": " Wolf King Direwolf ",
+      "text": " Terrorwolf, König der Wölfe "
+    },
+    {
+      "key": "namedparam_3066",
+      "read_index": "2247",
+      "tag_source": "source_en",
+      "source_jp": "300年永らえたマッドマン",
+      "source_en": " 300-year-old Mudman ",
+      "text": " 300 Jahre altes Schlammwesen "
+    },
+    {
+      "key": "namedparam_3067",
+      "read_index": "2248",
+      "tag_source": "source_en",
+      "source_jp": "ムーンライズ・シャドーキメラ",
+      "source_en": " Moonrise Shadow Chimera ",
+      "text": " Schattenchimäre des Mondaufgangs "
+    },
+    {
+      "key": "namedparam_3068",
+      "read_index": "2249",
+      "tag_source": "source_en",
+      "source_jp": "大罪・嫉妬のデスナイト",
+      "source_en": " Sin of Envy Death Knight ",
+      "text": " Todesritter der Todsünde Neid "
+    },
+    {
+      "key": "namedparam_3069",
+      "read_index": "2250",
+      "tag_source": "source_en",
+      "source_jp": "マウンテン・サイクロプス",
+      "source_en": " Mountain Cyclops ",
+      "text": " Bergzyklop "
+    },
+    {
+      "key": "namedparam_3070",
+      "read_index": "2251",
+      "tag_source": "source_en",
+      "source_jp": "夜の訪れリトルブラックグリフィン",
+      "source_en": "  The arrival of night, Little Black Griffin  ",
+      "text": "  Kleiner Schwarzer Greif der Abenddämmerung  "
+    },
+    {
+      "key": "namedparam_3071",
+      "read_index": "2252",
+      "tag_source": "source_en",
+      "source_jp": "太古の処刑人",
+      "source_en": " The Ancient Executioner ",
+      "text": " Uralter Henker "
+    },
+    {
+      "key": "namedparam_3072",
+      "read_index": "2253",
+      "tag_source": "source_en",
+      "source_jp": "霧をさまようリトルミストウィルム",
+      "source_en": " Little Mist Wyrm Wandering through the Mist ",
+      "text": " Kleiner Nebelwyrm auf Wanderschaft "
+    },
+    {
+      "key": "namedparam_3073",
+      "read_index": "2254",
+      "tag_source": "source_en",
+      "source_jp": "【ネームドハント】ワイルドボア",
+      "source_en": " [Named Hunt] Wild Boar ",
+      "text": " [Namensjagd] Wildschwein "
+    },
+    {
+      "key": "namedparam_3074",
+      "read_index": "2255",
+      "tag_source": "source_en",
+      "source_jp": "古代の巨兵ジオゴーレム",
+      "source_en": " Ancient Giant Soldier Geo Golem ",
+      "text": " Geo-Golem, uralter Riesensoldat "
+    },
+    {
+      "key": "namedparam_3075",
+      "read_index": "2256",
+      "tag_source": "source_en",
+      "source_jp": "潜入部隊キャプテンアンセスター",
+      "source_en": " Ancestral Infiltration Unit Captain ",
+      "text": " Urork-Hauptmann des Infiltrationstrupps "
+    },
+    {
+      "key": "namedparam_3076",
+      "read_index": "2257",
+      "tag_source": "source_en",
+      "source_jp": "サンライズ・ブレイズキメラ",
+      "source_en": " Sunrise Blaze Chimera ",
+      "text": " Flammenchimäre des Sonnenaufgangs "
+    },
+    {
+      "key": "namedparam_3077",
+      "read_index": "2258",
+      "tag_source": "source_en",
+      "source_jp": "未完の魔眼パイモンラピスアイ",
+      "source_en": " Incomplete Magick Eye: Lapis-Eye Paimon ",
+      "text": " Paimon-Lapisauge, unfertiges Zauberauge "
+    },
+    {
+      "key": "namedparam_3078",
+      "read_index": "2259",
+      "tag_source": "source_en",
+      "source_jp": "300年永らえたスラッジマン",
+      "source_en": " 300-year-old Sludgeman ",
+      "text": " 300 Jahre altes Schlammwesen "
+    },
+    {
+      "key": "namedparam_3079",
+      "read_index": "2260",
+      "tag_source": "source_en",
+      "source_jp": "魔法暗殺部隊",
+      "source_en": " Magick Assassination Unit ",
+      "text": " Magischer Attentätertrupp "
+    },
+    {
+      "key": "namedparam_3080",
+      "read_index": "2261",
+      "tag_source": "source_en",
+      "source_jp": "さまよう小さき魂",
+      "source_en": " Wandering Little Soul ",
+      "text": " Kleine umherirrende Seele "
+    },
+    {
+      "key": "namedparam_3081",
+      "read_index": "2262",
+      "tag_source": "source_en",
+      "source_jp": "灼熱ラージサラマンダー",
+      "source_en": " Scorching-hot Giant Pyre Saurian ",
+      "text": " Glühender Riesensalamander "
+    },
+    {
+      "key": "namedparam_3082",
+      "read_index": "2263",
+      "tag_source": "source_en",
+      "source_jp": "奇襲のエキスパートリーダー",
+      "source_en": " Ambush Expert Leader ",
+      "text": " Anführer des Hinterhalttrupps "
+    },
+    {
+      "key": "namedparam_3083",
+      "read_index": "2264",
+      "tag_source": "source_en",
+      "source_jp": "同志の集いロールスパインバック",
+      "source_en": "  Gathering of Comrades, Roll Spineback  ",
+      "text": "  Rollstachelrücken der Gefährten  "
+    },
+    {
+      "key": "namedparam_3084",
+      "read_index": "2265",
+      "tag_source": "source_en",
+      "source_jp": "大罪・憤怒のエリミネーター・スレイ",
+      "source_en": "  Mortal Sin of Wrath, Eliminator Slayerer  ",
+      "text": "  Vernichter (Schlächter) der Todsünde Zorn  "
+    },
+    {
+      "key": "namedparam_3085",
+      "read_index": "2266",
+      "tag_source": "source_en",
+      "source_jp": "ヒュージパイロスライム",
+      "source_en": " Huge Pyro Slime ",
+      "text": " Riesiger Feuerschleim "
+    },
+    {
+      "key": "namedparam_3086",
+      "read_index": "2267",
+      "tag_source": "source_en",
+      "source_jp": "八眼の怪物アラクネー",
+      "source_en": " Eight-Eyed Monster Arachne ",
+      "text": " Arachne, das achtäugige Monster "
+    },
+    {
+      "key": "namedparam_3087",
+      "read_index": "2268",
+      "tag_source": "source_en",
+      "source_jp": "欲望喰らいのエンシェントマンイーター",
+      "source_en": " Ancient Maneater of Desire ",
+      "text": " Uralter Menschenfresser der Begierde "
+    },
+    {
+      "key": "namedparam_3088",
+      "read_index": "2269",
+      "tag_source": "source_en",
+      "source_jp": "レッドズール・ザ・デビル",
+      "source_en": " Red Zuhl the Devil ",
+      "text": " Roter Zuhl, der Teufel "
+    },
+    {
+      "key": "namedparam_3089",
+      "read_index": "2270",
+      "tag_source": "source_en",
+      "source_jp": "さまよう",
+      "source_en": " Wandering ",
+      "text": " Umherirrend: "
+    },
+    {
+      "key": "namedparam_3090",
+      "read_index": "2271",
+      "tag_source": "source_en",
+      "source_jp": "さまよう",
+      "source_en": " Wandering ",
+      "text": " Umherirrend: "
+    },
+    {
+      "key": "namedparam_3148",
+      "read_index": "2281",
+      "tag_source": "source_en",
+      "source_jp": "行く手を阻む",
+      "source_en": " Obstructing ",
+      "text": " Wegblockade: "
+    },
+    {
+      "key": "namedparam_3149",
+      "read_index": "2282",
+      "tag_source": "source_en",
+      "source_jp": "行く手を阻む",
+      "source_en": " Obstructing ",
+      "text": " Wegblockade: "
+    },
+    {
+      "key": "namedparam_3152",
+      "read_index": "2284",
+      "tag_source": "source_en",
+      "source_jp": "潜入部隊アンセスターオーク",
+      "source_en": " Infiltration Team Ancestor Orc ",
+      "text": " Urork des Infiltrationstrupps "
+    },
+    {
+      "key": "namedparam_3153",
+      "read_index": "2285",
+      "tag_source": "source_en",
+      "source_jp": "奇襲のエキスパートトルーパー",
+      "source_en": " Ambush Expert Trooper ",
+      "text": " Soldat des Hinterhalttrupps "
+    },
+    {
+      "key": "namedparam_3154",
+      "read_index": "2286",
+      "tag_source": "source_en",
+      "source_jp": "堕ちたる者",
+      "source_en": " The Fallen ",
+      "text": " Der Gefallene "
+    },
+    {
+      "key": "namedparam_3156",
+      "read_index": "2287",
+      "tag_source": "source_en",
+      "source_jp": "魔法暗殺部隊の目眩まし",
+      "source_en": " Dazzle of the Magick Assassination Unit ",
+      "text": " Blendwerk des magischen Attentätertrupps "
+    },
+    {
+      "key": "namedparam_3157",
+      "read_index": "2288",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_3158",
+      "read_index": "2289",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_3159",
+      "read_index": "2290",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_3160",
+      "read_index": "2291",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_3161",
+      "read_index": "2292",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_3162",
+      "read_index": "2293",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_3163",
+      "read_index": "2294",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_3164",
+      "read_index": "2295",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_3168",
+      "read_index": "2297",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_3169",
+      "read_index": "2298",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_3170",
+      "read_index": "2299",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_3171",
+      "read_index": "2300",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_3172",
+      "read_index": "2301",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_3173",
+      "read_index": "2302",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ硬化した",
+      "source_en": " Hardened by Darkness ",
+      "text": " Von der Finsternis gehärtet: "
+    },
+    {
+      "key": "namedparam_3174",
+      "read_index": "2303",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_3175",
+      "read_index": "2304",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_3176",
+      "read_index": "2305",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_3177",
+      "read_index": "2306",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_3178",
+      "read_index": "2307",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_3179",
+      "read_index": "2308",
+      "tag_source": "source_en",
+      "source_jp": "闇に呑まれ強暴化した",
+      "source_en": " Ravaged by Darkness ",
+      "text": " Von der Finsternis in Raserei versetzt: "
+    },
+    {
+      "key": "namedparam_3183",
+      "read_index": "2312",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_3185",
+      "read_index": "2314",
+      "tag_source": "source_en",
+      "source_jp": "蝕まれた",
+      "source_en": " Corrupted ",
+      "text": " Verdorben: "
+    },
+    {
+      "key": "namedparam_3193",
+      "read_index": "2322",
+      "tag_source": "source_en",
+      "source_jp": "漲る力を秘めた",
+      "source_en": " Overflowing Force ",
+      "text": " Von Kraft erfüllt: "
+    },
+    {
+      "key": "namedparam_3194",
+      "read_index": "2323",
+      "tag_source": "source_en",
+      "source_jp": "黒騎士の戦徒",
+      "source_en": " The Black Knight's Myrmidon ",
+      "text": " Gefolgsmann des Schwarzen Ritters "
+    },
+    {
+      "key": "namedparam_3195",
+      "read_index": "2324",
+      "tag_source": "source_en",
+      "source_jp": "白竜黒騎士の影",
+      "source_en": " Shadow of the White Dragon Black Knight ",
+      "text": " Schatten des Ritters des Weißen Drachen "
+    },
+    {
+      "key": "namedparam_3196",
+      "read_index": "2325",
+      "tag_source": "source_en",
+      "source_jp": "白竜",
+      "source_en": " The White Dragon ",
+      "text": " Der Weiße Drache "
+    },
+    {
+      "key": "namedparam_3197",
+      "read_index": "2326",
+      "tag_source": "source_en",
+      "source_jp": "白竜の覚者・レオ",
+      "source_en": "  Arisen of the White Dragon, Leo  ",
+      "text": "  Leo, Erweckter des Weißen Drachen  "
+    },
+    {
+      "key": "namedparam_3199",
+      "read_index": "2328",
+      "tag_source": "source_en",
+      "source_jp": "異界の",
+      "source_en": " of the Other World ",
+      "text": " Aus der Anderswelt: "
+    },
+    {
+      "key": "namedparam_3200",
+      "read_index": "2329",
+      "tag_source": "source_en",
+      "source_jp": "激昂",
+      "source_en": " enraged ",
+      "text": " Rasend: "
+    },
+    {
+      "key": "namedparam_3203",
+      "read_index": "2330",
+      "tag_source": "source_en",
+      "source_jp": "激昂",
+      "source_en": " enraged ",
+      "text": " Rasend: "
+    },
+    {
+      "key": "namedparam_3204",
+      "read_index": "2331",
+      "tag_source": "source_en",
+      "source_jp": "激昂",
+      "source_en": " enraged ",
+      "text": " Rasend: "
+    },
+    {
+      "key": "namedparam_3205",
+      "read_index": "2332",
+      "tag_source": "source_en",
+      "source_jp": "激昂",
+      "source_en": " enraged ",
+      "text": " Rasend: "
+    },
+    {
+      "key": "namedparam_3206",
+      "read_index": "2333",
+      "tag_source": "source_en",
+      "source_jp": "激昂",
+      "source_en": " enraged ",
+      "text": " Rasend: "
+    },
+    {
+      "key": "namedparam_3207",
+      "read_index": "2334",
+      "tag_source": "source_en",
+      "source_jp": "激昂スパインバック",
+      "source_en": " Severely Infected Spineback ",
+      "text": " Rasender Stachelrücken "
+    },
+    {
+      "key": "namedparam_3208",
+      "read_index": "2335",
+      "tag_source": "source_en",
+      "source_jp": "激昂",
+      "source_en": " enraged ",
+      "text": " Rasend: "
+    },
+    {
+      "key": "namedparam_3209",
+      "read_index": "2336",
+      "tag_source": "source_en",
+      "source_jp": "激昂",
+      "source_en": " enraged ",
+      "text": " Rasend: "
+    },
+    {
+      "key": "namedparam_3210",
+      "read_index": "2337",
+      "tag_source": "source_en",
+      "source_jp": "激昂",
+      "source_en": " enraged ",
+      "text": " Rasend: "
+    },
+    {
+      "key": "namedparam_3211",
+      "read_index": "2338",
+      "tag_source": "source_en",
+      "source_jp": "異界の",
+      "source_en": " of the Other World ",
+      "text": " Aus der Anderswelt: "
+    },
+    {
+      "key": "namedparam_3212",
+      "read_index": "2339",
+      "tag_source": "source_en",
+      "source_jp": "激昂",
+      "source_en": " enraged ",
+      "text": " Rasend: "
+    },
+    {
+      "key": "namedparam_3250",
+      "read_index": "2366",
+      "tag_source": "source_en",
+      "source_jp": "・エクストラ",
+      "source_en": " (Extra) ",
+      "text": " (Extra) "
+    }
+  ]
+}

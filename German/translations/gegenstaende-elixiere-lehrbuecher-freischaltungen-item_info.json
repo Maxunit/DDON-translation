@@ -1,0 +1,1438 @@
+{
+  "gmd_path": "ui\\00_message\\common\\item_info.gmd",
+  "arc_path": "\\ui\\item_info.arc",
+  "entries": [
+    {
+      "key": "",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "ドリード城離れにある《宝物殿》の鍵\r\nかつては貴重資料が集められていた",
+      "source_en": "A key that opens the treasury in Dreed Castle.\r\nVarious tresures were gathered there.",
+      "text": "Ein Schlüssel zur Schatzkammer im\r\nNebengebäude von Burg Dreed.\r\nDort lagen einst wertvolle Schriften."
+    },
+    {
+      "key": "",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "蝶の細工があしらわれた小さな銀の鍵\r\nエルフ族の文字が刻まれている",
+      "source_en": "A small silver key with a butterfly design.\r\nElven characters are inscribed.",
+      "text": "Ein kleiner silberner Schlüssel mit\r\nSchmetterlingsverzierung und eingeritzten\r\nelfischen Schriftzeichen."
+    },
+    {
+      "key": "",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "ドリード《城主の間》の扉を開く鍵\r\n白竜と盾を模した文様が刻まれている",
+      "source_en": "A key that opens the master chamber in Dreed\r\nCastle.\r\nA shield and the White Dragon are engraved.",
+      "text": "Öffnet das Gemach des Burgherrn\r\nauf Burg Dreed. Auf dem Schlüssel sind\r\nder Weiße Drache und ein Schild eingraviert."
+    },
+    {
+      "key": "",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "ドリード城地下、最深部《監獄牢》の鍵\r\n収監された者がどうなったかは不明",
+      "source_en": "A key to the prison underneath Dreed Castle.\r\nYou don't know what happened to the prisoners.",
+      "text": "Öffnet den Kerker tief unter Burg Dreed.\r\nWas aus den Gefangenen wurde,\r\nist unbekannt."
+    },
+    {
+      "key": "",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "装備しているランタンに着火し、一定時間点灯させる",
+      "source_en": "Used to ignite your lantern for a time.",
+      "text": "Entzündet deine ausgerüstete Laterne.\r\nSie leuchtet für eine Weile."
+    },
+    {
+      "key": "",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "エルフ族由来の遺跡で解錠に必要な鍵\r\n使用時に消費する",
+      "source_en": "Key required to unlock the ancient ruins of the\r\nElven race. Consumed upon use.",
+      "text": "Öffnet verschlossene Stellen in alten\r\nElfenruinen. Wird dabei verbraucht."
+    },
+    {
+      "key": "",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "投げつけた対象にダメージと\r\n状態異常【水濡れ】を与える",
+      "source_en": "Throw this to cause damage on impact.\r\nCauses the [Drenched] debilitation.",
+      "text": "Verursacht beim Aufprall Schaden\r\nund durchnässt das Ziel."
+    },
+    {
+      "key": "",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "投げつけた対象にダメージと\r\n状態異常【油濡れ】を与える",
+      "source_en": "Throw this to cause damage on impact.\r\nCauses the [Tarred] debilitation.",
+      "text": "Verursacht beim Aufprall Schaden\r\nund überzieht das Ziel mit Öl."
+    },
+    {
+      "key": "",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "投げつけた対象にダメージと\r\n状態異常【毒】を与える",
+      "source_en": "Throw this to cause damage on impact.\r\nCauses the [Poison] debilitation.",
+      "text": "Verursacht beim Aufprall Schaden\r\nund vergiftet das Ziel."
+    },
+    {
+      "key": "",
+      "read_index": "101",
+      "tag_source": "source_en",
+      "source_jp": "キノザ鉱泉《癒しの泉》に入るための鍵\r\nリーズナブルで庶民に人気",
+      "source_en": "Key to Enter Kinoza Mineral Springs [Spring of\r\nHealing]\r\nAffordable and popular among the common folk.",
+      "text": "Öffnet die Quelle der Heilung in der\r\nTherme von Kinoza. Sie ist preiswert\r\nund beim einfachen Volk beliebt."
+    },
+    {
+      "key": "",
+      "read_index": "102",
+      "tag_source": "source_en",
+      "source_jp": "キノザ鉱泉《活力の泉》に入るための鍵\r\nリゾート気分を味わいたい時におすすめ",
+      "source_en": "Key to Enter Kinoza Mineral Springs [Spring of\r\nVitality].\r\nRecommended for when you want to experience a\r\nresort-like atmosphere.",
+      "text": "Öffnet die Quelle der Vitalität in der\r\nTherme von Kinoza. Ideal, wenn du dir\r\neine kleine Auszeit gönnen willst."
+    },
+    {
+      "key": "",
+      "read_index": "103",
+      "tag_source": "source_en",
+      "source_jp": "キノザ鉱泉《豊穣の泉》に入るための鍵\r\nセレブの社交場にもなっている",
+      "source_en": "Key to Enter Kinoza Mineral Springs [Spring of\r\nAbundance].\r\nAlso serves as a gathering place for the elite.",
+      "text": "Öffnet die Quelle der Fülle in der Therme\r\nvon Kinoza. Hier trifft sich die feine\r\nGesellschaft."
+    },
+    {
+      "key": "",
+      "read_index": "104",
+      "tag_source": "source_en",
+      "source_jp": "一般的な鍵付き扉を解錠するための鍵\r\n使用時に消費する",
+      "source_en": "A key used to unlock a typical locked door.\r\nWill be consumed upon use.",
+      "text": "Öffnet gewöhnliche verschlossene Türen.\r\nWird dabei verbraucht."
+    },
+    {
+      "key": "",
+      "read_index": "105",
+      "tag_source": "source_en",
+      "source_jp": "黄金石を取得できます",
+      "source_en": "You can obtain Golden Gemstone.",
+      "text": "Du erhältst Goldsteine."
+    },
+    {
+      "key": "",
+      "read_index": "106",
+      "tag_source": "source_en",
+      "source_jp": "各種パスポート・コースの効果を得られます",
+      "source_en": "You can receive all sorts of effects\r\nfrom Passport Courses.",
+      "text": "Gewährt die Vorteile des jeweiligen Passes."
+    },
+    {
+      "key": "",
+      "read_index": "107",
+      "tag_source": "source_en",
+      "source_jp": "《クラフトマスターポーン》のレンタルチケットです\r\nリムストーンから対象ポーンを無料レンタルできます\r\n<COL ffdc78>※ポーン詳細はリムストーンで確認ください</COL>",
+      "source_en": "This is a Rental Ticket for [Craft Master Pawn].\r\nYou can rent the target Pawn for free from Rift\r\nCrystals.\r\n<COL ffdc78>*Please check the Pawn details at the\r\nRift Crystals.</COL>",
+      "text": "Ein Mietticket für einen Meisterhandwerker.\r\nDamit wirbst du den Vasallen kostenlos\r\nam Riftstein an.\r\n<COL ffdc78>Die Einzelheiten findest du am Riftstein.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "108",
+      "tag_source": "source_en",
+      "source_jp": "何らかの「素材」アイテムが入手できます",
+      "source_en": "You can obtain some [material] items.",
+      "text": "Du erhältst ein zufälliges Material."
+    },
+    {
+      "key": "",
+      "read_index": "110",
+      "tag_source": "source_en",
+      "source_jp": "何らかの「武器」アイテムが入手できます",
+      "source_en": "You can obtain some [weapon] items.",
+      "text": "Du erhältst eine zufällige Waffe."
+    },
+    {
+      "key": "",
+      "read_index": "111",
+      "tag_source": "source_en",
+      "source_jp": "何らかの「防具」アイテムが入手できます",
+      "source_en": "You can obtain some [armor] items.",
+      "text": "Du erhältst ein zufälliges Rüstungsteil."
+    },
+    {
+      "key": "",
+      "read_index": "112",
+      "tag_source": "source_en",
+      "source_jp": "何らかの「ジュエリー」アイテムが入手できます",
+      "source_en": "You can obtain some [jewelry] items.",
+      "text": "Du erhältst zufälligen Schmuck."
+    },
+    {
+      "key": "",
+      "read_index": "113",
+      "tag_source": "source_en",
+      "source_jp": "シルバーチケットを取得できます",
+      "source_en": "You can obtain Silver Ticket.",
+      "text": "Du erhältst Silbertickets."
+    },
+    {
+      "key": "",
+      "read_index": "114",
+      "tag_source": "source_en",
+      "source_jp": "グランドミッションコースを取得できます",
+      "source_en": "You can obtain Grand Mission Course.",
+      "text": "Du erhältst einen Pass für Großmissionen."
+    },
+    {
+      "key": "",
+      "read_index": "115",
+      "tag_source": "source_en",
+      "source_jp": "ネットカフェ特典を取得できます",
+      "source_en": "You can obtain Net Cafe Privilege.",
+      "text": "Du erhältst den Internetcafé-Vorteil."
+    },
+    {
+      "key": "",
+      "read_index": "116",
+      "tag_source": "source_en",
+      "source_jp": "JPリセット通貨用テストアイテム",
+      "source_en": "Test item for JP reset currency.",
+      "text": "Testgegenstand für die Währung zum\r\nZurücksetzen der Klassenpunkte."
+    },
+    {
+      "key": "",
+      "read_index": "117",
+      "tag_source": "source_en",
+      "source_jp": "CPリセット通貨用テストアイテム",
+      "source_en": "Test item for CP reset currency.",
+      "text": "Testgegenstand für die Währung zum\r\nZurücksetzen der Handwerkspunkte."
+    },
+    {
+      "key": "",
+      "read_index": "121",
+      "tag_source": "source_en",
+      "source_jp": "ハイデル平原のAPを取得できます",
+      "source_en": "You can obtain\r\nHidell Plains AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Hidell-Ebene“."
+    },
+    {
+      "key": "",
+      "read_index": "122",
+      "tag_source": "source_en",
+      "source_jp": "ブリア海岸のAPを取得できます",
+      "source_en": "You can obtain\r\nBreya Coast AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Breya-Küste“."
+    },
+    {
+      "key": "",
+      "read_index": "123",
+      "tag_source": "source_en",
+      "source_jp": "ミスリウ森林のAPを取得できます",
+      "source_en": "You can obtain\r\nMysree Forest AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Mysree-Wald“."
+    },
+    {
+      "key": "",
+      "read_index": "124",
+      "tag_source": "source_en",
+      "source_jp": "ボルド鉱山のAPを取得できます",
+      "source_en": "You can obtain\r\nVolden Mines AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Volden-Minen“."
+    },
+    {
+      "key": "",
+      "read_index": "125",
+      "tag_source": "source_en",
+      "source_jp": "ダウ渓谷のAPを取得できます",
+      "source_en": "You can obtain\r\nDowe Valley AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Dowe-Tal“."
+    },
+    {
+      "key": "",
+      "read_index": "126",
+      "tag_source": "source_en",
+      "source_jp": "ミスリウ森林深部のAPを取得できます",
+      "source_en": "You can obtain\r\nMysree Grove AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Tiefer Mysree-Wald“."
+    },
+    {
+      "key": "",
+      "read_index": "128",
+      "tag_source": "source_en",
+      "source_jp": "バートランド平原のAPを取得できます",
+      "source_en": "You can obtain\r\nBetland Plains AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Betland-Ebene“."
+    },
+    {
+      "key": "",
+      "read_index": "129",
+      "tag_source": "source_en",
+      "source_jp": "バートランド平原北部のAPを取得できます",
+      "source_en": "You can obtain\r\nNorthern Betland Plains AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Nördliche Betland-Ebene“."
+    },
+    {
+      "key": "",
+      "read_index": "130",
+      "tag_source": "source_en",
+      "source_jp": "ザンドラ禁域のAPを取得できます",
+      "source_en": "You can obtain\r\nZandora Wastelands AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Zandora-Sperrgebiet“."
+    },
+    {
+      "key": "",
+      "read_index": "131",
+      "tag_source": "source_en",
+      "source_jp": "ザンドラ東部のAPを取得できます",
+      "source_en": "You can obtain\r\nEastern Zandora AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Ost-Zandora“."
+    },
+    {
+      "key": "",
+      "read_index": "132",
+      "tag_source": "source_en",
+      "source_jp": "亡都メルゴダのAPを取得できます",
+      "source_en": "You can obtain\r\nMergoda Ruins AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Ruinen von Mergoda“."
+    },
+    {
+      "key": "",
+      "read_index": "133",
+      "tag_source": "source_en",
+      "source_jp": "魔赤島のAPを取得できます",
+      "source_en": "You can obtain\r\nBloodbane Isle AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Blutfluchinsel“."
+    },
+    {
+      "key": "",
+      "read_index": "134",
+      "tag_source": "source_en",
+      "source_jp": "エラン水林のAPを取得できます",
+      "source_en": "You can obtain\r\nElan Water Grove AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Elan-Auenwald“."
+    },
+    {
+      "key": "",
+      "read_index": "135",
+      "tag_source": "source_en",
+      "source_jp": "ファーラナ平原のAPを取得できます",
+      "source_en": "You can obtain\r\nFarana Plains AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Farana-Ebene“."
+    },
+    {
+      "key": "",
+      "read_index": "136",
+      "tag_source": "source_en",
+      "source_jp": "モロー樹林のAPを取得できます",
+      "source_en": "You can obtain\r\nMorrow Forest AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Morrow-Wald“."
+    },
+    {
+      "key": "",
+      "read_index": "137",
+      "tag_source": "source_en",
+      "source_jp": "キンガル峡谷のAPを取得できます",
+      "source_en": "You can obtain\r\nKingal Canyon AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Kingal-Schlucht“."
+    },
+    {
+      "key": "",
+      "read_index": "138",
+      "tag_source": "source_en",
+      "source_jp": "ラスニテ山麓のAPを取得できます",
+      "source_en": "You can obtain\r\nRathnite Foothills AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Rathnite-Vorgebirge“."
+    },
+    {
+      "key": "",
+      "read_index": "139",
+      "tag_source": "source_en",
+      "source_jp": "フェルヤナ荒原のAPを取得できます",
+      "source_en": "You can obtain\r\nFeryana Wilderness AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Feryana-Wildnis“."
+    },
+    {
+      "key": "",
+      "read_index": "140",
+      "tag_source": "source_en",
+      "source_jp": "メガドシス高地のAPを取得できます",
+      "source_en": "You can obtain\r\nMegadosys Plateau AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Megadosys-Hochland“."
+    },
+    {
+      "key": "",
+      "read_index": "161",
+      "tag_source": "source_en",
+      "source_jp": "使用者にステータス向上効果を付与する\r\n（効果持続時間　約5分）",
+      "source_en": "Grants the user the specified Status Effects.\r\n(Duration: Approximately 5 minutes)",
+      "text": "Verleiht dir den jeweils angegebenen Bonus.\r\nEr hält etwa 5 Minuten an."
+    },
+    {
+      "key": "",
+      "read_index": "164",
+      "tag_source": "source_en",
+      "source_jp": "使用者の体力を回復し、状態異常も解消する",
+      "source_en": "Restores the user's health and dispels abnormal\r\nstatus.",
+      "text": "Stellt LP wieder her und beseitigt Zustände."
+    },
+    {
+      "key": "",
+      "read_index": "293",
+      "tag_source": "source_en",
+      "source_jp": "叡智を表すレリーフの付いた鍵\r\n使用時に消費する",
+      "source_en": "Key with a Relief depicting Wisdom.\r\nConsumed upon use.",
+      "text": "Ein Schlüssel mit einem Relief,\r\ndas Weisheit verkörpert.\r\nWird beim Gebrauch verbraucht."
+    },
+    {
+      "key": "",
+      "read_index": "294",
+      "tag_source": "source_en",
+      "source_jp": "友愛を表すレリーフの付いた鍵\r\n使用時に消費する",
+      "source_en": "A key adorned with a relief depicting friendship.\r\nIt is consumed upon use.",
+      "text": "Ein Schlüssel mit einem Relief,\r\ndas Freundschaft verkörpert.\r\nWird beim Gebrauch verbraucht."
+    },
+    {
+      "key": "",
+      "read_index": "295",
+      "tag_source": "source_en",
+      "source_jp": "富貴を表すレリーフの付いた鍵\r\n使用時に消費する",
+      "source_en": "Key with a Relief depicting Prosperity.\r\nConsumed upon use.",
+      "text": "Ein Schlüssel mit einem Relief,\r\ndas Reichtum verkörpert.\r\nWird beim Gebrauch verbraucht."
+    },
+    {
+      "key": "",
+      "read_index": "296",
+      "tag_source": "source_en",
+      "source_jp": "勝利を表すレリーフの付いた鍵\r\n使用時に消費する",
+      "source_en": "Key with a Relief depicting Victory.\r\nConsumed upon use.",
+      "text": "Ein Schlüssel mit einem Relief,\r\ndas den Sieg verkörpert.\r\nWird beim Gebrauch verbraucht."
+    },
+    {
+      "key": "",
+      "read_index": "297",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「友癒」を習得する",
+      "source_en": "Learn the Secret Augment [Companion Healing].",
+      "text": "Du lernst die geheime Begabung\r\n„Vasallen-Heilung“."
+    },
+    {
+      "key": "",
+      "read_index": "298",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「重歩 軽」を習得する",
+      "source_en": "Learn the Secret Augment [Heavy Steps: Light].",
+      "text": "Du lernst die geheime Begabung\r\n„Schwerer Schritt (L)“."
+    },
+    {
+      "key": "",
+      "read_index": "299",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「穿歩 軽」を習得する",
+      "source_en": "Learn the Secret Augment [Deft Footing: Light].",
+      "text": "Du lernst die geheime Begabung\r\n„Sicherer Stand (L)“."
+    },
+    {
+      "key": "",
+      "read_index": "300",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「延泉 軽」を習得する",
+      "source_en": "Learn the Secret Augment [Extended Springs:\r\nLight].",
+      "text": "Du lernst die geheime Begabung\r\n„Lang wirkendes Bad (L)“."
+    },
+    {
+      "key": "",
+      "read_index": "301",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「探採 軽」を習得する",
+      "source_en": "Learn the Secret Augment [Gathering: Light].",
+      "text": "Du lernst die geheime Begabung\r\n„Gespür für Fundstellen (L)“."
+    },
+    {
+      "key": "",
+      "read_index": "302",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「薬効 軽」を習得する",
+      "source_en": "Learn the Secret Augment [Efficacy: Light].",
+      "text": "Du lernst die geheime Begabung\r\n„Arzneikunde (L)“."
+    },
+    {
+      "key": "",
+      "read_index": "303",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「効延 軽」を習得する",
+      "source_en": "Learn the Secret Augment [Effect Extension:\r\nLight].",
+      "text": "Du lernst die geheime Begabung\r\n„Anhaltende Wirkung (L)“."
+    },
+    {
+      "key": "",
+      "read_index": "304",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「巧掘 軽」を習得する",
+      "source_en": "Learn the Secret Augment [Expert Excavator:\r\nLight].",
+      "text": "Du lernst die geheime Begabung\r\n„Geschicktes Abbauen (L)“."
+    },
+    {
+      "key": "",
+      "read_index": "305",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「流断 軽」を習得する",
+      "source_en": "Learn the Secret Augment [Flow: Light].",
+      "text": "Du lernst die geheime Begabung\r\n„Ungehinderter Schritt (L)“."
+    },
+    {
+      "key": "",
+      "read_index": "306",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「宝眼 軽」を習得する",
+      "source_en": "Learn the Secret Augment [Treasure Eye: Light].",
+      "text": "Du lernst die geheime Begabung\r\n„Schatzblick (L)“."
+    },
+    {
+      "key": "",
+      "read_index": "307",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「根性 軽」を習得する",
+      "source_en": "Learn the Secret Augment [Willpower: Light].",
+      "text": "Du lernst die geheime Begabung\r\n„Zäher Wille (L)“."
+    },
+    {
+      "key": "",
+      "read_index": "308",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「安着 軽」を習得する",
+      "source_en": "Learn the Secret Augment [Safe Landing: Light].",
+      "text": "Du lernst die geheime Begabung\r\n„Sichere Landung (L)“."
+    },
+    {
+      "key": "",
+      "read_index": "323",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアハーブを煮詰めて作ったキャンディ\r\n爽やかな味わいで、食べると体力が回復する",
+      "source_en": "Candy made by boiling down Lestania Herb.\r\nWith a refreshing flavor, eating it restores your\r\nHealth Points.",
+      "text": "Ein erfrischendes Bonbon aus\r\neingekochten Lestania-Kräutern.\r\nBeim Essen stellt es LP wieder her."
+    },
+    {
+      "key": "",
+      "read_index": "324",
+      "tag_source": "source_en",
+      "source_jp": "ガライモをふんだんに練り込んだクッキー\r\n濃厚な味わいで、食べるとスタミナが回復する ",
+      "source_en": "A cookie infused with abundant Gala potato,\r\nproviding a rich flavor that restores stamina when\r\neaten.",
+      "text": "Ein vollmundiger Keks mit reichlich\r\nGala-Kartoffeln im Teig.\r\nBeim Essen stellt er Ausdauer wieder her."
+    },
+    {
+      "key": "",
+      "read_index": "327",
+      "tag_source": "source_en",
+      "source_jp": "薫り高く熟成したカカオ豆\r\n刺激的な味わいで、食べると眠気覚ましになる",
+      "source_en": "Exquisitely aged cocoa beans, with a tantalizing\r\nflavor that awakens the senses when consumed,\r\nbanishing drowsiness.",
+      "text": "Gereifte, duftende Kakaobohnen.\r\nIhr kräftiger Geschmack vertreibt\r\nbeim Essen die Müdigkeit."
+    },
+    {
+      "key": "",
+      "read_index": "328",
+      "tag_source": "source_en",
+      "source_jp": "カカオから作った甘いチョコレート\r\nとろける味わいで、食べると体力が回復する",
+      "source_en": "Sweet Chocolate made from cocoa.\r\nWhen eaten, it restores Health Points with its\r\nmelting flavor.",
+      "text": "Süße, zart schmelzende Schokolade\r\naus Kakao. Beim Essen stellt sie LP\r\nwieder her."
+    },
+    {
+      "key": "",
+      "read_index": "333",
+      "tag_source": "source_en",
+      "source_jp": "キャリーの力作サンドイッチ\r\n食べると様々な良い効果がある",
+      "source_en": "Carrie's masterpiece sandwich.\r\nIt has various beneficial effects when eaten.",
+      "text": "Ein Sandwich, in das Carrie viel Mühe\r\ngesteckt hat. Beim Essen gewährt es\r\nmehrere Boni."
+    },
+    {
+      "key": "",
+      "read_index": "334",
+      "tag_source": "source_en",
+      "source_jp": "キャリーが作った渾身の弁当\r\n食べると様々な良い効果がある",
+      "source_en": "Carrie's Full Bodied Bento Box.\r\nWhen eaten, it has various beneficial effects.",
+      "text": "Diese Lunchbox hat Carrie mit großer\r\nSorgfalt gepackt. Beim Essen gewährt\r\nsie mehrere Boni."
+    },
+    {
+      "key": "",
+      "read_index": "342",
+      "tag_source": "source_en",
+      "source_jp": "覚者の竜力の継承4ページを\r\n全て習得した状態にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Make sure all 4 pages of the Dragon Force\r\nAugmentation for the Arisen are fully learned.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Schaltet alle vier Seiten von\r\n„Erbe der Drachenkraft“ frei.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "343",
+      "tag_source": "source_en",
+      "source_jp": "シーズン2までのエリア「レスタニア」「魔赤島」\r\n「フィンダム」にある全拠点の礎の解放と\r\n各エリアランクを10までアップさせる\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Unlock all Portcrystals in the areas [Lestania,]\r\n[Bloodbane Isle,] and [Phyndim] up to Season 2 and\r\nincrease the rank of each area to level 10.\r\n<COL ffdc78>*This will be added to NPC [Joseph's]\r\nmenu.</COL>",
+      "text": "Schaltet alle Reisekristalle in den\r\nStützpunkten von Lestania, Blutfluchinsel\r\nund Phindym frei (bis Saison 2).\r\nHebt die Gebietsränge dort auf Rang 10.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "344",
+      "tag_source": "source_en",
+      "source_jp": "ウルテカ山岳のAPを取得できます",
+      "source_en": "You can obtain Urteca Mountains AP.",
+      "text": "Du erhältst Gebietspunkte für\r\n„Urteca-Gebirge“."
+    },
+    {
+      "key": "",
+      "read_index": "345",
+      "tag_source": "source_en",
+      "source_jp": "冒パスショップにて使用できる通貨(BP)",
+      "source_en": "Currency to be used in\r\nAdventure Pass Shop (BP).",
+      "text": "Währung (BP) für den Abenteuerpass-Shop."
+    },
+    {
+      "key": "",
+      "read_index": "391",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「抗毒」を習得する。",
+      "source_en": "Learn the Secret Augment [Resist Poison].",
+      "text": "Du lernst die geheime Begabung\r\n„Giftschutz“."
+    },
+    {
+      "key": "",
+      "read_index": "392",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「抗遅」を習得する。",
+      "source_en": "Learn the Secret Augment [Anti-slow].",
+      "text": "Du lernst die geheime Begabung\r\n„Schutz vor Verlangsamung“."
+    },
+    {
+      "key": "",
+      "read_index": "393",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「抗眠」を習得する。",
+      "source_en": "Learn the Secret Augment [Anti-sleep].",
+      "text": "Du lernst die geheime Begabung\r\n„Schlafschutz“."
+    },
+    {
+      "key": "",
+      "read_index": "394",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「抗絶」を習得する。",
+      "source_en": "Learn the Secret Augment [Anti-stun].",
+      "text": "Du lernst die geheime Begabung\r\n„Betäubungsschutz“."
+    },
+    {
+      "key": "",
+      "read_index": "395",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「抗水」を習得する。",
+      "source_en": "Learn the Secret Augment [Anti-drench].",
+      "text": "Du lernst die geheime Begabung\r\n„Nässeschutz“."
+    },
+    {
+      "key": "",
+      "read_index": "396",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「抗油」を習得する。",
+      "source_en": "Learn the Secret Augment [Anti-oil].",
+      "text": "Du lernst die geheime Begabung\r\n„Ölschutz“."
+    },
+    {
+      "key": "",
+      "read_index": "397",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「抗封」を習得する。",
+      "source_en": "Learn the Secret Augment [Anti-seal].",
+      "text": "Du lernst die geheime Begabung\r\n„Siegelschutz“."
+    },
+    {
+      "key": "",
+      "read_index": "398",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「抗軟」を習得する。",
+      "source_en": "Learn the Secret Augment [Anti-subdue].",
+      "text": "Du lernst die geheime Begabung\r\n„Erweichungsschutz“."
+    },
+    {
+      "key": "",
+      "read_index": "399",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「抗石」を習得する。",
+      "source_en": "Learn the Secret Augment [Anti-petrify].",
+      "text": "Du lernst die geheime Begabung\r\n„Versteinerungsschutz“."
+    },
+    {
+      "key": "",
+      "read_index": "400",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「抗金」を習得する。",
+      "source_en": "Learn the Secret Augment [Anti-gilded].",
+      "text": "Du lernst die geheime Begabung\r\n„Vergoldungsschutz“."
+    },
+    {
+      "key": "",
+      "read_index": "401",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「親炎」を習得する。",
+      "source_en": "Learn the Secret Augment [Close to Fire].",
+      "text": "Du lernst die geheime Begabung\r\n„Schutz der Feuerresistenz“."
+    },
+    {
+      "key": "",
+      "read_index": "402",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「親氷」を習得する。",
+      "source_en": "Learn the Secret Augment [Close to Ice].",
+      "text": "Du lernst die geheime Begabung\r\n„Schutz der Eisresistenz“."
+    },
+    {
+      "key": "",
+      "read_index": "403",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「親雷」を習得する。",
+      "source_en": "Learn the Secret Augment [Close to Lightning].",
+      "text": "Du lernst die geheime Begabung\r\n„Schutz der Blitzresistenz“."
+    },
+    {
+      "key": "",
+      "read_index": "404",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「親聖」を習得する。",
+      "source_en": "Learn the Secret Augment [Close to Holy].",
+      "text": "Du lernst die geheime Begabung\r\n„Schutz der Heiligresistenz“."
+    },
+    {
+      "key": "",
+      "read_index": "405",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「親闇」を習得する。",
+      "source_en": "Learn the Secret Augment [Close to Dark].",
+      "text": "Du lernst die geheime Begabung\r\n„Schutz der Dunkelresistenz“."
+    },
+    {
+      "key": "",
+      "read_index": "406",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「制毒」を習得する。",
+      "source_en": "Learn the Secret Augment [Control Poison].",
+      "text": "Du lernst die geheime Begabung\r\n„Schneller entgiftet“."
+    },
+    {
+      "key": "",
+      "read_index": "407",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「制遅」を習得する。",
+      "source_en": "Learn the Secret Augment [Control Slow].",
+      "text": "Du lernst die geheime Begabung\r\n„Rascher Schritt“."
+    },
+    {
+      "key": "",
+      "read_index": "408",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「制眠」を習得する。",
+      "source_en": "Learn the Secret Augment [Control Sleep].",
+      "text": "Du lernst die geheime Begabung\r\n„Rasches Erwachen“."
+    },
+    {
+      "key": "",
+      "read_index": "409",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「制絶」を習得する。",
+      "source_en": "Learn the Secret Augment [Control Stun].",
+      "text": "Du lernst die geheime Begabung\r\n„Rasch bei Bewusstsein“."
+    },
+    {
+      "key": "",
+      "read_index": "410",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「速乾」を習得する。",
+      "source_en": "Learn the Secret Augment [Quick Drying].",
+      "text": "Du lernst die geheime Begabung\r\n„Schnelles Trocknen“."
+    },
+    {
+      "key": "",
+      "read_index": "411",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「速清」を習得する。",
+      "source_en": "Learn the Secret Augment [Quick Clean].",
+      "text": "Du lernst die geheime Begabung\r\n„Schnell gereinigt“."
+    },
+    {
+      "key": "",
+      "read_index": "412",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮封」を習得する。",
+      "source_en": "Learn the Secret Augment [Quick Seal].",
+      "text": "Du lernst die geheime Begabung\r\n„Kurze Siegelwirkung“."
+    },
+    {
+      "key": "",
+      "read_index": "413",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮軟」を習得する。",
+      "source_en": "Learn the Secret Augment [Reduce Subdue].",
+      "text": "Du lernst die geheime Begabung\r\n„Rasche Festigung“."
+    },
+    {
+      "key": "",
+      "read_index": "414",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮焼」を習得する。",
+      "source_en": "Learn the Secret Augment [Reduce Tar].",
+      "text": "Du lernst die geheime Begabung\r\n„Schnell gelöscht“."
+    },
+    {
+      "key": "",
+      "read_index": "415",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮凍」を習得する。",
+      "source_en": "Learn the Secret Augment [Reduce Freeze].",
+      "text": "Du lernst die geheime Begabung\r\n„Rasches Auftauen“."
+    },
+    {
+      "key": "",
+      "read_index": "416",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮霧」を習得する。",
+      "source_en": "Learn the Secret Augment [Reduce Blind].",
+      "text": "Du lernst die geheime Begabung\r\n„Klare Sicht“."
+    },
+    {
+      "key": "",
+      "read_index": "417",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮炎」を習得する。",
+      "source_en": "Learn the Secret Augment [Reduce Fire].",
+      "text": "Du lernst die geheime Begabung\r\n„Erholung der Feuerresistenz“."
+    },
+    {
+      "key": "",
+      "read_index": "418",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮氷」を習得する。",
+      "source_en": "Learn the Secret Augment [Reduce Ice].",
+      "text": "Du lernst die geheime Begabung\r\n„Erholung der Eisresistenz“."
+    },
+    {
+      "key": "",
+      "read_index": "419",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮雷」を習得する。",
+      "source_en": "Learn the Secret Augment [Reduce Lightning].",
+      "text": "Du lernst die geheime Begabung\r\n„Erholung der Blitzresistenz“."
+    },
+    {
+      "key": "",
+      "read_index": "420",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮聖」を習得する。",
+      "source_en": "Learn the Secret Augment [Reduce Holy].",
+      "text": "Du lernst die geheime Begabung\r\n„Erholung der Heiligresistenz“."
+    },
+    {
+      "key": "",
+      "read_index": "421",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮闇」を習得する。",
+      "source_en": "Learn the Secret Augment [Reduce Dark].",
+      "text": "Du lernst die geheime Begabung\r\n„Erholung der Dunkelresistenz“."
+    },
+    {
+      "key": "",
+      "read_index": "422",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮攻」を習得する。",
+      "source_en": "Learn the Secret Augment [Reduce Physical Attack\r\nDown].",
+      "text": "Du lernst die geheime Begabung\r\n„Schnelle Angriffserholung“."
+    },
+    {
+      "key": "",
+      "read_index": "423",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮防」を習得する。",
+      "source_en": "Learn the Secret Augment [Reduce Defense Down].",
+      "text": "Du lernst die geheime Begabung\r\n„Schnelle Abwehrerholung“."
+    },
+    {
+      "key": "",
+      "read_index": "424",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮念」を習得する。",
+      "source_en": "Learn the Secret Augment [Reduce Magick Attack\r\nDown].",
+      "text": "Du lernst die geheime Begabung\r\n„Magieangriff stabilisieren“."
+    },
+    {
+      "key": "",
+      "read_index": "425",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮衰」を習得する。",
+      "source_en": "Learn the Secret Augment [Reduce Magick Defense\r\nDown].",
+      "text": "Du lernst die geheime Begabung\r\n„Magieabwehr stabilisieren“."
+    },
+    {
+      "key": "",
+      "read_index": "426",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮石」を習得する。",
+      "source_en": "Learn the Secret Augment [Reduce Petrify].",
+      "text": "Du lernst die geheime Begabung\r\n„Langsame Versteinerung“."
+    },
+    {
+      "key": "",
+      "read_index": "427",
+      "tag_source": "source_en",
+      "source_jp": "シークレットアビリティ「縮金」を習得する。",
+      "source_en": "Learn the Secret Augment [Reduce Gilded].",
+      "text": "Du lernst die geheime Begabung\r\n„Langsame Vergoldung“."
+    },
+    {
+      "key": "",
+      "read_index": "428",
+      "tag_source": "source_en",
+      "source_jp": "カスタムメイド工房にて使用できる通貨",
+      "source_en": "Currency to be used in\r\nCustom-Made Workshop.",
+      "text": "Währung für die Spezialwerkstatt."
+    },
+    {
+      "key": "",
+      "read_index": "429",
+      "tag_source": "source_en",
+      "source_jp": "レスタニアワインに果物を漬け込んだ飲み物\r\n様々な良い効果がある",
+      "source_en": "A drink made by soaking fruit in Lestania Wine.\r\nIt has various beneficial effects.",
+      "text": "Früchte, eingelegt in Lestania-Wein.\r\nBeim Trinken gewährt die Sangria\r\nmehrere Boni."
+    },
+    {
+      "key": "",
+      "read_index": "431",
+      "tag_source": "source_en",
+      "source_jp": "肉を使った精力満点の料理\r\n食べると様々な良い効果がある ",
+      "source_en": "A dish full of vigor using meat.\r\nEating has various beneficial effects.",
+      "text": "Ein kräftiges Fleischgericht.\r\nBeim Essen gewährt es mehrere Boni."
+    },
+    {
+      "key": "",
+      "read_index": "436",
+      "tag_source": "source_en",
+      "source_jp": "お化けの形をしたフワフワのマシュマロ\r\n不思議な味わいで、食べると体力が回復する",
+      "source_en": "A fluffy marshmallow in the shape of a ghost.\r\nIt has a mysterious flavor and eating it restores\r\nyour health.",
+      "text": "Ein luftiges Marshmallow in Geisterform.\r\nEs schmeckt seltsam und stellt beim Essen\r\nLP wieder her."
+    },
+    {
+      "key": "",
+      "read_index": "437",
+      "tag_source": "source_en",
+      "source_jp": "ドクロの形をしたムチムチのグミ\r\nハードな歯ごたえで、食べるとスタミナが回復する",
+      "source_en": "A plump gummy in the shape of a skull,\r\nwith a hard texture that, when eaten, restores\r\nstamina.",
+      "text": "Ein zäher Fruchtgummi in Schädelform.\r\nBeim Kauen stellt er Ausdauer wieder her."
+    },
+    {
+      "key": "",
+      "read_index": "438",
+      "tag_source": "source_en",
+      "source_jp": "最高の材料を集め、全力の技術で\r\n作られたチョコレートケーキ\r\n華やかなカカオの香りが広がる逸品",
+      "source_en": "A chocolate cake made with the finest ingredients\r\nand crafted with utmost skill.\r\nA masterpiece that fills the air with the\r\nenchanting aroma of cocoa.",
+      "text": "Ein Schokoladenkuchen aus besten Zutaten,\r\nmit allem handwerklichen Können gebacken.\r\nEr verströmt einen herrlichen Kakaoduft."
+    },
+    {
+      "key": "",
+      "read_index": "439",
+      "tag_source": "source_en",
+      "source_jp": "とろけるように甘いハニーケーキ\r\n見た目は素朴だが、風味豊かでしっとりした\r\n黄色い生地は心を弾ませる逸品",
+      "source_en": "A honey cake that is irresistibly sweet, like\r\nmelting away.\r\nAlthough it appears simple, it is rich in flavor\r\nand moist.\r\nThe yellow batter is a masterpiece that makes\r\nhearts leap with joy.",
+      "text": "Ein schlichter Honigkuchen mit zartem\r\nSchmelz. Sein saftiger, goldgelber Teig\r\nschmeckt vollmundig und macht gute Laune."
+    },
+    {
+      "key": "",
+      "read_index": "494",
+      "tag_source": "source_en",
+      "source_jp": "ファイターのジョブレベルをLV.90にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Fighter to LV.90.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Kämpfer“\r\nauf St. 90.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "495",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージのジョブレベルをLV.90にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Shield Sage to LV.90.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Schildweiser“\r\nauf St. 90.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "496",
+      "tag_source": "source_en",
+      "source_jp": "ハンターのジョブレベルをLV.90にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Hunter to LV.90.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>.",
+      "text": "Bringt die Klasse „Jäger“\r\nauf St. 90.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "497",
+      "tag_source": "source_en",
+      "source_jp": "プリーストのジョブレベルをLV.90にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Priest to LV.90.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Priester“\r\nauf St. 90.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "498",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーのジョブレベルをLV.90にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Sorcerer to LV.90.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Erzmagier“\r\nauf St. 90.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "499",
+      "tag_source": "source_en",
+      "source_jp": "シーカーのジョブレベルをLV.90にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Seeker to LV.90.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Kundschafter“\r\nauf St. 90.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "500",
+      "tag_source": "source_en",
+      "source_jp": "EアーチャーのジョブレベルをLV.90にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Elemental Archer to\r\nLV.90.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Elementarschütze“\r\nauf St. 90.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "501",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーのジョブレベルをLV.90にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Warrior to LV.90.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Krieger“\r\nauf St. 90.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "502",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストのジョブレベルをLV.90にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Alchemist to LV.90.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Alchemist“\r\nauf St. 90.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "503",
+      "tag_source": "source_en",
+      "source_jp": "SランサーのジョブレベルをLV.90にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Spirit Lancer to LV.90.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Geisterlancier“\r\nauf St. 90.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "504",
+      "tag_source": "source_en",
+      "source_jp": "シーズン１～２までの\r\nファイターのスキル、アビリティを全開放する\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Unlock all the skills and abilities of Fighter\r\nfrom Season 1 to 2.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Schaltet alle Fertigkeiten und Begabungen\r\naus Saison 1–2 für „Kämpfer“ frei.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "505",
+      "tag_source": "source_en",
+      "source_jp": "シーズン１～２までの\r\nシールドセージのスキル、アビリティを全開放する\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Unlock all skills and abilities for Shield Sage\r\nfrom Season 1-2.\r\n<COL ffdc78>*Added to NPC Joseph's menu.</COL>",
+      "text": "Schaltet alle Fertigkeiten und Begabungen\r\naus Saison 1–2 für „Schildweiser“ frei.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "506",
+      "tag_source": "source_en",
+      "source_jp": "シーズン１～２までの\r\nハンターのスキル、アビリティを全開放する\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Unlock all skills and abilities for Hunter from\r\nSeason 1-2.\r\n<COL ffdc78>*Added to NPC Joseph's menu.</COL>",
+      "text": "Schaltet alle Fertigkeiten und Begabungen\r\naus Saison 1–2 für „Jäger“ frei.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "507",
+      "tag_source": "source_en",
+      "source_jp": "シーズン１～２までの\r\nプリーストのスキル、アビリティを全開放する\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Unlock all skills and abilities for the Priest\r\nfrom Season 1 to 2.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Schaltet alle Fertigkeiten und Begabungen\r\naus Saison 1–2 für „Priester“ frei.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "508",
+      "tag_source": "source_en",
+      "source_jp": "シーズン１～２までの\r\nソーサラーのスキル、アビリティを全開放する\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Unlock all the skills and abilities of the\r\nSorcerer from Season 1 to 2.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Schaltet alle Fertigkeiten und Begabungen\r\naus Saison 1–2 für „Erzmagier“ frei.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "509",
+      "tag_source": "source_en",
+      "source_jp": "シーズン１～２までの\r\nシーカーのスキル、アビリティを全開放する\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Unlock all skills and abilities for Seeker from\r\nSeason 1-2.\r\n<COL ffdc78>*Added to NPC Joseph's menu.</COL>",
+      "text": "Schaltet alle Fertigkeiten und Begabungen\r\naus Saison 1–2 für „Kundschafter“ frei.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "510",
+      "tag_source": "source_en",
+      "source_jp": "シーズン１～２までの\r\nEアーチャーのスキル、アビリティを全開放する\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Unlock all skills and abilities for Element\r\nArcher from Season 1-2.\r\n<COL ffdc78>*Added to NPC Joseph's menu.</COL>",
+      "text": "Schaltet alle Fertigkeiten und Begabungen\r\naus Saison 1–2 für „Elementarschütze“ frei.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "511",
+      "tag_source": "source_en",
+      "source_jp": "シーズン１～２までの\r\nウォリアーのスキル、アビリティを全開放する\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Unlock all the skills and abilities of Warrior\r\nfrom Season 1-2.\r\n<COL ffdc78>They will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Schaltet alle Fertigkeiten und Begabungen\r\naus Saison 1–2 für „Krieger“ frei.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "512",
+      "tag_source": "source_en",
+      "source_jp": "シーズン１～２までの\r\nアルケミストのスキル、アビリティを全開放する\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Unlock all the skills and abilities of Alchemist\r\nfrom Season 1-2.\r\n<COL ffdc78>They will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Schaltet alle Fertigkeiten und Begabungen\r\naus Saison 1–2 für „Alchemist“ frei.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "513",
+      "tag_source": "source_en",
+      "source_jp": "シーズン１～２までの\r\nSランサーのスキル、アビリティを全開放する\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Unlock all the skills and abilities of Spirit\r\nLancer from Season 1 to 2.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Schaltet alle Fertigkeiten und Begabungen\r\naus Saison 1–2 für „Geisterlancier“ frei.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "523",
+      "tag_source": "source_en",
+      "source_jp": "黒呪の迷宮の進行状況をリセットします",
+      "source_en": "Reset the progress of Bitterblack Maze.",
+      "text": "Setzt den Fortschritt im\r\nFinstergram-Labyrinth zurück."
+    },
+    {
+      "key": "",
+      "read_index": "538",
+      "tag_source": "source_en",
+      "source_jp": "特定のジョブでさらなる技術を\r\n手にするため必要とされる",
+      "source_en": "In order to acquire further skills in a specific\r\njob.",
+      "text": "Punkte zum Erlernen weiterer Fertigkeiten\r\neiner bestimmten Klasse."
+    },
+    {
+      "key": "",
+      "read_index": "539",
+      "tag_source": "source_en",
+      "source_jp": "一口サイズの小さなマフィン\r\n中にガライモのペーストが入っていて、食べると\r\n体力とスタミナが回復する",
+      "source_en": "A small muffin the size of a bite.\r\nIt contains a paste made from Gala potato, and\r\nwhen you eat it, your health and stamina will\r\nrecover.",
+      "text": "Ein Mini-Muffin für einen Bissen.\r\nDie Füllung aus Gala-Kartoffeln stellt\r\nbeim Essen LP und Ausdauer wieder her."
+    },
+    {
+      "key": "",
+      "read_index": "540",
+      "tag_source": "source_en",
+      "source_jp": "見た目にも癒される愛らしい形のウエハース\r\n優しく軽やかな味わいで、食べると\r\n体力が回復する",
+      "source_en": "A charming wafer with an adorable appearance that\r\nbrings healing even to the eyes.\r\nWith a gentle and light flavor, when consumed, it\r\nreplenishes your Health Points.",
+      "text": "Eine hübsch geformte Waffel mit mildem,\r\nleichtem Geschmack.\r\nBeim Essen stellt sie LP wieder her."
+    },
+    {
+      "key": "",
+      "read_index": "541",
+      "tag_source": "source_en",
+      "source_jp": "様々な果物やナッツが練り込まれた黒いヌガー\r\n一口ごとに変わる味わいで、食べると\r\nスタミナが回復する",
+      "source_en": "Black nougat infused with various fruits and nuts.\r\nWith each bite, the flavor changes and when\r\nconsumed, it restores stamina.",
+      "text": "Schwarzer Nougat mit Früchten und Nüssen.\r\nJeder Bissen schmeckt anders.\r\nBeim Essen stellt er Ausdauer wieder her."
+    },
+    {
+      "key": "",
+      "read_index": "542",
+      "tag_source": "source_en",
+      "source_jp": "キラキラ光る大きな雪の結晶\r\n口に入れるとすっと溶け、爽やかな甘味で\r\n体力とスタミナが回復する",
+      "source_en": "A sparkling, large snowflake that shines\r\nbrightly.\r\nWhen you put it in your mouth, it melts\r\ninstantly, providing a refreshing sweetness.\r\nIt restores your Health Points and Stamina.",
+      "text": "Ein großer, funkelnder Schneekristall.\r\nEr schmilzt im Mund, schmeckt erfrischend\r\nsüß und stellt LP und Ausdauer wieder her."
+    },
+    {
+      "key": "",
+      "read_index": "544",
+      "tag_source": "source_en",
+      "source_jp": "使用者に攻撃系のステータス向上効果を付与する",
+      "source_en": "Grants the user an increase in attack-related\r\nstatus effects.",
+      "text": "Verleiht dir Boni auf Angriffswerte."
+    },
+    {
+      "key": "",
+      "read_index": "545",
+      "tag_source": "source_en",
+      "source_jp": "使用者に防御系のステータス向上効果を付与する",
+      "source_en": "Grants the user a defensive status enhancement.",
+      "text": "Verleiht dir Boni auf Verteidigungswerte."
+    },
+    {
+      "key": "",
+      "read_index": "546",
+      "tag_source": "source_en",
+      "source_jp": "ファイターのジョブレベルをLV.100にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Fighter to LV.100.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Kämpfer“\r\nauf St. 100.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "547",
+      "tag_source": "source_en",
+      "source_jp": "シールドセージのジョブレベルをLV.100にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Shield Sage to LV.100.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Schildweiser“\r\nauf St. 100.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "548",
+      "tag_source": "source_en",
+      "source_jp": "ハンターのジョブレベルをLV.100にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Hunter to LV.100.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Jäger“\r\nauf St. 100.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "549",
+      "tag_source": "source_en",
+      "source_jp": "プリーストのジョブレベルをLV.100にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Priest to LV.100.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Priester“\r\nauf St. 100.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "550",
+      "tag_source": "source_en",
+      "source_jp": "ソーサラーのジョブレベルをLV.100にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Sorcerer to LV.100.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Erzmagier“\r\nauf St. 100.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "551",
+      "tag_source": "source_en",
+      "source_jp": "シーカーのジョブレベルをLV.100にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Seeker to LV.100.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Kundschafter“\r\nauf St. 100.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "552",
+      "tag_source": "source_en",
+      "source_jp": "EアーチャーのジョブレベルをLV.100にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Element Archer to\r\nLV.100.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Elementarschütze“\r\nauf St. 100.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "553",
+      "tag_source": "source_en",
+      "source_jp": "ウォリアーのジョブレベルをLV.100にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Warrior to LV.100.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Krieger“\r\nauf St. 100.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "554",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストのジョブレベルをLV.100にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Alchemist to LV.100.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Alchemist“\r\nauf St. 100.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "555",
+      "tag_source": "source_en",
+      "source_jp": "SランサーのジョブレベルをLV.100にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the Spirit Lancer to\r\nLV.100.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Geisterlancier“\r\nauf St. 100.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "556",
+      "tag_source": "source_en",
+      "source_jp": "ハイセプターのジョブレベルをLV.100にする\r\n<COL ffdc78>※NPC「ジョゼフ」のメニューに追加されます</COL>",
+      "source_en": "Raise the job level of the High Scepter to LV.100.\r\n<COL ffdc78>*This will be added to NPC Joseph's\r\nmenu.</COL>",
+      "text": "Bringt die Klasse „Zauberklinge“\r\nauf St. 100.\r\n<COL ffdc78>Die Option erscheint bei Joseph im Menü.</COL>"
+    },
+    {
+      "key": "",
+      "read_index": "559",
+      "tag_source": "source_en",
+      "source_jp": "丁寧に編まれたニット\r\n色々な用途に使えるほどよい大きさ\r\n戦場で身にまとうと様々な良い効果がある",
+      "source_en": "A meticulously knitted sweater.\r\nJust the right size for various uses.\r\nWearing it on the battlefield has various\r\nbeneficial effects.",
+      "text": "Ein sorgfältig gestricktes Stück in\r\npraktischer Größe. Auf dem Schlachtfeld\r\ngetragen, gewährt es mehrere Boni."
+    },
+    {
+      "key": "",
+      "read_index": "560",
+      "tag_source": "source_en",
+      "source_jp": "美しい飾り文字で代筆された手紙\r\n選び抜かれた言葉が並んでいる\r\n自分で読み返すと様々な良い効果がある",
+      "source_en": "A letter written in beautifully decorated\r\ncharacters.\r\nWords carefully chosen are lined up.\r\nWhen read again by oneself, there are various\r\nbeneficial Effects.",
+      "text": "Ein Brief in schöner Zierschrift, den jemand\r\nfür dich verfasst hat. Die Worte sind wohl\r\ngewählt. Wenn du ihn erneut liest,\r\nerhältst du mehrere Boni."
+    },
+    {
+      "key": "",
+      "read_index": "567",
+      "tag_source": "source_en",
+      "source_jp": "装備した武器/防具の重量が軽減される",
+      "source_en": "Weight of equipped gear is reduced.",
+      "text": "Verringert das Gewicht ausgerüsteter\r\nWaffen und Rüstungen."
+    },
+    {
+      "key": "",
+      "read_index": "568",
+      "tag_source": "source_en",
+      "source_jp": "獲得XPが上昇する\r\n一定レベルに達すると、効果は失われる",
+      "source_en": "XP gain increased.\r\nEffective only until a certain level.",
+      "text": "Erhöht die erhaltenen EP. Ab einer\r\nbestimmten Stufe erlischt der Effekt."
+    },
+    {
+      "key": "",
+      "read_index": "775",
+      "tag_source": "source_en",
+      "source_jp": "布系のクラフト素材\r\n禍々しい呪力を秘めた布",
+      "source_en": "Cloth imbued with sinister curse power.",
+      "text": "Handwerksmaterial (Stoff)\r\nEin Tuch voller unheilvoller Fluchkraft."
+    },
+    {
+      "key": "",
+      "read_index": "2090",
+      "tag_source": "source_en",
+      "source_jp": "ポーンに与えることで\r\n剛化の特技を習得させる果実\r\n特技ランクが高い剛化を閃く確率も\r\n大きく上昇する ",
+      "source_en": "By giving it to a Pawn, this fruit allows them to\r\nlearn the special skill of Harden.\r\nIt also greatly increases the chance of a\r\nhigh-ranked Harden to flash into their mind.",
+      "text": "Gib sie einem Vasallen, damit er das Talent\r\n„Härtung“ lernt. Die Chance auf\r\neinen hohen Talentrang steigt deutlich."
+    },
+    {
+      "key": "",
+      "read_index": "2091",
+      "tag_source": "source_en",
+      "source_jp": "ポーンに与えることで\r\n重化の特技を習得させる果実\r\n特技ランクが高い重化を閃く確率も\r\n大きく上昇する ",
+      "source_en": "By giving it to a Pawn, this fruit allows them to\r\nlearn the special skill of Heavy.\r\nIt also greatly increases the chance of a\r\nhigh-ranked Heavy to flash into their mind.",
+      "text": "Gib sie einem Vasallen, damit er das Talent\r\n„Schwere“ lernt. Die Chance auf\r\neinen hohen Talentrang steigt deutlich."
+    },
+    {
+      "key": "",
+      "read_index": "2093",
+      "tag_source": "source_en",
+      "source_jp": "ポーンに与えることで\r\n癒活の特技を習得させる果実\r\n特技ランクが高い癒活を閃く確率も\r\n大きく上昇する ",
+      "source_en": "By giving it to a Pawn, this fruit allows them to\r\nlearn the special skill of Restoration.\r\nIt also greatly increases the chance of a\r\nhigh-ranked Restoration to flash into their mind.",
+      "text": "Gib sie einem Vasallen, damit er das Talent\r\n„Erholung“ lernt. Die Chance auf\r\neinen hohen Talentrang steigt deutlich."
+    },
+    {
+      "key": "",
+      "read_index": "2094",
+      "tag_source": "source_en",
+      "source_jp": "ポーンに与えることで\r\n守護の特技を習得させる果実\r\n特技ランクが高い守護を閃く確率も\r\n大きく上昇する ",
+      "source_en": "By giving it to a Pawn, this fruit allows them to\r\nlearn the special skill of Protection.\r\nIt also greatly increases the chance of a\r\nhigh-ranked Protection to flash into their mind.",
+      "text": "Gib sie einem Vasallen, damit er das Talent\r\n„Schutz“ lernt. Die Chance auf\r\neinen hohen Talentrang steigt deutlich."
+    },
+    {
+      "key": "",
+      "read_index": "2095",
+      "tag_source": "source_en",
+      "source_jp": "ポーンに与えることで\r\n柔化の特技を習得させる果実\r\n特技ランクが高い柔化を閃く確率も\r\n大きく上昇する ",
+      "source_en": "By giving it to a Pawn, this fruit allows them to\r\nlearn the special skill of Weaken.\r\nIt also greatly increases the chance of a\r\nhigh-ranked Weaken to flash into their mind.",
+      "text": "Gib sie einem Vasallen, damit er das Talent\r\n„Erweichung“ lernt. Die Chance auf\r\neinen hohen Talentrang steigt deutlich."
+    },
+    {
+      "key": "",
+      "read_index": "2096",
+      "tag_source": "source_en",
+      "source_jp": "ポーンに与えることで\r\n集視の特技を習得させる果実\r\n特技ランクが高い集視を閃く確率も\r\n大きく上昇する ",
+      "source_en": "A fruit that, when given to a Pawn, allows them\r\nto learn the special skill of Attraction.\r\nIt also greatly increases the chance of a\r\nhigh-ranked Attraction to flash into their mind.",
+      "text": "Gib sie einem Vasallen, damit er das Talent\r\n„Anziehung“ lernt. Die Chance auf\r\neinen hohen Talentrang steigt deutlich."
+    },
+    {
+      "key": "",
+      "read_index": "2097",
+      "tag_source": "source_en",
+      "source_jp": "ポーンに与えることで\r\n無恐の特技を習得させる果実\r\n特技ランクが高い無恐を閃く確率も\r\n大きく上昇する ",
+      "source_en": "A fruit that, when given to a Pawn, allows them\r\nto learn the special skill of Fearless.\r\nIt also greatly increases the chance of a\r\nhigh-ranked Fearless to flash into their mind.",
+      "text": "Gib sie einem Vasallen, damit er das Talent\r\n„Furchtlosigkeit“ lernt. Die Chance auf\r\neinen hohen Talentrang steigt deutlich."
+    },
+    {
+      "key": "",
+      "read_index": "2098",
+      "tag_source": "source_en",
+      "source_jp": "ポーンに与えることで\r\n集中の特技を習得させる果実\r\n特技ランクが高い集中を閃く確率も\r\n大きく上昇する ",
+      "source_en": "A fruit that, when given to a Pawn, allows them\r\nto learn the special skill of Concentration.\r\nIt also greatly increases the chance of a\r\nhigh-ranked Concentration to flash into their\r\nmind.",
+      "text": "Gib sie einem Vasallen, damit er das Talent\r\n„Konzentration“ lernt. Die Chance auf\r\neinen hohen Talentrang steigt deutlich."
+    },
+    {
+      "key": "",
+      "read_index": "2099",
+      "tag_source": "source_en",
+      "source_jp": "ポーンに与えることで\r\n蘇生の特技を習得させる果実\r\n特技ランクが高い蘇生を閃く確率も\r\n大きく上昇する ",
+      "source_en": "By giving it to a Pawn, this fruit allows them to\r\nlearn the special skill of Resurrection.\r\nIt also greatly increases the chance of a\r\nhigh-ranked Resurrection to flash into their mind.",
+      "text": "Gib sie einem Vasallen, damit er das Talent\r\n„Wiederbelebung“ lernt. Die Chance auf\r\neinen hohen Talentrang steigt deutlich."
+    },
+    {
+      "key": "",
+      "read_index": "3944",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの《エリクシル解放》時に\r\n【スキル封印】の状態異常値を与える",
+      "source_en": "When an Alchemist uses [Elixir Release], it\r\ninflicts [Skills Stifled] debilitation.",
+      "text": "Baut mit „Elixier auslösen“ den Zustand\r\n„Fertigkeitssiegel“ beim Ziel auf."
+    },
+    {
+      "key": "",
+      "read_index": "3945",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの《エリクシル解放》時に\r\n【炎防低下】の状態異常値を与える",
+      "source_en": "When an Alchemist uses [Elixir Release], it\r\ninflicts [Fire Resist Down] debilitation.",
+      "text": "Baut mit „Elixier auslösen“ den Zustand\r\n„Gesenkte Feuerresistenz“ beim Ziel auf."
+    },
+    {
+      "key": "",
+      "read_index": "3946",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの《エリクシル解放》時に\r\n【氷防低下】の状態異常値を与える",
+      "source_en": "When an Alchemist uses [Elixir Release], it\r\ninflicts [Ice Resist Down] debilitation.",
+      "text": "Baut mit „Elixier auslösen“ den Zustand\r\n„Gesenkte Eisresistenz“ beim Ziel auf."
+    },
+    {
+      "key": "",
+      "read_index": "3947",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの《エリクシル解放》時に\r\n【雷防低下】の状態異常値を与える",
+      "source_en": "When an Alchemist uses [Elixir Release], it\r\ninflicts [Lightning Resist Down] debilitation.",
+      "text": "Baut mit „Elixier auslösen“ den Zustand\r\n„Gesenkte Blitzresistenz“ beim Ziel auf."
+    },
+    {
+      "key": "",
+      "read_index": "3948",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの《エリクシル解放》時に\r\n【聖防低下】の状態異常値を与える",
+      "source_en": "When an Alchemist uses [Elixir Release], it\r\ninflicts [Holy Resist Down] debilitation.",
+      "text": "Baut mit „Elixier auslösen“ den Zustand\r\n„Gesenkte Heiligresistenz“ beim Ziel auf."
+    },
+    {
+      "key": "",
+      "read_index": "3949",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの《エリクシル解放》時に\r\n【闇防低下】の状態異常値を与える",
+      "source_en": "When an Alchemist uses [Elixir Release], it\r\ninflicts [Dark Resist Down] debilitation.",
+      "text": "Baut mit „Elixier auslösen“ den Zustand\r\n„Gesenkte Dunkelresistenz“ beim Ziel auf."
+    },
+    {
+      "key": "",
+      "read_index": "3950",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの《エリクシル解放》時に\r\n【毒】の状態異常値を与える",
+      "source_en": "When an Alchemist uses [Elixir Release], it\r\ninflicts [Poison] debilitation.",
+      "text": "Baut mit „Elixier auslösen“ den Zustand\r\n„Gift“ beim Ziel auf."
+    },
+    {
+      "key": "",
+      "read_index": "3951",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの《エリクシル解放》時に\r\n【睡眠】の状態異常値を与える",
+      "source_en": "When an Alchemist uses [Elixir Release], it\r\ninflicts [Sleep] debilitation.",
+      "text": "Baut mit „Elixier auslösen“ den Zustand\r\n„Schlaf“ beim Ziel auf."
+    },
+    {
+      "key": "",
+      "read_index": "3952",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの《エリクシル解放》時に\r\n【気絶】の状態異常値を与える",
+      "source_en": "When an Alchemist uses [Elixir Release], it\r\ninflicts [Stun] debilitation.",
+      "text": "Baut mit „Elixier auslösen“ den Zustand\r\n„Betäubung“ beim Ziel auf."
+    },
+    {
+      "key": "",
+      "read_index": "3953",
+      "tag_source": "source_en",
+      "source_jp": "アルケミストの《エリクシル解放》時に\r\n【黄金化】の状態異常値を与える",
+      "source_en": "When an Alchemist uses [Elixir Release], it\r\ninflicts [Gilded] debilitation.",
+      "text": "Baut mit „Elixier auslösen“ den Zustand\r\n„Vergoldung“ beim Ziel auf."
+    }
+  ]
+}

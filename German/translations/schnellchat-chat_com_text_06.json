@@ -1,0 +1,822 @@
+{
+  "gmd_path": "ui\\00_message\\simple_com\\chat_com_text_06.gmd",
+  "arc_path": "\\ui\\gui_cmn.arc",
+  "entries": [
+    {
+      "key": "CHAT_COM_143",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "引きつける！",
+      "source_en": "Attract!",
+      "text": "Ich lenke den Gegner ab!"
+    },
+    {
+      "key": "CHAT_COM_144",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "助けてくれ！",
+      "source_en": "Help me!",
+      "text": "Zu Hilfe!"
+    },
+    {
+      "key": "CHAT_COM_218",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "助けて！",
+      "source_en": "Help me out!",
+      "text": "Hilf mir!"
+    },
+    {
+      "key": "CHAT_COM_145",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "回復を頼む",
+      "source_en": "Heal me",
+      "text": "Heilt mich!"
+    },
+    {
+      "key": "CHAT_COM_219",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "回復をお願い",
+      "source_en": "Please heal me",
+      "text": "Ich brauche Heilung!"
+    },
+    {
+      "key": "CHAT_COM_146",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "回復する！",
+      "source_en": "Recovering!",
+      "text": "Ich heile!"
+    },
+    {
+      "key": "CHAT_COM_220",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "回復します！",
+      "source_en": "I'll heal!",
+      "text": "Ich kümmere mich um die Heilung!"
+    },
+    {
+      "key": "CHAT_COM_147",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "跳ね上げる！",
+      "source_en": "Leap!",
+      "text": "Ich werfe euch hoch!"
+    },
+    {
+      "key": "CHAT_COM_221",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "跳ね上げます！",
+      "source_en": "Jump!",
+      "text": "Ich werfe dich nach oben!"
+    },
+    {
+      "key": "CHAT_COM_148",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "こっちだ",
+      "source_en": "Over here",
+      "text": "Hierher!"
+    },
+    {
+      "key": "CHAT_COM_222",
+      "read_index": "10",
+      "tag_source": "source_en",
+      "source_jp": "こっちです",
+      "source_en": "This way",
+      "text": "Hier entlang!"
+    },
+    {
+      "key": "CHAT_COM_149",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "いまだ、攻撃を！",
+      "source_en": "Once more, attack!",
+      "text": "Jetzt angreifen!"
+    },
+    {
+      "key": "CHAT_COM_223",
+      "read_index": "12",
+      "tag_source": "source_en",
+      "source_jp": "いまこそ、攻撃を！",
+      "source_en": "Now, attack!",
+      "text": "Das ist unsere Chance! Greift an!"
+    },
+    {
+      "key": "CHAT_COM_150",
+      "read_index": "13",
+      "tag_source": "source_en",
+      "source_jp": "退くぞ！",
+      "source_en": "Retreat!",
+      "text": "Rückzug!"
+    },
+    {
+      "key": "CHAT_COM_224",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "退きましょう！",
+      "source_en": "Let's retreat!",
+      "text": "Ziehen wir uns zurück!"
+    },
+    {
+      "key": "CHAT_COM_151",
+      "read_index": "15",
+      "tag_source": "source_en",
+      "source_jp": "ついてきてください",
+      "source_en": "Please follow",
+      "text": "Folgt mir bitte."
+    },
+    {
+      "key": "CHAT_COM_152",
+      "read_index": "16",
+      "tag_source": "source_en",
+      "source_jp": "ついていきます",
+      "source_en": "I'll follow you",
+      "text": "Ich folge dir."
+    },
+    {
+      "key": "CHAT_COM_153",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "調べてみてください",
+      "source_en": "Please check it",
+      "text": "Schau dort bitte nach."
+    },
+    {
+      "key": "CHAT_COM_154",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "見つけました",
+      "source_en": "Found it",
+      "text": "Hab's gefunden."
+    },
+    {
+      "key": "CHAT_COM_155",
+      "read_index": "19",
+      "tag_source": "source_en",
+      "source_jp": "全力で攻撃！",
+      "source_en": "Attack with everything you've got!",
+      "text": "Greift mit voller Kraft an!"
+    },
+    {
+      "key": "CHAT_COM_156",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "少し下がってください",
+      "source_en": "Please move back a little",
+      "text": "Geh bitte ein Stück zurück."
+    },
+    {
+      "key": "CHAT_COM_157",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "敵に注視されぬよう気をつけてください",
+      "source_en": "Careful, don't get noticed",
+      "text": "Lasst euch nicht vom Gegner bemerken."
+    },
+    {
+      "key": "CHAT_COM_158",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "これを先にやっつけて！",
+      "source_en": "Defeat this one first!",
+      "text": "Besiegt zuerst den hier!"
+    },
+    {
+      "key": "CHAT_COM_159",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "攻撃しないでください",
+      "source_en": "Please don't attack",
+      "text": "Greift bitte nicht an."
+    },
+    {
+      "key": "CHAT_COM_160",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "無効化してください",
+      "source_en": "Please deactivate it",
+      "text": "Mach es bitte unschädlich."
+    },
+    {
+      "key": "CHAT_COM_161",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "支援行動をお願いします！",
+      "source_en": "Please give me aid!",
+      "text": "Ich brauche Unterstützung!"
+    },
+    {
+      "key": "CHAT_COM_162",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "逃げて！",
+      "source_en": "Run away!",
+      "text": "Lauft weg!"
+    },
+    {
+      "key": "CHAT_COM_163",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "行動不能！　助けて！！！",
+      "source_en": "Down! Help me out!!!",
+      "text": "Ich bin außer Gefecht! Hilfe!!!"
+    },
+    {
+      "key": "CHAT_COM_164",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "待機します",
+      "source_en": "Standing by",
+      "text": "Ich halte mich bereit."
+    },
+    {
+      "key": "CHAT_COM_165",
+      "read_index": "29",
+      "tag_source": "source_en",
+      "source_jp": "なくなりました",
+      "source_en": "None left",
+      "text": "Ich habe keine mehr."
+    },
+    {
+      "key": "CHAT_COM_166",
+      "read_index": "30",
+      "tag_source": "source_en",
+      "source_jp": "ありません",
+      "source_en": "Don't have it",
+      "text": "Das habe ich nicht."
+    },
+    {
+      "key": "CHAT_COM_167",
+      "read_index": "31",
+      "tag_source": "source_en",
+      "source_jp": "準備完了！",
+      "source_en": "Ready!",
+      "text": "Bereit!"
+    },
+    {
+      "key": "CHAT_COM_168",
+      "read_index": "32",
+      "tag_source": "source_en",
+      "source_jp": "使ってください",
+      "source_en": "Please use it",
+      "text": "Benutz das bitte."
+    },
+    {
+      "key": "CHAT_COM_169",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "休憩しましょう",
+      "source_en": "Let's rest for a while",
+      "text": "Machen wir eine Pause."
+    },
+    {
+      "key": "CHAT_COM_170",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "しがみつきます",
+      "source_en": "Hang onto it",
+      "text": "Ich klammere mich fest."
+    },
+    {
+      "key": "CHAT_COM_171",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "敵を引きつけます",
+      "source_en": "Drawing enemy over",
+      "text": "Ich ziehe die Aufmerksamkeit auf mich."
+    },
+    {
+      "key": "CHAT_COM_172",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "待ってください",
+      "source_en": "Wait, please",
+      "text": "Wartet bitte."
+    },
+    {
+      "key": "CHAT_COM_173",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "現地に集合しましょう",
+      "source_en": "Let's meet there",
+      "text": "Treffen wir uns vor Ort."
+    },
+    {
+      "key": "CHAT_COM_174",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "そこにいてください",
+      "source_en": "Stay there",
+      "text": "Bleib bitte da."
+    },
+    {
+      "key": "CHAT_COM_175",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "これから向かいます",
+      "source_en": "On my way",
+      "text": "Bin unterwegs."
+    },
+    {
+      "key": "CHAT_COM_176",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "すぐ戻ります",
+      "source_en": "Will be right back",
+      "text": "Bin gleich zurück."
+    },
+    {
+      "key": "CHAT_COM_177",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "どんまい！",
+      "source_en": "Fret not!",
+      "text": "Kopf hoch!"
+    },
+    {
+      "key": "CHAT_COM_178",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "気にするな！",
+      "source_en": "Don't sweat it!",
+      "text": "Schwamm drüber!"
+    },
+    {
+      "key": "CHAT_COM_225",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "気にしないで！",
+      "source_en": "Don't worry about it!",
+      "text": "Mach dir nichts draus!"
+    },
+    {
+      "key": "CHAT_COM_179",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "大丈夫です！",
+      "source_en": "It's okay!",
+      "text": "Alles in Ordnung!"
+    },
+    {
+      "key": "CHAT_COM_180",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "申し訳ない！",
+      "source_en": "Sorry for the trouble!",
+      "text": "Tut mir wirklich leid!"
+    },
+    {
+      "key": "CHAT_COM_181",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "すみません！",
+      "source_en": "Sorry!",
+      "text": "Entschuldigung!"
+    },
+    {
+      "key": "CHAT_COM_182",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "俺が！",
+      "source_en": "I'll...!",
+      "text": "Ich mach's!"
+    },
+    {
+      "key": "CHAT_COM_226",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "私が！",
+      "source_en": "I'll...!",
+      "text": "Ich übernehme das!"
+    },
+    {
+      "key": "CHAT_COM_183",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "状態異常に気を付けましょう！",
+      "source_en": "Watch for debilitations!",
+      "text": "Achtet auf negative Statuseffekte!"
+    },
+    {
+      "key": "CHAT_COM_184",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "エンチャントを頼む！",
+      "source_en": "Requesting an enchantment!",
+      "text": "Verzaubert meine Waffe!"
+    },
+    {
+      "key": "CHAT_COM_227",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "エンチャントをお願い！",
+      "source_en": "Please enchant!",
+      "text": "Ich brauche eine Verzauberung!"
+    },
+    {
+      "key": "CHAT_COM_185",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "ザコは無視しよう！",
+      "source_en": "Ignore the weaklings!",
+      "text": "Ignorieren wir die kleinen Gegner!"
+    },
+    {
+      "key": "CHAT_COM_228",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "ザコは無視しましょう！",
+      "source_en": "Let's ignore the weaklings!",
+      "text": "Lassen wir die kleinen Gegner in Ruhe!"
+    },
+    {
+      "key": "CHAT_COM_186",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "この敵は倒そう！",
+      "source_en": "Kill this enemy!",
+      "text": "Machen wir den hier fertig!"
+    },
+    {
+      "key": "CHAT_COM_229",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "この敵は倒しましょう！",
+      "source_en": "Let's kill this enemy!",
+      "text": "Den Gegner sollten wir besiegen!"
+    },
+    {
+      "key": "CHAT_COM_187",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "先に行ってください",
+      "source_en": "Go ahead, don't wait up",
+      "text": "Geh bitte schon mal vor."
+    },
+    {
+      "key": "CHAT_COM_188",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "急ごう！",
+      "source_en": "Hurry!",
+      "text": "Beeilung!"
+    },
+    {
+      "key": "CHAT_COM_230",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "急ぎましょう！",
+      "source_en": "Let's hurry!",
+      "text": "Wir sollten uns beeilen!"
+    },
+    {
+      "key": "CHAT_COM_189",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "焦らずに",
+      "source_en": "Stay calm",
+      "text": "Immer mit der Ruhe."
+    },
+    {
+      "key": "CHAT_COM_190",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "助かりました！",
+      "source_en": "Rescued!",
+      "text": "Das hat mich gerettet!"
+    },
+    {
+      "key": "CHAT_COM_191",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "う、動けない！",
+      "source_en": "I can't move!",
+      "text": "I-Ich kann mich nicht bewegen!"
+    },
+    {
+      "key": "CHAT_COM_192",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "少し準備します",
+      "source_en": "Getting ready",
+      "text": "Ich mache mich kurz bereit."
+    },
+    {
+      "key": "CHAT_COM_193",
+      "read_index": "63",
+      "tag_source": "source_en",
+      "source_jp": "手を出すな",
+      "source_en": "Hand it in",
+      "text": "Halt dich da raus!"
+    },
+    {
+      "key": "CHAT_COM_231",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "手を出さないで",
+      "source_en": "Please don't get involved",
+      "text": "Misch dich bitte nicht ein."
+    },
+    {
+      "key": "CHAT_COM_194",
+      "read_index": "65",
+      "tag_source": "source_en",
+      "source_jp": "敵を引きつける",
+      "source_en": "Attract the enemy",
+      "text": "Ich lenke den Gegner auf mich."
+    },
+    {
+      "key": "CHAT_COM_232",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "敵を引きつけます",
+      "source_en": "Drawing the enemy over",
+      "text": "Ich ziehe die Aufmerksamkeit auf mich."
+    },
+    {
+      "key": "CHAT_COM_195",
+      "read_index": "67",
+      "tag_source": "source_en",
+      "source_jp": "俺に任せろ！",
+      "source_en": "Leave it to me!",
+      "text": "Überlass das mir!"
+    },
+    {
+      "key": "CHAT_COM_233",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "私に任せて！",
+      "source_en": "Entrust it to me!",
+      "text": "Lass mich das machen!"
+    },
+    {
+      "key": "CHAT_COM_196",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "俺の背中に隠れて！",
+      "source_en": "I'll hide on its back!",
+      "text": "Versteckt euch hinter mir!"
+    },
+    {
+      "key": "CHAT_COM_234",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "私の背中に隠れて！",
+      "source_en": "I'll hide on its back!",
+      "text": "Geht hinter mir in Deckung!"
+    },
+    {
+      "key": "CHAT_COM_197",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "凍らせる！",
+      "source_en": "Freeze!",
+      "text": "Ich friere den Gegner ein!"
+    },
+    {
+      "key": "CHAT_COM_235",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "凍らせます！",
+      "source_en": "Freezing it!",
+      "text": "Ich friere ihn ein!"
+    },
+    {
+      "key": "CHAT_COM_198",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "スローにする！",
+      "source_en": "Slowing it!",
+      "text": "Ich verlangsame ihn!"
+    },
+    {
+      "key": "CHAT_COM_236",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "スローにします！",
+      "source_en": "I'll slow it!",
+      "text": "Ich mache ihn langsamer!"
+    },
+    {
+      "key": "CHAT_COM_199",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "眠らせる！",
+      "source_en": "Can put it to sleep!",
+      "text": "Ich schläfere ihn ein!"
+    },
+    {
+      "key": "CHAT_COM_237",
+      "read_index": "76",
+      "tag_source": "source_en",
+      "source_jp": "眠らせます！",
+      "source_en": "Putting it to sleep!",
+      "text": "Ich versetze ihn in Schlaf!"
+    },
+    {
+      "key": "CHAT_COM_200",
+      "read_index": "77",
+      "tag_source": "source_en",
+      "source_jp": "状態異常を狙う！",
+      "source_en": "Target status ailments!",
+      "text": "Ich setze auf Statuseffekte!"
+    },
+    {
+      "key": "CHAT_COM_238",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "状態異常を狙います！",
+      "source_en": "I will target status effects!",
+      "text": "Ich versuche, ihn zu schwächen!"
+    },
+    {
+      "key": "CHAT_COM_201",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "状態異常にする！",
+      "source_en": "Inflict a status ailment!",
+      "text": "Ich belege ihn mit einem Statuseffekt!"
+    },
+    {
+      "key": "CHAT_COM_239",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "状態異常にします！",
+      "source_en": "I'll inflict a status effect!",
+      "text": "Ich verpasse ihm einen Statuseffekt!"
+    },
+    {
+      "key": "CHAT_COM_202",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "弱点を攻撃してくれ！",
+      "source_en": "Attack the weak point!",
+      "text": "Greift die Schwachstelle an!"
+    },
+    {
+      "key": "CHAT_COM_240",
+      "read_index": "82",
+      "tag_source": "source_en",
+      "source_jp": "弱点を攻撃して！",
+      "source_en": "Strike the weak point!",
+      "text": "Zielt bitte auf die Schwachstelle!"
+    },
+    {
+      "key": "CHAT_COM_203",
+      "read_index": "83",
+      "tag_source": "source_en",
+      "source_jp": "別れて戦おう！",
+      "source_en": "Spread out and attack!",
+      "text": "Aufteilen und angreifen!"
+    },
+    {
+      "key": "CHAT_COM_241",
+      "read_index": "84",
+      "tag_source": "source_en",
+      "source_jp": "別れて戦いましょう！",
+      "source_en": "Let's split up and attack!",
+      "text": "Teilen wir uns im Kampf auf!"
+    },
+    {
+      "key": "CHAT_COM_204",
+      "read_index": "85",
+      "tag_source": "source_en",
+      "source_jp": "集まってください！",
+      "source_en": "Gather 'round!",
+      "text": "Kommt bitte alle her!"
+    },
+    {
+      "key": "CHAT_COM_205",
+      "read_index": "86",
+      "tag_source": "source_en",
+      "source_jp": "散らばってください！",
+      "source_en": "Spread out please!",
+      "text": "Verteilt euch bitte!"
+    },
+    {
+      "key": "CHAT_COM_206",
+      "read_index": "87",
+      "tag_source": "source_en",
+      "source_jp": "弱点を出そう！",
+      "source_en": "Reveal its weak spot!",
+      "text": "Legen wir die Schwachstelle frei!"
+    },
+    {
+      "key": "CHAT_COM_207",
+      "read_index": "88",
+      "tag_source": "source_en",
+      "source_jp": "弱点を狙おう！",
+      "source_en": "Aim for its weak spot!",
+      "text": "Zielen wir auf die Schwachstelle!"
+    },
+    {
+      "key": "CHAT_COM_208",
+      "read_index": "89",
+      "tag_source": "source_en",
+      "source_jp": "弱点を攻撃しよう！",
+      "source_en": "Attack its weakspot!",
+      "text": "Greifen wir die Schwachstelle an!"
+    },
+    {
+      "key": "CHAT_COM_209",
+      "read_index": "90",
+      "tag_source": "source_en",
+      "source_jp": "スタミナを減らそう！",
+      "source_en": "Decrease its stamina!",
+      "text": "Rauben wir ihm die Ausdauer!"
+    },
+    {
+      "key": "CHAT_COM_210",
+      "read_index": "91",
+      "tag_source": "source_en",
+      "source_jp": "一気に揺さぶろう！",
+      "source_en": "Shake it without stopping!",
+      "text": "Rütteln wir, was das Zeug hält!"
+    },
+    {
+      "key": "CHAT_COM_211",
+      "read_index": "92",
+      "tag_source": "source_en",
+      "source_jp": "今助ける！",
+      "source_en": "I'll aid you at once!",
+      "text": "Ich rette dich!"
+    },
+    {
+      "key": "CHAT_COM_242",
+      "read_index": "93",
+      "tag_source": "source_en",
+      "source_jp": "今助けます！",
+      "source_en": "I'll help you now!",
+      "text": "Ich komme dir zu Hilfe!"
+    },
+    {
+      "key": "CHAT_COM_212",
+      "read_index": "94",
+      "tag_source": "source_en",
+      "source_jp": "こっちだ、跳ね上げる！",
+      "source_en": "Over here, jump!",
+      "text": "Her zu mir, ich werfe euch hoch!"
+    },
+    {
+      "key": "CHAT_COM_243",
+      "read_index": "95",
+      "tag_source": "source_en",
+      "source_jp": "こっちです、跳ね上げます！",
+      "source_en": "This way, now jump!",
+      "text": "Hier entlang, ich werfe dich hoch!"
+    },
+    {
+      "key": "CHAT_COM_213",
+      "read_index": "96",
+      "tag_source": "source_en",
+      "source_jp": "おきろ！",
+      "source_en": "Get up!",
+      "text": "Aufstehen!"
+    },
+    {
+      "key": "CHAT_COM_244",
+      "read_index": "97",
+      "tag_source": "source_en",
+      "source_jp": "起きて！",
+      "source_en": "Stand up!",
+      "text": "Steh auf!"
+    },
+    {
+      "key": "CHAT_COM_214",
+      "read_index": "98",
+      "tag_source": "source_en",
+      "source_jp": "トドメだ！",
+      "source_en": "Finish it off!",
+      "text": "Gebt ihm den Rest!"
+    },
+    {
+      "key": "CHAT_COM_215",
+      "read_index": "99",
+      "tag_source": "source_en",
+      "source_jp": "仕切り直そう！",
+      "source_en": "We'll redo that!",
+      "text": "Setzen wir neu an!"
+    },
+    {
+      "key": "CHAT_COM_245",
+      "read_index": "100",
+      "tag_source": "source_en",
+      "source_jp": "仕切り直しましょう！",
+      "source_en": "Let's go back and start again!",
+      "text": "Versuchen wir es noch einmal!"
+    },
+    {
+      "key": "CHAT_COM_216",
+      "read_index": "101",
+      "tag_source": "source_en",
+      "source_jp": "こいつは危険です！",
+      "source_en": "That guy's dangerous!",
+      "text": "Der hier ist gefährlich!"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "gmd_path": "ui\\00_message\\quest_info\\q40000235_00.gmd",
+  "arc_path": "\\quest\\q40000235.arc",
+  "entries": [
+    {
+      "key": "q40000235_00_235",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "物資不足",
+      "source_en": "Low on Supplies",
+      "text": "Knappe Vorräte"
+    },
+    {
+      "key": "q40000235_00_235",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "現在品薄状態\r\n<LQIM>、<LQVA>個、手配必要",
+      "source_en": "Stock is currently depleted.\r\n<LQIM>, <LQVA> needed.\r\nPlease arrange for them.",
+      "text": "Vorräte knapp. Benötigtes Material:\r\n<LQIM>. Menge: <LQVA>."
+    }
+  ]
+}

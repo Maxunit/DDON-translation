@@ -1,0 +1,86 @@
+{
+  "gmd_path": "ui\\00_message\\skill\\normal_skill_command_07.gmd",
+  "arc_path": "\\skill\\normal_skill_data_07.arc",
+  "entries": [
+    {
+      "key": "NORMAL_SKILL_COMMAND_07_103",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "<KC ATTACK1>を連続して押す",
+      "source_en": "Repeatedly press <KC ATTACK1>.",
+      "text": "<KC ATTACK1> wiederholt drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_07_104",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "<KC ATTACK1>後、少し遅らせて<KC ATTACK1>を連続して押す",
+      "source_en": "After <KC ATTACK1>, delay a moment then\r\nrepeatedly press <KC ATTACK1>.",
+      "text": "<KC ATTACK1> drücken. Kurz warten,\r\ndann <KC ATTACK1> wiederholt drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_07_105",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "<KC ATTACK2>長押し後、離すと発動",
+      "source_en": "Hold <KC ATTACK2> for a moment then release.",
+      "text": "<KC ATTACK2> halten und loslassen."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_07_106",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "<KC ATTACK2>長押し後、離すと発動",
+      "source_en": "Hold <KC ATTACK2> for a moment then release.",
+      "text": "<KC ATTACK2> halten und loslassen."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_07_107",
+      "read_index": "4",
+      "tag_source": "source_en",
+      "source_jp": "<KC AVOID>を押す",
+      "source_en": "Press <KC AVOID>.",
+      "text": "<KC AVOID> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_07_108",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "<KC CATAPULT>を押す",
+      "source_en": "Press <KC CATAPULT>.",
+      "text": "<KC CATAPULT> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_07_109",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "空中で<KC ATTACK1>を押す",
+      "source_en": "While in the air, press <KC ATTACK1>.",
+      "text": "In der Luft <KC ATTACK1> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_07_110",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "空中で<KC ATTACK2>を押す",
+      "source_en": "While in the air, press <KC ATTACK2>.",
+      "text": "In der Luft <KC ATTACK2> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_07_111",
+      "read_index": "8",
+      "tag_source": "source_en",
+      "source_jp": "吹き飛ばされ中に<KC JUMP>を押す",
+      "source_en": "While being knocked away, press <KC JUMP>.",
+      "text": "Beim Wegschleudern\r\n<KC JUMP> drücken."
+    },
+    {
+      "key": "NORMAL_SKILL_COMMAND_07_112",
+      "read_index": "9",
+      "tag_source": "source_en",
+      "source_jp": "しがみつき中に<KC ATTACK1>長押し後、離すと発動",
+      "source_en": "While climbing an enemy,\r\nhold <KC ATTACK1> for a moment then release.",
+      "text": "Beim Festklammern\r\n<KC ATTACK1> halten und loslassen."
+    }
+  ]
+}

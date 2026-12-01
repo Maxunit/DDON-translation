@@ -32,6 +32,12 @@ class SupplementTests(unittest.TestCase):
             entries=[self.entry] if entries is None else entries,
         )), encoding="utf-8")
 
+    def test_json_digest_accepts_git_and_windows_line_endings(self):
+        self.path.write_bytes(b'{\r\n  "name": "value"\r\n}\r\n')
+        windows_hash = builder.json_digest(self.path)
+        self.path.write_bytes(b'{\n  "name": "value"\n}\n')
+        self.assertEqual(windows_hash, builder.json_digest(self.path))
+
     def test_append_to_csv_without_final_newline(self):
         self.write_supplement()
         output, stats = builder.apply_supplement(self.root, self.base, self.base)

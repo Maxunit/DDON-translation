@@ -1,0 +1,2870 @@
+{
+  "gmd_path": "ui\\00_message\\named\\named_param.gmd",
+  "arc_path": "\\ui\\gui_cmn.arc",
+  "entries": [
+    {
+      "key": "namedparam_0",
+      "read_index": "0",
+      "tag_source": "source_en",
+      "source_jp": "----",
+      "source_en": "—",
+      "text": "—"
+    },
+    {
+      "key": "namedparam_47",
+      "read_index": "1",
+      "tag_source": "source_en",
+      "source_jp": "修練用",
+      "source_en": " Training ",
+      "text": " Training: "
+    },
+    {
+      "key": "namedparam_48",
+      "read_index": "2",
+      "tag_source": "source_en",
+      "source_jp": "捕囚サイクロプス",
+      "source_en": " Captive Cyclops ",
+      "text": " Gefangener Zyklop "
+    },
+    {
+      "key": "namedparam_52",
+      "read_index": "3",
+      "tag_source": "source_en",
+      "source_jp": "さまようポーン",
+      "source_en": " Lost Pawn ",
+      "text": " Verirrter Vasall "
+    },
+    {
+      "key": "namedparam_54",
+      "read_index": "5",
+      "tag_source": "source_en",
+      "source_jp": "凶悪",
+      "source_en": " Brutal ",
+      "text": " Brutal: "
+    },
+    {
+      "key": "namedparam_56",
+      "read_index": "6",
+      "tag_source": "source_en",
+      "source_jp": "危機的",
+      "source_en": " Dangerous ",
+      "text": " Gefährlich: "
+    },
+    {
+      "key": "namedparam_57",
+      "read_index": "7",
+      "tag_source": "source_en",
+      "source_jp": "伝説級",
+      "source_en": " Legendary ",
+      "text": " Legendär: "
+    },
+    {
+      "key": "namedparam_120",
+      "read_index": "11",
+      "tag_source": "source_en",
+      "source_jp": "亡都巨人兵",
+      "source_en": " Ruins Giant Warrior ",
+      "text": " Ruinengarde: "
+    },
+    {
+      "key": "namedparam_124",
+      "read_index": "14",
+      "tag_source": "source_en",
+      "source_jp": "ゴブリンの補給兵",
+      "source_en": " Goblin Reinforcement ",
+      "text": " Goblin-Nachschubträger "
+    },
+    {
+      "key": "namedparam_127",
+      "read_index": "17",
+      "tag_source": "source_en",
+      "source_jp": "5本角のガルゴ",
+      "source_en": " Galugo the Pentagram ",
+      "text": " Galugo mit den fünf Hörnern "
+    },
+    {
+      "key": "namedparam_128",
+      "read_index": "18",
+      "tag_source": "source_en",
+      "source_jp": "ガルゴの手下",
+      "source_en": " Galugo's Minion ",
+      "text": " Galugos Gefolgsmann "
+    },
+    {
+      "key": "namedparam_130",
+      "read_index": "20",
+      "tag_source": "source_en",
+      "source_jp": "集いし",
+      "source_en": " Flocking ",
+      "text": " Versammelter "
+    },
+    {
+      "key": "namedparam_131",
+      "read_index": "21",
+      "tag_source": "source_en",
+      "source_jp": "集いし",
+      "source_en": " Flocking ",
+      "text": " Versammelter "
+    },
+    {
+      "key": "namedparam_132",
+      "read_index": "22",
+      "tag_source": "source_en",
+      "source_jp": "集いし",
+      "source_en": " Flocking ",
+      "text": " Versammelter "
+    },
+    {
+      "key": "namedparam_133",
+      "read_index": "23",
+      "tag_source": "source_en",
+      "source_jp": "森乱のエイプ",
+      "source_en": " Disturbed Forest Ape ",
+      "text": " Waldverwüsteraffe "
+    },
+    {
+      "key": "namedparam_134",
+      "read_index": "24",
+      "tag_source": "source_en",
+      "source_jp": "囚われし",
+      "source_en": " Captive ",
+      "text": " Gefangener "
+    },
+    {
+      "key": "namedparam_135",
+      "read_index": "25",
+      "tag_source": "source_en",
+      "source_jp": "囚われし",
+      "source_en": " Captive ",
+      "text": " Gefangener "
+    },
+    {
+      "key": "namedparam_136",
+      "read_index": "26",
+      "tag_source": "source_en",
+      "source_jp": "さまよえるポーン",
+      "source_en": " Wandering Pawn ",
+      "text": " Wandernder Vasall "
+    },
+    {
+      "key": "namedparam_137",
+      "read_index": "27",
+      "tag_source": "source_en",
+      "source_jp": "さまよえるポーン",
+      "source_en": " Wandering Pawn ",
+      "text": " Wandernder Vasall "
+    },
+    {
+      "key": "namedparam_138",
+      "read_index": "28",
+      "tag_source": "source_en",
+      "source_jp": "さまよえるポーン",
+      "source_en": " Wandering Pawn ",
+      "text": " Wandernder Vasall "
+    },
+    {
+      "key": "namedparam_143",
+      "read_index": "33",
+      "tag_source": "source_en",
+      "source_jp": "縄張り荒らしの巨人",
+      "source_en": " Territorial Giant ",
+      "text": " Revierstörender Riese "
+    },
+    {
+      "key": "namedparam_144",
+      "read_index": "34",
+      "tag_source": "source_en",
+      "source_jp": "縄張り荒らしの妖鳥",
+      "source_en": " Territorial Demon Bird ",
+      "text": " Revierstörender Dämonenvogel "
+    },
+    {
+      "key": "namedparam_145",
+      "read_index": "35",
+      "tag_source": "source_en",
+      "source_jp": "オーク侵略兵",
+      "source_en": " Orc Invader ",
+      "text": " Ork-Invasor "
+    },
+    {
+      "key": "namedparam_146",
+      "read_index": "36",
+      "tag_source": "source_en",
+      "source_jp": "砦破り",
+      "source_en": " Fort-Breaker ",
+      "text": " Festungsbrecher: "
+    },
+    {
+      "key": "namedparam_147",
+      "read_index": "37",
+      "tag_source": "source_en",
+      "source_jp": "強襲の",
+      "source_en": " Assault ",
+      "text": " Stoßtrupp: "
+    },
+    {
+      "key": "namedparam_148",
+      "read_index": "38",
+      "tag_source": "source_en",
+      "source_jp": "召喚されし牙竜",
+      "source_en": " Summoned Fanged Dragon ",
+      "text": " Beschworener Fangzahndrache "
+    },
+    {
+      "key": "namedparam_149",
+      "read_index": "39",
+      "tag_source": "source_en",
+      "source_jp": "異形のオオカミ",
+      "source_en": " Deformed Wolf ",
+      "text": " Missgestalteter Wolf "
+    },
+    {
+      "key": "namedparam_150",
+      "read_index": "40",
+      "tag_source": "source_en",
+      "source_jp": "異形のゴブリン",
+      "source_en": " Deformed Goblin ",
+      "text": " Missgestalteter Goblin "
+    },
+    {
+      "key": "namedparam_151",
+      "read_index": "41",
+      "tag_source": "source_en",
+      "source_jp": "異形のゴブリン",
+      "source_en": " Deformed Goblin ",
+      "text": " Missgestalteter Goblin "
+    },
+    {
+      "key": "namedparam_152",
+      "read_index": "42",
+      "tag_source": "source_en",
+      "source_jp": "オーク尖兵",
+      "source_en": " Orc Vanguard ",
+      "text": " Vorhutork "
+    },
+    {
+      "key": "namedparam_153",
+      "read_index": "43",
+      "tag_source": "source_en",
+      "source_jp": "オーク侵略兵",
+      "source_en": " Orc Invader ",
+      "text": " Ork-Invasor "
+    },
+    {
+      "key": "namedparam_154",
+      "read_index": "44",
+      "tag_source": "source_en",
+      "source_jp": "軍狼",
+      "source_en": " Wolf Unit ",
+      "text": " Kriegswolf: "
+    },
+    {
+      "key": "namedparam_155",
+      "read_index": "45",
+      "tag_source": "source_en",
+      "source_jp": "オーク軍指揮官",
+      "source_en": " Orc Commander ",
+      "text": " Orkkommandant "
+    },
+    {
+      "key": "namedparam_156",
+      "read_index": "46",
+      "tag_source": "source_en",
+      "source_jp": "オーク突撃兵",
+      "source_en": " Orc Assailant ",
+      "text": " Orksturmtruppler "
+    },
+    {
+      "key": "namedparam_157",
+      "read_index": "47",
+      "tag_source": "source_en",
+      "source_jp": "軍竜",
+      "source_en": " Dragon Unit ",
+      "text": " Kriegsdrache: "
+    },
+    {
+      "key": "namedparam_158",
+      "read_index": "48",
+      "tag_source": "source_en",
+      "source_jp": "オーク追撃兵",
+      "source_en": " Orc Pursuer ",
+      "text": " Orkverfolger "
+    },
+    {
+      "key": "namedparam_159",
+      "read_index": "49",
+      "tag_source": "source_en",
+      "source_jp": "オーク軍指揮官",
+      "source_en": " Orc Commander ",
+      "text": " Orkkommandant "
+    },
+    {
+      "key": "namedparam_160",
+      "read_index": "50",
+      "tag_source": "source_en",
+      "source_jp": "オーク突撃兵",
+      "source_en": " Orc Assailant ",
+      "text": " Orksturmtruppler "
+    },
+    {
+      "key": "namedparam_161",
+      "read_index": "51",
+      "tag_source": "source_en",
+      "source_jp": "オーク投撃兵",
+      "source_en": " Orc Thrower ",
+      "text": " Orkwerfer "
+    },
+    {
+      "key": "namedparam_162",
+      "read_index": "52",
+      "tag_source": "source_en",
+      "source_jp": "オーク軍少将",
+      "source_en": " Orc Major General ",
+      "text": " Ork-Generalmajor "
+    },
+    {
+      "key": "namedparam_163",
+      "read_index": "53",
+      "tag_source": "source_en",
+      "source_jp": "番兵",
+      "source_en": " Guard ",
+      "text": " Wachposten: "
+    },
+    {
+      "key": "namedparam_164",
+      "read_index": "54",
+      "tag_source": "source_en",
+      "source_jp": "オーク兵",
+      "source_en": " Orc Grunt ",
+      "text": " Orksoldat "
+    },
+    {
+      "key": "namedparam_165",
+      "read_index": "55",
+      "tag_source": "source_en",
+      "source_jp": "オーク精鋭兵",
+      "source_en": " Orc Elite ",
+      "text": " Eliteork "
+    },
+    {
+      "key": "namedparam_166",
+      "read_index": "56",
+      "tag_source": "source_en",
+      "source_jp": "黒鉄の巨人兵",
+      "source_en": " Black Iron Giant Warrior ",
+      "text": " Riesensoldat aus schwarzem Eisen "
+    },
+    {
+      "key": "namedparam_167",
+      "read_index": "57",
+      "tag_source": "source_en",
+      "source_jp": "錬魔スケルトン",
+      "source_en": " Alchemized Skeleton ",
+      "text": " Alchemieskelett "
+    },
+    {
+      "key": "namedparam_168",
+      "read_index": "58",
+      "tag_source": "source_en",
+      "source_jp": "氷竜",
+      "source_en": " Ice Dragon ",
+      "text": " Eisdrache: "
+    },
+    {
+      "key": "namedparam_169",
+      "read_index": "59",
+      "tag_source": "source_en",
+      "source_jp": "オーク残存兵",
+      "source_en": " Orc Remnant ",
+      "text": " Versprengter Orksoldat "
+    },
+    {
+      "key": "namedparam_170",
+      "read_index": "60",
+      "tag_source": "source_en",
+      "source_jp": "錬魔ゴブリン",
+      "source_en": " Alchemized Goblin ",
+      "text": " Alchemiegoblin "
+    },
+    {
+      "key": "namedparam_171",
+      "read_index": "61",
+      "tag_source": "source_en",
+      "source_jp": "紫銅の巨人兵",
+      "source_en": " Copper Giant Warrior ",
+      "text": " Riesensoldat aus Rotkupfer "
+    },
+    {
+      "key": "namedparam_172",
+      "read_index": "62",
+      "tag_source": "source_en",
+      "source_jp": "炎練",
+      "source_en": " Flame training ",
+      "text": " Feuertraining: "
+    },
+    {
+      "key": "namedparam_174",
+      "read_index": "64",
+      "tag_source": "source_en",
+      "source_jp": "錬魔ハーピー",
+      "source_en": " Alchemized Harpy ",
+      "text": " Alchemieharpyie "
+    },
+    {
+      "key": "namedparam_176",
+      "read_index": "66",
+      "tag_source": "source_en",
+      "source_jp": "錬魔ハーピー",
+      "source_en": " Alchemized Harpy ",
+      "text": " Alchemieharpyie "
+    },
+    {
+      "key": "namedparam_182",
+      "read_index": "68",
+      "tag_source": "source_en",
+      "source_jp": "鍵守り",
+      "source_en": " Key Keeper ",
+      "text": " Schlüsselwache: "
+    },
+    {
+      "key": "namedparam_187",
+      "read_index": "69",
+      "tag_source": "source_en",
+      "source_jp": "兎喰らいの",
+      "source_en": " Rabbit-Eating ",
+      "text": " Kaninchenfressende "
+    },
+    {
+      "key": "namedparam_188",
+      "read_index": "70",
+      "tag_source": "source_en",
+      "source_jp": "ビンシャの手下",
+      "source_en": " Binsha's Henchman ",
+      "text": " Binshas Handlanger "
+    },
+    {
+      "key": "namedparam_189",
+      "read_index": "71",
+      "tag_source": "source_en",
+      "source_jp": "橋守のビンシャ",
+      "source_en": " Binsha the Bridge-Keeper ",
+      "text": " Binsha, der Brückenwächter "
+    },
+    {
+      "key": "namedparam_190",
+      "read_index": "72",
+      "tag_source": "source_en",
+      "source_jp": "変種",
+      "source_en": " Variant ",
+      "text": " (Sonderform) "
+    },
+    {
+      "key": "namedparam_191",
+      "read_index": "73",
+      "tag_source": "source_en",
+      "source_jp": "大喰いのラージリザード",
+      "source_en": " Gluttonous Giant Saurian ",
+      "text": " Gefräßige Riesenechse "
+    },
+    {
+      "key": "namedparam_192",
+      "read_index": "74",
+      "tag_source": "source_en",
+      "source_jp": "黒狼団のローグ",
+      "source_en": " Black Wolf Rogue ",
+      "text": " Räuber der Schwarzwölfe "
+    },
+    {
+      "key": "namedparam_193",
+      "read_index": "75",
+      "tag_source": "source_en",
+      "source_jp": "黒狼団の首領",
+      "source_en": " Black Wolf Leader ",
+      "text": " Anführer der Schwarzwölfe "
+    },
+    {
+      "key": "namedparam_201",
+      "read_index": "78",
+      "tag_source": "source_en",
+      "source_jp": "棘角のギョームル",
+      "source_en": " Gyumul the Spiked Horn ",
+      "text": " Gyumul mit dem Stachelhorn "
+    },
+    {
+      "key": "namedparam_202",
+      "read_index": "79",
+      "tag_source": "source_en",
+      "source_jp": "ギョームルの手下",
+      "source_en": " Gyumul's Minion ",
+      "text": " Gyumuls Gefolgsmann "
+    },
+    {
+      "key": "namedparam_203",
+      "read_index": "80",
+      "tag_source": "source_en",
+      "source_jp": "ルフローの亡霊",
+      "source_en": " Specter of Ruflow ",
+      "text": " Geist von Ruflow "
+    },
+    {
+      "key": "namedparam_204",
+      "read_index": "81",
+      "tag_source": "source_en",
+      "source_jp": "村民の成れの果て",
+      "source_en": " Former Villager ",
+      "text": " Ehemaliger Dorfbewohner "
+    },
+    {
+      "key": "namedparam_205",
+      "read_index": "82",
+      "tag_source": "source_en",
+      "source_jp": "青爪浜の",
+      "source_en": " Blueclaw Beach ",
+      "text": " Blaukrallenstrand: "
+    },
+    {
+      "key": "namedparam_213",
+      "read_index": "89",
+      "tag_source": "source_en",
+      "source_jp": "古代種",
+      "source_en": " Ancient ",
+      "text": " Uralter "
+    },
+    {
+      "key": "namedparam_214",
+      "read_index": "90",
+      "tag_source": "source_en",
+      "source_jp": "古代種",
+      "source_en": " Ancient ",
+      "text": " Urzeit: "
+    },
+    {
+      "key": "namedparam_217",
+      "read_index": "93",
+      "tag_source": "source_en",
+      "source_jp": "盗掘種",
+      "source_en": " Grave Robber ",
+      "text": " (Grabräuberin) "
+    },
+    {
+      "key": "namedparam_218",
+      "read_index": "94",
+      "tag_source": "source_en",
+      "source_jp": "奇種",
+      "source_en": " Strange ",
+      "text": " (Sonderart) "
+    },
+    {
+      "key": "namedparam_220",
+      "read_index": "96",
+      "tag_source": "source_en",
+      "source_jp": "スノーグーラー・ハーピー",
+      "source_en": " Snow Gura Harpy ",
+      "text": " Schnee-Gura-Harpyie "
+    },
+    {
+      "key": "namedparam_223",
+      "read_index": "99",
+      "tag_source": "source_en",
+      "source_jp": "オッドの精鋭",
+      "source_en": " Odd's Elite ",
+      "text": " Odds Elitekämpfer "
+    },
+    {
+      "key": "namedparam_224",
+      "read_index": "100",
+      "tag_source": "source_en",
+      "source_jp": "盾破りのオッド",
+      "source_en": " Odd the Shield-Breaker ",
+      "text": " Odd, der Schildbrecher "
+    },
+    {
+      "key": "namedparam_226",
+      "read_index": "102",
+      "tag_source": "source_en",
+      "source_jp": "セラー湖の水竜",
+      "source_en": " Water Dragon of Cera Lake ",
+      "text": " Wasserdrache vom Cera-See "
+    },
+    {
+      "key": "namedparam_227",
+      "read_index": "103",
+      "tag_source": "source_en",
+      "source_jp": "葉影の密猟者",
+      "source_en": " Shadow Poacher ",
+      "text": " Wilderer im Blätterdach "
+    },
+    {
+      "key": "namedparam_228",
+      "read_index": "104",
+      "tag_source": "source_en",
+      "source_jp": "密猟者の護衛",
+      "source_en": " Poacher Guard ",
+      "text": " Wildererwache "
+    },
+    {
+      "key": "namedparam_229",
+      "read_index": "105",
+      "tag_source": "source_en",
+      "source_jp": "忘れられた亡霊",
+      "source_en": " Forgotten Specter ",
+      "text": " Vergessener Geist "
+    },
+    {
+      "key": "namedparam_230",
+      "read_index": "106",
+      "tag_source": "source_en",
+      "source_jp": "目覚めし亡者",
+      "source_en": " Enlightened Undead ",
+      "text": " Erwachter Untoter "
+    },
+    {
+      "key": "namedparam_231",
+      "read_index": "107",
+      "tag_source": "source_en",
+      "source_jp": "さまよう亡者",
+      "source_en": " Wandering Undead ",
+      "text": " Umherirrender Untoter "
+    },
+    {
+      "key": "namedparam_234",
+      "read_index": "110",
+      "tag_source": "source_en",
+      "source_jp": "遠征準備の小隊長",
+      "source_en": " Battle-Ready Platoon Leader ",
+      "text": " Aufbruchsbereiter Zugführer "
+    },
+    {
+      "key": "namedparam_235",
+      "read_index": "111",
+      "tag_source": "source_en",
+      "source_jp": "オーク遊撃兵",
+      "source_en": " Orc Spy ",
+      "text": " Ork-Plänkler "
+    },
+    {
+      "key": "namedparam_236",
+      "read_index": "112",
+      "tag_source": "source_en",
+      "source_jp": "オーク偵察兵",
+      "source_en": " Orc Spy ",
+      "text": " Orkspäher "
+    },
+    {
+      "key": "namedparam_237",
+      "read_index": "113",
+      "tag_source": "source_en",
+      "source_jp": "強化養成ワーグ",
+      "source_en": " Strength Training Warg ",
+      "text": " Warg in Kraftausbildung "
+    },
+    {
+      "key": "namedparam_238",
+      "read_index": "114",
+      "tag_source": "source_en",
+      "source_jp": "魔犬飼育担当兵長",
+      "source_en": " Kennel Keeper ",
+      "text": " Wachführer der Höllenhunde "
+    },
+    {
+      "key": "namedparam_239",
+      "read_index": "115",
+      "tag_source": "source_en",
+      "source_jp": "魔犬飼育担当兵",
+      "source_en": " Dog Catcher ",
+      "text": " Höllenhundepfleger "
+    },
+    {
+      "key": "namedparam_241",
+      "read_index": "117",
+      "tag_source": "source_en",
+      "source_jp": "淀みの泥人形",
+      "source_en": " Clay Doll of Stagnation ",
+      "text": " Faulschlammfigur: "
+    },
+    {
+      "key": "namedparam_242",
+      "read_index": "118",
+      "tag_source": "source_en",
+      "source_jp": "淀みの水精",
+      "source_en": " Crystal of Stagnation ",
+      "text": " Stauwassergeist: "
+    },
+    {
+      "key": "namedparam_243",
+      "read_index": "119",
+      "tag_source": "source_en",
+      "source_jp": "泉の徘徊霊",
+      "source_en": " Wandering Spirit of the Spring ",
+      "text": " Wandernder Quellgeist "
+    },
+    {
+      "key": "namedparam_245",
+      "read_index": "120",
+      "tag_source": "source_en",
+      "source_jp": "泉の徘徊霊",
+      "source_en": " Wandering Spirit of the Spring ",
+      "text": " Wandernder Quellgeist "
+    },
+    {
+      "key": "namedparam_246",
+      "read_index": "121",
+      "tag_source": "source_en",
+      "source_jp": "泉の徘徊霊",
+      "source_en": " Wandering Spirit of the Spring ",
+      "text": " Wandernder Quellgeist "
+    },
+    {
+      "key": "namedparam_247",
+      "read_index": "122",
+      "tag_source": "source_en",
+      "source_jp": "泉の徘徊霊",
+      "source_en": " Wandering Spirit of the Spring ",
+      "text": " Wandernder Quellgeist "
+    },
+    {
+      "key": "namedparam_248",
+      "read_index": "123",
+      "tag_source": "source_en",
+      "source_jp": "エルフイーター・",
+      "source_en": " Elf Eater ",
+      "text": " Elfenfresser: "
+    },
+    {
+      "key": "namedparam_249",
+      "read_index": "124",
+      "tag_source": "source_en",
+      "source_jp": "錆鉄の巨人兵",
+      "source_en": " Rusted Iron Giant Warrior ",
+      "text": " Riesensoldat aus rostigem Eisen "
+    },
+    {
+      "key": "namedparam_250",
+      "read_index": "125",
+      "tag_source": "source_en",
+      "source_jp": "錆鉄の錬魔ゴブリン",
+      "source_en": " Rusted Alchemized Goblin ",
+      "text": " Rostiger Alchemiegoblin "
+    },
+    {
+      "key": "namedparam_251",
+      "read_index": "126",
+      "tag_source": "source_en",
+      "source_jp": "メルゴダ巡視兵団",
+      "source_en": " Mergoda Patrol Corps ",
+      "text": " Patrouillensoldat aus Mergoda "
+    },
+    {
+      "key": "namedparam_252",
+      "read_index": "127",
+      "tag_source": "source_en",
+      "source_jp": "メルゴダ女守官",
+      "source_en": " Mergoda Female Officer ",
+      "text": " Wachoffizierin von Mergoda "
+    },
+    {
+      "key": "namedparam_260",
+      "read_index": "135",
+      "tag_source": "source_en",
+      "source_jp": "大将級オーク残党頭",
+      "source_en": " Orc General Remnant ",
+      "text": " General der versprengten Orks "
+    },
+    {
+      "key": "namedparam_261",
+      "read_index": "136",
+      "tag_source": "source_en",
+      "source_jp": "オーク残党兵",
+      "source_en": " Orc Remnants ",
+      "text": " Versprengter Ork "
+    },
+    {
+      "key": "namedparam_262",
+      "read_index": "137",
+      "tag_source": "source_en",
+      "source_jp": "オーク残党兵",
+      "source_en": " Orc Remnants ",
+      "text": " Versprengter Ork "
+    },
+    {
+      "key": "namedparam_265",
+      "read_index": "140",
+      "tag_source": "source_en",
+      "source_jp": "斥候のコロッサス",
+      "source_en": " Colossus Patrol ",
+      "text": " Spähkoloss "
+    },
+    {
+      "key": "namedparam_267",
+      "read_index": "141",
+      "tag_source": "source_en",
+      "source_jp": "強襲用コロッサス",
+      "source_en": " Assault Colossus ",
+      "text": " Sturmkoloss "
+    },
+    {
+      "key": "namedparam_269",
+      "read_index": "142",
+      "tag_source": "source_en",
+      "source_jp": "不浄の土人形",
+      "source_en": " Foul Earth Figure ",
+      "text": " Unreine Lehmfigur "
+    },
+    {
+      "key": "namedparam_270",
+      "read_index": "143",
+      "tag_source": "source_en",
+      "source_jp": "不浄の肉塊虫",
+      "source_en": " Foul Meat Lump ",
+      "text": " Unreiner Fleischwurm "
+    },
+    {
+      "key": "namedparam_272",
+      "read_index": "145",
+      "tag_source": "source_en",
+      "source_jp": "テイムド・",
+      "source_en": " Tamed ",
+      "text": " Gezähmter "
+    },
+    {
+      "key": "namedparam_273",
+      "read_index": "146",
+      "tag_source": "source_en",
+      "source_jp": "テイマー・バルバロイ",
+      "source_en": " Tamer Barbarian ",
+      "text": " Barbarenbändiger "
+    },
+    {
+      "key": "namedparam_274",
+      "read_index": "147",
+      "tag_source": "source_en",
+      "source_jp": "虚ろの処刑人",
+      "source_en": " Hollow Executioner ",
+      "text": " Hohler Henker "
+    },
+    {
+      "key": "namedparam_276",
+      "read_index": "148",
+      "tag_source": "source_en",
+      "source_jp": "祠の守兵",
+      "source_en": " Shrine Guard ",
+      "text": " Schreinwache "
+    },
+    {
+      "key": "namedparam_277",
+      "read_index": "149",
+      "tag_source": "source_en",
+      "source_jp": "合成用ゴブリンアルケミー",
+      "source_en": " Synthetic Alchemized Goblin ",
+      "text": " Alchemiegoblin für Synthesen "
+    },
+    {
+      "key": "namedparam_278",
+      "read_index": "150",
+      "tag_source": "source_en",
+      "source_jp": "合成用アイ",
+      "source_en": " Synthetic Eye ",
+      "text": " Auge für Synthesen "
+    },
+    {
+      "key": "namedparam_279",
+      "read_index": "151",
+      "tag_source": "source_en",
+      "source_jp": "メルガン・エンジニア",
+      "source_en": " Mergan Engineer ",
+      "text": " Mergan-Ingenieur "
+    },
+    {
+      "key": "namedparam_280",
+      "read_index": "152",
+      "tag_source": "source_en",
+      "source_jp": "ギガン・マキナ・カスタム",
+      "source_en": " Giga Machina Custom ",
+      "text": " Umgebaute Gigant-Machina "
+    },
+    {
+      "key": "namedparam_283",
+      "read_index": "154",
+      "tag_source": "source_en",
+      "source_jp": "先発隊長",
+      "source_en": " Vanguard Commander ",
+      "text": " Vorhutkommando: "
+    },
+    {
+      "key": "namedparam_284",
+      "read_index": "155",
+      "tag_source": "source_en",
+      "source_jp": "切込隊長",
+      "source_en": " Raid Commander ",
+      "text": " Sturmkommando: "
+    },
+    {
+      "key": "namedparam_285",
+      "read_index": "156",
+      "tag_source": "source_en",
+      "source_jp": "先発兵",
+      "source_en": " Vanguard Soldier ",
+      "text": " (Vorhut) "
+    },
+    {
+      "key": "namedparam_298",
+      "read_index": "157",
+      "tag_source": "source_en",
+      "source_jp": "呪われた骸",
+      "source_en": " Cursed Skeleton ",
+      "text": " Verfluchtes Skelett "
+    },
+    {
+      "key": "namedparam_299",
+      "read_index": "158",
+      "tag_source": "source_en",
+      "source_jp": "呪われた魔女",
+      "source_en": " Cursed Witch ",
+      "text": " Verfluchte Hexe "
+    },
+    {
+      "key": "namedparam_300",
+      "read_index": "159",
+      "tag_source": "source_en",
+      "source_jp": "呪われた女帝",
+      "source_en": " Cursed Empress ",
+      "text": " Verfluchte Kaiserin "
+    },
+    {
+      "key": "namedparam_303",
+      "read_index": "160",
+      "tag_source": "source_en",
+      "source_jp": "討伐対象",
+      "source_en": " Suppression Target ",
+      "text": " Jagdziel: "
+    },
+    {
+      "key": "namedparam_304",
+      "read_index": "161",
+      "tag_source": "source_en",
+      "source_jp": "レイド・",
+      "source_en": " Raid ",
+      "text": " Schlachtzug: "
+    },
+    {
+      "key": "namedparam_305",
+      "read_index": "162",
+      "tag_source": "source_en",
+      "source_jp": "路番の",
+      "source_en": " Path-Guard ",
+      "text": " Wegwache: "
+    },
+    {
+      "key": "namedparam_306",
+      "read_index": "163",
+      "tag_source": "source_en",
+      "source_jp": "路番の",
+      "source_en": " Path-Guard ",
+      "text": " Wegwache: "
+    },
+    {
+      "key": "namedparam_307",
+      "read_index": "164",
+      "tag_source": "source_en",
+      "source_jp": "穢れの助神官",
+      "source_en": " Defiled Assistant Priest ",
+      "text": " Besudelter Hilfspriester "
+    },
+    {
+      "key": "namedparam_308",
+      "read_index": "165",
+      "tag_source": "source_en",
+      "source_jp": "穢れの土人形",
+      "source_en": " Defiled Earth Figure ",
+      "text": " Besudelte Lehmfigur "
+    },
+    {
+      "key": "namedparam_309",
+      "read_index": "166",
+      "tag_source": "source_en",
+      "source_jp": "穢れの信徒",
+      "source_en": " Defiled Follower ",
+      "text": " Besudelter Gläubiger "
+    },
+    {
+      "key": "namedparam_310",
+      "read_index": "167",
+      "tag_source": "source_en",
+      "source_jp": "亡者司祭メンヴィル",
+      "source_en": " Menvili the Undead Priest ",
+      "text": " Menvili, der untote Priester "
+    },
+    {
+      "key": "namedparam_311",
+      "read_index": "168",
+      "tag_source": "source_en",
+      "source_jp": "疫呪の使徒",
+      "source_en": " Plague Apostle ",
+      "text": " Apostel des Seuchenfluchs "
+    },
+    {
+      "key": "namedparam_312",
+      "read_index": "169",
+      "tag_source": "source_en",
+      "source_jp": "ムジナ団狼使い",
+      "source_en": " Badger Gang Wolf Tamer ",
+      "text": " Wolfsbändiger der Dachs-Bande "
+    },
+    {
+      "key": "namedparam_313",
+      "read_index": "170",
+      "tag_source": "source_en",
+      "source_jp": "テイムド・ダイアウルフ",
+      "source_en": " Tamed Direwolf ",
+      "text": " Gezähmter Terrorwolf "
+    },
+    {
+      "key": "namedparam_319",
+      "read_index": "173",
+      "tag_source": "source_en",
+      "source_jp": "水路の大猿",
+      "source_en": " Dread Ape of the Aqueduct ",
+      "text": " Riesenaffe im Wasserlauf "
+    },
+    {
+      "key": "namedparam_322",
+      "read_index": "175",
+      "tag_source": "source_en",
+      "source_jp": "ピット・",
+      "source_en": " Pit ",
+      "text": " Grube: "
+    },
+    {
+      "key": "namedparam_324",
+      "read_index": "176",
+      "tag_source": "source_en",
+      "source_jp": "ボルドバンガー・",
+      "source_en": " Volden Vanguard ",
+      "text": " Volden-Vorhut: "
+    },
+    {
+      "key": "namedparam_325",
+      "read_index": "177",
+      "tag_source": "source_en",
+      "source_jp": "強炭性",
+      "source_en": " Charcoal ",
+      "text": " Verkohlt: "
+    },
+    {
+      "key": "namedparam_327",
+      "read_index": "178",
+      "tag_source": "source_en",
+      "source_jp": "ムジナ団頭領",
+      "source_en": " Badger Gang Chief",
+      "text": " Anführer der Dachs-Bande"
+    },
+    {
+      "key": "namedparam_328",
+      "read_index": "179",
+      "tag_source": "source_en",
+      "source_jp": "ムジナ団員",
+      "source_en": " Badger Gang Member ",
+      "text": " Räuber der Dachs-Bande "
+    },
+    {
+      "key": "namedparam_329",
+      "read_index": "180",
+      "tag_source": "source_en",
+      "source_jp": "ケイブ・",
+      "source_en": " Cave ",
+      "text": " Höhlenbewohner: "
+    },
+    {
+      "key": "namedparam_331",
+      "read_index": "181",
+      "tag_source": "source_en",
+      "source_jp": "カタコンベ・プリースト",
+      "source_en": " Catacombs Priest ",
+      "text": " Katakombenpriester "
+    },
+    {
+      "key": "namedparam_332",
+      "read_index": "182",
+      "tag_source": "source_en",
+      "source_jp": "カタコンベの守兵",
+      "source_en": " Catacombs Guard ",
+      "text": " Katakombenwache "
+    },
+    {
+      "key": "namedparam_341",
+      "read_index": "183",
+      "tag_source": "source_en",
+      "source_jp": "いびき鳴り",
+      "source_en": " Snoring ",
+      "text": " Schnarchender "
+    },
+    {
+      "key": "namedparam_342",
+      "read_index": "184",
+      "tag_source": "source_en",
+      "source_jp": "魔女の従僕",
+      "source_en": " Witch's Servant ",
+      "text": " Diener der Hexe "
+    },
+    {
+      "key": "namedparam_343",
+      "read_index": "185",
+      "tag_source": "source_en",
+      "source_jp": "魔女マリヴェラ",
+      "source_en": " Maribel the Witch ",
+      "text": " Maribel, die Hexe "
+    },
+    {
+      "key": "namedparam_344",
+      "read_index": "186",
+      "tag_source": "source_en",
+      "source_jp": "魔女の従僕",
+      "source_en": " Witch's Servant ",
+      "text": " Diener der Hexe "
+    },
+    {
+      "key": "namedparam_345",
+      "read_index": "187",
+      "tag_source": "source_en",
+      "source_jp": "死体齧りの",
+      "source_en": " Corpse-Eating ",
+      "text": " Leichenfressender "
+    },
+    {
+      "key": "namedparam_346",
+      "read_index": "188",
+      "tag_source": "source_en",
+      "source_jp": "グレイブワーグ",
+      "source_en": " Gravewarg ",
+      "text": " Grabwarg "
+    },
+    {
+      "key": "namedparam_348",
+      "read_index": "190",
+      "tag_source": "source_en",
+      "source_jp": "戦鬼の副官",
+      "source_en": " War Demon's Lieutenant ",
+      "text": " Adjutant des Kriegsdämons "
+    },
+    {
+      "key": "namedparam_349",
+      "read_index": "191",
+      "tag_source": "source_en",
+      "source_jp": "蒼葉の",
+      "source_en": " Greenleaf ",
+      "text": " Grüngefiederter "
+    },
+    {
+      "key": "namedparam_350",
+      "read_index": "192",
+      "tag_source": "source_en",
+      "source_jp": "蒼葉の",
+      "source_en": " Greenleaf ",
+      "text": " Grüngefiederte "
+    },
+    {
+      "key": "namedparam_352",
+      "read_index": "194",
+      "tag_source": "source_en",
+      "source_jp": "影穴の軍狼",
+      "source_en": " Wolf of Shadows ",
+      "text": " Kriegswolf aus der Schattenhöhle "
+    },
+    {
+      "key": "namedparam_353",
+      "read_index": "195",
+      "tag_source": "source_en",
+      "source_jp": "影穴の部隊兵",
+      "source_en": " Troop of Shadows ",
+      "text": " Soldat aus der Schattenhöhle "
+    },
+    {
+      "key": "namedparam_354",
+      "read_index": "196",
+      "tag_source": "source_en",
+      "source_jp": "神花の",
+      "source_en": " Divine Blossom ",
+      "text": " Götterblüte: "
+    },
+    {
+      "key": "namedparam_357",
+      "read_index": "197",
+      "tag_source": "source_en",
+      "source_jp": "ケイブ・",
+      "source_en": " Cave ",
+      "text": " Höhlenbewohner: "
+    },
+    {
+      "key": "namedparam_358",
+      "read_index": "198",
+      "tag_source": "source_en",
+      "source_jp": "テゴル不死兵",
+      "source_en": " Tegor Immortal Soldier ",
+      "text": " Untoter Soldat aus Tegor "
+    },
+    {
+      "key": "namedparam_359",
+      "read_index": "199",
+      "tag_source": "source_en",
+      "source_jp": "納骨堂の屍食鬼",
+      "source_en": " Ossuary Ghoul ",
+      "text": " Ghul des Beinhauses "
+    },
+    {
+      "key": "namedparam_360",
+      "read_index": "200",
+      "tag_source": "source_en",
+      "source_jp": "ドラワン不死兵",
+      "source_en": " Drawan Immortal Soldier ",
+      "text": " Untoter Soldat aus Drawan "
+    },
+    {
+      "key": "namedparam_361",
+      "read_index": "201",
+      "tag_source": "source_en",
+      "source_jp": "ピット・",
+      "source_en": " Pit ",
+      "text": " Grube: "
+    },
+    {
+      "key": "namedparam_362",
+      "read_index": "202",
+      "tag_source": "source_en",
+      "source_jp": "魔女ノシュギア",
+      "source_en": " Witch Noshgear ",
+      "text": " Hexe Noshgear "
+    },
+    {
+      "key": "namedparam_363",
+      "read_index": "203",
+      "tag_source": "source_en",
+      "source_jp": "ピット・",
+      "source_en": " Pit ",
+      "text": " Grube: "
+    },
+    {
+      "key": "namedparam_364",
+      "read_index": "204",
+      "tag_source": "source_en",
+      "source_jp": "分隊",
+      "source_en": " Squad ",
+      "text": " (Trupp) "
+    },
+    {
+      "key": "namedparam_365",
+      "read_index": "205",
+      "tag_source": "source_en",
+      "source_jp": "封呪の",
+      "source_en": " Runed ",
+      "text": " Runenversiegelt: "
+    },
+    {
+      "key": "namedparam_366",
+      "read_index": "206",
+      "tag_source": "source_en",
+      "source_jp": "封呪の",
+      "source_en": " Runed ",
+      "text": " Runenversiegelt: "
+    },
+    {
+      "key": "namedparam_367",
+      "read_index": "207",
+      "tag_source": "source_en",
+      "source_jp": "高輝度",
+      "source_en": " Bright ",
+      "text": " Leuchtend: "
+    },
+    {
+      "key": "namedparam_378",
+      "read_index": "208",
+      "tag_source": "source_en",
+      "source_jp": "冥土の黒騎士",
+      "source_en": " Black Knight of the Underworld ",
+      "text": " Schwarzer Ritter der Unterwelt "
+    },
+    {
+      "key": "namedparam_379",
+      "read_index": "209",
+      "tag_source": "source_en",
+      "source_jp": "呪われし番兵",
+      "source_en": " Accursed Guard ",
+      "text": " Verfluchte Wache "
+    },
+    {
+      "key": "namedparam_380",
+      "read_index": "210",
+      "tag_source": "source_en",
+      "source_jp": "呪われし女官",
+      "source_en": " Accursed Court Lady ",
+      "text": " Verfluchte Hofdame "
+    },
+    {
+      "key": "namedparam_381",
+      "read_index": "211",
+      "tag_source": "source_en",
+      "source_jp": "不死薬被検者",
+      "source_en": " Immortal Drug Test Subject ",
+      "text": " Versuchsperson für den Unsterblichkeitstrank "
+    },
+    {
+      "key": "namedparam_382",
+      "read_index": "212",
+      "tag_source": "source_en",
+      "source_jp": "セラーケイブ・",
+      "source_en": " Cellar Cave ",
+      "text": " Kellerhöhle: "
+    },
+    {
+      "key": "namedparam_383",
+      "read_index": "213",
+      "tag_source": "source_en",
+      "source_jp": "セラーケイブ・",
+      "source_en": " Cellar Cave ",
+      "text": " Kellerhöhle: "
+    },
+    {
+      "key": "namedparam_384",
+      "read_index": "214",
+      "tag_source": "source_en",
+      "source_jp": "錬魔士ヒエニムス",
+      "source_en": " Hieronymus the Alchemist ",
+      "text": " Hieronymus, der Alchemist "
+    },
+    {
+      "key": "namedparam_385",
+      "read_index": "215",
+      "tag_source": "source_en",
+      "source_jp": "高純度ストーンアイ",
+      "source_en": " High Purity Stone Eye ",
+      "text": " Hochreines Steinauge "
+    },
+    {
+      "key": "namedparam_386",
+      "read_index": "216",
+      "tag_source": "source_en",
+      "source_jp": "霊薬師セルギウス",
+      "source_en": " Sergius the Apothecary ",
+      "text": " Sergius, der Apotheker "
+    },
+    {
+      "key": "namedparam_387",
+      "read_index": "217",
+      "tag_source": "source_en",
+      "source_jp": "キーテイカー・",
+      "source_en": " Key Bearer ",
+      "text": " Schlüsselträger: "
+    },
+    {
+      "key": "namedparam_390",
+      "read_index": "218",
+      "tag_source": "source_en",
+      "source_jp": "キーテイカー・",
+      "source_en": " Key Bearer ",
+      "text": " Schlüsselträger: "
+    },
+    {
+      "key": "namedparam_391",
+      "read_index": "219",
+      "tag_source": "source_en",
+      "source_jp": "キーテイカー・",
+      "source_en": " Key Bearer ",
+      "text": " Schlüsselträger: "
+    },
+    {
+      "key": "namedparam_400",
+      "read_index": "220",
+      "tag_source": "source_en",
+      "source_jp": "さまよえる戦徒",
+      "source_en": " Corrupted Myrmidon ",
+      "text": " Wandernder Gefolgsmann "
+    },
+    {
+      "key": "namedparam_403",
+      "read_index": "222",
+      "tag_source": "source_en",
+      "source_jp": "はぐれ",
+      "source_en": " Stray ",
+      "text": " Abtrünnig: "
+    },
+    {
+      "key": "namedparam_406",
+      "read_index": "223",
+      "tag_source": "source_en",
+      "source_jp": "侵攻兵",
+      "source_en": " Invader ",
+      "text": " Invasion: "
+    },
+    {
+      "key": "namedparam_407",
+      "read_index": "224",
+      "tag_source": "source_en",
+      "source_jp": "精鋭兵",
+      "source_en": " Elite ",
+      "text": " Elite: "
+    },
+    {
+      "key": "namedparam_408",
+      "read_index": "225",
+      "tag_source": "source_en",
+      "source_jp": "総大将",
+      "source_en": " Supreme Commander ",
+      "text": " Oberkommando: "
+    },
+    {
+      "key": "namedparam_409",
+      "read_index": "226",
+      "tag_source": "source_en",
+      "source_jp": "大隊長",
+      "source_en": " Battalion Commander ",
+      "text": " Bataillonsführung: "
+    },
+    {
+      "key": "namedparam_410",
+      "read_index": "227",
+      "tag_source": "source_en",
+      "source_jp": "強襲兵",
+      "source_en": " Assault Soldier ",
+      "text": " Stoßtrupp: "
+    },
+    {
+      "key": "namedparam_413",
+      "read_index": "228",
+      "tag_source": "source_en",
+      "source_jp": "？？？",
+      "source_en": " ？？？ ",
+      "text": " ？？？ "
+    },
+    {
+      "key": "namedparam_414",
+      "read_index": "229",
+      "tag_source": "source_en",
+      "source_jp": "破砦用",
+      "source_en": " Wall-Breaker ",
+      "text": " Für den Festungsbruch: "
+    },
+    {
+      "key": "namedparam_415",
+      "read_index": "230",
+      "tag_source": "source_en",
+      "source_jp": "召喚されし",
+      "source_en": " Summoned ",
+      "text": " Beschworen: "
+    },
+    {
+      "key": "namedparam_416",
+      "read_index": "231",
+      "tag_source": "source_en",
+      "source_jp": "部隊長",
+      "source_en": " Commanding Officer ",
+      "text": " Truppführung: "
+    },
+    {
+      "key": "namedparam_417",
+      "read_index": "232",
+      "tag_source": "source_en",
+      "source_jp": "小隊長",
+      "source_en": " Platoon Leader ",
+      "text": " (Zugführung) "
+    },
+    {
+      "key": "namedparam_418",
+      "read_index": "233",
+      "tag_source": "source_en",
+      "source_jp": "急襲の",
+      "source_en": " Raid ",
+      "text": " Überfall: "
+    },
+    {
+      "key": "namedparam_419",
+      "read_index": "234",
+      "tag_source": "source_en",
+      "source_jp": "？？？",
+      "source_en": " ？？？ ",
+      "text": " ？？？ "
+    },
+    {
+      "key": "namedparam_420",
+      "read_index": "235",
+      "tag_source": "source_en",
+      "source_jp": "？？？",
+      "source_en": " ？？？ ",
+      "text": " ？？？ "
+    },
+    {
+      "key": "namedparam_421",
+      "read_index": "236",
+      "tag_source": "source_en",
+      "source_jp": "瘴気の魔獣",
+      "source_en": " Miasmic Demon ",
+      "text": " Miasmabestie "
+    },
+    {
+      "key": "namedparam_423",
+      "read_index": "237",
+      "tag_source": "source_en",
+      "source_jp": "第１守備隊",
+      "source_en": " 1st Garrison ",
+      "text": " 1. Wachtrupp: "
+    },
+    {
+      "key": "namedparam_424",
+      "read_index": "238",
+      "tag_source": "source_en",
+      "source_jp": "第２守備隊",
+      "source_en": " 2nd Garrison ",
+      "text": " 2. Wachtrupp: "
+    },
+    {
+      "key": "namedparam_425",
+      "read_index": "239",
+      "tag_source": "source_en",
+      "source_jp": "第３守備隊",
+      "source_en": " 3rd Garrison ",
+      "text": " 3. Wachtrupp: "
+    },
+    {
+      "key": "namedparam_426",
+      "read_index": "240",
+      "tag_source": "source_en",
+      "source_jp": "第３守備隊",
+      "source_en": " 3rd Garrison ",
+      "text": " 3. Wachtrupp: "
+    },
+    {
+      "key": "namedparam_427",
+      "read_index": "241",
+      "tag_source": "source_en",
+      "source_jp": "第５守備隊",
+      "source_en": " 5th Garrison ",
+      "text": " 5. Wachtrupp: "
+    },
+    {
+      "key": "namedparam_428",
+      "read_index": "242",
+      "tag_source": "source_en",
+      "source_jp": "第６守備隊",
+      "source_en": " 6th Garrison ",
+      "text": " 6. Wachtrupp: "
+    },
+    {
+      "key": "namedparam_433",
+      "read_index": "245",
+      "tag_source": "source_en",
+      "source_jp": "製造番号1017 ゴリアテ改",
+      "source_en": " Serial No. 1017 Goliath ",
+      "text": " Goliath + (Seriennr. 1017) "
+    },
+    {
+      "key": "namedparam_434",
+      "read_index": "246",
+      "tag_source": "source_en",
+      "source_jp": "リターン・ズール",
+      "source_en": " Return Zuhl ",
+      "text": " Wiedergekehrter Zuhl "
+    },
+    {
+      "key": "namedparam_435",
+      "read_index": "247",
+      "tag_source": "source_en",
+      "source_jp": "天上の幽姫",
+      "source_en": " Heavenly Ghost Princess ",
+      "text": " Himmlische Geisterprinzessin "
+    },
+    {
+      "key": "namedparam_436",
+      "read_index": "248",
+      "tag_source": "source_en",
+      "source_jp": "虚無の騎士",
+      "source_en": " Noble Knight ",
+      "text": " Ritter der Leere "
+    },
+    {
+      "key": "namedparam_437",
+      "read_index": "249",
+      "tag_source": "source_en",
+      "source_jp": "無より生み出されし",
+      "source_en": " From Nothingness ",
+      "text": " Aus dem Nichts erschaffen: "
+    },
+    {
+      "key": "namedparam_438",
+      "read_index": "250",
+      "tag_source": "source_en",
+      "source_jp": "製造番号1020 ゴリアテ改",
+      "source_en": " Serial No. 1020 Goliath ",
+      "text": " Goliath + (Seriennr. 1020) "
+    },
+    {
+      "key": "namedparam_439",
+      "read_index": "251",
+      "tag_source": "source_en",
+      "source_jp": "・デスペアー",
+      "source_en": " (Despair) ",
+      "text": " (Verzweiflung) "
+    },
+    {
+      "key": "namedparam_440",
+      "read_index": "252",
+      "tag_source": "source_en",
+      "source_jp": "黄金竜",
+      "source_en": " The Golden Dragon ",
+      "text": " Goldener Drache "
+    },
+    {
+      "key": "namedparam_446",
+      "read_index": "253",
+      "tag_source": "source_en",
+      "source_jp": "強襲の",
+      "source_en": " Assault ",
+      "text": " Stoßtrupp: "
+    },
+    {
+      "key": "namedparam_447",
+      "read_index": "254",
+      "tag_source": "source_en",
+      "source_jp": "特攻の",
+      "source_en": " Kamikaze ",
+      "text": " Todesstoß: "
+    },
+    {
+      "key": "namedparam_448",
+      "read_index": "255",
+      "tag_source": "source_en",
+      "source_jp": "血珠の",
+      "source_en": " Blood Orb ",
+      "text": " Blutkugel: "
+    },
+    {
+      "key": "namedparam_450",
+      "read_index": "257",
+      "tag_source": "source_en",
+      "source_jp": "珍種",
+      "source_en": " Rare ",
+      "text": " (Seltene Art) "
+    },
+    {
+      "key": "namedparam_454",
+      "read_index": "259",
+      "tag_source": "source_en",
+      "source_jp": "穢れの術師",
+      "source_en": " Corrupter ",
+      "text": " Besudelter Magier "
+    },
+    {
+      "key": "namedparam_455",
+      "read_index": "260",
+      "tag_source": "source_en",
+      "source_jp": "異界の邪霊",
+      "source_en": " Wraith of the Underworld ",
+      "text": " Böser Geist aus der Anderswelt "
+    },
+    {
+      "key": "namedparam_457",
+      "read_index": "262",
+      "tag_source": "source_en",
+      "source_jp": "ゴブリンイーター・",
+      "source_en": " Goblin-gobbling ",
+      "text": " Goblinfressende "
+    },
+    {
+      "key": "namedparam_459",
+      "read_index": "264",
+      "tag_source": "source_en",
+      "source_jp": "ヤング・",
+      "source_en": " Young ",
+      "text": " Jungtier: "
+    },
+    {
+      "key": "namedparam_460",
+      "read_index": "265",
+      "tag_source": "source_en",
+      "source_jp": "ララバイ・クイーン",
+      "source_en": " Lullaby Queen ",
+      "text": " Königin des Schlaflieds "
+    },
+    {
+      "key": "namedparam_462",
+      "read_index": "266",
+      "tag_source": "source_en",
+      "source_jp": "魔壁の時番",
+      "source_en": " Time Bonus Magick-Shell ",
+      "text": " Magischer Zeitwächter: "
+    },
+    {
+      "key": "namedparam_463",
+      "read_index": "267",
+      "tag_source": "source_en",
+      "source_jp": "鉄壁の時番",
+      "source_en": " Time Bonus Iron-Clad ",
+      "text": " Gepanzerter Zeitwächter: "
+    },
+    {
+      "key": "namedparam_464",
+      "read_index": "268",
+      "tag_source": "source_en",
+      "source_jp": "強激の時番",
+      "source_en": " Time Bonus Herculean ",
+      "text": " Starker Zeitwächter: "
+    },
+    {
+      "key": "namedparam_465",
+      "read_index": "269",
+      "tag_source": "source_en",
+      "source_jp": "魔激の時番",
+      "source_en": " Time Bonus Mystical ",
+      "text": " Zaubernder Zeitwächter: "
+    },
+    {
+      "key": "namedparam_466",
+      "read_index": "270",
+      "tag_source": "source_en",
+      "source_jp": "竜族？",
+      "source_en": " Dragon Race? ",
+      "text": " Drachenvolk? "
+    },
+    {
+      "key": "namedparam_467",
+      "read_index": "271",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_469",
+      "read_index": "273",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_470",
+      "read_index": "274",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_471",
+      "read_index": "275",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_472",
+      "read_index": "276",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_473",
+      "read_index": "277",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_474",
+      "read_index": "278",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_475",
+      "read_index": "279",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_476",
+      "read_index": "280",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_477",
+      "read_index": "281",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_478",
+      "read_index": "282",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_483",
+      "read_index": "283",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_485",
+      "read_index": "285",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_488",
+      "read_index": "286",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_489",
+      "read_index": "287",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_490",
+      "read_index": "288",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_491",
+      "read_index": "289",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_492",
+      "read_index": "290",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_493",
+      "read_index": "291",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_494",
+      "read_index": "292",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_495",
+      "read_index": "293",
+      "tag_source": "source_en",
+      "source_jp": "ディナン・ピアサー",
+      "source_en": " Deenan Piercer ",
+      "text": " Deenan-Spießer "
+    },
+    {
+      "key": "namedparam_497",
+      "read_index": "294",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_498",
+      "read_index": "295",
+      "tag_source": "source_en",
+      "source_jp": "金装のスケルトン",
+      "source_en": " Gold Clothed Skeleton ",
+      "text": " Goldgerüstetes Skelett "
+    },
+    {
+      "key": "namedparam_499",
+      "read_index": "296",
+      "tag_source": "source_en",
+      "source_jp": "錬術の女守官",
+      "source_en": " Alchemized Amazon ",
+      "text": " Alchemistische Wachoffizierin "
+    },
+    {
+      "key": "namedparam_500",
+      "read_index": "297",
+      "tag_source": "source_en",
+      "source_jp": "テイムド・",
+      "source_en": " Tamed ",
+      "text": " Gezähmt: "
+    },
+    {
+      "key": "namedparam_506",
+      "read_index": "300",
+      "tag_source": "source_en",
+      "source_jp": "穢れの大魔像",
+      "source_en": " Impure Giant Demon ",
+      "text": " Unreines Dämonenstandbild "
+    },
+    {
+      "key": "namedparam_507",
+      "read_index": "301",
+      "tag_source": "source_en",
+      "source_jp": "ケイブレイダー",
+      "source_en": " Cave Raider ",
+      "text": " Höhlenräuber "
+    },
+    {
+      "key": "namedparam_508",
+      "read_index": "302",
+      "tag_source": "source_en",
+      "source_jp": "大騒音の主",
+      "source_en": " Lord of Rock ",
+      "text": " Herr des Getöses "
+    },
+    {
+      "key": "namedparam_510",
+      "read_index": "303",
+      "tag_source": "source_en",
+      "source_jp": "錬魔グリフィンNo.04",
+      "source_en": " Alchemized Griffin No.04 ",
+      "text": " Alchemiegreif Nr. 04 "
+    },
+    {
+      "key": "namedparam_511",
+      "read_index": "304",
+      "tag_source": "source_en",
+      "source_jp": "煉獄の幽姫",
+      "source_en": " Ghost Princess of Purgatory ",
+      "text": " Geisterprinzessin des Fegefeuers "
+    },
+    {
+      "key": "namedparam_512",
+      "read_index": "305",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_513",
+      "read_index": "306",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_514",
+      "read_index": "307",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_515",
+      "read_index": "308",
+      "tag_source": "source_en",
+      "source_jp": "ブラックウィング",
+      "source_en": " Black Wing ",
+      "text": " Schwarzflügel "
+    },
+    {
+      "key": "namedparam_516",
+      "read_index": "309",
+      "tag_source": "source_en",
+      "source_jp": "ディープレイク・リンドブルム",
+      "source_en": " Deep Lake Lindwurm ",
+      "text": " Lindwurm des tiefen Sees "
+    },
+    {
+      "key": "namedparam_517",
+      "read_index": "310",
+      "tag_source": "source_en",
+      "source_jp": "烈翼の禽獅子",
+      "source_en": " Fierce Winged Lion ",
+      "text": " Wildschwingiger Löwe "
+    },
+    {
+      "key": "namedparam_518",
+      "read_index": "311",
+      "tag_source": "source_en",
+      "source_jp": "猛牙の銀獅子",
+      "source_en": " Fierce Silver Lion ",
+      "text": " Silberlöwe mit mächtigen Fängen "
+    },
+    {
+      "key": "namedparam_519",
+      "read_index": "312",
+      "tag_source": "source_en",
+      "source_jp": "幽姫の従士",
+      "source_en": " Ghost Princess' Squire ",
+      "text": " Knappe der Geisterprinzessin "
+    },
+    {
+      "key": "namedparam_520",
+      "read_index": "313",
+      "tag_source": "source_en",
+      "source_jp": "幽姫の騎士",
+      "source_en": " Ghost Princess' Squire ",
+      "text": " Ritter der Geisterprinzessin "
+    },
+    {
+      "key": "namedparam_522",
+      "read_index": "314",
+      "tag_source": "source_en",
+      "source_jp": "石呪を振りまく魔",
+      "source_en": " Petrification-Spreading Demon ",
+      "text": " Dämon des Steinfluchs "
+    },
+    {
+      "key": "namedparam_524",
+      "read_index": "315",
+      "tag_source": "source_en",
+      "source_jp": "闇呪をもたらす魔",
+      "source_en": " Darkness-Cursing Demon ",
+      "text": " Dämon des Schattenfluchs "
+    },
+    {
+      "key": "namedparam_525",
+      "read_index": "316",
+      "tag_source": "source_en",
+      "source_jp": "強装巨人兵-Ⅱ型",
+      "source_en": " Titan Soldier - Type II ",
+      "text": " Gepanzerter Riesensoldat (Typ II) "
+    },
+    {
+      "key": "namedparam_526",
+      "read_index": "317",
+      "tag_source": "source_en",
+      "source_jp": "強装巨人兵-試作型",
+      "source_en": " Titan Soldier - Prototype ",
+      "text": " Gepanzerter Riesensoldat (Prototyp) "
+    },
+    {
+      "key": "namedparam_527",
+      "read_index": "318",
+      "tag_source": "source_en",
+      "source_jp": "穢れの大魔像",
+      "source_en": " Impure Giant Demon ",
+      "text": " Unreines Dämonenstandbild "
+    },
+    {
+      "key": "namedparam_528",
+      "read_index": "319",
+      "tag_source": "source_en",
+      "source_jp": "大騒音の主",
+      "source_en": " Lord of Rock ",
+      "text": " Herr des Getöses "
+    },
+    {
+      "key": "namedparam_529",
+      "read_index": "320",
+      "tag_source": "source_en",
+      "source_jp": "ケイブレイダー",
+      "source_en": " Cave Raider ",
+      "text": " Höhlenräuber "
+    },
+    {
+      "key": "namedparam_530",
+      "read_index": "321",
+      "tag_source": "source_en",
+      "source_jp": "ララバイ・クィーン",
+      "source_en": " Lullaby Queen ",
+      "text": " Königin des Schlaflieds "
+    },
+    {
+      "key": "namedparam_531",
+      "read_index": "322",
+      "tag_source": "source_en",
+      "source_jp": "ラウドネス・",
+      "source_en": " Loudness ",
+      "text": " Tosender "
+    },
+    {
+      "key": "namedparam_532",
+      "read_index": "323",
+      "tag_source": "source_en",
+      "source_jp": "ディナン・ピアサー",
+      "source_en": " Deenan Piercer ",
+      "text": " Deenan-Spießer "
+    },
+    {
+      "key": "namedparam_541",
+      "read_index": "324",
+      "tag_source": "source_en",
+      "source_jp": "呪われた魔鳥",
+      "source_en": " Cursed Demon Bird ",
+      "text": " Verfluchter Dämonenvogel "
+    },
+    {
+      "key": "namedparam_542",
+      "read_index": "325",
+      "tag_source": "source_en",
+      "source_jp": "総大将・鬼神",
+      "source_en": " Demon General ",
+      "text": " Dämonisches Oberkommando: "
+    },
+    {
+      "key": "namedparam_543",
+      "read_index": "326",
+      "tag_source": "source_en",
+      "source_jp": "呪われた巨鳥",
+      "source_en": " Cursed Large Bird ",
+      "text": " Verfluchter Riesenvogel "
+    },
+    {
+      "key": "namedparam_544",
+      "read_index": "327",
+      "tag_source": "source_en",
+      "source_jp": "呪われた騎士",
+      "source_en": " Cursed Knight ",
+      "text": " Verfluchter Ritter "
+    },
+    {
+      "key": "namedparam_550",
+      "read_index": "333",
+      "tag_source": "source_en",
+      "source_jp": "？？？",
+      "source_en": " ？？？ ",
+      "text": " ？？？ "
+    },
+    {
+      "key": "namedparam_551",
+      "read_index": "334",
+      "tag_source": "source_en",
+      "source_jp": "危機的",
+      "source_en": " Dangerous ",
+      "text": " Gefährliches "
+    },
+    {
+      "key": "namedparam_552",
+      "read_index": "335",
+      "tag_source": "source_en",
+      "source_jp": "危機的",
+      "source_en": " Dangerous ",
+      "text": " Gefährlich: "
+    },
+    {
+      "key": "namedparam_553",
+      "read_index": "336",
+      "tag_source": "source_en",
+      "source_jp": "危機的",
+      "source_en": " Dangerous ",
+      "text": " Gefährlich: "
+    },
+    {
+      "key": "namedparam_554",
+      "read_index": "337",
+      "tag_source": "source_en",
+      "source_jp": "危機的",
+      "source_en": " Dangerous ",
+      "text": " Gefährlich: "
+    },
+    {
+      "key": "namedparam_555",
+      "read_index": "338",
+      "tag_source": "source_en",
+      "source_jp": "危機的",
+      "source_en": " Dangerous ",
+      "text": " Gefährlich: "
+    },
+    {
+      "key": "namedparam_556",
+      "read_index": "339",
+      "tag_source": "source_en",
+      "source_jp": "危機的",
+      "source_en": " Dangerous ",
+      "text": " Gefährlich: "
+    },
+    {
+      "key": "namedparam_557",
+      "read_index": "340",
+      "tag_source": "source_en",
+      "source_jp": "危機的",
+      "source_en": " Dangerous ",
+      "text": " Gefährlich: "
+    },
+    {
+      "key": "namedparam_560",
+      "read_index": "342",
+      "tag_source": "source_en",
+      "source_jp": "魔壁の護衛隊",
+      "source_en": " Devil's Wall Guard ",
+      "text": " Magische Leibwache: "
+    },
+    {
+      "key": "namedparam_561",
+      "read_index": "343",
+      "tag_source": "source_en",
+      "source_jp": "鉄壁の護衛隊",
+      "source_en": " Devil's Wall Guard ",
+      "text": " Gepanzerte Leibwache: "
+    },
+    {
+      "key": "namedparam_563",
+      "read_index": "344",
+      "tag_source": "source_en",
+      "source_jp": "ダンジョンキーボス",
+      "source_en": " Dungeon Key Boss ",
+      "text": " Boss mit Verliesschlüssel "
+    },
+    {
+      "key": "namedparam_564",
+      "read_index": "345",
+      "tag_source": "source_en",
+      "source_jp": "レスタライト・確率大",
+      "source_en": " Lestalite (Higher probability) ",
+      "text": " Lestalit (hohe Fundchance) "
+    },
+    {
+      "key": "namedparam_567",
+      "read_index": "346",
+      "tag_source": "source_en",
+      "source_jp": "ハイレスタライト・確率大",
+      "source_en": " High Lestalite (Higher probability) ",
+      "text": " Hochwertiger Lestalit (häufig) "
+    },
+    {
+      "key": "namedparam_569",
+      "read_index": "347",
+      "tag_source": "source_en",
+      "source_jp": "鱗砂・確率大",
+      "source_en": " Scale Dust (Higher probability) ",
+      "text": " Schuppensand (hohe Fundchance) "
+    },
+    {
+      "key": "namedparam_570",
+      "read_index": "348",
+      "tag_source": "source_en",
+      "source_jp": "大粒の鱗砂・確率大",
+      "source_en": " Large Grained Scale Dust (Higher probability) ",
+      "text": " Grober Schuppensand (hohe Fundchance) "
+    },
+    {
+      "key": "namedparam_571",
+      "read_index": "349",
+      "tag_source": "source_en",
+      "source_jp": "輸送番",
+      "source_en": " Transport ",
+      "text": " Transportwache: "
+    },
+    {
+      "key": "namedparam_572",
+      "read_index": "350",
+      "tag_source": "source_en",
+      "source_jp": "輸送番",
+      "source_en": " Transport ",
+      "text": " Transportwache: "
+    },
+    {
+      "key": "namedparam_573",
+      "read_index": "351",
+      "tag_source": "source_en",
+      "source_jp": "輸送番",
+      "source_en": " Transport ",
+      "text": " Transportwache: "
+    },
+    {
+      "key": "namedparam_574",
+      "read_index": "352",
+      "tag_source": "source_en",
+      "source_jp": "Cダンジョンボスドロップ",
+      "source_en": " C dungeon boss drop ",
+      "text": " Bossbeute im Verlies C "
+    },
+    {
+      "key": "namedparam_575",
+      "read_index": "353",
+      "tag_source": "source_en",
+      "source_jp": "・ブレイズ",
+      "source_en": " (Blaze) ",
+      "text": " (Flamme) "
+    },
+    {
+      "key": "namedparam_576",
+      "read_index": "354",
+      "tag_source": "source_en",
+      "source_jp": "護衛隊",
+      "source_en": " Convoy ",
+      "text": " Geleitschutz: "
+    },
+    {
+      "key": "namedparam_581",
+      "read_index": "355",
+      "tag_source": "source_en",
+      "source_jp": "レスタライト・確率小",
+      "source_en": " Lestalite (Lesser probability) ",
+      "text": " Lestalit (geringe Fundchance) "
+    },
+    {
+      "key": "namedparam_582",
+      "read_index": "356",
+      "tag_source": "source_en",
+      "source_jp": "ハイレスタライト・確率小",
+      "source_en": " High Lestalite (Lesser probability) ",
+      "text": " Hochwertiger Lestalit (selten) "
+    },
+    {
+      "key": "namedparam_583",
+      "read_index": "357",
+      "tag_source": "source_en",
+      "source_jp": "侵食アイテム確定ドロップ",
+      "source_en": " Corruption item guaranteed drop ",
+      "text": " Garantierte Beute zum Befall "
+    },
+    {
+      "key": "namedparam_584",
+      "read_index": "358",
+      "tag_source": "source_en",
+      "source_jp": "獄炎の大魔像",
+      "source_en": " Great Demon Statue of Hellfire ",
+      "text": " Dämonenstandbild des Höllenfeuers "
+    },
+    {
+      "key": "namedparam_585",
+      "read_index": "359",
+      "tag_source": "source_en",
+      "source_jp": "汚泥の傀儡",
+      "source_en": " Sludge Puppet ",
+      "text": " Schlammpuppe "
+    },
+    {
+      "key": "namedparam_586",
+      "read_index": "360",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_587",
+      "read_index": "361",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_588",
+      "read_index": "362",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_589",
+      "read_index": "363",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_590",
+      "read_index": "364",
+      "tag_source": "source_en",
+      "source_jp": "頑鋼の",
+      "source_en": " Stubborn ",
+      "text": " Stahlhart: "
+    },
+    {
+      "key": "namedparam_591",
+      "read_index": "365",
+      "tag_source": "source_en",
+      "source_jp": "要警戒",
+      "source_en": " Vigilant ",
+      "text": " Wachsam: "
+    },
+    {
+      "key": "namedparam_592",
+      "read_index": "366",
+      "tag_source": "source_en",
+      "source_jp": "ディープミスト・ウィルム",
+      "source_en": " Deep Mist Wyrm ",
+      "text": " Tiefennebelwyrm "
+    },
+    {
+      "key": "namedparam_593",
+      "read_index": "367",
+      "tag_source": "source_en",
+      "source_jp": "ディープニュート",
+      "source_en": " Deep Newt ",
+      "text": " Tiefenmolch "
+    },
+    {
+      "key": "namedparam_594",
+      "read_index": "368",
+      "tag_source": "source_en",
+      "source_jp": "艶羽根",
+      "source_en": " Plume ",
+      "text": " Glanzgefieder: "
+    },
+    {
+      "key": "namedparam_595",
+      "read_index": "369",
+      "tag_source": "source_en",
+      "source_jp": "太牙の",
+      "source_en": " Big Fang ",
+      "text": " Großzahniger "
+    },
+    {
+      "key": "namedparam_596",
+      "read_index": "370",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_597",
+      "read_index": "371",
+      "tag_source": "source_en",
+      "source_jp": "虹眼の",
+      "source_en": " Rainbow-eyed ",
+      "text": " Regenbogenaugen: "
+    },
+    {
+      "key": "namedparam_598",
+      "read_index": "372",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_599",
+      "read_index": "373",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_600",
+      "read_index": "374",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_601",
+      "read_index": "375",
+      "tag_source": "source_en",
+      "source_jp": "剛皮の",
+      "source_en": " Hardy ",
+      "text": " Dickhäutiger "
+    },
+    {
+      "key": "namedparam_602",
+      "read_index": "376",
+      "tag_source": "source_en",
+      "source_jp": "ケイブレイダー・ドレイク",
+      "source_en": " Cave Raider Drake ",
+      "text": " Höhlenräuber-Drache "
+    },
+    {
+      "key": "namedparam_603",
+      "read_index": "377",
+      "tag_source": "source_en",
+      "source_jp": "ケイブレイダー・エンプレス",
+      "source_en": " Cave Raider Empress ",
+      "text": " Höhlenräuber-Kaiserin "
+    },
+    {
+      "key": "namedparam_604",
+      "read_index": "378",
+      "tag_source": "source_en",
+      "source_jp": "光角の",
+      "source_en": " Gleaming-horned ",
+      "text": " Glanzhörniger "
+    },
+    {
+      "key": "namedparam_605",
+      "read_index": "379",
+      "tag_source": "source_en",
+      "source_jp": "ブラックウィドウ",
+      "source_en": " Black Widow ",
+      "text": " Schwarze Witwe "
+    },
+    {
+      "key": "namedparam_606",
+      "read_index": "380",
+      "tag_source": "source_en",
+      "source_jp": "エントアンガー",
+      "source_en": " Entanger ",
+      "text": " Zornesent "
+    },
+    {
+      "key": "namedparam_607",
+      "read_index": "381",
+      "tag_source": "source_en",
+      "source_jp": "活枝の",
+      "source_en": " Live Branch ",
+      "text": " Lebendes Geäst: "
+    },
+    {
+      "key": "namedparam_608",
+      "read_index": "382",
+      "tag_source": "source_en",
+      "source_jp": "凶悪",
+      "source_en": " Brutal ",
+      "text": " Brutal: "
+    },
+    {
+      "key": "namedparam_609",
+      "read_index": "383",
+      "tag_source": "source_en",
+      "source_jp": "威容の",
+      "source_en": " Majestic Chimera ",
+      "text": " Majestätisch: "
+    },
+    {
+      "key": "namedparam_610",
+      "read_index": "384",
+      "tag_source": "source_en",
+      "source_jp": "蒼氷のウィルム",
+      "source_en": " Pale Ice Wyrm ",
+      "text": " Blaueiswyrm "
+    },
+    {
+      "key": "namedparam_611",
+      "read_index": "385",
+      "tag_source": "source_en",
+      "source_jp": "赤熱のギガン・マキナ",
+      "source_en": " Red-Hot Giga Machina ",
+      "text": " Rotglühende Gigant-Machina "
+    },
+    {
+      "key": "namedparam_612",
+      "read_index": "386",
+      "tag_source": "source_en",
+      "source_jp": "石影の",
+      "source_en": " Stone Shadow ",
+      "text": " Steinschatten: "
+    },
+    {
+      "key": "namedparam_613",
+      "read_index": "387",
+      "tag_source": "source_en",
+      "source_jp": "恐声の",
+      "source_en": " Fearful Voice ",
+      "text": " Schreckensruf: "
+    },
+    {
+      "key": "namedparam_614",
+      "read_index": "388",
+      "tag_source": "source_en",
+      "source_jp": "黒艶の",
+      "source_en": " Glossy Black ",
+      "text": " Schwarzglänzender "
+    },
+    {
+      "key": "namedparam_615",
+      "read_index": "389",
+      "tag_source": "source_en",
+      "source_jp": "業火の",
+      "source_en": " Hellfire ",
+      "text": " Höllenfeuer: "
+    },
+    {
+      "key": "namedparam_616",
+      "read_index": "390",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_617",
+      "read_index": "391",
+      "tag_source": "source_en",
+      "source_jp": "朱炎の",
+      "source_en": " Vermilion Flame ",
+      "text": " Scharlachflammen: "
+    },
+    {
+      "key": "namedparam_618",
+      "read_index": "392",
+      "tag_source": "source_en",
+      "source_jp": "白亜の",
+      "source_en": " Chalk ",
+      "text": " Kreideweiß: "
+    },
+    {
+      "key": "namedparam_619",
+      "read_index": "393",
+      "tag_source": "source_en",
+      "source_jp": "グリフィン・ノワール",
+      "source_en": " Griffin Noir ",
+      "text": " Greif der Finsternis "
+    },
+    {
+      "key": "namedparam_620",
+      "read_index": "394",
+      "tag_source": "source_en",
+      "source_jp": "デスナイト・ノワール",
+      "source_en": " Death Knight Noir ",
+      "text": " Todesritter der Finsternis "
+    },
+    {
+      "key": "namedparam_621",
+      "read_index": "395",
+      "tag_source": "source_en",
+      "source_jp": "暗鉄の",
+      "source_en": " Dark Iron ",
+      "text": " Dunkeleisen: "
+    },
+    {
+      "key": "namedparam_622",
+      "read_index": "396",
+      "tag_source": "source_en",
+      "source_jp": "石呪をもたらす魔鶏",
+      "source_en": " Petrifying Demon Cockerel ",
+      "text": " Dämonenhahn des Steinfluchs "
+    },
+    {
+      "key": "namedparam_623",
+      "read_index": "397",
+      "tag_source": "source_en",
+      "source_jp": "暴虐の一つ目",
+      "source_en": " One-Eyed Tyrant ",
+      "text": " Einäugiger Tyrann "
+    },
+    {
+      "key": "namedparam_624",
+      "read_index": "398",
+      "tag_source": "source_en",
+      "source_jp": "凶牙の霧竜",
+      "source_en": " Sharp Fang Mist Dragon ",
+      "text": " Nebelwyrm mit grausamen Fängen "
+    },
+    {
+      "key": "namedparam_625",
+      "read_index": "399",
+      "tag_source": "source_en",
+      "source_jp": "凶爪の白獅子",
+      "source_en": " Wicked Clawed White Lion ",
+      "text": " Weißer Löwe mit reißenden Klauen "
+    },
+    {
+      "key": "namedparam_626",
+      "read_index": "400",
+      "tag_source": "source_en",
+      "source_jp": "氷結の",
+      "source_en": " Frozen ",
+      "text": " Eisiger "
+    },
+    {
+      "key": "namedparam_627",
+      "read_index": "401",
+      "tag_source": "source_en",
+      "source_jp": "賞金首",
+      "source_en": " Bounty ",
+      "text": " Gesucht: "
+    },
+    {
+      "key": "namedparam_628",
+      "read_index": "402",
+      "tag_source": "source_en",
+      "source_jp": "強装巨人兵-Ⅲ型",
+      "source_en": " Titan Soldier - Type 3 ",
+      "text": " Gepanzerter Riesensoldat (Typ III) "
+    },
+    {
+      "key": "namedparam_629",
+      "read_index": "403",
+      "tag_source": "source_en",
+      "source_jp": "炎装造魔兵-実戦型",
+      "source_en": " Fire-armed Magickal Construct - Combat Type ",
+      "text": " Flammengerüsteter Golem (Kampfmodell) "
+    },
+    {
+      "key": "namedparam_631",
+      "read_index": "404",
+      "tag_source": "source_en",
+      "source_jp": "冥き深奥の主",
+      "source_en": " Master of Dark Depths ",
+      "text": " Herr der dunklen Tiefen "
+    },
+    {
+      "key": "namedparam_632",
+      "read_index": "405",
+      "tag_source": "source_en",
+      "source_jp": "ディアマンテスの影",
+      "source_en": " Shadow of Diamantes ",
+      "text": " Diamantes' Schatten "
+    },
+    {
+      "key": "namedparam_633",
+      "read_index": "406",
+      "tag_source": "source_en",
+      "source_jp": "灼けつく竜力",
+      "source_en": " Scorching Dragon Force ",
+      "text": " Sengende Drachenkraft "
+    },
+    {
+      "key": "namedparam_634",
+      "read_index": "407",
+      "tag_source": "source_en",
+      "source_jp": "凍てつく竜力",
+      "source_en": " Freezing Dragon Force ",
+      "text": " Eisige Drachenkraft "
+    },
+    {
+      "key": "namedparam_636",
+      "read_index": "409",
+      "tag_source": "source_en",
+      "source_jp": "ダムドデストロイヤー",
+      "source_en": " Damned Destroyer ",
+      "text": " Verdammter Zerstörer "
+    },
+    {
+      "key": "namedparam_637",
+      "read_index": "410",
+      "tag_source": "source_en",
+      "source_jp": "ギガンブレイカー",
+      "source_en": " Giga Breaker ",
+      "text": " Gigantenspalter "
+    },
+    {
+      "key": "namedparam_638",
+      "read_index": "411",
+      "tag_source": "source_en",
+      "source_jp": "デモリッションファング",
+      "source_en": " Demolition Fang ",
+      "text": " Zermalmender Fangzahn "
+    },
+    {
+      "key": "namedparam_639",
+      "read_index": "412",
+      "tag_source": "source_en",
+      "source_jp": "死を呼ぶ闇騎士",
+      "source_en": " Death Calling Dark Knight ",
+      "text": " Dunkler Ritter des Todes "
+    },
+    {
+      "key": "namedparam_640",
+      "read_index": "413",
+      "tag_source": "source_en",
+      "source_jp": "カラミティコーラ",
+      "source_en": " Calamity Caller ",
+      "text": " Unheilsrufer "
+    },
+    {
+      "key": "namedparam_641",
+      "read_index": "414",
+      "tag_source": "source_en",
+      "source_jp": "死を招く魔姫",
+      "source_en": " Death Courting Demon Princess ",
+      "text": " Dämonenprinzessin des Todes "
+    },
+    {
+      "key": "namedparam_642",
+      "read_index": "415",
+      "tag_source": "source_en",
+      "source_jp": "霜竜フロストウィルム",
+      "source_en": " Frost Wyrm ",
+      "text": " Frostwyrm "
+    },
+    {
+      "key": "namedparam_643",
+      "read_index": "416",
+      "tag_source": "source_en",
+      "source_jp": "灼竜ファイアドレイク",
+      "source_en": " Fire Drake ",
+      "text": " Feuerdrache "
+    },
+    {
+      "key": "namedparam_644",
+      "read_index": "417",
+      "tag_source": "source_en",
+      "source_jp": "大角の戦鬼将",
+      "source_en": " Great Horned War Demon ",
+      "text": " Großhörniger Kriegsgeneral "
+    },
+    {
+      "key": "namedparam_645",
+      "read_index": "418",
+      "tag_source": "source_en",
+      "source_jp": "オーク軍精鋭隊",
+      "source_en": " Orc Elite Force ",
+      "text": " Eliteork der Armee "
+    },
+    {
+      "key": "namedparam_646",
+      "read_index": "419",
+      "tag_source": "source_en",
+      "source_jp": "戦鬼覇王モゴック",
+      "source_en": "  Mogok, the Supreme Warrior  ",
+      "text": "  Mogok, Herr der Kriegsdämonen  "
+    },
+    {
+      "key": "namedparam_647",
+      "read_index": "420",
+      "tag_source": "source_en",
+      "source_jp": "軍獣サヴェッジキメラ",
+      "source_en": " War Beast Savage Chimera ",
+      "text": " Wilde Kriegschimäre "
+    },
+    {
+      "key": "namedparam_648",
+      "read_index": "421",
+      "tag_source": "source_en",
+      "source_jp": "オーク軍近衛隊",
+      "source_en": " Orcish Kingsguard ",
+      "text": " Ork der Leibgarde "
+    },
+    {
+      "key": "namedparam_649",
+      "read_index": "422",
+      "tag_source": "source_en",
+      "source_jp": "スカルサージェント",
+      "source_en": " Skill Sergeant ",
+      "text": " Schädelfeldwebel "
+    },
+    {
+      "key": "namedparam_650",
+      "read_index": "423",
+      "tag_source": "source_en",
+      "source_jp": "メイルサージェント",
+      "source_en": " Mail Sergeant ",
+      "text": " Rüstungsfeldwebel "
+    },
+    {
+      "key": "namedparam_653",
+      "read_index": "424",
+      "tag_source": "source_en",
+      "source_jp": "大鴉ハーピー",
+      "source_en": " The Crow Harpy ",
+      "text": " Rabenharpyie "
+    }
+  ]
+}
